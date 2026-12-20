@@ -1,0 +1,31 @@
+{
+  "approved": [
+    {
+      "slug": "ethics-of-artificial-intelligence-moral-status-responsibility-bias-alignment-governance",
+      "title": "The Ethics of Artificial Intelligence: Moral Status, Responsibility, Bias, Autonomy, Alignment, and Governance",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T23:03:00Z",
+      "published_long": "20 December 2026, 23:03 UTC (GMT)",
+      "abstract": "Artificial intelligence systems now make or mediate decisions in healthcare, criminal justice, finance, warfare, and everyday communication, raising philosophical questions that traditional ethics only partially anticipates. This review synthesizes contemporary work on the ethics of artificial intelligence across six interlocking domains: the moral status of artificial agents; the distribution of responsibility when autonomous systems cause harm; algorithmic bias and structural injustice; machine autonomy and human autonomy; the technical and normative project of value alignment; and the governance of AI at local, national, and global scales. I argue that these domains cannot be treated in isolation. Claims about moral status discipline how we distribute responsibility; assumptions about responsibility shape our tolerance for algorithmic error; and both depend on conceptions of autonomy that alignment strategies either respect or undermine. The paper defends three positions: first, that moral status should be assessed along gradient dimensions such as sentience, agency, and relational standing rather than assigned by kind membership; second, that responsibility gaps are better understood as products of institutional design than as metaphysical mysteries, and should be closed by forward-looking accountability mechanisms; third, that alignment research must expand beyond preference satisfaction to include procedural legitimacy, since what matters ethically is not only what systems do but how their authority is constituted. The findings support a pluralistic governance framework of hard law, soft standards, professional ethics, and participatory oversight. The conclusion is that legitimate governance must join technical alignment to public answerability.",
+      "keywords": [
+        "ethics of artificial intelligence",
+        "moral status",
+        "moral responsibility",
+        "algorithmic bias",
+        "value alignment",
+        "AI governance"
+      ],
+      "urn": "urn:m10:article:phi000001"
+    }
+  ],
+  "rejected": [],
+  "deferred": [],
+  "test": false,
+  "max_per_batch": 500,
+  "batch_inbox_bytes": 44049,
+  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository"
+}
