@@ -75,3 +75,8 @@ RESERVED | migration-borders-belonging-rights-and-hospitality | Philosophy | ccb
 RESERVED | work-labor-dignity-automation-and-free-time | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS504
 RESERVED | money-value-exchange-trust-and-justice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS504
 RESERVED | art-interpretation-intention-audience-and-meaning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS103
+RESERVED | science-evidence-models-experiments-and-uncertainty | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS102
+RESERVED | mind-body-dualism-materialism-and-emergence | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS102
+RESERVED | god-arguments-faith-reason-and-evil | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS501
+RESERVED | freedom-speech-harm-truth-and-democracy | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS605
+RESERVED | equality-opportunity-outcome-need-and-merit | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS605
