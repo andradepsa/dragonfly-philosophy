@@ -120,3 +120,9 @@ RESERVED | pride-dignity-recognition-status-and-self-respect | Philosophy | ccbu
 RESERVED | desire-pleasure-addiction-habit-and-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS501
 RESERVED | suffering-pain-meaning-endurance-and-care | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS501
 RESERVED | ritual-habit-community-meaning-and-belonging | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS103
+RESERVED | envy-comparison-desire-status-and-justice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS501
+RESERVED | home-place-belonging-memory-and-identity | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS103
+RESERVED | travel-journey-strangeness-learning-and-home | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS103
+RESERVED | food-eating-culture-pleasure-ethics-and-health | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS103
+RESERVED | body-embodiment-perception-identity-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS102
+RESERVED | dreams-sleep-imagination-unconscious-and-meaning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS102
