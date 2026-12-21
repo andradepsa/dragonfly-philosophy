@@ -65,3 +65,8 @@ RESERVED | time-change-presentism-eternalism-and-experience | Philosophy | ccbui
 RESERVED | truth-correspondence-coherence-pragmatism-and-knowledge | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS102
 RESERVED | language-meaning-reference-speech-acts-and-context | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS103
 RESERVED | death-mortality-meaning-grief-and-good-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS501
+RESERVED | friendship-love-attachment-and-moral-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS501
+RESERVED | happiness-wellbeing-pleasure-meaning-and-virtue | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS501
+RESERVED | education-autonomy-knowledge-democracy-and-character | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS103
+RESERVED | technology-attention-algorithms-and-human-agency | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS504
+RESERVED | environment-nature-value-animals-and-future-generations | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS504
