@@ -55,3 +55,8 @@ RESERVED | aquinas-natural-law-reason-faith-and-virtue | Philosophy | ccbuirapur
 RESERVED | machiavelli-power-virtue-fortune-and-republics | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS605
 RESERVED | hobbes-social-contract-fear-sovereignty-and-peace | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS605
 RESERVED | bentham-utility-pleasure-pain-and-legislation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS501
+RESERVED | wollstonecraft-women-education-rights-and-reason | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS502
+RESERVED | dewey-experience-education-democracy-and-inquiry | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS103
+RESERVED | nozick-rights-property-state-and-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS605
+RESERVED | sartre-existence-freedom-bad-faith-and-responsibility | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS501
+RESERVED | camus-absurd-revolt-meaning-and-solidarity | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS501
