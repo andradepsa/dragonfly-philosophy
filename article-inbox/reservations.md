@@ -40,3 +40,8 @@ RESERVED | hegel-dialectic-recognition-freedom-and-history | Philosophy | ccbuir
 RESERVED | wittgenstein-language-games-meaning-and-use | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS103
 RESERVED | simone-de-beauvoir-freedom-gender-and-ethics | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS502
 RESERVED | hannah-arendt-action-plurality-and-political-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS605
+RESERVED | socrates-elenchus-knowledge-ignorance-and-virtue | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS102
+RESERVED | spinoza-substance-nature-freedom-and-joy | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS102
+RESERVED | leibniz-monads-reason-possible-worlds-and-harmony | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS102
+RESERVED | berkeley-perception-matter-mind-and-existence | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS102
+RESERVED | kant-autonomy-reason-morality-and-enlightenment | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS501
