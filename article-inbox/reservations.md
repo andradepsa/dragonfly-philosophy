@@ -70,3 +70,8 @@ RESERVED | happiness-wellbeing-pleasure-meaning-and-virtue | Philosophy | ccbuir
 RESERVED | education-autonomy-knowledge-democracy-and-character | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS103
 RESERVED | technology-attention-algorithms-and-human-agency | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS504
 RESERVED | environment-nature-value-animals-and-future-generations | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CHS504
+RESERVED | justice-punishment-rehabilitation-victims-and-society | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS605
+RESERVED | migration-borders-belonging-rights-and-hospitality | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS605
+RESERVED | work-labor-dignity-automation-and-free-time | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS504
+RESERVED | money-value-exchange-trust-and-justice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS504
+RESERVED | art-interpretation-intention-audience-and-meaning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CHS103
