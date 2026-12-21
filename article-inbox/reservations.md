@@ -151,3 +151,8 @@ RESERVED | death-mortality-finitude-grief-legacy-and-life | Philosophy | ccbuira
 RESERVED | love-friendship-attachment-care-desire-and-commitment | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
 RESERVED | courage-fear-risk-virtue-action-and-character | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
 RESERVED | temperance-desire-habit-pleasure-balance-and-health | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
+RESERVED | justice-fairness-rights-duties-distribution-and-recognition | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
+RESERVED | freedom-liberty-coercion-autonomy-law-and-power | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
+RESERVED | equality-inequality-opportunity-status-resources-and-respect | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
+RESERVED | democracy-voting-representation-deliberation-rights-and-trust | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
+RESERVED | law-authority-obedience-disobedience-conscience-and-order | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
