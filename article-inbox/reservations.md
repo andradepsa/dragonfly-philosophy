@@ -105,3 +105,8 @@ RESERVED | humility-pride-knowledge-limits-and-learning | Philosophy | ccbuirapu
 RESERVED | generosity-giving-wealth-need-and-community | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS501
 RESERVED | curiosity-wonder-questions-knowledge-and-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS103
 RESERVED | wisdom-judgment-experience-uncertainty-and-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS103
+RESERVED | attention-focus-distraction-habits-and-mind | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS102
+RESERVED | memory-identity-forgetting-testimony-and-self | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS102
+RESERVED | imagination-creativity-possibility-art-and-science | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS103
+RESERVED | play-games-rules-freedom-childhood-and-culture | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS103
+RESERVED | storytelling-narrative-identity-history-and-truth | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS103
