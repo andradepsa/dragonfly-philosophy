@@ -15,3 +15,8 @@ RESERVED | social-contract-consent-legitimacy-and-political-obligation | Philoso
 RESERVED | epistemic-injustice-testimony-credibility-and-prejudice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS502
 RESERVED | privacy-surveillance-data-ethics-and-autonomy | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS504
 RESERVED | climate-justice-intergenerational-duties-and-future-people | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS504
+RESERVED | utilitarianism-consequences-welfare-and-moral-limits | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS501
+RESERVED | kant-duty-autonomy-categorical-imperative-and-dignity | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS501
+RESERVED | philosophy-of-science-falsification-paradigms-and-progress | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS103
+RESERVED | gender-inequality-feminist-philosophy-and-recognition | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS502
+RESERVED | artificial-intelligence-alignment-values-and-control | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS504
