@@ -156,3 +156,8 @@ RESERVED | freedom-liberty-coercion-autonomy-law-and-power | Philosophy | ccbuir
 RESERVED | equality-inequality-opportunity-status-resources-and-respect | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
 RESERVED | democracy-voting-representation-deliberation-rights-and-trust | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
 RESERVED | law-authority-obedience-disobedience-conscience-and-order | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CHS502
+RESERVED | property-ownership-commons-access-exclusion-and-justice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CHS502
+RESERVED | punishment-prison-retribution-repair-deterrence-and-rights | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CHS502
+RESERVED | war-peace-violence-defense-justice-and-reconciliation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CHS502
+RESERVED | technology-tools-power-dependence-skill-and-society | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CHS504
+RESERVED | internet-attention-information-community-truth-and-power | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CHS504
