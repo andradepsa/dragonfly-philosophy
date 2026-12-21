@@ -19,13 +19,15 @@
         "value alignment",
         "AI governance"
       ],
-      "code": "6WIEkPBGffn4"
+      "code": "6WIEkPBGffn4",
+      "republished": true
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44049,
-  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository"
+  "batch_inbox_bytes": 43193,
+  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
+  "showcase_error": ""
 }
