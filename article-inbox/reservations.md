@@ -85,3 +85,8 @@ RESERVED | property-ownership-commons-sharing-and-justice | Philosophy | ccbuira
 RESERVED | virtue-character-habit-exemplars-and-education | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS501
 RESERVED | logic-argument-fallacies-evidence-and-dialogue | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS102
 RESERVED | knowledge-justification-belief-truth-and-luck | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS102
+RESERVED | free-will-determinism-responsibility-luck-and-choice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS102
+RESERVED | consciousness-experience-brain-report-and-unity | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS102
+RESERVED | meaning-life-purpose-absurdity-death-and-creation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS501
+RESERVED | beauty-taste-judgment-culture-and-nature | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS103
+RESERVED | power-authority-legitimacy-resistance-and-institutions | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS605
