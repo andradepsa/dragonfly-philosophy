@@ -1,87 +1,313 @@
 {
   "approved": [
     {
-      "slug": "war-peace-violence-defense-justice-and-reconciliation",
-      "title": "War, peace, violence, defense, justice and reconciliation: a three-gate framework",
+      "slug": "dworkin-rights-integrity-law-and-equal-concern",
+      "title": "Dworkin on rights as trumps, law as integrity and equal concern",
       "discipline": "Philosophy",
       "bncc": "EM13CHS502",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:22:00Z",
-      "published_long": "21 December 2026, 13:22 UTC (GMT)",
-      "abstract": "The objective of this article is to examine when war and organized violence can be morally defended, how justice should restrain fighting, and why peace requires reconciliation after conflict ends. The approach develops a three-gate framework covering just cause and defense, conduct during hostilities, and postwar repair. Each gate uses explicit criteria, evidence tests, and a simple scoring rubric. The framework is then applied to invasion defense, humanitarian intervention, and civil war settlement. The results show that a just cause never licenses unlimited means. Discrimination, proportionality, and feasible alternatives remain binding constraints. They also show that ceasefires without truth, accountability, reparations, and institutional reform often preserve the causes of renewed violence. Reconciliation is therefore treated as a demand of justice, not as forgetting or forced forgiveness. The conclusion is that legitimate defense, restrained conduct, and serious postwar repair must be judged together. Peace worthy of the name protects life, restores rights, and rebuilds trust. This contribution gives students, citizens, and decision makers a clear method for separating necessary defense from unjust violence and fragile silence from durable peace in schools, public debate, and policy institutions facing hard choices under uncertainty.",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how rights as trumps, law as integrity and equal concern form one connected theory in the work of Ronald Dworkin. The method is a structured analysis of primary books, classic criticism and recent scholarship on proportionality and constitutional adjudication. The analysis compares the early defence of individual rights against collective goals with the later account of constructive interpretation, judicial duty and distributive equality. The findings show that integrity supplies the bridge between the two moments, because a court must justify coercion through principles that treat every citizen with equal concern and respect. Evidence from later debates also shows that the trump metaphor needs qualification when rights conflict with one another. The conclusion is that Dworkinian integrity remains a demanding standard for legislatures, judges and citizens, although it does not remove disagreement about the best interpretation. Therefore, the article contributes a new framework of three gates, namely trump, fit and equal concern, for testing whether a legal decision honours rights without abandoning democratic responsibility. The framework is illustrated through speech, welfare, criminal justice, religious liberty and comparative constitutional practice in contemporary democracies.",
       "keywords": [
-        "just war",
-        "peace",
-        "violence",
-        "self-defense",
-        "justice",
-        "reconciliation"
+        "Ronald Dworkin",
+        "rights as trumps",
+        "law as integrity",
+        "equal concern",
+        "legal philosophy"
       ],
-      "code": "3c9nAGwlnxYO"
+      "code": "IXlMkLCjvxI0"
     },
     {
-      "slug": "wisdom-judgment-experience-uncertainty-and-life",
-      "title": "Wisdom, Judgment, Experience, and Uncertainty: Layered Capacities for Living Well",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:39:00Z",
-      "published_long": "21 December 2026, 12:39 UTC (GMT)",
-      "abstract": "The objective of this article is to examine wisdom as judgment formed through experience and exercised under uncertainty. The problem is that wisdom is often praised without being defined. It is confused with intelligence, age, information, or moral goodness alone. The approach is theoretical and comparative. It reads philosophical accounts beside empirical models from psychology. It asks what each tradition can explain and what each one leaves unclear. The contribution is a new framework: a layered account of wise judgment. Wisdom joins knowledge of life, recognition of limits, perspective taking, emotional regulation, and concern for others. No single layer is enough by itself. Experience supplies cases, contrasts, and a sense of proportion. Uncertainty tests whether judgment stays flexible or becomes rigid. Evidence from conflict reasoning shows that older adults can outperform younger adults. They consider more perspectives and admit more limits to knowledge. Integrative models add that cognition needs noncognitive support. Calm attention and care for others help knowledge become action. The conclusion is modest but practical. Wisdom is not certainty about life. It is disciplined judgment when certainty is unavailable. Schools and public institutions can cultivate its components. They cannot guarantee its presence in every decision.",
-      "keywords": [
-        "wisdom",
-        "judgment",
-        "experience",
-        "uncertainty",
-        "practical wisdom",
-        "perspective taking"
-      ],
-      "code": "tlb8ZGnbh95n"
-    },
-    {
-      "slug": "work-labor-dignity-automation-and-free-time",
-      "title": "Work, Labor, Dignity, Automation and Free Time: Sharing Productivity Without Losing Social Belonging",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS504",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:20:00Z",
-      "published_long": "21 December 2026, 12:20 UTC (GMT)",
-      "abstract": "The objective of this article is to examine whether automation should be judged by jobs preserved or by dignity and free time gained. The problem is that productivity growth can either shorten necessary labor or intensify insecure and monitored work. The approach is a theoretical analysis that connects classic accounts of labor, work and action with recent evidence on task displacement and reinstatement. The analysis distinguishes income, recognition, excellence, community and contribution as separate goods that a job may or may not provide. It then tests three futures against those goods: defensive job preservation, market-led displacement and a deliberate sharing of productivity gains. The result is a conditional defense of automation joined to shorter hours, income security, worker voice and public services. Automation without those institutions tends to convert technical capacity into private control over other people's time. Automation with them can reduce drudgery while protecting the social goods that employment currently monopolizes. The conclusion is that dignity does not require maximizing paid work. It requires that no person must sell most waking hours, under arbitrary command, merely to live and belong.",
-      "keywords": [
-        "work",
-        "dignity",
-        "automation",
-        "free time",
-        "labor",
-        "post-work"
-      ],
-      "code": "zfruRZ18VF7F"
-    },
-    {
-      "slug": "zhuangzi-dream-butterfly-freedom-transformation-and-perspective",
-      "title": "Zhuangzi and the Butterfly Dream: Freedom, Transformation, and Perspective",
+      "slug": "erasmus-humanism-free-will-and-reform",
+      "title": "Erasmus, Christian humanism, free will, and reform without rupture",
       "discipline": "Philosophy",
       "bncc": "EM13CHS102",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:40:00Z",
-      "published_long": "21 December 2026, 13:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the butterfly dream in the Zhuangzi links freedom, transformation, and perspective. The problem is that readers often treat the episode as a simple riddle about dreaming or identity. This article asks how a short story, closing chapter 2 of a 33-chapter text, can reorganize self-understanding. The method compares the dream passage with related episodes, commentaries, and modern scholarship across 10 selected sources. It codes each reading by identity, certainty, agency, and responsiveness, then tests rival interpretations against the wording. The result is a three-part model of perspectival freedom. First, transformation loosens fixed labels attached to species, status, and social role. Second, uncertainty interrupts the habit of treating one viewpoint as final. Third, responsiveness lets action continue without demanding metaphysical guarantees before every step. The conclusion is that freedom here means neither escape from form nor mastery over change. Instead, freedom grows when transformation is acknowledged and perspective becomes movable, corrigible, and responsive to circumstances. This contribution clarifies why the butterfly remains philosophically productive after more than 2,300 years of commentary. It also separates playful skepticism from paralysis, showing how doubt can support ease, attention, and timely action.",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Erasmus joined Christian humanism, free will, and reform without rupture into one practical programme. The method compares the Praise of Folly, the Greek New Testament, the Colloquies, and the 1524 discourse on free will. It also reviews modern scholarship on irenic reform, education, and the quarrel with Luther. The result is a threefold finding about persuasion, philology, and moral responsibility. First, satire and grammar weakened corrupt authority without demanding a new church. Second, free will defended answerable persons rather than autonomous self-salvation. Third, education formed habits that made gradual reform plausible across generations. Therefore, Erasmus should not be read as a timid halfway figure. His Christian humanism made reform a discipline of reading, speech, and conduct. This novel contribution advances debate by linking philosophia Christi to institutional patience. The original claim is that moderation was a method, not merely a temperament. Yet irenic reform had limits when confessional states hardened boundaries after 1525. Schools, printers, princes, and readers could spread better texts quickly. They could not guarantee agreement about grace, sacraments, or obedience. Erasmus thus illuminates both the power and the fragility of reform through persuasion in divided societies today.",
       "keywords": [
-        "Zhuangzi",
-        "butterfly dream",
-        "freedom",
-        "transformation",
-        "perspective"
+        "Erasmus",
+        "Christian humanism",
+        "free will",
+        "philosophia Christi",
+        "irenic reform",
+        "Renaissance education"
       ],
-      "code": "qXTa4fGx78SJ"
+      "code": "uK2EPgLUdxlS"
+    },
+    {
+      "slug": "fraser-redistribution-recognition-representation-and-capitalism",
+      "title": "Nancy Fraser beyond redistribution: representation, care, cannibal capitalism",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Nancy Fraser joins redistribution, recognition and representation in a critique of capitalism. The method is a structured analysis of participatory parity across economy, status order and political framing, comparing markets, care work, racial hierarchy, ecological extraction and democratic institutions. The result shows that maldistribution, misrecognition and misrepresentation reinforce one another, so reforms confined to income, identity or voting leave structural subordination intact. Evidence from Fraser's later work also indicates that capitalism free rides on social reproduction, nature and public power while destabilising each condition it needs. The conclusion is that justice requires transforming boundary struggles over production, care, ecology and politics together. Therefore, the article contributes a four part test of entitlement, capability, contestability and repair for judging welfare policy, feminist movements, climate action and democratic reform. It argues that cannibal capitalism names a crisis tendency, not a metaphor alone, and that participatory parity gives movements a shared standard without flattening their different injuries, histories or demands. The discussion also separates crisis tendencies from policy failures, showing why boundary struggles over care, nature and politics reveal contradictions that ordinary redistribution, recognition or representation reforms cannot resolve alone.",
+      "keywords": [
+        "Nancy Fraser",
+        "redistribution",
+        "representation",
+        "capitalism",
+        "social reproduction"
+      ],
+      "code": "VRHxXuXaocrM"
+    },
+    {
+      "slug": "gadamer-hermeneutics-tradition-dialogue-and-understanding",
+      "title": "Gadamer and the conversation through which past and present meet",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Gadamer and the conversation through which past and present meet in understanding. The method is a structured analysis and review of hermeneutics, tradition, dialogue, prejudice, horizon, and historically effected consciousness. The results show three connected findings. First, understanding begins inside inherited language and assumptions rather than outside them. Second, dialogue tests prejudices when a text or another person genuinely answers back. Third, a fusion of horizons creates shared meaning without abolishing historical distance. Evidence from recent studies of culture, open mindedness, liberation, and political dialogue supports this reading. Therefore, the conclusion is that tradition can enable criticism instead of merely blocking it. This contribution proposes a new framework for education and democratic life. In that framework, readers question inherited meanings, listen across difference, revise their horizons, and accept responsibility for interpretations that remain open to correction. Readers in philosophy, history education, and civic formation can apply the model to contested texts, inherited identities, and public disagreement. Those settings require neither relativism nor dogma. They require patience, evidence, imagination, and courage to let a familiar world become questionable.",
+      "keywords": [
+        "hermeneutics",
+        "tradition",
+        "dialogue",
+        "prejudice",
+        "horizon",
+        "understanding"
+      ],
+      "code": "wdtqSXeDWblt"
+    },
+    {
+      "slug": "honneth-recognition-respect-esteem-and-social-freedom",
+      "title": "Axel Honneth and social freedom: love, rights, solidarity, esteem",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Axel Honneth connects recognition, respect, esteem and social freedom without reducing freedom to private choice. The method is a structured analysis of love, rights and solidarity as three spheres, comparing their institutional forms, characteristic injuries and remedies in families, law, work and democratic associations. The result shows that self-confidence, self-respect and self-esteem depend on different relations, so no single reform can repair every form of disrespect. Evidence from the theory and its critics also indicates that recognition becomes ideological when praise replaces material security, legal standing or accountable power. The conclusion is that social freedom requires institutions where people can affirm one another as needy, equal and contributing persons. Therefore, the article contributes a four part test of entitlement, capability, contestability and repair for judging schools, workplaces, welfare systems and public platforms. It argues that humiliation is a diagnostic signal, not a private sensitivity, and that democratic ethical life grows when dependence is answered with care, rights are usable in practice, and social esteem honours contribution without ranking human worth. The discussion also distinguishes democratic ethical life from mere civility, showing why institutions must answer dependence, equality and contribution together rather than treating recognition as a decorative supplement to freedom.",
+      "keywords": [
+        "Axel Honneth",
+        "recognition",
+        "social freedom",
+        "esteem",
+        "self-respect"
+      ],
+      "code": "G8usmEmcoeAM"
+    },
+    {
+      "slug": "kropotkin-mutual-aid-cooperation-and-anarchism",
+      "title": "Kropotkin on mutual aid, cooperation, and the ethics of anarchism",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Kropotkin connects mutual aid, cooperation, and the ethics of anarchism into one argument. The method is a structured analysis of Mutual Aid, The Conquest of Bread, and Ethics, read against later research on evolution and the commons. Kropotkin treats cooperation first as an evolutionary fact observed among animals and human communities. He then recasts that fact as an ethical norm grounded in sociability, justice, and generosity toward others. Finally, he turns the norm into an institutional proposal built on communes, voluntary associations, and free federation. The result is a three-level reading that separates what cooperation is, why it obliges, and how it might be organized. This separation exposes real limits involving scale, free-riders, and the quiet return of coercion inside voluntary groups. It also clarifies why digital commons and climate adaptation still borrow his vocabulary with profit. The contribution is novel because it refuses both romantic celebration and easy dismissal of his science. Therefore, mutual aid survives neither as a law of nature nor as a mere slogan. It survives as a demanding practice whose ethics of anarchism must be designed, monitored, and renewed by equals.",
+      "keywords": [
+        "mutual aid",
+        "cooperation",
+        "anarchism",
+        "Kropotkin",
+        "commons",
+        "evolution"
+      ],
+      "code": "GhJBKwT4lLZx"
+    },
+    {
+      "slug": "kymlicka-multiculturalism-minority-rights-and-citizenship",
+      "title": "Kymlicka on multicultural citizenship, minority rights and fair inclusion",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Will Kymlicka defends multicultural citizenship and minority rights within liberal theory. The method is a structured analysis of his major books, classic criticism and recent scholarship on shared membership and liberal multiculturalism. The analysis distinguishes national minorities, indigenous peoples and immigrant groups, and compares self-government, polyethnic and special representation rights. The findings show that societal culture supports individual autonomy, while state neutrality is impossible because public institutions always operate in some language and calendar. Evidence from later debates also shows that external protections can promote fair inclusion, whereas internal restrictions threaten the liberty of group members. The conclusion is that Kymlicka's theory remains a demanding standard for citizenship in diverse democracies, although boundaries between groups are increasingly contested. Therefore, the article contributes a new framework of three tests, namely autonomy, disadvantage and internal liberty, for judging minority rights claims. The framework is illustrated through language policy, education, religious accommodation, federalism and immigrant integration in contemporary democratic states. Special attention is given to indigenous sovereignty, gender equality inside groups, and the political sustainability of redistribution amid recognised cultural difference.",
+      "keywords": [
+        "Will Kymlicka",
+        "multicultural citizenship",
+        "minority rights",
+        "societal culture",
+        "liberal multiculturalism"
+      ],
+      "code": "AYoyxgrmv3Lz"
+    },
+    {
+      "slug": "latour-actor-network-science-politics-and-ecology",
+      "title": "Following actants through controversies: networks, collectives, and a warming Earth",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to follow actants through controversies and to explain how networks, collectives, and a warming Earth become politically visible together. The method is a theoretical analysis and structured review of actor-network writings, moving from laboratory studies toward ecological assemblies. The result shows that agency is distributed among people, instruments, organisms, inscriptions, infrastructures, and territories rather than possessed by isolated subjects. Evidence from translation, black-boxing, matters of concern, and the climatic regime indicates that facts endure only when their supporting associations are maintained. The findings also show that representation is always a risky achievement, because spokespersons can betray those they claim to gather. Therefore, the conclusion is that democratic ecology should compose collectives experimentally, test every delegation, and keep excluded actants able to return with objections. This contribution offers a new framework for reading science politics without separating nature from society in advance. The analysis distinguishes causal contribution from moral responsibility, audits spokespersons, follows maintenance and breakdown, and records exclusions so that later objections can reopen settlements legitimately in schools, municipalities, laboratories, infrastructures, and multispecies territories facing floods, droughts, heat, and contested technological change today.",
+      "keywords": [
+        "actor-network theory",
+        "Bruno Latour",
+        "collectives",
+        "matters of concern",
+        "political ecology"
+      ],
+      "code": "zfrsIfqXVUqk"
+    },
+    {
+      "slug": "mills-racial-contract-whiteness-and-domination",
+      "title": "Mills on the racial contract, whiteness, and domination",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Mills on the racial contract, whiteness, and domination as one connected system. The method is a structured analysis and review of The Racial Contract, Blackness Visible, later essays, and recent scholarship on white ignorance. The results show three linked findings about modern political order. First, formal equality can coexist with racial hierarchy when personhood is distributed unequally. Second, whiteness functions less as prejudice than as protected advantage, status, and credibility. Third, an epistemology of ignorance helps beneficiaries misread domination as neutrality, merit, or unfortunate accident. Evidence from public administration, education, and philosophy itself supports that interpretation. Therefore, the conclusion is that repairing domination requires material redistribution, institutional redesign, and epistemic correction together. This original contribution proposes a three-part diagnostic framework for schools and public institutions. The framework asks who counts as a full person, who receives unearned protection, and whose knowledge is discounted. It also distinguishes individual bias from contractual structures that survive changes in personal attitude. Readers can use the model to test policies, curricula, hiring, policing, and historical memory. Such testing matters wherever universal language promises equal citizenship while outcomes remain racially patterned.",
+      "keywords": [
+        "racial contract",
+        "whiteness",
+        "domination",
+        "white ignorance",
+        "Charles W. Mills",
+        "social contract"
+      ],
+      "code": "n0Ds3o1wZXIu"
+    },
+    {
+      "slug": "montaigne-essays-skepticism-self-and-custom",
+      "title": "Montaigne and the trial of judgment: skepticism, self, and custom",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Montaigne joins skepticism, self-study, and custom in the Essays. The method is a structured analysis and review of selected chapters, their publication history, and classical and recent scholarship. The results show three connected findings about judgment. First, the question Que sais-je? weakens presumption without ending inquiry or practical decision. Second, the self appears as a changing subject observed across body, memory, habit, and social role. Third, custom forms belief and conduct before reason notices its quiet authority. Evidence from the Apology for Raymond Sebond, On Custom, On Cannibals, and Of Experience supports this reading. Therefore, the conclusion is that Montaigne offers a discipline of provisional judgment for plural and uncertain worlds. This contribution proposes a novel framework linking doubt, self-observation, and habituation. In that framework, skepticism restrains dogma, self-study exposes inconsistency, and awareness of custom prevents local practice from masquerading as nature. Readers in philosophy, history, and education can use the model to test inherited opinions. It also helps distinguish tolerance from indifference and prudence from mere conformity. The advance matters where citizens must act before certainty arrives.",
+      "keywords": [
+        "Montaigne",
+        "skepticism",
+        "custom",
+        "self-knowledge",
+        "Essays",
+        "judgment"
+      ],
+      "code": "SRPxzDUqtUUT"
+    },
+    {
+      "slug": "pogge-global-justice-poverty-and-institutions",
+      "title": "Pogge on global justice, severe poverty, and the reform of institutions",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Thomas Pogge's account of global justice, severe poverty, and institutional reform. The method is a structured analysis and review of World Poverty and Human Rights, later statements of the argument, and major objections. The results show three connected findings about responsibility, causation, and remedy. First, Pogge recasts severe poverty as a human rights deficit sustained by rules, not only as misfortune awaiting aid. Second, resource and borrowing privileges explain how external recognition rewards unaccountable power inside poor states. Third, reform must therefore change incentives, recognition, trade, debt, and innovation rules together. Therefore, the conclusion is that affluent citizens owe institutional correction before discretionary generosity. This contribution proposes a novel sequence for judging reforms: stop predictable harm, compensate where correction lags, and assist without reproducing dependence. That sequence advances debate by separating duties that public rhetoric often merges into charity. It also gives teachers and policymakers a precise vocabulary for comparing aid, trade, debt relief, and resource governance. The stakes include food, health, education, political voice, and the basic standing of persons as equals. Global justice, on this reading, begins when rules stop converting other people's poverty into secure advantages for the already affluent.",
+      "keywords": [
+        "global justice",
+        "severe poverty",
+        "Thomas Pogge",
+        "negative duties",
+        "institutions",
+        "human rights"
+      ],
+      "code": "8gKgIjPGsT5M"
+    },
+    {
+      "slug": "ricoeur-narrative-identity-memory-and-forgiveness",
+      "title": "Ricoeur on selfhood, remembrance, and the loosening of guilt",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Ricoeur links selfhood, remembrance, and the loosening of guilt without erasing the past. The method is a structured analysis and review of narrative identity, memory, forgetting, and difficult forgiveness across his major works and recent scholarship. The results show three connected findings. First, a person remains answerable through a story that holds sameness and change together. Second, remembrance can heal or wound depending on how memory is exercised, abused, or held in reserve. Third, forgiveness separates the agent from the act while preserving truthful recollection of the offence. Evidence from recent studies of online memory, constructive forgetting, and narrative self-becoming supports this reading. Therefore, the conclusion is that Ricoeur offers a demanding ethics of the capable self. This contribution proposes a new framework for education and public life. In that framework, identity is narrated, memory is disciplined, guilt is loosened, and responsibility survives forgiveness rather than disappearing with it. Readers in philosophy, history education, and civic formation can use the model to distinguish excuse, pardon, amnesty, reconciliation, and release. Those distinctions matter when societies confront violence, corruption, discrimination, and private betrayal. They also matter when a single student asks whether a shameful episode must define an entire future.",
+      "keywords": [
+        "narrative identity",
+        "memory",
+        "forgiveness",
+        "selfhood",
+        "Ricoeur",
+        "forgetting"
+      ],
+      "code": "5rRT5ASePNKX"
+    },
+    {
+      "slug": "stengers-cosmopolitics-science-diplomacy-and-practices",
+      "title": "Slowing inquiry so worlds can answer: diplomacy among heterogeneous practices",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine slowing inquiry so worlds can answer, through diplomacy among heterogeneous practices that refuse a single tribunal of reason. The method is a theoretical analysis and structured review of cosmopolitics, the ecology of practices, slow science, and recent readings of Whitehead in times of collapse. The result shows that each practice carries requirements and obligations that cannot be translated without loss into the language of another practice. Evidence from physics, ecology, medicine, and multispecies encounters indicates that good diplomacy protects difference while still composing decisions that participants can inhabit. The findings also show that speed, metrics, and competitive evaluation often destroy the very attention that reliable knowledge requires. Therefore, the conclusion is that civilizing modern practices means learning hesitation, inventing forums where affected beings can object, and judging proposals by the worlds they help sustain. This contribution offers a new framework for science politics without relativism or technocratic command. The analysis names operating tribunals, reconstructs practices from within, maps translation losses, designs forums with rights of appeal, and follows implementation across seasons, bodies, budgets, soils, clinics, laboratories, and ecosystems where consequences eventually test every agreement.",
+      "keywords": [
+        "cosmopolitics",
+        "ecology of practices",
+        "Isabelle Stengers",
+        "slow science",
+        "diplomacy"
+      ],
+      "code": "ncIQhO7jzS7w"
+    },
+    {
+      "slug": "voltaire-tolerance-fanaticism-enlightenment-and-rights",
+      "title": "Voltaire on tolerance, fanaticism, and the Enlightenment defence of rights",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Voltaire linked tolerance, fanaticism, and the Enlightenment defence of rights. The method is a structured analysis and review of the Treatise on Tolerance, the Philosophical Letters, and the Philosophical Dictionary, read beside recent scholarship. The result is a three-part finding about what tolerance protects, where it fails, and why it still matters. First, tolerance protects conscience, expression, and civil standing against coercive certainty. Second, fanaticism names the mechanism that turns private conviction into public cruelty. Third, rights remain fragile whenever majorities treat disagreement as danger. Evidence from the Calas, Sirven, and La Barre affairs supports this reading across three decades. Voltaire's own prejudices also expose limits that his principle condemns. Therefore, tolerance should be understood as disciplined restraint, not polite approval. This novel contribution separates belief, speech, and coercion more sharply than celebratory accounts usually allow. It offers schools, courts, and citizens a usable test for fanaticism today. That test asks who may believe, who may speak, and who may punish. When punishment follows mere belief, tolerance has already collapsed. When criticism remains free while coercion is restrained, rights can survive deep disagreement.",
+      "keywords": [
+        "tolerance",
+        "fanaticism",
+        "Voltaire",
+        "Enlightenment",
+        "rights",
+        "freedom of conscience"
+      ],
+      "code": "JKXTcjXtd2XQ"
+    },
+    {
+      "slug": "young-structural-injustice-responsibility-and-democracy",
+      "title": "Young on structural injustice, shared responsibility, and democratic inclusion",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Iris Marion Young links structural injustice, shared responsibility, and democratic inclusion. The method is a structured analysis of Justice and the Politics of Difference, Inclusion and Democracy, and Responsibility for Justice, read against recent scholarship. The result is a three-part finding about power, obligation, and voice. First, oppression can persist through ordinary rules that nobody designed for harm. Second, responsibility follows social connection rather than proven individual fault alone. Third, democracy must include affected people in defining problems and remedies. Evidence from housing, garment supply chains, schooling, and public consultation supports this interpretation. Therefore, democratic reform should target background processes, not only blameworthy acts. This contribution offers a novel framework joining diagnosis, responsibility, and institutional redesign. The framework distinguishes liability, connection, and collective capacity with unusual clarity. It also gives teachers and citizens usable questions for concrete cases. Those questions ask who benefits, who bears costs, and who decides. They further ask which rules reproduce disadvantage across generations and borders. Young thus turns responsibility from accusation into shared political work for democratic citizens everywhere today.",
+      "keywords": [
+        "structural injustice",
+        "Iris Marion Young",
+        "responsibility",
+        "democracy",
+        "oppression",
+        "social connection"
+      ],
+      "code": "VuoYbhXELXTv"
     }
   ],
   "rejected": [
@@ -110,6 +336,13 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: anscombe-intention-action-and-practical-knowledge | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "anselm-ontological-argument-god-reason-and-faith.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref11' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: anselm-ontological-argument-god-reason-and-faith | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref11' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "aristotle-nicomachean-ethics-virtue-happiness-and-habit.json",
       "reasons": [
         "PDF missing title: expected text \"Aristotle's Nicomachean Ethics: Virtue, Happiness, and Habit in a Flourishing Li\" not found in extracted PDF text"
@@ -129,6 +362,13 @@
         "title too similar to published 'ethics-of-artificial-intelligence-moral-status-responsibility-bias-alignment-governance' (title word overlap 50%/24%, must be under 50%; shared words: ['alignment', 'and', 'artificial', 'intelligence']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: artificial-intelligence-alignment-values-and-control | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ethics-of-artificial-intelligence-moral-status-responsibility-bias-alignment-governance' (title word overlap 50%/24%, must be under 50%; shared words: ['alignment', 'and', 'artificial', 'intelligence']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "averroes-reason-revelation-aristotle-and-commentary.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 141.\n\n[6]\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 145.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 145.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 152.\n\n[7]\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 154.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: averroes-reason-revelation-aristotle-and-commentary | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 141.\n\n[6]\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 145.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 145.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 152.\n\n[7]\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 154.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "courage-fear-risk-virtue-action-and-character.json",
@@ -188,6 +428,20 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: envy-comparison-desire-status-and-justice | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'climate-justice-intergenerational-duties-and-future-people' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'claims', 'justice', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "epictetus-control-freedom-desire-and-character.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref2' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 132.\n\n[6]\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 138.\n\n[7]\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: epictetus-control-freedom-desire-and-character | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref2' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 132.\n\n[6]\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 138.\n\n[7]\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "epicurus-pleasure-atoms-death-and-friendship.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref11' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref12' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: epicurus-pleasure-atoms-death-and-friendship | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref11' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref12' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "epicurus-pleasure-death-friendship-and-tranquility.json",
       "reasons": [
         "title too similar to published 'death-mortality-finitude-grief-legacy-and-life' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'death', 'life', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
@@ -209,6 +463,13 @@
         "title too similar to published 'free-will-determinism-moral-responsibility-and-neuroscience' (title word overlap 64%/47%, must be under 50%; shared words: ['a', 'account', 'and', 'determinism', 'free', 'responsibility', 'will']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: free-will-determinism-responsibility-luck-and-choice | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'free-will-choice-responsibility-brain-and-society' (title word overlap 55%/33%, must be under 50%; shared words: ['a', 'and', 'free', 'of', 'responsibility', 'will']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'free-will-determinism-moral-responsibility-and-neuroscience' (title word overlap 64%/47%, must be under 50%; shared words: ['a', 'account', 'and', 'determinism', 'free', 'responsibility', 'will']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "frege-sense-reference-logic-and-language.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref9' on page 5 undefined on input line 135.\n\n\nLaTeX Warning: Citation `ref10' on page 5 undefined on input line 135.\n\n[5]\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 147.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 147.\n\n[6]\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: frege-sense-reference-logic-and-language | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref9' on page 5 undefined on input line 135.\n\n\nLaTeX Warning: Citation `ref10' on page 5 undefined on input line 135.\n\n[5]\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 147.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 147.\n\n[6]\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "happiness-wellbeing-pleasure-virtue-luck-and-life.json",
@@ -237,6 +498,13 @@
         "PDF missing title: expected text \"Hume's Treatise on Passions, Reason, and Morals: Sentiment, Sympathy, and Moral \" not found in extracted PDF text"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hume-treatise-passions-reason-and-morals | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Hume's Treatise on Passions, Reason, and Morals: Sentiment, Sympathy, and Moral \" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "husserl-phenomenology-intentionality-epoch-and-lifeworld.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 148.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 150.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 150.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 152.\n\n[8]\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 156.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: husserl-phenomenology-intentionality-epoch-and-lifeworld | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 148.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 150.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 150.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 152.\n\n[8]\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 156.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "imagination-creativity-possibility-art-and-science.json",
@@ -291,6 +559,13 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: love-friendship-attachment-care-desire-and-commitment | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'friendship-love-attachment-and-moral-life' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'attachment', 'friendship', 'love', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "lucretius-nature-things-atoms-void-and-fear.json",
+      "reasons": [
+        "title too similar to published 'desire-pleasure-addiction-habit-and-freedom' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'freedom', 'nature', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lucretius-nature-things-atoms-void-and-fear | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'desire-pleasure-addiction-habit-and-freedom' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'freedom', 'nature', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "macintyre-after-virtue-traditions-and-practices.json",
       "reasons": [
         "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 144.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 146.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 146.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 146.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 150.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 153.\n\n\nLaTeX Warning: Citati; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
@@ -343,9 +618,9 @@
     {
       "file": "neighbourhood-mutual-aid-rebuilding-neighbour-house-philosophy-review.json",
       "reasons": [
-        "PDF missing title: expected text \"Rebuilding a Neighbour's House Together: Mutual Aid, Reciprocity, and the Ethics\" not found in extracted PDF text"
+        "title too similar to published 'kropotkin-mutual-aid-cooperation-and-anarchism' (title word overlap 60%/33%, must be under 50%; shared words: ['aid', 'and', 'ethics', 'mutual', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-mutual-aid-rebuilding-neighbour-house-philosophy-review | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Rebuilding a Neighbour's House Together: Mutual Aid, Reciprocity, and the Ethics\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-mutual-aid-rebuilding-neighbour-house-philosophy-review | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'kropotkin-mutual-aid-cooperation-and-anarchism' (title word overlap 60%/33%, must be under 50%; shared words: ['aid', 'and', 'ethics', 'mutual', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "nietzsche-values-nihilism-and-life-affirmation.json",
@@ -370,6 +645,20 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: occam-razor-simplicity-explanation-and-nominalism | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Occam's Razor, Simplicity, Explanation, and Nominalism: Parsimony Without a Ban \" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "ockham-razor-nominalism-simplicity-and-ontology.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n[6]\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 150.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 152.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ockham-razor-nominalism-simplicity-and-ontology | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n[6]\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 150.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 152.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "pascal-wager-reason-heart-and-uncertainty.json",
+      "reasons": [
+        "PDF missing title: expected text \"Pascal's wager, the reasons of the heart, and deciding under uncertainty\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pascal-wager-reason-heart-and-uncertainty | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Pascal's wager, the reasons of the heart, and deciding under uncertainty\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "personal-identity-memory-body-and-self.json",
       "reasons": [
         "title too similar to published 'home-place-belonging-memory-and-identity' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'identity', 'memory', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
@@ -391,6 +680,13 @@
         "PDF missing title: expected text \"Plato's Republic: Justice, City, Soul, and Education as Ordered Activity\" not found in extracted PDF text"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: plato-republic-justice-city-soul-and-education | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Plato's Republic: Justice, City, Soul, and Education as Ordered Activity\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "popper-falsifiability-open-society-and-criticism.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 184.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 184.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 192.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: popper-falsifiability-open-society-and-criticism | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 184.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 184.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 192.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "power-authority-legitimacy-resistance-and-institutions.json",
@@ -435,11 +731,32 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rousseau-general-will-freedom-and-inequality | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Rousseau's General Will, Freedom, and the Problem of Inequality\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "russell-descriptions-logic-paradox-and-knowledge.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 137.\n\n[6]\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 154.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 158.\n\n[7]\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: C; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: russell-descriptions-logic-paradox-and-knowledge | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 137.\n\n[6]\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 154.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 158.\n\n[7]\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: C; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sandel-market-limits-community-and-common-good.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sandel-market-limits-community-and-common-good | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 152.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "sartre-existence-freedom-bad-faith-and-responsibility.json",
       "reasons": [
         "title too similar to published 'hegel-dialectic-recognition-freedom-and-history' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'freedom', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sartre-existence-freedom-bad-faith-and-responsibility | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'hegel-dialectic-recognition-freedom-and-history' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'freedom', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "schopenhauer-will-suffering-compassion-and-art.json",
+      "reasons": [
+        "title too similar to published 'buddha-suffering-desire-compassion-and-liberation' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'compassion', 'on', 'suffering', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: schopenhauer-will-suffering-compassion-and-art | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'buddha-suffering-desire-compassion-and-liberation' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'compassion', 'on', 'suffering', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "science-evidence-models-experiments-and-uncertainty.json",
@@ -503,6 +820,14 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: spinoza-ethics-god-nature-mind-and-affects | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Spinoza's Ethics: God, Nature, Mind, and Affects as One Substance\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "taylor-recognition-multiculturalism-and-authenticity.json",
+      "reasons": [
+        "title too similar to published 'hegel-dialectic-recognition-freedom-and-history' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'of', 'on', 'recognition', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'kropotkin-mutual-aid-cooperation-and-anarchism' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'ethics', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: taylor-recognition-multiculturalism-and-authenticity | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'hegel-dialectic-recognition-freedom-and-history' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'of', 'on', 'recognition', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'kropotkin-mutual-aid-cooperation-and-anarchism' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'ethics', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "utilitarianism-consequences-welfare-and-moral-limits.json",
       "reasons": [
         "title too similar to published 'animal-ethics-sentience-rights-and-food-choices' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'moral', 'of', 'the', 'welfare']); choose a genuinely different topic/title, do not rename a repeated paper"
@@ -515,6 +840,13 @@
         "title too similar to published 'virtue-character-habit-exemplars-and-education' (title word overlap 67%/43%, must be under 50%; shared words: ['and', 'character', 'habit', 'practical', 'virtue', 'wisdom']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: virtue-ethics-aristotle-habit-character-and-flourishing | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'virtue-character-habit-exemplars-and-education' (title word overlap 67%/43%, must be under 50%; shared words: ['and', 'character', 'habit', 'practical', 'virtue', 'wisdom']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "walzer-spheres-justice-membership-and-complex-equality.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 154.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: walzer-spheres-justice-membership-and-complex-equality | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 154.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "wittgenstein-language-games-meaning-and-use.json",
@@ -541,14 +873,25 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 3006948,
+  "batch_inbox_bytes": 4255869,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3c9nAGwlnxYO",
-    "Dragonfly-tlb8ZGnbh95n",
-    "Dragonfly-zfruRZ18VF7F",
-    "Dragonfly-qXTa4fGx78SJ"
+    "Dragonfly-IXlMkLCjvxI0",
+    "Dragonfly-uK2EPgLUdxlS",
+    "Dragonfly-VRHxXuXaocrM",
+    "Dragonfly-wdtqSXeDWblt",
+    "Dragonfly-G8usmEmcoeAM",
+    "Dragonfly-GhJBKwT4lLZx",
+    "Dragonfly-AYoyxgrmv3Lz",
+    "Dragonfly-zfrsIfqXVUqk",
+    "Dragonfly-n0Ds3o1wZXIu",
+    "Dragonfly-SRPxzDUqtUUT",
+    "Dragonfly-8gKgIjPGsT5M",
+    "Dragonfly-5rRT5ASePNKX",
+    "Dragonfly-ncIQhO7jzS7w",
+    "Dragonfly-JKXTcjXtd2XQ",
+    "Dragonfly-VuoYbhXELXTv"
   ]
 }
