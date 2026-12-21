@@ -126,3 +126,8 @@ RESERVED | travel-journey-strangeness-learning-and-home | Philosophy | ccbuirapu
 RESERVED | food-eating-culture-pleasure-ethics-and-health | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS103
 RESERVED | body-embodiment-perception-identity-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS102
 RESERVED | dreams-sleep-imagination-unconscious-and-meaning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CHS102
+RESERVED | senses-perception-world-body-knowledge-and-illusion | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
+RESERVED | language-thought-words-concepts-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
+RESERVED | intuition-reason-judgment-experience-and-error | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
+RESERVED | curiosity-wonder-question-learning-and-knowledge | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
+RESERVED | doubt-skepticism-certainty-inquiry-and-belief | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
