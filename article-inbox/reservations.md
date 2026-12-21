@@ -141,3 +141,8 @@ RESERVED | time-change-persistence-identity-and-experience | Philosophy | ccbuir
 RESERVED | space-place-location-orientation-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
 RESERVED | objects-properties-relations-identity-and-change | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
 RESERVED | possibility-necessity-chance-future-and-choice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
+RESERVED | mind-brain-consciousness-body-experience-and-science | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS102
+RESERVED | free-will-choice-responsibility-brain-and-society | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS102
+RESERVED | self-identity-personhood-memory-body-and-others | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS102
+RESERVED | other-minds-empathy-understanding-language-and-care | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS102
+RESERVED | meaning-life-purpose-death-values-and-projects | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS501
