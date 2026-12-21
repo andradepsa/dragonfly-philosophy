@@ -131,3 +131,8 @@ RESERVED | language-thought-words-concepts-and-world | Philosophy | ccbuirapuru@
 RESERVED | intuition-reason-judgment-experience-and-error | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
 RESERVED | curiosity-wonder-question-learning-and-knowledge | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
 RESERVED | doubt-skepticism-certainty-inquiry-and-belief | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CHS102
+RESERVED | truth-lies-honesty-deception-trust-and-society | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
+RESERVED | opinion-evidence-experts-disagreement-and-judgment | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
+RESERVED | argument-logic-fallacies-persuasion-and-reason | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
+RESERVED | experience-testimony-memory-evidence-and-knowledge | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
+RESERVED | concepts-categories-classification-mind-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
