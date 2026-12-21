@@ -30,3 +30,8 @@ RESERVED | descartes-doubt-cogito-mind-and-body | Philosophy | ccbuirapuru@gmail
 RESERVED | hume-causation-induction-skepticism-and-habit | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS103
 RESERVED | mill-liberty-harm-principle-and-free-expression | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS605
 RESERVED | rawls-justice-fairness-veil-and-basic-structure | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS605
+RESERVED | aristotle-politics-city-constitution-and-common-good | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS605
+RESERVED | locke-property-labor-rights-and-government | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS605
+RESERVED | rousseau-general-will-freedom-and-inequality | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS605
+RESERVED | nietzsche-values-nihilism-and-life-affirmation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS501
+RESERVED | foucault-power-knowledge-discipline-and-subjects | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS502
