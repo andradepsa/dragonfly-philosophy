@@ -50,3 +50,8 @@ RESERVED | epicurus-pleasure-death-friendship-and-tranquility | Philosophy | ccb
 RESERVED | stoicism-fate-control-virtue-and-resilience | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
 RESERVED | confucius-ritual-learning-family-and-harmony | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
 RESERVED | laozi-dao-nonaction-nature-and-balance | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
+RESERVED | buddha-suffering-desire-compassion-and-liberation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS501
+RESERVED | aquinas-natural-law-reason-faith-and-virtue | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS501
+RESERVED | machiavelli-power-virtue-fortune-and-republics | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS605
+RESERVED | hobbes-social-contract-fear-sovereignty-and-peace | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS605
+RESERVED | bentham-utility-pleasure-pain-and-legislation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CHS501
