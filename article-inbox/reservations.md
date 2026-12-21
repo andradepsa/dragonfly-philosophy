@@ -80,3 +80,8 @@ RESERVED | mind-body-dualism-materialism-and-emergence | Philosophy | ccbuirapur
 RESERVED | god-arguments-faith-reason-and-evil | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS501
 RESERVED | freedom-speech-harm-truth-and-democracy | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS605
 RESERVED | equality-opportunity-outcome-need-and-merit | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CHS605
+RESERVED | privacy-surveillance-data-dignity-and-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS504
+RESERVED | property-ownership-commons-sharing-and-justice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS504
+RESERVED | virtue-character-habit-exemplars-and-education | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS501
+RESERVED | logic-argument-fallacies-evidence-and-dialogue | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS102
+RESERVED | knowledge-justification-belief-truth-and-luck | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CHS102
