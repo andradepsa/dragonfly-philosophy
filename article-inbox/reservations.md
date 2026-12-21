@@ -90,3 +90,8 @@ RESERVED | consciousness-experience-brain-report-and-unity | Philosophy | ccbuir
 RESERVED | meaning-life-purpose-absurdity-death-and-creation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS501
 RESERVED | beauty-taste-judgment-culture-and-nature | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS103
 RESERVED | power-authority-legitimacy-resistance-and-institutions | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CHS605
+RESERVED | democracy-representation-participation-deliberation-and-trust | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS605
+RESERVED | rights-duties-human-dignity-law-and-morality | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS605
+RESERVED | care-dependence-relationships-ethics-and-society | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS501
+RESERVED | courage-fear-risk-prudence-and-action | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS501
+RESERVED | honesty-lying-deception-trust-and-truthfulness | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS501
