@@ -115,3 +115,8 @@ RESERVED | humor-laughter-incongruity-power-and-relief | Philosophy | ccbuirapur
 RESERVED | silence-listening-speech-attention-and-respect | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS103
 RESERVED | boredom-time-desire-attention-and-meaning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS501
 RESERVED | loneliness-solitude-belonging-connection-and-self | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS501
+RESERVED | shame-guilt-conscience-repair-and-character | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS501
+RESERVED | pride-dignity-recognition-status-and-self-respect | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS501
+RESERVED | desire-pleasure-addiction-habit-and-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS501
+RESERVED | suffering-pain-meaning-endurance-and-care | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS501
+RESERVED | ritual-habit-community-meaning-and-belonging | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CHS103
