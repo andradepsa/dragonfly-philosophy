@@ -110,3 +110,8 @@ RESERVED | memory-identity-forgetting-testimony-and-self | Philosophy | ccbuirap
 RESERVED | imagination-creativity-possibility-art-and-science | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS103
 RESERVED | play-games-rules-freedom-childhood-and-culture | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS103
 RESERVED | storytelling-narrative-identity-history-and-truth | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CHS103
+RESERVED | music-emotion-rhythm-memory-identity-and-community | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS103
+RESERVED | humor-laughter-incongruity-power-and-relief | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS103
+RESERVED | silence-listening-speech-attention-and-respect | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS103
+RESERVED | boredom-time-desire-attention-and-meaning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS501
+RESERVED | loneliness-solitude-belonging-connection-and-self | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CHS501
