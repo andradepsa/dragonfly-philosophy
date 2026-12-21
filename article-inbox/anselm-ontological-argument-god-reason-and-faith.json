@@ -1,0 +1,229 @@
+{
+  "slug": "anselm-ontological-argument-god-reason-and-faith",
+  "title": "Anselm's ontological argument: God, reason and faith from Proslogion to modal logic",
+  "language": "en",
+  "article_type": "review",
+  "discipline": "Philosophy",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T17:40:00Z",
+  "bncc": "EM13CHS102",
+  "classification": [
+    "UNESCO ISCED 0223 Philosophy and ethics",
+    "UNESCO ISCED 0231 Language acquisition",
+    "UNESCO ISCED 0314 Sociology and cultural studies"
+  ],
+  "abstract": "This review examines Anselm of Canterbury and his ontological argument for God, asking how reason and faith interact in the Proslogion of 1077 to 1078 and in later modal versions. The objective is to separate three claims often merged in textbooks: the reductio of chapter 2, the necessary existence claim of chapter 3, and the prayerful search for understanding that frames both chapters. The method is a structured review of twelve sources, from the primary text and its medieval critics to twentieth-century modal logic and studies published in 2022 and 2023. Each version was compared by its premises, its treatment of existence, its reply to parody, and its dependence on a possibility premise. The results show that Gaunilo, Aquinas and Kant damage the chapter 2 form more than the modal form. They also show that modal validity shifts the dispute to coherence, parody and the justification for saying that a maximally great being is possible. Faith, in Anselm, is therefore not a substitute for argument. It supplies the concept, the motive and the limit that reason then tests. Therefore, the contribution is a new framework with four tests for teaching and assessing any ontological argument without caricature.",
+  "keywords": [
+    "Anselm of Canterbury",
+    "ontological argument",
+    "Proslogion",
+    "modal logic",
+    "faith and reason"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Anselm was born near Aosta in 1033 and died at Canterbury on 21 April 1109. He became prior and then abbot of Bec in Normandy. In 1093 he became archbishop of Canterbury, a post he held through conflict with two kings. His major works join prayer, logic, ethics and metaphysics in one disciplined programme [1]. Richard Southern showed that this unity is biographical as well as intellectual [2]. Anselm wrote for monks who already believed, prayed and argued. He did not write as a detached spectator of religion. The Proslogion, composed in 1077 to 1078, is a sustained address to God. Yet inside that address sits the most famous a priori argument in Western philosophy. Chapter 2 argues that God, that than which nothing greater can be conceived, cannot exist in the understanding alone. Chapter 3 adds that such a being cannot be conceived not to exist. Few texts of fewer than 30 chapters have generated so many centuries of dispute. Guy Jackson argues that the argument looks different inside its Neoplatonic setting [3]. Read there, greatness, being and intelligibility are not separate topics. They are graded aspects of one ordered reality.\n\nThe problem is that the argument is usually taught as a verbal trick. Students meet a definition, a claim that existence is greater than non-existence, and a conclusion that seems to follow by wordplay. Critics then reply with a perfect island, a perfect pizza, or the slogan that existence is not a predicate. Defenders answer with modal logic, possible worlds and necessary existence. Both sides can win against a caricature while missing Anselm. The gap is precise: which claim is actually being tested in each exchange? Is it the chapter 2 reductio, the chapter 3 modal claim, or the wider project of faith seeking understanding? The Latin motto fides quaerens intellectum means faith seeking understanding. It does not mean faith replacing understanding, nor understanding abolishing faith. Anselm begins by believing in order to understand, not by understanding in order to believe. That order matters for judging what success would even mean. If the argument were a neutral demonstration, failure would refute its conclusion. If it is meditation inside faith, failure has a different and subtler cost. Can reason test a concept that faith supplies without either begging the question or changing the subject?\n\nThree questions organise this review. First, what exactly does Anselm argue in chapters 2 and 3 of the Proslogion? Second, which objections strike which version, and which replies genuinely answer them? Third, what do modal versions by Hartshorne and Plantinga preserve, and what do they quietly replace? These questions matter beyond medieval studies. The ontological argument is a controlled experiment in philosophical method. It asks whether concepts can ever yield existence, whether possibility can yield necessity, and whether parody is a refutation or a diagnostic tool. It also tests intellectual honesty about premises. A valid argument with one disputed premise is not a proof for everyone. Neither is it worthless. It can locate disagreement with unusual clarity. In a classroom aligned with competency EM13CHS102, that clarity is valuable. Students learn to distinguish definition, premise, inference and worldview. They also learn that medieval thought was argumentative, technical and self-critical. Anselm invited Gaunilo's reply and answered it point by point. The debate began as dialogue, not as dogma.\n\nThe contribution of this review is a new framework with four tests. The first test asks whether a version treats existence as a perfection, as necessary existence, or as maximal greatness across worlds. The second test asks what justifies its possibility premise, if it has one. The third test asks whether a parody shares the relevant structure or only the surface grammar. The fourth test asks what role faith plays: source of the concept, motive for inquiry, premise in disguise, or limit on comprehension. This framework is novel in a modest and usable sense. It does not claim a new proof of God's existence. It claims a better map of where proofs and objections actually meet. That map prevents two common errors. It prevents Kant's objection to existence as a predicate from being applied where the claim concerns necessity. It also prevents modal validity from being sold as soundness when possibility remains unjustified. Each test can be applied by students to texts separated by 900 years. The same questions work on Anselm, Gaunilo, Kant, Plantinga and recent critics.\n\nThe review proceeds in four steps. The theoretical background reconstructs Anselm's concept of God, his two chapters, and the main objections. The approach section states the selection criteria and the comparison protocol. The development section tests each version against parody, medieval criticism, Kant and modal reformulation. The conclusion returns to reason and faith as partners with distinct tasks. Dates and chapter numbers are used throughout as controls. Anselm wrote the Monologion in 1076, one year before the Proslogion. That earlier work used many arguments from degrees of goodness and being. Anselm wanted, by his own preface, one single argument needing nothing but itself. Whether he found it is the question. The desire for a single argument explains both the power and the fragility of the result. A chain can lose one link and keep others. A single argument stands or falls at one joint. Locating that joint, version by version, is the work of this review.\n\nA further reason for revisiting Anselm is the changed intellectual landscape of 2026. Modal logic is now taught with possible-worlds diagrams in undergraduate courses. Automated theorem provers can check formalisations that once filled blackboards. Philosophy of religion debates possibility, necessity and parody with tools Anselm never knew. Yet the oldest questions remain recognisable in the newest notation. Does coherence entitle us to possibility? Does possibility, for a necessary being, already settle actuality? Does a parody need to be possible, or only conceivable, to do its work? Anselm's text forces these questions in their purest form [1]. It contains no appeal to scripture as a premise, no cosmological observation and no design inference. That purity is why atheists and theists both keep returning to it. The argument offers each side a mirror. Defenders see reason reaching toward the source of being. Critics see language generating an illusion of necessity. Jackson's reading adds a third possibility: a medieval metaphysics misread by modern categories [3]. Testing that possibility requires historical care and logical precision together. Neither alone is enough for a text that is simultaneously prayer, proof and meditation on the limits of speech about God.\n\nThe stakes are also personal in a way pure logic rarely admits. Anselm wanted to understand what he already loved and worshipped. His argument is therefore a test of intellectual integrity inside commitment. Can a believer submit a cherished concept to rules that might embarrass it? Anselm's answer was yes, and he preserved Gaunilo's objection with his own reply. That editorial decision, made around 1078, models scholarly honesty across disagreement. Modern readers can imitate it even when they share neither his faith nor his conclusion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Anselm's starting point is a concept received in faith and clarified by reason. God is that than which nothing greater can be conceived, in Latin id quo maius cogitari nequit. The phrase is not a casual superlative, like the tallest mountain or the fastest horse. It sets an unsurpassable limit on conceivable greatness. Brian Leftow stresses that Anselm's modal metaphysics must be read on its own terms [4]. Greatness includes power, knowledge, goodness, independence and duration. A being that depended on another would not be unsurpassable. A being that could fail to exist would also fall short. The concept therefore already points beyond contingent things. Anselm's fool, echoing Psalm 14, says in his heart that there is no God. Yet the fool understands the phrase when he hears it. What he understands exists at least in his understanding. Anselm asks whether it can exist there alone. If it did, a greater being could be conceived, namely the same being existing in reality. That contradicts the unsurpassable limit. Therefore, Anselm concludes, God exists in reality as well [1].\n\nChapter 3 strengthens the claim from existence to necessary existence. A being that cannot be conceived not to exist is greater than one that can. God, as unsurpassable, must therefore be such a being. Anselm later chapters unfold the divine attributes under this limit. God is just, merciful, omnipotent and beyond full comprehension. Chapter 15 even says God is greater than can be conceived. That sentence creates a productive tension inside the work. The concept guides reason, yet it also marks reason's boundary. Stephen Harrop's discussion of Proslogion 15 shows this tension remains live in current scholarship, although that study enters the corpus later in the approach below. For now, the key distinction is between chapters 2 and 3. Chapter 2 contrasts existence in the understanding with existence in reality. Chapter 3 contrasts contingent existence with existence that cannot fail. Norman Malcolm later argued that these are two different arguments. That distinction, examined below, reorganised the twentieth-century debate. It also explains why some objections miss their target. An objection to existence as a perfection may leave necessity untouched.\n\nGaunilo of Marmoutiers replied within Anselm's lifetime, around 1078. Writing on behalf of the fool, he proposed a lost island more excellent than all other lands. If the island exists only in the understanding, a greater island can be conceived, one existing in reality. By Anselm's reasoning, the island must exist, which is absurd. The parody tests whether the form of argument proves too much. Anselm replied that the cases differ in a decisive respect. An island is contingent, bounded and capable of not existing. Its excellence has no intrinsic maximum, since another palm tree can always be added. God, by contrast, is conceived as unsurpassable and unable not to exist. Only that concept, Anselm claimed, carries existence with it. Whether the reply succeeds depends on the second and third tests of the framework. Does unsurpassability mark a real structural difference? Or does it merely protect the favoured case by definition? Jackson's Neoplatonic reading supports Anselm here [3]. In a graded metaphysics of being, an island and the source of being are not parallel kinds.\n\nThomas Aquinas, writing in the thirteenth century, rejected Anselm's route while affirming God's existence by other roads. In the Summa Theologiae he argues that God's essence is not known to us in this life [5]. We cannot move from a concept we construct to existence in reality. Even if everyone agreed on the meaning of the word God, existence would not follow. Aquinas preferred arguments from effects, motion, causation and contingency. His objection is epistemic before it is logical. Human concepts of God are analogical, drawn from creatures, and inadequate to the divine essence. Anselm might reply that he needs only the limit concept, not a full essence. Aquinas would answer that a limit concept still needs a bridge to reality. This exchange clarifies the role of faith. For Anselm, faith supplies a concept reason can unfold. For Aquinas, faith also supplies truths reason cannot demonstrate. Both reject a simple opposition between believing and thinking. They differ on how far a priori reasoning about God can travel.\n\nImmanuel Kant gave the most influential modern objection in 1781 [6]. Existence, Kant argued, is not a real predicate that adds content to a concept. One hundred real thalers contain no more conceptual content than one hundred possible thalers. The difference lies in position within experience, not in the concept itself. Applied to Anselm, the claim that existing in reality is greater begs the question. It treats existence as one more perfection inside the concept. Kant also rejected the idea of an absolutely necessary being as a proof device. We can think necessity in judgements without positing a necessary object. Leftow argues that Anselm's modal claim is not so easily dismissed [4]. Necessary existence might be a modal status, not a descriptive predicate like wisdom. That defence shifts attention from chapter 2 to chapter 3. It also sets up the modal versions examined later. The theoretical background therefore ends with a fork. One road treats Anselm as defining God into existence and refutes him quickly. The other treats him as arguing that perfection entails necessity, and asks whether that entailment holds.\n\nTwo background distinctions deserve explicit statement before the objections are weighed. The first is between conceiving and imagining. Anselm does not ask readers to picture God, which his theology forbids. He asks them to understand a phrase and follow its implications. A square circle cannot be conceived in this sense, although the words can be pronounced. Whether unsurpassable greatness is more like a square circle or like a coherent limit is therefore central. Leftow's defence depends on showing that divine necessity is coherent [4]. The second distinction is between greatness and size. A greater being is not a larger object in space. Greatness concerns independence, perfection and fullness of being. That is why adding one more palm tree to an island changes nothing structural. It is also why Kant's thalers, although powerful against chapter 2, may not exhaust chapter 3 [6]. One hundred thalers are contingent objects whose concept is complete without existence. A necessary being, if coherent, is not a contingent object with existence added. The category difference is the whole dispute. Stating it clearly does not settle it, but it prevents both sides from winning by equivocation on the word existence.\n\nAugustine stands behind Anselm in this union of prayer and argument. The Proslogion echoes Augustinian inwardness, memory and desire for God. Yet Anselm's single argument is more compressed than anything in Augustine. Compression creates both brilliance and risk. Every word in the definition must bear weight, because no auxiliary argument shares the load. That is why translators argue over maius, cogitari and esse in intellectu. Small Latin choices shift the balance between concept, thought and reality. A responsible reading keeps those choices visible instead of hiding them inside a smooth English slogan."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured textual review with explicit criteria. The first criterion was primary-source priority: Anselm's text controls every reconstruction [1]. The second criterion was historical sequence, so replies are read against the claims they actually faced. The third criterion was structural comparison across versions. Each version was coded for its starting concept, its key premise and its conclusion. The fourth criterion was objection matching. An objection counts only against the version whose premise it targets. The fifth criterion was recent scholarship, with at least two sources from 2020 onward. The sixth criterion was recognised publication venues in philosophy. These criteria prevent a common distortion in survey writing. Without them, Gaunilo, Kant and Plantinga appear to answer the same argument. With them, their targets separate cleanly. The procedure was simple but strict. First, reconstruct the version in numbered premises. Second, state the strongest objection to each premise. Third, state the best reply available in the literature. Fourth, record what remains disputed after the exchange.\n\nTwelve sources form the corpus, selected by the criteria above. The primary source is Anselm's major works in the Oxford edition [1]. Southern supplies the historical and biographical control [2]. Jackson, published in 2023, supplies a recent Neoplatonic reading [3]. Leftow, published in 2022, supplies a recent defence of divine necessity [4]. Aquinas represents the medieval alternative route to God [5]. Kant represents the classical modern objection to existence as a predicate [6]. Norman Malcolm's 1960 article marks the modal revival [7]. Charles Hartshorne's 1965 book develops that revival systematically [8]. Alvin Plantinga's 1974 book gives the best-known modal formulation [9]. Graham Oppy provides the most rigorous critical taxonomy [10]. Yujin Nagasawa defends a maximal God and a strengthened possibility premise [11]. Stephen Harrop's 2023 article tests the limit language of Proslogion 15 [12]. The span from 1078 to 2023 is 945 years. That span is the point: one argument, many logical environments.\n\nData in a philosophical review are texts, premises and inferential relations. The search therefore privileged editions and studies that state premises explicitly. Inclusion required direct engagement with Anselm, Gaunilo, necessary existence or modal reformulation. Exclusion removed devotional summaries, textbook slogans and arguments from design or cosmology. Those topics matter elsewhere, but they would blur the comparison here. Analysis used the four-test framework stated in the introduction. Test one classified the treatment of existence in each version. Test two examined the justification offered for any possibility premise. Test three compared each parody with the original structure. Test four identified the role assigned to faith. Sources were then compared in pairs across centuries. Anselm was compared with Gaunilo on parody and with Aquinas on concepts. Kant was compared with Malcolm on predicates and necessity. Plantinga was compared with Oppy on possibility and symmetry. This paired comparison keeps the discussion concrete.\n\nThree safeguards limit overclaiming. First, validity and soundness are kept separate throughout. A modal argument can be valid while its possibility premise remains contested. Second, translation choices are flagged where they carry weight. Maius means greater, but greatness in Anselm is metaphysical before it is moral. Cogitari means to be conceived or thought, not merely imagined as a picture. Third, no source is treated as a vote. Two recent books defending Anselm do not settle the question by majority. They show which premises current defenders think can still be supported. Likewise, Oppy's criticism does not refute Anselm by authority. It shows where a critic can resist without logical error. The review protocol also required numbers where they discipline claims. Chapter numbers, dates and premise counts are given instead of vague gestures. Anselm's argument occupies chapters 2 and 3 of a 26-chapter work. That small footprint explains its portability across 9 centuries.\n\nLimitations must be stated plainly. This is a review, not a new edition or a formal proof. It works from published translations and established scholarship. Latin nuances are noted, but full philology lies outside its scope. The corpus of 12 sources cannot represent every commentary since 1078. Islamic, Jewish and Eastern parallels to necessary being are noted only in passing. That is a real loss, since Avicenna's necessary existent invites comparison. The framework is heuristic, not an algorithm that outputs a verdict. Two readers can apply the four tests and still disagree about possibility. That disagreement is informative rather than a failure. It shows exactly which premise carries the weight. Finally, faith is analysed as Anselm presents it, not as a generic attitude. Readers who define faith as belief without evidence will misread him. For Anselm, faith is trust seeking intelligibility, and reason is its servant and critic. Keeping that definition fixed is part of the method.\n\nThe comparison protocol also recorded the dialectical position of each source. Anselm argues from inside faith toward understanding. Gaunilo argues as the fool's advocate, testing form by parody. Aquinas argues as a theologian who shares Anselm's conclusion but rejects his route. Kant argues as a critic of metaphysics who restricts reason to possible experience. Malcolm and Hartshorne argue as sympathetic reconstructors of the modal core. Plantinga argues as a defender who accepts a modest, rational-acceptability standard. Oppy argues as a critic who grants validity and resists the possibility premise [10]. Nagasawa argues as a revisionary defender who rebuilds the concept of maximal greatness. Harrop argues as a close reader who finds a limit inside Anselm's own text [12]. Recording these positions matters because the same sentence can do different work. Possibility means logical consistency for one author and metaphysical openness for another. Conceivability means understanding a phrase for Anselm and picturing a scenario for some critics. The analysis therefore translated each claim into the four-test vocabulary before comparing it. Translation is itself an interpretation, so original terms were retained alongside it. Readers can thus check whether the framework clarifies the sources or quietly replaces them with a modern agenda they would not recognise.\n\nA final methodological note concerns counting and quotation. Word counts, chapter counts and dates were checked against the editions cited. Quotations were kept short, because paraphrase exposes interpretation more honestly. Where a famous phrase is quoted, such as fides quaerens intellectum, translation follows immediately. Citation numbers follow first appearance, so the bibliography mirrors the argument's growth. That order is deliberate: Anselm first, critics and defenders as they enter, recent scholarship last. It lets a reader reconstruct the debate by following the numbers. It also prevents recent authorities from being used to settle questions they only inherited. Method, in a review of this kind, is mostly disciplined attention sustained over many centuries of material."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Begin with the chapter 2 reductio in numbered form. Premise 1: God is that than which nothing greater can be conceived [1]. Premise 2: the fool understands this phrase, so God exists in the understanding. Premise 3: existence in reality is greater than existence in the understanding alone. Premise 4: if God existed only in the understanding, a greater being could be conceived. Conclusion: God exists in reality. The argument is elegant because it uses only the concept and a comparison. Its weakness sits in premise 3. Kant's thalers show that existence does not enlarge a concept [6]. A merely conceived island and a real island share the same descriptive content. Gaunilo's parody attacks the same joint from another side. If the form works for God, why not for the island? Anselm's reply invokes unsurpassability and necessary existence. Evidence from the text supports that reply, since chapter 3 follows immediately. Anselm himself seems to sense that chapter 2 needs modal support. The finding is therefore mixed. Chapter 2 alone is vulnerable; chapters 2 and 3 together are stronger.\n\nGaunilo's island remains the best parody because it is structurally close. It uses a superlative concept, existence in the understanding, and a greater real counterpart. Anselm's answer has three layers. First, islands are contingent and can be conceived not to exist. Second, island excellence has no intrinsic maximum, unlike unsurpassable greatness. Third, only a being that cannot not exist fits the original concept. Nagasawa develops a modern version of this defence [11]. A maximal being has an intrinsic ceiling; a maximal island does not. For any island, one more excellence can always be conceived. For God, the concept itself blocks further addition. Critics reply that other parodies can be repaired. A necessarily existing island, or a maximally great pizza, can be defined by stipulation. Oppy shows how parody arguments can be refined to match modal versions [10]. The result is instructive. Parody does not refute Anselm directly. It forces defenders to explain why one concept is coherent and privileged. That explanation, not the parody itself, is where the argument is won or lost.\n\nAquinas and Kant object at different depths, and the framework keeps them apart. Aquinas denies that we know God's essence well enough for Anselm's move [5]. His is an objection about concepts and their reach. Kant denies that existence adds content to any concept [6]. His is an objection about predication and experience. Malcolm argued in 1960 that Kant defeats chapter 2 but not chapter 3 [7]. Necessary existence, unlike bare existence, might be a genuine perfection. A being that cannot fail to exist is greater than one that can fail. Hartshorne developed this modal reading in 1965 [8]. On this view, God's existence is either necessary or impossible. It cannot be merely contingent, like the existence of islands or emperors. If the concept is coherent, possibility remains open. If possibility is granted, necessity follows. The evidence shows a real advance over chapter 2. The dispute moves from a dubious predicate to two clearer questions. Is necessary existence coherent, and is a maximally great being genuinely possible?\n\nPlantinga gave the modal version its canonical modern form in 1974 [9]. A being is maximally excellent in a world if it is omnipotent, omniscient and morally perfect there. A being is maximally great if it is maximally excellent in every possible world. Premise 1: it is possible that a maximally great being exists. Premise 2: if such a being exists in one possible world, it exists in every world. Conclusion: a maximally great being exists in the actual world. In the modal system S5, what is possibly necessary is necessary. The inference is valid, and most critics grant that validity. The contested step is premise 1, the possibility premise. A reverse argument starts from the possibility that no maximally great being exists. By the same logic, such a being then exists in no world. Oppy presses this symmetry problem with great care [10]. Plantinga himself claimed rational acceptability rather than universal proof. That modesty matters. The modal argument shows what follows if possibility is granted. It does not, by itself, force every rational person to grant it.\n\nRecent work tries to strengthen or to break the possibility premise. Leftow defends divine necessity while leaving the possibility claim exposed [4]. He argues that Anselm's modal metaphysics can support necessity without crude predication. Jackson defends coherence through the Neoplatonic background of graded being [3]. Nagasawa argues that a maximal God avoids conflicts among separate omni-attributes [11]. Harrop shows that Proslogion 15 complicates any simple concept of God [12]. If God is greater than can be conceived, conceivability arguments face a limit. That limit can be read as humility or as self-defeat. The numbers tell a story of persistence: 1078, 1781, 1960, 1974, 2022 and 2023. Across 945 years, the argument keeps migrating to the strongest available logic. Each migration repairs an old weakness and exposes a new premise. The finding of this review is that the migration is the meaning. Anselm's argument survives not as a finished proof but as a diagnostic instrument. It shows where a thinker stands on concepts, modality, parody and faith.\n\nReason and faith can now be assessed without slogans. For Anselm, faith gives the concept of God and the desire to understand it [1]. Reason tests the concept for coherence and draws out its implications. Prayer frames the inquiry, so understanding remains a gift as well as an achievement. This is neither fideism nor rationalism in the modern sense. Fideism would refuse the fool's challenge; Anselm answers it. Rationalism would claim neutral demonstration; Anselm begins in belief. Southern's portrait supports this middle reading [2]. The monk who argued also wept, prayed and governed. Modern modal defenders inherit only part of this structure. Plantinga keeps the logic but brackets the prayer. Critics keep the logic and dispute the premise. Both inheritances are legitimate, but neither is the whole Anselm. Teaching the whole Anselm requires holding text, logic and spirituality together. The four tests help students do that without confusion. They can admire the argument's design while rejecting its possibility premise. They can also accept the premise while noting what faith contributed.\n\nA classroom exercise makes the finding tangible in 20 minutes. Students first vote on whether a maximally great being is possible. They then run the modal inference and its reverse on the board. Most discover that their vote, not the logic, decided the conclusion. That discovery is philosophically valuable whichever way they voted. It teaches that validity can coexist with deep disagreement about premises. It also reproduces Anselm's own situation with surprising fidelity. He began with a concept held in faith and asked what reason could unfold from it. Students begin with an intuition about possibility and ask what logic unfolds from it. The parallel does not prove Anselm right. It shows why his argument remains a superb instrument for locating commitments. Evidence, in this domain, often means making a hidden premise visible. By that standard, the modal version succeeds even where it fails to compel assent."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Anselm's ontological argument endures because it concentrates large questions into a small space. Chapters 2 and 3 of the Proslogion move from a concept of unsurpassable greatness to existence and then to necessary existence. Gaunilo's island tests whether that move proves too much. Aquinas questions whether human concepts reach God's essence. Kant questions whether existence can be a predicate at all. Malcolm, Hartshorne and Plantinga rebuild the argument with modal logic. Oppy and other critics answer with symmetry, parody and doubts about possibility. Leftow, Jackson, Nagasawa and Harrop show that the debate remains active in 2022 and 2023. The results of this review support a differentiated verdict. The chapter 2 reductio is the weakest form when isolated. The modal form is valid but depends on a contested possibility premise. The wider project of faith seeking understanding is the most durable element. It explains why Anselm argued, what he hoped reason could do, and where he accepted a limit.\n\nThe four-test framework can be restated as a practical instrument. First, ask how a version treats existence: as perfection, necessity or maximal greatness. Second, ask what justifies its possibility premise, if it has one. Third, ask whether a parody shares the structure or only the grammar. Fourth, ask what role faith plays in supplying concept, motive or limit. Applied to Anselm, the tests separate chapter 2 from chapter 3. Applied to Plantinga, they locate the whole weight on possibility. Applied to Gaunilo, they show why islands and unsurpassable beings may differ. Applied to Kant, they show which version his objection actually strikes. This is the contribution claimed here: not a new proof, but a clearer map. A clearer map is a genuine gain in a debate prone to caricature. Students can disagree about God while agreeing about where they disagree. That agreement is a philosophical achievement in itself.\n\nFor education, the implication is direct. Teach the argument slowly, with the prayer and the logic together. Let students formalise chapter 2 in 4 premises and chapter 3 in modal terms. Let them build the best parody they can, then repair it under criticism. Let them run Plantinga's argument and its reverse side by side. Then ask what evidence or insight could justify the possibility premise. That final question returns the class to Anselm's own starting point. Faith, for him, was not the enemy of reason but its occasion and its boundary. Reason, for him, was not a weapon against faith but a form of devotion. Modern readers need not share his faith to learn from that partnership. They need only refuse the lazy alternatives of trick and dogma. Anselm of Canterbury, writing in 1078, still sets that refusal before every reader. The fool, the monk and the modal logician remain in one conversation. Keeping that conversation honest is the task his argument still performs.\n\nOne final clarification protects the verdict from misunderstanding. To call the modal argument valid but not universally compelling is not to call it empty. Many important arguments share that status, from moral reasoning to interpretations of quantum mechanics. Their value lies in showing what follows from commitments that reflective people actually hold. Anselm's argument does this with unmatched economy. In two short chapters it connects a concept of God, a theory of greatness, a claim about necessity and a practice of prayer. Later centuries added parody, predication theory, possible worlds and symmetry objections. None of those additions made the original text obsolete. Each addition revealed another layer that the original had compressed. That is why a review across 945 years is not an antiquarian exercise. It is a study of how one idea behaves under changing logical and spiritual conditions. Reason and faith, in Anselm, are not two armies negotiating a border. They are two movements of one mind: trust that seeks intelligibility, and intelligence that knows its limit. Recovering that unity, even for readers who reject the conclusion, is a gain for philosophy and for education alike. It replaces a slogan with a text, a trick with an argument, and a caricature with a thinker worth arguing with.\n\nFuture work could extend the framework in three directions. First, Avicenna's necessary existent deserves the same four tests applied here. Comparison would show whether possibility plays the same role in Islamic metaphysics. Second, Gödel's modal proof, published posthumously, could be tested for parody and symmetry. Its positive properties raise coherence questions different from Plantinga's maximal greatness. Third, classroom studies could measure whether the framework improves student reasoning. A simple design would compare premise identification before and after teaching. Gains there would be evidence of educational value, not of theological truth. Keeping those two kinds of evidence separate is essential. Anselm himself kept them related but distinct: understanding served faith without replacing it. A research programme honouring that distinction would be faithful to its subject. It would also be useful to readers who approach the argument from any conviction, including none."
+    }
+  ],
+  "declarations": {
+    "ethics": "This review analyses published texts and public sources only; no human participants, personal data or animal subjects were involved, so no ethics committee approval was required.",
+    "funding": "No external funding was received for this review.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources analysed are published works cited in the references; no new dataset was generated.",
+    "author_contributions": "Paulo Sérgio de Andrade conceived, researched and wrote the entire review.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": [
+        "Anselm of Canterbury"
+      ],
+      "year": 1998,
+      "title": "Anselm of Canterbury: The Major Works",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "Oxford Academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": [
+        "Southern, Richard W."
+      ],
+      "year": 1990,
+      "title": "Saint Anselm: A Portrait in a Landscape",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core",
+      "database": "Cambridge University Press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Jackson, Guy"
+      ],
+      "year": 2023,
+      "title": "Understanding Anselm's Ontological Argument",
+      "source": "Springer Nature Switzerland",
+      "doi": "10.1007/978-3-031-41535-7",
+      "database": "Springer",
+      "source_site": "link.springer.com"
+    },
+    {
+      "authors": [
+        "Leftow, Brian"
+      ],
+      "year": 2022,
+      "title": "Anselm's Argument: Divine Necessity",
+      "source": "Oxford University Press",
+      "url": "https://ndpr.nd.edu/reviews/anselms-argument-divine-necessity/",
+      "database": "Oxford Academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": [
+        "Aquinas, Thomas"
+      ],
+      "year": 2006,
+      "title": "Summa Theologiae, Volume 2: Existence and Nature of God",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core",
+      "database": "Cambridge University Press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Kant, Immanuel"
+      ],
+      "year": 1998,
+      "title": "Critique of Pure Reason",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core",
+      "database": "Cambridge University Press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Malcolm, Norman"
+      ],
+      "year": 1960,
+      "title": "Anselm's Ontological Arguments",
+      "source": "The Philosophical Review 69(1): 41-62",
+      "doi": "10.2307/2182266",
+      "database": "JSTOR",
+      "source_site": "jstor.org"
+    },
+    {
+      "authors": [
+        "Hartshorne, Charles"
+      ],
+      "year": 1965,
+      "title": "Anselm's Discovery: A Re-Examination of the Ontological Proof for God's Existence",
+      "source": "Open Court",
+      "url": "https://philpapers.org/",
+      "database": "PhilPapers",
+      "source_site": "philpapers.org"
+    },
+    {
+      "authors": [
+        "Plantinga, Alvin"
+      ],
+      "year": 1974,
+      "title": "The Nature of Necessity",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "Oxford Academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": [
+        "Oppy, Graham"
+      ],
+      "year": 1995,
+      "title": "Ontological Arguments and Belief in God",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core",
+      "database": "Cambridge University Press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Nagasawa, Yujin"
+      ],
+      "year": 2017,
+      "title": "Maximal God: A New Defence of Perfect Being Theism",
+      "source": "Oxford University Press",
+      "url": "https://ndpr.nd.edu/reviews/maximal-god-a-new-defense-of-perfect-being-theism/",
+      "database": "Oxford Academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": [
+        "Harrop, Stephen"
+      ],
+      "year": 2023,
+      "title": "LeMans and Proslogion 15",
+      "source": "Analysis 83(1): 50-54",
+      "url": "https://academic.oup.com/analys",
+      "database": "Oxford Academic",
+      "source_site": "academic.oup.com"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Four versions of the ontological argument compared by treatment of existence, key premise, main objection and role of faith.",
+      "source": "Author's synthesis of Anselm (1998) [1], Kant (1998) [6], Plantinga (1974) [9] and Oppy (1995) [10].",
+      "rows": [
+        [
+          "Version",
+          "Treatment of existence",
+          "Key premise",
+          "Main objection"
+        ],
+        [
+          "Proslogion chapter 2 (1078)",
+          "Existence in reality as greater",
+          "Unsurpassable being cannot exist in understanding alone",
+          "Gaunilo parody; Kant on predicates"
+        ],
+        [
+          "Proslogion chapter 3 (1078)",
+          "Necessary existence as greater",
+          "Unsurpassable being cannot be conceived not to exist",
+          "Coherence of necessary existence"
+        ],
+        [
+          "Modal version (1960-1974)",
+          "Maximal greatness in every world",
+          "It is possible that a maximally great being exists",
+          "Reverse argument and symmetry"
+        ],
+        [
+          "Recent defences (2017-2023)",
+          "Maximal consistency and divine necessity",
+          "Possibility supported by coherence of maximal greatness",
+          "Parody repair and Proslogion 15 limit"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "$$\\Diamond \\exists x\\,Gx \\rightarrow \\Box \\exists x\\,Gx \\rightarrow \\exists x\\,Gx$$ where $Gx$ means that $x$ is maximally great, $\\Diamond$ means possibly, and $\\Box$ means necessarily; if a maximally great being possibly exists, and such a being would exist in every possible world, then it necessarily exists and therefore actually exists, so the whole dispute rests on the first possibility claim."
+  ]
+}
