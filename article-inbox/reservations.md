@@ -25,3 +25,8 @@ RESERVED | logic-arguments-fallacies-and-valid-reasoning | Philosophy | ccbuirap
 RESERVED | aesthetics-beauty-art-value-and-taste | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS102
 RESERVED | political-power-authority-legitimacy-and-resistance | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS605
 RESERVED | bioethics-consent-autonomy-and-medical-paternalism | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS501
+RESERVED | plato-forms-knowledge-reality-and-education | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS102
+RESERVED | descartes-doubt-cogito-mind-and-body | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS102
+RESERVED | hume-causation-induction-skepticism-and-habit | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS103
+RESERVED | mill-liberty-harm-principle-and-free-expression | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS605
+RESERVED | rawls-justice-fairness-veil-and-basic-structure | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CHS605
