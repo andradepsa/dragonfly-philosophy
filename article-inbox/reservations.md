@@ -20,3 +20,8 @@ RESERVED | kant-duty-autonomy-categorical-imperative-and-dignity | Philosophy | 
 RESERVED | philosophy-of-science-falsification-paradigms-and-progress | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS103
 RESERVED | gender-inequality-feminist-philosophy-and-recognition | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS502
 RESERVED | artificial-intelligence-alignment-values-and-control | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CHS504
+RESERVED | existentialism-freedom-absurdity-and-authenticity | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS501
+RESERVED | logic-arguments-fallacies-and-valid-reasoning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS103
+RESERVED | aesthetics-beauty-art-value-and-taste | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS102
+RESERVED | political-power-authority-legitimacy-and-resistance | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS605
+RESERVED | bioethics-consent-autonomy-and-medical-paternalism | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CHS501
