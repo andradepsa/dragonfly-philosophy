@@ -35,3 +35,8 @@ RESERVED | locke-property-labor-rights-and-government | Philosophy | ccbuirapuru
 RESERVED | rousseau-general-will-freedom-and-inequality | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS605
 RESERVED | nietzsche-values-nihilism-and-life-affirmation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS501
 RESERVED | foucault-power-knowledge-discipline-and-subjects | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CHS502
+RESERVED | marx-alienation-capital-labor-and-history | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS502
+RESERVED | hegel-dialectic-recognition-freedom-and-history | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS102
+RESERVED | wittgenstein-language-games-meaning-and-use | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS103
+RESERVED | simone-de-beauvoir-freedom-gender-and-ethics | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS502
+RESERVED | hannah-arendt-action-plurality-and-political-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CHS605
