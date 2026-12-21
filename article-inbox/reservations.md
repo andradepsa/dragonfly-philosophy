@@ -10,3 +10,8 @@ RESERVED | moral-relativism-universal-values-and-cultural-difference | Philosoph
 RESERVED | democracy-deliberation-misinformation-and-public-reason | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS103
 RESERVED | animal-ethics-sentience-rights-and-food-choices | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS501
 RESERVED | human-rights-foundations-dignity-and-international-law | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS605
+RESERVED | virtue-ethics-aristotle-habit-character-and-flourishing | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS501
+RESERVED | social-contract-consent-legitimacy-and-political-obligation | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS605
+RESERVED | epistemic-injustice-testimony-credibility-and-prejudice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS502
+RESERVED | privacy-surveillance-data-ethics-and-autonomy | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS504
+RESERVED | climate-justice-intergenerational-duties-and-future-people | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CHS504
