@@ -60,3 +60,8 @@ RESERVED | dewey-experience-education-democracy-and-inquiry | Philosophy | ccbui
 RESERVED | nozick-rights-property-state-and-freedom | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS605
 RESERVED | sartre-existence-freedom-bad-faith-and-responsibility | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS501
 RESERVED | camus-absurd-revolt-meaning-and-solidarity | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CHS501
+RESERVED | personal-identity-memory-body-and-self | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS102
+RESERVED | time-change-presentism-eternalism-and-experience | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS102
+RESERVED | truth-correspondence-coherence-pragmatism-and-knowledge | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS102
+RESERVED | language-meaning-reference-speech-acts-and-context | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS103
+RESERVED | death-mortality-meaning-grief-and-good-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CHS501
