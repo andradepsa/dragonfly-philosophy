@@ -100,3 +100,8 @@ RESERVED | gratitude-gifts-debt-recognition-and-relationships | Philosophy | ccb
 RESERVED | compassion-suffering-empathy-action-and-limits | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
 RESERVED | anger-injustice-emotion-reason-and-action | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
 RESERVED | hope-uncertainty-future-action-and-realism | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
+RESERVED | patience-time-desire-frustration-and-growth | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS501
+RESERVED | humility-pride-knowledge-limits-and-learning | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS501
+RESERVED | generosity-giving-wealth-need-and-community | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS501
+RESERVED | curiosity-wonder-questions-knowledge-and-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS103
+RESERVED | wisdom-judgment-experience-uncertainty-and-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CHS103
