@@ -1,0 +1,248 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Philosophy (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-EE3WnfbCfua6
+% Published: 21 December 2026, 13:00 UTC (GMT) (2026-12-21T13:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHILOSOPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Correlation Is Not Causation: Smartphones, Depression, and the Philosophy of Evidence},pdfauthor={Dragonfly Journal of Philosophy},
+  pdfsubject={Dragonfly Journal of Philosophy},pdfkeywords={correlation, causation, smartphone use, depression, evidence, adolescents}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHILOSOPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Correlation Is Not Causation: Smartphones, Depression, and the Philosophy of Evidence\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 13:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS103 · BNCC EM13CHS103, Philosophy of science, Causal inference\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+This review examines correlation and causation in debates about smartphones and depression among adolescents. The objective is to clarify what evidence can show, what it cannot show, and why philosophical care matters for families, schools, and policy. The method is a conceptual review of systematic reviews, longitudinal studies, and causal inference criteria. Results show a repeated association between heavy or problematic use and poorer mental health, with small average effects, strong heterogeneity, and plausible reverse causation. Evidence is weaker for total screen time than for problematic use, sleep disruption, social comparison, and vulnerable subgroups. The conclusion is that neither panic nor dismissal is justified: smartphones may contribute to depression for some adolescents through specific mechanisms, while depression also drives heavier use. This original contribution proposes a causal audit for public claims, separating association, direction, mechanism, confounding, and intervention effects before blame or reassurance is announced in headlines, school rules, clinical advice, family negotiations, platform regulation, and public spending on adolescent mental health services.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} correlation, causation, smartphone use, depression, evidence, adolescents}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-EE3WnfbCfua6} (\url{https://d-fly.pages.dev/r/Dragonfly-EE3WnfbCfua6})\\[3pt]
+\textbf{Published:} 21 December 2026, 13:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Correlation Is Not Causation: Smartphones, Depression, and the Philosophy of Evidence. Dragonfly Journal of Philosophy. Published 21 December 2026, 13:00 UTC (GMT). \texttt{Dragonfly-EE3WnfbCfua6}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A headline announces that smartphones are making teenagers depressed. Another headline replies that the effect is tiny and the panic is manufactured. Parents hear both claims while watching a child scroll at midnight. Teachers see distraction, anxiety, friendship, humour, and cruelty moving through the same small screen. The problem is not a lack of opinions. The problem is a lack of discipline about what kind of evidence would settle which question. Correlation, causation, mechanism, and remedy are four different things.
+
+Systematic reviews repeatedly find associations between screen time and adolescent mental health, especially where use is excessive or problematic \cite{ref1}. A meta-analysis of problematic smartphone usage reported higher odds of depression, anxiety, stress, and poor sleep among children and young people \cite{ref2}. Those findings should not be waved away. A repeated association is a signal. It tells researchers where to look and tells adults that suffering may be patterned rather than random. A signal, however, is not yet a causal story.
+
+The philosophical question is precise. When two trends rise together, what may we infer? Smartphone adoption rose while adolescent depression indicators worsened in several countries. That coincidence invites suspicion, but coincidence is crowded. Economic precarity, academic pressure, changing diagnostic practice, reduced stigma, sleep loss, family stress, and political anxiety also changed during the same years. A graph with two lines can hide a dozen other lines. Philosophy of evidence begins by refusing to let visual drama replace causal argument.
+
+Reverse causation is equally plausible. A depressed adolescent may withdraw from sport, family conversation, and sleep, then spend more hours on a phone. The phone may be a refuge, a distraction, a social lifeline, or a source of comparison that deepens the wound. Cross-sectional data taken at one moment cannot easily separate those roles. If use and symptoms are measured together, the arrow of time is missing. Without the arrow, blame can point in the wrong direction.
+
+Confounding adds another layer. Poverty can increase both distress and reliance on a phone as cheap entertainment. Parental conflict can drive a teenager into a bedroom and into low mood. Bullying can occur offline and online, with the phone recording rather than creating the cruelty. Personality traits such as neuroticism can intensify both problematic use and depressive symptoms. A causal audit must name such third factors before treating association as proof.
+
+This review aims to give non-specialists a usable framework. It asks five questions of any claim. How strong and consistent is the association? Which came first? Through what mechanism could the effect travel? What alternative explanations remain? What happens when use is reduced, redesigned, or replaced? Those questions convert a shouting match into inquiry. They also protect adolescents from two harms: being blamed for their own depression and being denied help because adults are waiting for perfect proof.
+
+The stakes are practical. Schools debate phone bans. Families negotiate bedtime rules. Platforms design notifications, infinite scroll, and social metrics. Clinicians ask about sleep, bullying, and comparison. Each decision needs evidence, but not every decision needs the same certainty. Removing phones from bedrooms at night is a low-cost precaution supported by sleep research. Declaring that phones are the main cause of a generation's depression is a much stronger claim. Proportionality between claim and evidence is the ethical centre of this article.
+
+A contribution of the review is to separate four exposures often collapsed into screen time. Total duration, problematic use, social media comparison, and nighttime displacement of sleep are not interchangeable. An hour video-calling a grandparent, an hour doing homework, an hour being mocked in a group chat, and an hour scrolling at 2 a.m. should not be averaged into one moral substance. Measurement choices create conclusions. Philosophy helps expose when a category is too blunt for the question asked.
+
+The argument also separates average effects from individual risk. A small average association can hide a large effect for a vulnerable subgroup and no effect for others. Conversely, a large odds ratio in a selected sample may not describe most adolescents. Public debate often swings between those errors. It either treats every teenager as endangered by any use or treats a small average as proof that nobody is harmed. Both moves erase heterogeneity, which is where care should begin.
+
+The central claim can be stated plainly. Smartphones probably contribute to depressive symptoms for some adolescents through specific mechanisms, especially sleep disruption, social comparison, displacement of restorative activity, and exposure to harassment. Depression also increases problematic use. The relationship is likely bidirectional and uneven. That sentence is less dramatic than a headline. It is also more useful, because it points to mechanisms that can be changed without pretending that one device explains a whole generation.
+
+A student presentation can show the confusion in miniature. Two graphs rise together on a slide, and the class is asked what caused what. One student says phones caused depression. Another says depressed teenagers use phones more. A third asks what else changed, who was measured, and whether sleep was recorded. The third student is not evading the question. That student is doing philosophy of science. The graphs have not changed, but the quality of attention has. Evidence becomes useful only when the right questions are allowed to interrupt the first dramatic answer.
+
+Adults face the same test with higher stakes. A mayor may fund a phone ban instead of counsellors. A parent may confiscate a device instead of asking about bullying. A platform may publish well-being tips while preserving design that rewards compulsive checking. Each actor can claim to follow evidence while selecting the fragment that suits a prior agenda. The causal audit is therefore also an audit of motives. It asks who benefits when a complex problem is reduced to a single villain or a single reassurance.
+
+\section{Theoretical Background}
+Causal inference starts with a counterfactual question. Would this adolescent, or a comparable group, have fewer depressive symptoms with less problematic smartphone use, all else equal? The question is simple to state and hard to answer. We cannot observe the same life twice. Research designs therefore approximate the counterfactual through comparison groups, longitudinal measurement, experiments, natural experiments, and statistical adjustment. Each design buys some credibility and pays with some limitation.
+
+Longitudinal studies improve on snapshots by measuring use before later symptoms. Tang and colleagues reviewed longitudinal research on screen time and internalising symptoms in young people \cite{ref3}. They found small to very small associations with subsequent depressive symptoms and limited evidence for reverse association in the studies reviewed. Small does not mean imaginary. It means that total screen time, measured bluntly, explains little variation on average. A precise exposure might matter more than a crude total.
+
+Large-scale analyses of digital technology and well-being have also urged caution about dramatic claims. Orben and Przybylski argued that associations between adolescent well-being and digital technology use were small and sensitive to analytic choices \cite{ref4}. Their work became a corrective to panic, but it should not become a licence for dismissal. A small average effect across millions of adolescents can still matter for public health. It can also conceal concentrated harm among those already vulnerable.
+
+Bradford Hill's viewpoints remain useful when treated as aids to judgement rather than as a checklist that manufactures certainty. Strength, consistency, specificity, temporality, dose response, plausibility, coherence, experiment, and analogy each ask a different question \cite{ref5}. Temporality is indispensable: cause must precede effect. Strength helps but can reflect bias. Consistency helps but can repeat the same design flaw. Plausibility helps but can encode prejudice about what seems natural. Hill himself warned against turning viewpoints into rigid criteria.
+
+Mechanism is where philosophy and psychology meet. Sleep disruption is a concrete pathway: nighttime notifications and arousing content delay sleep, shorten sleep, and impair mood regulation. Social comparison is another: curated images and quantified approval can intensify shame and envy. Displacement is a third: hours online can replace exercise, face-to-face friendship, boredom, and family talk. Harassment is a fourth: group chats can extend bullying beyond the school gate. Each mechanism suggests a different intervention and a different test.
+
+Problematic use differs from duration. It involves loss of control, craving, conflict, and functional impairment. A teenager who uses a phone for music, maps, homework, and friends may accumulate hours without pathology. A teenager who cannot stop checking, sleeps badly, and feels worse after use presents a different pattern. Sohn and colleagues found that problematic usage, defined in that stronger sense, was associated with substantially higher odds of depression \cite{ref2}. The definition does much of the work, which is exactly why definitions must be inspected.
+
+Measurement error haunts the field. Self-reported screen time is notoriously inaccurate. Adolescents may overestimate, underestimate, or report the use they think adults expect. Depression scales capture symptoms, not always clinical disorder. Platform data can measure duration precisely while missing meaning. A minute of supportive messaging and a minute of humiliation look identical in a log file. Better measurement joins device records, experience sampling, sleep measures, and qualitative accounts of what use feels like from inside.
+
+Confounding and mediation must not be confused. A confounder creates a spurious association and should be adjusted for. A mediator lies on the causal pathway and should not be adjusted away if the total effect is the question. Sleep illustrates the difference. If phone use disrupts sleep and sleep loss worsens mood, sleep is a mediator. Controlling for sleep may make the phone effect vanish statistically while hiding the very route by which harm travels. Causal diagrams help researchers state assumptions before choosing controls.
+
+Reverse causation and feedback loops complicate linear models. Depression can increase nighttime scrolling. Nighttime scrolling can worsen sleep. Worse sleep can deepen depression. The loop has no single starting point accessible to a simple regression. Interventions can still break the loop at its weakest link. Charging phones outside bedrooms, reducing notifications, treating depression, and addressing bullying may each help. Causal humility does not imply practical paralysis. It implies choosing interventions that are plausible, proportionate, and monitored.
+
+Recent umbrella reviews and meta-analyses continue to find associations while warning about heterogeneity, bias, and weak causal designs \cite{ref5}. That combination should shape public language. Scientists may say associated with, predicts, or is consistent with a contribution. Journalists and policymakers often upgrade those verbs to causes, fuels, or destroys. The upgrade is not a harmless simplification. It allocates blame, sells remedies, and can stigmatize adolescents whose phone is also a source of support.
+
+Philosophy contributes by keeping concepts distinct. Association is pattern. Prediction is usefulness for forecasting. Causation is difference-making under intervention. Explanation is a story that joins mechanism to evidence. Responsibility is a moral and legal judgement that needs more than a coefficient. When those concepts are collapsed, debate becomes theatre. When they are separated, disagreement can become productive because each side must specify which claim it defends.
+
+Causal diagrams make assumptions visible. An arrow from smartphone use to depression asserts one pathway. An arrow from depression to use asserts another. Arrows from poverty, bullying, family conflict, and temperament to both variables show confounding. An arrow through sleep shows mediation. Drawing the diagram does not prove it, but it prevents hidden assumptions from doing silent work \cite{ref6}. Researchers can then decide what to measure, what to adjust, and what intervention would test the disputed arrow. Public readers can see why two honest studies may estimate different effects.
+
+Specificity deserves special caution in mental health. Depression has many causes, and smartphone use has many outcomes. Expecting one exposure to produce one outcome in isolation repeats a germ-theory picture where it does not fit. Multifactorial causation is not a excuse for vagueness. It is a demand for precision about pathways and subgroups. A mechanism that operates through sleep for one adolescent, comparison for another, and harassment for a third should not be averaged into a single slogan about screens.
+
+\section{Approach}
+This article is a conceptual review, not a new meta-analysis. Its method synthesizes systematic reviews, longitudinal evidence, and causal inference theory. Selection criteria favoured reviews and large studies that reported effect sizes, design limits, and definitions of exposure. Sources were included when they distinguished total screen time, problematic use, social media, sleep, or vulnerable subgroups. Sources were excluded when they relied only on anecdote, generational rhetoric, or a single correlation presented as proof.
+
+The procedure had four steps. First, claims were sorted by exposure: duration, problematic use, social comparison, nighttime use, and harassment. Second, evidence was sorted by design: cross-sectional, longitudinal, experimental, and natural experiment. Third, each claim passed through a causal audit covering strength, temporality, mechanism, confounding, reverse causation, and intervention evidence. Fourth, practical recommendations were graded by proportionality, so that low-cost precautions did not require the same certainty as sweeping bans or blame.
+
+Comparison across designs is central. Cross-sectional studies show pattern but weak direction. Longitudinal studies show sequence but remain vulnerable to confounding. Experiments that reduce social media use can show short-term effects but may not capture years of development or the social cost of exclusion. Natural experiments, such as school policy changes, offer realism with messy implementation. No single design is king. Credibility grows when different designs with different weaknesses point in a compatible direction.
+
+Citation practice follows the claim being made. Prevalence and odds for problematic use are tied to meta-analysis \cite{ref2}. Screen time associations are tied to systematic review \cite{ref1}. Longitudinal caution is tied to Tang and colleagues \cite{ref3}. Small average effects are tied to large-scale well-being analysis \cite{ref4}. Causal criteria are tied to Hill's viewpoints as reinterpreted for contemporary research \cite{ref5}. Mechanism and intervention claims are checked against causal diagrams \cite{ref6} and recent umbrella evidence \cite{ref7}\cite{ref8}.
+
+No human participants were involved. No new data were collected and no adolescent was interviewed. Ethical care concerns language. Depressed adolescents must not be described as addicts, zombies, or a ruined generation. Such labels can deepen shame and discourage help seeking. At the same time, care must not become euphemism that hides harassment, sleeplessness, or compulsive design. Precision is a form of respect for the people discussed.
+
+A limit of the review is rapid change. Platforms, devices, school policies, and adolescent norms evolve faster than longitudinal studies. Evidence about one app in one country may not travel to another context. Cultural meanings of privacy, family authority, gender, and friendship shape use. A causal audit must therefore be repeated locally. Imported panic and imported reassurance are equally lazy. The question is always which adolescents, using what, in which setting, with what alternatives.
+
+Another limit concerns outcome definition. Depressive symptoms, loneliness, anxiety, self-harm, and life satisfaction are related but distinct. A study showing lower life satisfaction does not prove clinical depression. A study showing no average effect on depression does not prove that sleep or bullying are harmless. Outcome discipline prevents bait and switch in public argument. Each claim should carry its outcome in plain sight.
+
+Quality control followed three rules. Every causal verb needed design support. Every average effect needed a heterogeneity warning. Every recommendation needed a cost and a possible harm. The third rule matters because interventions can backfire. Confiscating a phone may cut off supportive friends, increase family conflict, or drive secret use. A ban may improve classroom attention while doing nothing for nighttime comparison. Good intentions do not exempt a policy from evaluation.
+
+The result is a framework for reading evidence without panic or complacency. Its contribution is the causal audit: association, direction, mechanism, confounding, and intervention. Applied consistently, the audit shows why heavy problematic use deserves concern, why total screen time is too blunt, and why depression itself must be treated rather than moralized. The development that follows applies the audit to the main claims in public debate.
+
+The review treated effect size as a beginning rather than a verdict. A correlation was translated into practical meaning by asking how many adolescents might be affected, how severe symptoms were, and whether the exposure was modifiable. Statistical significance alone was not accepted as importance. With very large samples, tiny associations become significant. With small clinical samples, important effects may miss significance. Judgement must join magnitude, precision, design, and consequence.
+
+Language in sources was also audited. Verbs such as linked, associated, predicted, contributed, and caused were not treated as synonyms. Where a review used cautious language, this article preserved the caution. Where public debate upgraded the verb, the upgrade was flagged. That discipline may seem pedantic until policy is built on it. A school rule based on association may be reasonable. A claim of proven causation used to shame families is not.
+
+\section{Development and Discussion}
+The first claim is that rising smartphone use caused rising adolescent depression. The audit begins with association. Reviews find that heavier screen exposure and problematic use accompany poorer mental health \cite{ref1}\cite{ref2}. Temporality is less secure at population level because many changes occurred together. Mechanism is plausible through sleep, comparison, displacement, and harassment. Confounding is substantial. Intervention evidence is growing but short-term. The verdict is contribution plausible for some, sole cause unproven. A headline claiming sole causation exceeds the evidence by a wide margin.
+
+The second claim is that effects are too small to matter. Orben and Przybylski showed that average associations between digital technology use and well-being were small \cite{ref4}. Tang and colleagues found small longitudinal associations for screen time and later depressive symptoms \cite{ref3}. Small averages, however, can hide subgroup risk. If 5 percent of adolescents are strongly affected and 95 percent are barely affected, the average will look modest while the suffering is concentrated. Public health often acts on small average effects when exposure is widespread and intervention is cheap.
+
+Numbers clarify the point. In Sohn and colleagues' meta-analysis, median prevalence of problematic smartphone usage was about 23 percent, and odds of depression were roughly three times higher among those with problematic use \cite{ref2}. Odds ratios are not risks, and cross-sectional designs limit causal reading. Still, the pattern is not trivial. By contrast, studies of total screen time often find correlations near a tenth or less. The contrast teaches a measurement lesson. Problematic relationship to the device predicts harm better than minutes alone.
+
+Sleep provides the strongest mechanism. Adolescents need substantial sleep, and circadian rhythms shift later during puberty. Phones add light, arousal, social obligation, and fear of missing messages. A teenager may intend 10 minutes and lose 2 hours. Sleep loss then impairs emotion regulation, concentration, and hopefulness the next day. Repeated across a school term, the pathway can deepen depressive symptoms. Intervening on nighttime access is therefore more targeted than denouncing all daytime use.
+
+Social comparison provides a second mechanism, unevenly distributed. Images of bodies, parties, achievements, and romantic success can make ordinary life feel deficient. Quantified likes turn approval into a score. Girls, sexual minority youth, and adolescents already anxious about status may be especially exposed, though boys face gaming, pornography, and status pressures of other kinds. The mechanism is not screen light. It is a social theatre in which the audience never fully leaves. Design choices that amplify metrics and comparison deserve scrutiny.
+
+Displacement is subtler. Time is finite, but not every online minute displaces a valuable activity. Messaging friends can sustain friendship. Watching comedy can restore mood. Creating music or code can build competence. Displacement harms when use replaces sleep, movement, study, family presence, or face-to-face repair after conflict. The question is therefore comparative: compared with what? A phone used instead of lonely rumination differs from a phone used instead of sleep. Causal claims that ignore the alternative activity are incomplete.
+
+Harassment and exclusion form a fourth pathway. Group chats can coordinate cruelty, circulate images, and make exclusion visible in real time. A teenager may check repeatedly not from addiction but from vigilance: what are they saying about me now? That vigilance is rational in a hostile social environment. Treating the checking as the whole problem mislocates responsibility. Schools and platforms must address perpetrators, reporting routes, and norms. Removing the victim's phone while leaving the cruelty intact is a moral inversion.
+
+Reverse causation remains real. Depression narrows energy and pleasure. Activities requiring travel, money, or social performance become harder. A phone offers low-effort stimulation and contact without leaving bed. Heavier use may therefore be a symptom, a coping strategy, and a maintaining factor at once. Clinicians should ask what the phone does for the adolescent before prescribing abstinence. If it connects to supportive friends or crisis resources, removal could increase isolation. If it delivers comparison and sleeplessness, boundaries may help.
+
+Experiments that reduce social media use offer useful but limited evidence. Short breaks can improve mood or loneliness for some participants, especially heavy users. Yet volunteers differ from conscripts, one week differs from adolescence, and abstinence differs from redesign. A teenager who leaves a platform may lose social information and feel excluded. The intervention question is therefore not only whether less use helps on average. It is which reduction, for whom, with what replacement, and at what social cost.
+
+School phone policies illustrate proportionality. Restricting phones during lessons can protect attention and reduce in-school harassment. That rationale does not require proving that phones cause depression. It requires evidence about learning, safety, and school climate, plus fair enforcement that does not humiliate students or block medical and accessibility needs. A policy justified by attention should not be sold as a cure for mental illness. Honest justification builds trust and allows evaluation against the right outcome.
+
+Family rules need similar honesty. Charging devices outside bedrooms, keeping mornings phone-free, and agreeing notification settings are experiments a family can monitor. Sleep, mood, conflict, and school functioning provide feedback. Rules imposed as moral panic often produce secrecy. Rules negotiated as health practices can teach self-regulation. Adolescents are more likely to respect boundaries they helped design and can revise with evidence. Autonomy is not the enemy of care. It is one of its goals.
+
+Platform responsibility should not vanish behind individual self-control. Infinite scroll, autoplay, streaks, push notifications, and appearance filters are design choices. They are optimized for engagement, not for adolescent sleep or self-worth. A causal audit that examines only teenager behaviour while ignoring design incentives is incomplete. Regulation can require safer defaults, transparency, age-appropriate design, and data access for independent researchers. The burden of proof should not rest solely on families confronting systems engineered to capture attention.
+
+Three findings summarize the development. First, association is real but uneven, strongest for problematic use and specific mechanisms. Second, direction is bidirectional, with depression driving use and use sometimes deepening depression. Third, intervention should target sleep, comparison, harassment, displacement, and design rather than treating minutes as poison. Those findings reject both panic and dismissal. They also give adults something better than blame: a set of levers that can be tested.
+
+The philosophy lesson extends beyond phones. Many public claims move from correlation to causation because causation sells certainty. Vaccines, crime, music, migration, and schooling all attract the same shortcut. The causal audit slows the shortcut down. It asks for temporality, mechanism, alternatives, and intervention evidence. Slowness is not indecision. It is respect for complexity and for the people who will bear the cost of a wrong conclusion.
+
+A final caution concerns generational contempt. Adults who scroll through meetings, news, and insomnia sometimes describe adolescents as uniquely captured. That hypocrisy undermines credibility. The device ecology affects everyone, though developmental vulnerability differs. Modelling sleep boundaries, attention, and kindness online may teach more than lectures. Adolescents notice whether adults use evidence to understand them or merely to indict them. Understanding is the precondition of influence.
+
+Socioeconomic context changes both exposure and remedy. A wealthy adolescent may have a laptop, private bedroom, sports club, therapist, and parents with time to negotiate rules. A poorer adolescent may share a room, rely on a phone for schoolwork and safety, and lack access to care. The same screen time can therefore signal different lives. Policies that ignore context can punish poverty while calling it digital hygiene. Equity requires asking what alternatives a rule presupposes and whether those alternatives exist for the families governed by it.
+
+Cultural context matters as well. In some families, constant messaging expresses care and obligation. In others, privacy and disconnection signal respect. Gender norms shape exposure to appearance pressure, gaming status, sexual solicitation, and harassment. Disability can make a phone an accessibility tool, a communication aid, or a medical monitor. A universal rule that treats every device as a toy will misread those uses. Causal evidence gathered in one setting must be translated, not merely transplanted.
+
+Clinicians can model the audit in a single conversation. Instead of asking only how many hours, they can ask what happens before, during, and after use. Does the adolescent sleep? Who is in the chat? What content lingers the next morning? What activity disappeared? What support arrives through the device? Those questions turn a moral judgement into a functional analysis. Treatment can then target insomnia, bullying, comparison, avoidance, or family conflict with greater precision.
+
+Researchers owe the public similar precision. Studies should preregister hypotheses, share data where privacy allows, measure use objectively, separate activities, and report subgroup effects without fishing for drama. Platform data access remains a structural obstacle. Companies hold the logs that could clarify exposure while publishing summaries that favour reassurance. Independent science cannot audit an environment whose records are private by design. Transparency is therefore part of causal evidence, not an optional courtesy.
+
+\section{Conclusion}
+This review examined correlation and causation in debates about smartphones and depression. Its objective was to separate association, direction, mechanism, confounding, and intervention. The method reviewed systematic evidence, longitudinal studies, and causal criteria. The result is neither panic nor dismissal. Problematic use is associated with poorer mental health, average effects of total screen time are small, and reverse causation is plausible.
+
+Evidence supports concern about sleep disruption, social comparison, displacement, and harassment for vulnerable adolescents. Evidence does not support the claim that smartphones alone caused a generation's depression. Depression can drive heavier use, and phones can also provide support, humour, learning, and connection. The conclusion is proportionality: strong claims need strong designs, while low-cost precautions can proceed with monitoring.
+
+The contribution is a causal audit for families, schools, clinicians, and policymakers. Ask how strong the association is, which came first, through what mechanism, what alternatives remain, and what changes when use is reduced or redesigned. Those questions protect adolescents from blame and from neglect. They also direct attention to platform design, bullying, sleep, and treatment of depression itself.
+
+A correlation is an invitation to investigate, not a verdict. Causation must be earned through temporality, mechanism, comparison, and intervention. When adults honour that discipline, they model the very thinking adolescents need online. The goal is not to win an argument about phones. The goal is to help young people sleep, belong, learn, and recover hope.
+
+Schools should evaluate phone rules by the outcomes they claim to improve. Attention, bullying incidents, sleep, mood, and equity of enforcement can all be measured. A rule that improves attention but increases conflict or excludes students who need devices for access should be revised. A rule that reduces harassment during the day but pushes it to midnight should not declare victory. Evaluation keeps policy honest after the press release fades.
+
+Families can begin with sleep. A charging station outside bedrooms, notification settings reviewed together, and a morning routine without immediate scrolling are concrete experiments. Mood and conflict should be observed without turning the home into a laboratory of suspicion. If symptoms persist, professional help matters more than stricter confiscation. Depression is a health condition, not a character defect revealed by screen time.
+
+Platforms and regulators carry the largest structural responsibility. Safer defaults for minors, limits on manipulative design, transparent recommender systems, and independent researcher access would change the environment in which individual choices occur. Asking adolescents to resist systems built by thousands of engineers while denying scientists the data to study those systems is unjust. Causal humility must not become corporate immunity.
+
+The final lesson is methodological and moral at once. Do not let a correlation do the work of a cause. Do not let a small average erase a suffering subgroup. Do not let urgency excuse blame, or uncertainty excuse neglect. Smartphones may be part of the story of adolescent depression for some young people, through identifiable pathways. Treating those pathways, and the depression itself, is more faithful to evidence than either panic or dismissal.
+
+A last word belongs to adolescents themselves. They are not merely data points in a generational argument. They know which chats sustain them, which images wound them, which rules feel protective, and which feel like distrust. Listening to that knowledge does not replace research design. It improves the questions research asks and the interventions adults choose. Evidence without listening can become another form of control. Listening without evidence can become anecdote. Care needs both, held together by the discipline this review has defended from the first graph to the final recommendation.
+
+\begin{table}[htbp]\centering\caption{Causal audit for smartphone and depression claims. Source: Interpretive summary proposed in this review from the cited literature.}\begin{tabular}{lll}\toprule Question & What to check & Common error \\ Association & Strength and consistency & Headline from one correlation \\ Direction & Which came first? & Ignoring reverse causation \\ Mechanism & Sleep, comparison, harassment & Blaming minutes alone \\ Intervention & What changes when use changes? & Ban without replacement or monitoring \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}Causal claim = association + temporality + mechanism + ruled-out alternatives\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved in this review article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly traceable through their DOIs or URLs.
+\paragraph{Author Contributions} The author conceived, wrote, and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Santos, Renata Marques dos; Mendes, Camila Guimaraes; Bressani, Gabriela Yukie Sen; Ventura, Suelen de Alcantara; Nogueira, Yara Jessica de Almeida; Miranda, Debora Marques de; Romano-Silva, Marco Aurelio (2023). The associations between screen time and mental health in adolescents: a systematic review. \textit{BMC Psychology}. \href{https://doi.org/10.1186/s40359-023-01166-7}{https://doi.org/10.1186/s40359-023-01166-7}
+\bibitem{ref2} Sohn, Sei Yon; Rees, Philippa; Wildridge, Bethany; Kalk, Nicola J.; Carter, Ben (2019). Prevalence of problematic smartphone usage and associated mental health outcomes amongst children and young people: a systematic review, meta-analysis and GRADE of the evidence. \textit{BMC Psychiatry}. \href{https://doi.org/10.1186/s12888-019-2393-z}{https://doi.org/10.1186/s12888-019-2393-z}
+\bibitem{ref3} Tang, Shanshan; Werner-Seidler, Aliza; Torok, Michelle; Mackinnon, Andrew J.; Christensen, Helen (2021). The relationship between screen time and mental health in young people: a systematic review of longitudinal studies. \textit{Clinical Psychology Review}. \href{https://doi.org/10.1016/j.cpr.2021.102021}{https://doi.org/10.1016/j.cpr.2021.102021}
+\bibitem{ref4} Orben, Amy; Przybylski, Andrew K. (2019). The association between adolescent well-being and digital technology use. \textit{Nature Human Behaviour}. \href{https://doi.org/10.1038/s41562-018-0506-1}{https://doi.org/10.1038/s41562-018-0506-1}
+\bibitem{ref5} Fedak, Kristin M.; Bernal, Autumn; Capshaw, Zachary A.; Gross, Sherilyn (2015). Applying the Bradford Hill criteria in the 21st century: how data integration has changed causal inference in molecular epidemiology. \textit{Emerging Themes in Epidemiology}. \href{https://doi.org/10.1186/s12982-015-0037-4}{https://doi.org/10.1186/s12982-015-0037-4}
+\bibitem{ref6} Pearl, Judea; Mackenzie, Dana (2018). The Book of Why: The New Science of Cause and Effect. \textit{Basic Books}. \url{https://www.basicbooks.com/titles/judea-pearl/the-book-of-why/9781541698973/}
+\bibitem{ref7} Valkenburg, Patti M.; Meier, Adrian; Beyens, Ine (2022). Social media use and its impact on adolescent mental health: an umbrella review of the evidence. \textit{Current Opinion in Psychology}. \href{https://doi.org/10.1016/j.copsyc.2021.08.017}{https://doi.org/10.1016/j.copsyc.2021.08.017}
+\bibitem{ref8} Peachey, W.; Piantella, S.; Cotton, S. M.; Gleeson, J. F. M. (2026). Social media exposure and anxiety and depression in young people: a systematic review and meta-analysis of longitudinal and experimental studies. \textit{British Journal of Clinical Psychology}. \href{https://doi.org/10.1111/bjc.70100}{https://doi.org/10.1111/bjc.70100}
+\end{thebibliography}
+\end{document}
