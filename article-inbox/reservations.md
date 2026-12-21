@@ -136,3 +136,8 @@ RESERVED | opinion-evidence-experts-disagreement-and-judgment | Philosophy | ccb
 RESERVED | argument-logic-fallacies-persuasion-and-reason | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
 RESERVED | experience-testimony-memory-evidence-and-knowledge | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
 RESERVED | concepts-categories-classification-mind-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CHS102
+RESERVED | cause-effect-explanation-laws-mechanisms-and-evidence | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
+RESERVED | time-change-persistence-identity-and-experience | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
+RESERVED | space-place-location-orientation-and-world | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
+RESERVED | objects-properties-relations-identity-and-change | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
+RESERVED | possibility-necessity-chance-future-and-choice | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CHS102
