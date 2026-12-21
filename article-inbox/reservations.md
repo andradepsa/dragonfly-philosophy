@@ -146,3 +146,8 @@ RESERVED | free-will-choice-responsibility-brain-and-society | Philosophy | ccbu
 RESERVED | self-identity-personhood-memory-body-and-others | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS102
 RESERVED | other-minds-empathy-understanding-language-and-care | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS102
 RESERVED | meaning-life-purpose-death-values-and-projects | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CHS501
+RESERVED | happiness-wellbeing-pleasure-virtue-luck-and-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
+RESERVED | death-mortality-finitude-grief-legacy-and-life | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
+RESERVED | love-friendship-attachment-care-desire-and-commitment | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
+RESERVED | courage-fear-risk-virtue-action-and-character | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
+RESERVED | temperance-desire-habit-pleasure-balance-and-health | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CHS501
