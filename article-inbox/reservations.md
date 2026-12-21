@@ -95,3 +95,8 @@ RESERVED | rights-duties-human-dignity-law-and-morality | Philosophy | ccbuirapu
 RESERVED | care-dependence-relationships-ethics-and-society | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS501
 RESERVED | courage-fear-risk-prudence-and-action | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS501
 RESERVED | honesty-lying-deception-trust-and-truthfulness | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CHS501
+RESERVED | forgiveness-blame-apology-repair-and-trust | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
+RESERVED | gratitude-gifts-debt-recognition-and-relationships | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
+RESERVED | compassion-suffering-empathy-action-and-limits | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
+RESERVED | anger-injustice-emotion-reason-and-action | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
+RESERVED | hope-uncertainty-future-action-and-realism | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CHS501
