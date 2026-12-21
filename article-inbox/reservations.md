@@ -5,3 +5,8 @@ RESERVED | ethics-of-medical-triage-scarce-resources-justice-and-clinical-decisi
 RESERVED | correlation-causation-and-evidence-in-public-argument | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:15 -03 | expires 09:15 | EM13CHS103
 RESERVED | free-will-determinism-moral-responsibility-and-neuroscience | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:15 -03 | expires 09:15 | EM13CHS102
 RESERVED | distributive-justice-equality-need-and-desert-in-public-policy | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:15 -03 | expires 09:15 | EM13CHS605
+RESERVED | consciousness-hard-problem-qualia-and-physicalism | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS102
+RESERVED | moral-relativism-universal-values-and-cultural-difference | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS501
+RESERVED | democracy-deliberation-misinformation-and-public-reason | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS103
+RESERVED | animal-ethics-sentience-rights-and-food-choices | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS501
+RESERVED | human-rights-foundations-dignity-and-international-law | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CHS605
