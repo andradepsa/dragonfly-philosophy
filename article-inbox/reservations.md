@@ -45,3 +45,8 @@ RESERVED | spinoza-substance-nature-freedom-and-joy | Philosophy | ccbuirapuru@g
 RESERVED | leibniz-monads-reason-possible-worlds-and-harmony | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS102
 RESERVED | berkeley-perception-matter-mind-and-existence | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS102
 RESERVED | kant-autonomy-reason-morality-and-enlightenment | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CHS501
+RESERVED | aristotle-ethics-habit-virtue-and-flourishing | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
+RESERVED | epicurus-pleasure-death-friendship-and-tranquility | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
+RESERVED | stoicism-fate-control-virtue-and-resilience | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
+RESERVED | confucius-ritual-learning-family-and-harmony | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
+RESERVED | laozi-dao-nonaction-nature-and-balance | Philosophy | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CHS501
