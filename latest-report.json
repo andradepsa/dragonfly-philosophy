@@ -1,56 +1,6 @@
 {
-  "approved": [
-    {
-      "slug": "affirmative-action-admissions-merit-diversity-and-repair",
-      "title": "Affirmative action in admissions: merit, diversity and institutional repair",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS502",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T19:06:00Z",
-      "published_long": "21 December 2026, 19:06 UTC (GMT)",
-      "abstract": "The objective of this article is to examine affirmative action in university admissions in selective universities allocating scarce places under histories of exclusion. It asks how fair opportunity can be protected without ignoring educational diversity or repair of institutional exclusion. The method is structured normative analysis, comparing contextual review of achievement with plausible alternatives and the status quo. Cases such as an applicant from an underfunded school with top local grades test the criteria under realistic pressure. The result is conditional rather than absolutist: affirmative action is defensible as contextual merit plus repair, not as permanent group entitlement. Evidence and argument show that diverse classrooms and professions depends heavily on periodic evidence review. Without that safeguard, perceived unfairness to individuals can fall on applicants from underrepresented groups while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. The discussion gives special weight to people who bear concentrated burdens. Implementation capacity, remedy routes and periodic review are treated as moral requirements. The framework is plural but ordered, with a protected floor and balancing above it. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
-      "keywords": [
-        "affirmative action in admissions",
-        "merit",
-        "diversity and institutional repair",
-        "affirmative action in university admissions",
-        "fair opportunity"
-      ],
-      "code": "znx2Q99LnT5H"
-    },
-    {
-      "slug": "nietzsche-values-nihilism-and-life-affirmation",
-      "title": "Nietzsche on Values, Nihilism, and Life Affirmation After the Death of God",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS501",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:53:00Z",
-      "published_long": "21 December 2026, 11:53 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Nietzschean values can survive the collapse of their metaphysical foundations. The problem is nihilism: inherited ideals lose credibility, yet human beings still need orientation, discipline, and reasons to affirm life. The approach reconstructs genealogy, revaluation, embodiment, and eternal recurrence from primary texts and major scholarship. It then converts that reconstruction into a five-criterion test covering vitality, coherence, honesty, generativity, and sustainability. Worked examples apply the test to guilt, compassion, ambition, and truthfulness, using scores, a table, and an explicit equation. The results show that revised values gain vitality while reducing ressentiment and denial. Responsibility replaces metaphysical guilt, effective care replaces decadent pity, and self-overcoming replaces comparative ambition. The conclusion is that affirmation is disciplined creation rather than optimism or resignation. A value deserves allegiance when it survives knowledge of its origin, organizes drives without self-deception, supports flourishing culture, and can be willed again under recurrence. This account preserves Nietzsche's critique while blocking relativist and cruel appropriations. The article also specifies safeguards for education and personal practice, including a thirty-day revision experiment and explicit rejection of domination as a form of strength. Its contribution is therefore both interpretive and practical for contemporary value formation.",
-      "keywords": [
-        "Nietzsche",
-        "values",
-        "nihilism",
-        "life affirmation",
-        "genealogy",
-        "eternal recurrence"
-      ],
-      "code": "PwpLMItWyIyu"
-    }
-  ],
+  "approved": [],
   "rejected": [
-    {
-      "file": "a-priori-knowledge-analyticity-and-necessity.json",
-      "reasons": [
-        "title too similar to published 'curiosity-wonder-questions-knowledge-and-life' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'experience-testimony-memory-evidence-and-knowledge' (title word overlap 50%/20%, must be under 50%; shared words: ['a', 'and', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: a-priori-knowledge-analyticity-and-necessity | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'curiosity-wonder-questions-knowledge-and-life' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'experience-testimony-memory-evidence-and-knowledge' (title word overlap 50%/20%, must be under 50%; shared words: ['a', 'and', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
     {
       "file": "abelard-sic-et-non-intention-ethics-and-logic.json",
       "reasons": [
@@ -75,9 +25,9 @@
     {
       "file": "agamben-bare-life-sovereignty-and-state-of-exception.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 168.\n\n\nLaTeX Warning: Citation `r; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "title too similar to published 'nietzsche-values-nihilism-and-life-affirmation' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'life', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: agamben-bare-life-sovereignty-and-state-of-exception | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 168.\n\n\nLaTeX Warning: Citation `r; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: agamben-bare-life-sovereignty-and-state-of-exception | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'nietzsche-values-nihilism-and-life-affirmation' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'life', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "agent-causation-libertarian-free-will.json",
@@ -611,9 +561,10 @@
     {
       "file": "epicurus-pleasure-death-friendship-and-tranquility.json",
       "reasons": [
-        "title too similar to published 'death-mortality-finitude-grief-legacy-and-life' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'death', 'life', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'death-mortality-finitude-grief-legacy-and-life' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'death', 'life', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'nietzsche-values-nihilism-and-life-affirmation' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'death', 'life', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: epicurus-pleasure-death-friendship-and-tranquility | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'death-mortality-finitude-grief-legacy-and-life' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'death', 'life', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: epicurus-pleasure-death-friendship-and-tranquility | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'death-mortality-finitude-grief-legacy-and-life' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'death', 'life', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'nietzsche-values-nihilism-and-life-affirmation' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'death', 'life', 'of', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "eriugena-nature-division-theophany-and-return.json",
@@ -1942,12 +1893,9 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 12405826,
+  "batch_inbox_bytes": 12266411,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-znx2Q99LnT5H",
-    "Dragonfly-PwpLMItWyIyu"
-  ]
+  "code_check": []
 }
