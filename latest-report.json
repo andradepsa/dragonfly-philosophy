@@ -1,12 +1,77 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "anonymous-peer-review-criticism-philosophy-review",
+      "title": "A contemptuous paragraph arrives unsigned while editors guard tone and vulnerable scholars speak candidly",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS206",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:22:00Z",
+      "published_long": "21 December 2026, 18:22 UTC (GMT)",
+      "abstract": "Examining whether anonymity protects honest criticism or licenses cruelty absent accountability is the objective pursued throughout the following pages. The initial point is everyday and particular, as a manuscript returns with one generous review and one contemptuous paragraph from an unnamed referee. A structured contrast of theory, newer analyses and contrasting examples supplies the method. Concepts of anonymity, accountability and epistemic injustice organise the coding of sources. Results show that anonymity protects the vulnerable critic and must be paired with editorial accountability for tone. Outcomes turned less on individual character alone than on minor fields where authors are easily guessed and unpaid reviewing rushed between other duties. Comparison with blind auditions for orchestra seats clarifies where unofficial evaluation succeeds and where it fails. Practical levers begin with editors rejecting abusive reports unread by authors, checked against author trust in editorial fairness and tone quality of reports under each system. Risks include retaliation against signed junior critics, which well meant reform around peer review can unintentionally create. The conclusion is that evaluation about peer review improves when evidence, circumstances and fairness are held in concert. Researchers obtain a testable mechanism and professionals obtain a sequence they can adapt locally.",
+      "keywords": [
+        "peer review",
+        "anonymity",
+        "fairness",
+        "science",
+        "criticism"
+      ],
+      "code": "S5txRE3ph8c9"
+    },
+    {
+      "slug": "digital-legacy-dead-parent-photos-philosophy-review",
+      "title": "Ten thousand cloud images outlive a parent while siblings weigh promises dignity and grief",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:19:00Z",
+      "published_long": "21 December 2026, 18:19 UTC (GMT)",
+      "abstract": "The objective of this review is to examine whether the dead retain interests in images that the living now control. A single scene anchors the inquiry, namely the moment when siblings inherit a cloud account holding ten thousand photographs of their late parent. The approach is a structured review combining canonical theory, latest research and a transparent worked demonstration. Concepts of posthumous interest, digital legacy and grief organise the coding of sources. Across the compared examples, one pattern recurs, because the dead cannot be harmed as the living can yet promises and dignity still now bind heirs. Outcomes turned less on individual character alone than on platforms that treat accounts as non transferable and storage costs and passwords lost with the deceased. Comparison with burning letters at the writer request clarifies where unofficial assessment succeeds and where it fails. Practical levers begin with recording wishes about accounts while alive, checked against reported comfort from preserved images and family agreement reached absent litigation. Risks include deletion used to win a family dispute, which well meant reform around digital legacy can unintentionally create. Holding evidence, context and equity jointly is the condition for judging digital legacy well. Therefore, researchers receive a testable mechanism and practitioners receive a progression they can adapt locally.",
+      "keywords": [
+        "digital legacy",
+        "grief",
+        "privacy",
+        "memory",
+        "inheritance"
+      ],
+      "code": "vCphjJtsxJDR"
+    },
+    {
+      "slug": "ghost-house-burden-proof-philosophy-review",
+      "title": "Curtains move on windless nights yet unexplained details cannot prove a haunting claim",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:14:00Z",
+      "published_long": "21 December 2026, 18:14 UTC (GMT)",
+      "abstract": "This review queries whether sceptics must explain each strange detail before doubting a ghost claim, and pursues the answer through grounded juxtaposition. A single situation anchors the inquiry, namely the moment when neighbours insist an empty house is haunted because curtains move on windless nights. Methodologically the review codes established and recent sources against stated admission criteria. Concepts of burden of proof, extraordinary claim and case from ignorance organise the coding of sources. Across the compared instances, one pattern recurs, because the burden rests on the extraordinary claim and unexplained details are not evidence for it. Outcomes turned less on individual character alone than on darkness that amplifies everyday sounds and grief that longs for signs from the dead. Comparison with a fresh particle claimed by one laboratory clarifies where unofficial evaluation succeeds and where it fails. Practical levers begin with checking the house for draughts and animals, checked against willingness to state falsifying evidence and claims revised after simple checks. Risks include mockery that humiliates sincere believers, which well meant reform around burden of proof can unintentionally create. Holding evidence, circumstances and fairness in concert is the condition for judging burden of proof well. Therefore, researchers receive a testable mechanism and practitioners receive a progression they can adjust on the ground.",
+      "keywords": [
+        "burden of proof",
+        "extraordinary claims",
+        "evidence",
+        "scepticism",
+        "testimony"
+      ],
+      "code": "AEZRxLmemWJK"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 138619,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-S5txRE3ph8c9",
+    "Dragonfly-vCphjJtsxJDR",
+    "Dragonfly-AEZRxLmemWJK"
+  ]
 }
