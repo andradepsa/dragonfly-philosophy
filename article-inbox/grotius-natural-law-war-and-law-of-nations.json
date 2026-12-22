@@ -1,0 +1,244 @@
+{
+  "slug": "grotius-natural-law-war-and-law-of-nations",
+  "title": "Hugo Grotius and the making of natural law, just war and the law of nations",
+  "language": "en",
+  "article_type": "review",
+  "discipline": "Philosophy",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T21:40:00Z",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "UNESCO ISCED 0223 Philosophy and ethics",
+    "UNESCO ISCED 0312 Political sciences and civics"
+  ],
+  "abstract": "The objective of this review is to examine Hugo Grotius and the making of natural law, just war and the law of nations. It asks how a Dutch jurist writing amid religious conflict, maritime rivalry and colonial expansion produced concepts still used by international lawyers. The method compares De Jure Belli ac Pacis of 1625 and Mare Liberum of 1609 with classic interpretations and recent critical scholarship. Twelve sources support the analysis, including work on sociability, subjective rights, punishment, neutrality and empire. The results show that Grotius grounded obligation in human sociability and right reason rather than in command alone. His framework limited resort to war, regulated conduct during hostilities, and treated peoples as bearers of enforceable claims. Yet the same framework could license Dutch commerce, colonial appropriation and punitive violence beyond Europe. Therefore, Grotius should be read neither as a simple founder of modern international law nor as a mere apologist for empire. His legacy is a durable but contested grammar of order, rights and restraint. That grammar still shapes debates on humanitarian intervention, the Hague institutions and global justice. It also offers Brazilian students a route into ethics, sovereignty and the history of political thought.",
+  "keywords": [
+    "Hugo Grotius",
+    "natural law",
+    "just war",
+    "law of nations",
+    "sociability",
+    "international law"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Hugo Grotius is often called a founder of modern international law. That honorary title hides a harder problem for historians and philosophers. How did arguments written for Dutch merchants, magistrates and soldiers become a universal language of order? The question matters because Grotius joined natural law, just war and the law of nations in one system. His best known book, De Jure Belli ac Pacis, appeared in Paris in 1625 [1]. Its title already announces the central ambition of the project. Law should govern both the outbreak of war and the settlement of peace. Neither battlefield success nor princely will could settle questions of right by itself.\n\nThe earlier Mare Liberum, published in 1609, defended freedom of navigation and trade [2]. Grotius wrote against Portuguese claims to exclusive control over Asian sea routes. He argued that the ocean could not become private property through discovery or papal donation. Peoples retained a natural right to travel, communicate and exchange goods peacefully. That argument sounds emancipatory when directed against monopoly and exclusion. It also served the Dutch East India Company and its armed commercial expansion. This double character runs through the whole Grotian inheritance. Universal principles and particular interests were intertwined from the beginning, not accidentally joined later.\n\nThis review therefore avoids two familiar simplifications about Grotius. The first treats him as a secular prophet who single-handedly invented international law. The second reduces him to an ideologue whose universalism only masked Dutch power. Both readings capture something real, and both miss the structure of his thought. Grotius inherited Roman law, scholastic theology, humanist philology and Stoic moral philosophy. He reorganized those materials for a Europe divided by confession and dynastic rivalry. His novelty lay less in isolated doctrines than in their systematic connection. Rights, duties, punishment and sovereignty became parts of one juridical architecture.\n\nThe contribution of this review is to reconstruct that architecture before judging it. It traces sociability, subjective rights and the famous secular hypothesis about natural law. It then examines just causes, conduct in war, neutrality and punishment. Finally, it weighs colonial and Eurocentric criticisms against later institutional reception. Richard Tuck placed Grotius within a longer history of rights and international order [3]. Edward Keene showed how later thought split tolerance among Europeans from hierarchy elsewhere [4]. Those interpretations frame the problem without exhausting the primary texts. A new framework is needed for teaching Grotius beside both admiration and critique.\n\nThree distinctions will guide the discussion that follows. Natural law names principles accessible to reason and binding across political communities. The law of nations includes customs and agreements accepted among peoples over time. Positive law depends on enactment by a competent human authority within some jurisdiction. Grotius did not always separate these layers with modern analytical neatness. His arguments move between moral necessity, historical practice and prudential counsel. That movement explains both the flexibility and the ambiguity of his influence. Later readers could select the layer that suited their own institutional purposes.\n\nThe stakes extend beyond specialist debates in legal history. Contemporary arguments about aggression, self-defence and civilian protection still echo Grotian categories. Humanitarian intervention raises his question about punishing grave wrongs beyond borders. Maritime disputes revive his claims about common use, occupation and exclusion. Even debates over global commons, climate duties and digital space borrow his grammar. To study Grotius is therefore to study the moral imagination of international order. It is also to ask whose freedom that order was designed to protect. That second question keeps the first from becoming mere celebration.\n\nGrotius lived through revolt, exile, imprisonment and diplomatic disappointment. Born in Delft in 1583, he became a celebrated scholar while still young. He served the Dutch Republic, fell with the Remonstrant party, and escaped from Loevestein Castle. Exile in Paris gave him distance from the conflicts that had formed him. It also placed him among diplomats who needed rules for rival sovereigns [1]. Biography does not explain doctrine by itself, but it clarifies his urgency. Abstract principles answered concrete experiences of faction, persecution and maritime violence.\n\nHis Europe lacked any institution able to enforce peace across borders. Emperors, kings, republics, churches and chartered companies all claimed authority. The Thirty Years War turned confessional difference into prolonged devastation. At sea, Iberian, Dutch, English and French rivals contested routes and ports. Grotius asked what obligations survived when shared institutions collapsed. His answer appealed to nature, reason, custom and agreement among peoples. That answer still matters whenever global governance appears weak or contested.\n\nReaders should also notice the genre of his major work. De Jure Belli ac Pacis is neither a code nor a sermon. It combines definitions, historical examples, scriptural references and legal distinctions. Grotius argues like a jurist preparing principles for judgment in hard cases. He often separates what strict right permits from what charity recommends. That separation can look cold, yet it protects analysis from wishful thinking. Moral aspiration alone cannot decide claims between armed and frightened communities [1].\n\nThe free sea argument likewise joined principle to a concrete dispute. Dutch ships had seized a Portuguese vessel carrying valuable Asian cargo. Grotius defended the capture by denying exclusive Portuguese dominion over trade. His reasoning invoked natural communication among peoples and freedom of navigation [2]. Critics rightly ask whether universal access meant equal access in practice. Armed companies could exploit openness more effectively than weaker coastal communities. The episode therefore introduces the central ambiguity of Grotian universalism early.\n\nA philosophical reading must keep asking who speaks for humanity. Grotius wrote in Latin for a learned European republic of letters. Indigenous rulers, enslaved Africans and Asian merchants rarely appear as authors. Their customs and claims enter mainly through European reports and legal categories. This asymmetry does not invalidate every principle he proposed. It does require testing those principles against voices excluded from their formulation. Modern appropriation becomes credible only through that wider test of recognition [4].\n\nThis review proceeds from doctrine to criticism and then to inheritance. It first reconstructs sociability, rights and the secular hypothesis in context. It next explains the comparative method and its evaluative standard. Development then tests just war, punishment, neutrality and maritime freedom. Colonial criticism and Brazilian educational relevance complete the arc of discussion. The conclusion returns to the objective stated at the outset. Readers can therefore follow one argument rather than a catalogue of opinions [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Grotius begins from a claim about human nature and social life. Human beings possess an appetitus societatis, a desire for society with others of their kind. They seek peaceful association ordered according to the measure of their intelligence. Sociability is not mere herd instinct or fear of stronger neighbours. It includes speech, promise keeping, respect for property and restraint from injury. These practices make common life possible among persons who remain distinct. Natural law protects the conditions under which such association can endure [1].\n\nThis starting point modifies older accounts of natural law. Medieval thinkers often grounded obligation in divine wisdom and created human ends. Grotius retained theological commitments, yet he changed the argumentative emphasis. Right reason could identify duties required for social life among rational beings. Even rulers who rejected Christian revelation could recognize some of those duties. Agreements, restitution and abstention from another person's goods belonged to this core. The theory thus addressed strangers who shared neither church nor sovereign. It offered a minimum morality for coexistence across deep moral disagreement.\n\nThe celebrated secular hypothesis appears in the Prolegomena to his major work. Grotius wrote that natural law would retain validity even if God did not exist. He immediately added that such a supposition could not be granted without wickedness. The passage is therefore a thought experiment, not a declaration of atheism. Its function is to test whether moral principles depend only on divine command. If theft and promise breaking were wrong solely because commanded, their content would seem arbitrary. Grotius instead tied obligation to rational nature and social necessity. Modern readers who quote only half the passage distort its careful theological setting [5].\n\nA second innovation concerns the meaning of a right, or jus. Grotius distinguished right as a quality of an action from right as a personal faculty. In the latter sense, a right belongs to someone and can be claimed against others. It may concern life, body, liberty, reputation, property or contractual performance. This subjective conception made individuals and peoples juridical agents, not only subjects of duties. Tuck argued that this language reshaped early modern political thought [3]. Rights could justify resistance, recovery of goods and, in grave cases, war. They also generated correlative duties that others had to respect.\n\nProperty theory shows how sociability and rights interact in practice. Grotius imagined an original condition in which things were available for common use. Private ownership arose through occupation, labour, division and tacit or express agreement. Once established, property deserved protection because social peace depended on stable expectations. Yet extreme necessity could revive a right to use another person's surplus. The owner retained title, while the needy person gained a limited claim of use. This exception reveals a moral limit inside an otherwise strongly protective theory. Property was conventional in origin but natural in its binding force after agreement [1].\n\nRoman law supplied much of the conceptual machinery for these arguments. Benjamin Straumann showed how Grotius used Roman private law to model relations without a common judge [6]. Concepts such as possession, obligation, injury and restitution travelled from domestic courts to international politics. That transfer gave his system precision, but it also created risks. States and peoples are not simply large private persons with estates. Public authority, collective responsibility and political legitimacy complicate the analogy considerably. Still, the analogy explains why his theory feels recognizably juridical today. It translated moral claims into remedies, liabilities and procedures for satisfaction.\n\nHedley Bull later described international society as order among sovereign states sharing rules and institutions [7]. Grotius is often placed between Machiavellian power politics and Kantian cosmopolitan reform. The label rationalist captures his belief that adversaries remain bound by common norms. It should not imply that he expected harmony or abolished conflict. His society of peoples was thin, legalistic and vulnerable to interpretation by interested parties. Shared rules could restrain violence without removing the occasions for violence. That sober combination explains his continuing appeal to international relations theory.\n\nSociability also explains why promises bind even enemies and unbelievers. Speech would lose its social function if agreements depended on shared faith. Grotius treated good faith as a requirement of rational association itself. Treaties with peoples outside Christendom could therefore create genuine obligations. This was a significant departure from views that denied such bonds. It implied that non-European rulers possessed standing within the law of nations. Later colonial practice often betrayed that implication, but the principle remained available [1].\n\nHis account of sovereignty was similarly relational rather than absolute. A sovereign power held authority not subject to another human will in its sphere. Yet sovereignty did not erase duties owed to subjects or foreigners. Rulers remained bound by natural law, contracts and the law of nations. They could alienate territory or rights only within limits set by their office. The people were not merely private property of the prince. This fiduciary dimension distinguishes Grotius from later doctrines of unlimited state discretion.\n\nResistance theory follows from that limited understanding of political authority. Subjects normally owed obedience because public order protected social life. Extreme tyranny could nevertheless release them from ordinary duties of submission. Grotius was cautious, fearing that private judgment would dissolve every commonwealth. He allowed stronger remedies where rulers openly destroyed the community they served. Foreign assistance raised additional questions about invitation, cause and proportionality. The balance between order and justice remained deliberately uneasy in his theory [3].\n\nVoluntary law of nations adds historical practice to natural principles. Customs concerning ambassadors, burial of the dead and declarations of war gained force through acceptance. Grotius inferred such customs from the practice of many peoples across time. This method gave experience a role beside deduction from human nature. It also risked treating European habits as evidence of universal consent. Later international law inherited both the method and the problem. Custom still requires practice plus a sense of legal obligation today.\n\nThe Cambridge Companion emphasizes the breadth of his intellectual formation [5]. Grotius wrote theology, history, poetry, biblical commentary and political counsel. Reducing him to one treatise misses connections among conscience, church and commonwealth. His legal theory nevertheless achieved unusual independence from confessional allegiance. Readers from rival traditions could use it without accepting his theology. That portability helped the work travel across Europe and beyond. It also allowed selective readings that detached rights from their moral setting.\n\nAptitude and fitness add nuance to his vocabulary of right. Not every moral claim amounts to a strict and enforceable entitlement. Some claims concern what befits a person, office or relationship. Others can be demanded, transferred, waived or vindicated by coercion. Distinguishing those registers prevents rights talk from swallowing all morality. It also explains why charity can require more than justice demands. Grotius thus preserved space for virtue inside a strongly juridical system [5]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method of this review is comparative, historical and conceptual. It reads the two primary works against interpretations produced across several scholarly generations. Arthur Nussbaum placed Grotius within a concise history of the law of nations [8]. Benedict Kingsbury and Adam Roberts reassessed his place in international relations thought [9]. Those studies help separate textual claims from later myths about founding fathers. Recent scholarship then tests the older picture against empire, slavery and global hierarchy. The result is neither hagiography nor dismissal, but a layered account of influence.\n\nSelection criteria favoured sources that illuminate a specific doctrinal problem. Primary texts establish what Grotius argued about rights, war and maritime freedom. Classic secondary works explain reception by lawyers, diplomats and theorists of international society. Critical studies examine how universal language interacted with colonial dispossession and racial difference. Twelve references were retained because each supports a distinct step in the argument. Every source is cited where its evidence bears directly on the discussion. This procedure avoids decorative citation and keeps the chain of reasoning visible.\n\nThree analytical questions organize the comparison of these sources. First, what makes an obligation binding when no common sovereign can enforce it? Second, which injuries can justify coercion, and what limits govern that coercion? Third, who counts as a full bearer of rights within the proposed order? The third question is decisive for evaluating claims about universality. A theory may proclaim equal principles while distributing status unequally in practice. Grotius must therefore be read through both doctrine and historical application. Martine van Ittersum reconstructed the commercial setting behind his early legal writings [10].\n\nThe approach also distinguishes justification from explanation and reception. Showing that an argument served Dutch interests does not by itself refute it. Conversely, logical elegance does not cleanse an argument of harmful historical uses. Each doctrine is assessed for internal coherence, historical function and later appropriation. This separation prevents two common errors in teaching early modern thought. Students should not confuse an author's intention with the full effects of a text. Neither should they treat later abuses as automatic proof of original meaning.\n\nTable 1 summarizes the main doctrines, their grounding claims and their characteristic tensions. It is an interpretive map rather than a substitute for reading the sources. The equation presented later performs a similar heuristic function for just war. It compresses cause, authority, intention, proportionality and restraint into one reminder. Neither device claims mathematical precision about moral judgment. Both make explicit the variables that purely narrative summaries often leave implicit. Together they support comparison across Grotius, his critics and modern international law.\n\nA final methodological caution concerns vocabulary and translation. Terms such as nation, sovereignty, right and punishment carried meanings unlike their modern equivalents. Peoples could include political communities that were not territorial nation states. Sovereignty did not yet imply the later doctrine of absolute non-intervention. Punishment could describe war against wrongdoers, not only sentencing after criminal trial. Careful translation therefore matters for every conclusion drawn from the texts. The review flags these shifts where they affect interpretation or present-day analogy. Historical distance is treated as evidence, not as an inconvenience to erase.\n\nHistorical contextualization prevents anachronistic praise and anachronistic condemnation alike. Terms such as human rights, international law and humanitarian intervention came later. Grotius supplied materials from which later generations built those concepts. Credit for the building cannot belong to him alone. Responsibility for later exclusions likewise requires tracing specific acts of appropriation. The review therefore distinguishes textual affordance from historical causation. A text may invite a use without mechanically determining every later application [9].\n\nComparison with Francisco de Vitoria and Alberico Gentili sharpens his profile. Vitoria defended Indigenous dominion while allowing Spanish travel and preaching claims. Gentili separated law from theology in treating war between sovereigns. Grotius absorbed both inheritances and systematized them through subjective rights. He was an heir and reorganizer more than an isolated inventor. Recognizing predecessors weakens founder mythology without diminishing his achievement. Intellectual originality often consists in making inherited ideas newly usable together.\n\nThe analysis treats examples as evidence, not ornament. Maritime seizure, treaty keeping, prisoner treatment and colonial occupation test abstract claims. Each example reveals who may act, who must suffer and who decides. Those three questions expose the distribution of agency inside universal rules. They also connect legal philosophy with political economy and military practice. A doctrine that looks neutral in definition may operate unequally in application. Method must therefore follow principles into the situations they were built to govern [10].\n\nReception history forms another layer of the comparative method. Diplomats at Westphalia, jurists at The Hague and theorists of international society read Grotius differently. Each generation found the ancestor it needed for present institutional projects. Nussbaum warned against turning that reception into a simple progress narrative [8]. Kingsbury and Roberts similarly stressed the plurality of Grotian traditions [9]. The review uses reception to explain influence, not to certify correctness. Survival of an idea is evidence of usefulness, not proof of justice.\n\nFinally, the review states its evaluative standard openly. A principle deserves modern inheritance when it protects equal agency under conditions of disagreement. It fails that standard when universality depends on civilizational rank or unequal exposure to violence. This criterion is philosophical rather than purely historical. It allows admiration for restraint, good faith and rights without colonial amnesia. It also explains why criticism can strengthen rather than merely cancel his legacy. The aim is critical inheritance, not reverent repetition or fashionable dismissal.\n\nQuantitative markers play only a modest role in this review. Dates, counts of sources and the table organize evidence for comparison. They cannot measure the moral weight of an argument. Philosophical evaluation still depends on reasons, distinctions and counterexamples. Numbers nevertheless discipline vague claims about influence and reception. A founding narrative should specify who read a text and where. Precision about transmission separates documented legacy from ceremonial ancestry in textbooks [8].\n\nCounterexamples receive special weight throughout the comparison of sources. A single case of enslavement or dispossession can expose a universal claim. Conversely, a single restraint on conquest can complicate a purely cynical reading. Neither example settles the whole interpretation without wider textual evidence. Weighing patterns across doctrines is therefore more reliable than selective quotation. This discipline protects students from both ceremonial praise and summary condemnation. It models the intellectual honesty that philosophical classics deserve from later readers [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Just war theory is the most consequential application of Grotian natural law. Grotius allowed war for defence, recovery of property and punishment of injury. He rejected wars fought merely for glory, advantage or religious conversion. A just cause required violation of a right that could not be repaired peacefully. Public authority normally had to declare and conduct the war. Right intention excluded cruelty, revenge and the desire for domination. These conditions anticipate the modern distinction between jus ad bellum and jus in bello [1].\n\nThe distinction between resort and conduct remains central today. Jus ad bellum asks whether force may be used at all in a given case. Jus in bello asks how combatants must behave once hostilities have begun. Grotius did not use the later terminology in its settled modern form. Nevertheless, he separated justifying causes from rules protecting prisoners, envoys and non-combatants. He also discussed moderation, good faith and the binding force of truces. A party with a just cause could still act unjustly during fighting. That insight survives in modern humanitarian law, even where its foundations have changed.\n\nProportionality and necessity further limited legitimate violence in his account. Force should correspond to the injury and aim at restoring a rightful condition. Devastation that exceeded the needs of defence or recovery became wrongful. Grotius nevertheless permitted harsh measures that modern law would prohibit. His discussion of killing enemies, taking booty and enslaving captives reflects seventeenth-century practice. He sometimes described such permissions as belonging to the voluntary law of nations. At other moments he urged moderation beyond what strict right required. The tension between permission and moral counsel complicates any simple humanitarian portrait.\n\nPunishment is the most controversial element of his theory of war. Grotius held that grave violations of natural law could be punished by others. A ruler who tyrannized subjects or permitted piracy might forfeit immunity from external action. This doctrine resembles later arguments for humanitarian intervention and responsibility to protect. It also risks turning powerful states into self-appointed judges of weaker peoples. Who verifies the crime, measures the penalty and restrains the punisher? Grotius offered moral criteria but no impartial court with compulsory jurisdiction. The enforcement gap remains the Achilles heel of punitive universalism [3].\n\nNeutrality received unusually systematic treatment in his writings on war. Peoples not party to a conflict should avoid assisting an unjust cause. They could trade with belligerents, yet contraband and military support raised harder questions. Grotius balanced freedom of commerce against duties not to facilitate wrongdoing. His position was less absolute than later doctrines of impartial neutrality. Moral discrimination between just and unjust parties still mattered to him. Modern neutrality law often requires formal impartiality regardless of the underlying cause. The contrast shows how institutionalization can displace moral judgment with predictable rules.\n\nThe equation below expresses the cumulative character of Grotian justification. A legitimate war requires several conditions to hold together, not one impressive reason. Weak authority, doubtful cause or excessive harm can undermine the whole claim. Restraint during hostilities is therefore part of justification, not decorative mercy. Table 1 places this test beside sociability, property, maritime freedom and punishment. Read together, they show a system built from connected moral variables. Removing one variable changes the meaning of all the others.\n\nReception transformed these doctrines into institutions Grotius never saw. The Hague conferences of 1899 and 1907 codified rules on warfare and peaceful settlement. The Permanent Court of Arbitration, the League of Nations and the United Nations followed. Modern prohibitions on aggression are stricter than his permission of punitive war. Human rights treaties give individuals claims against their own governments. International criminal courts prosecute leaders for atrocities once handled through war. Yet sovereignty, self-defence, proportionality and civilian immunity retain recognizably Grotian shapes [9].\n\nColonial criticism challenges the innocence of that institutional genealogy. Keene argued that European order combined sovereign equality inside with hierarchy outside [4]. Colonial peoples were often treated as lacking full political status or effective occupation. Their land could then be appropriated under doctrines presented as universal reason. Grotius sometimes defended Indigenous property and rejected conquest based solely on unbelief. Elsewhere, his arguments supported Dutch trading rights and coercive access to Asian markets. The record resists both complete absolution and a charge of simple hypocrisy.\n\nRecent work sharpens that criticism by examining slavery and racialized personhood. Mikki Stelder argued that Grotius helped construct a propertied European subject as universal [11]. Indigenous dispossession and enslavement exposed limits in his account of rational agency. John Carter contrasted Grotian commercial order with a more morally demanding Vitorian strain [12]. These readings do not erase his restraints on war or monopoly. They show that universality was mediated by assumptions about civilization, property and commerce. A responsible modern appropriation must repair those exclusions rather than repeat them.\n\nFor Brazil and the ENEM examination, Grotius connects several curricular themes. Students can link sovereignty, human rights, globalization and the ethics of intervention. Brazilian foreign policy traditionally emphasizes peaceful settlement, non-intervention and multilateral institutions. Those commitments can be discussed beside Grotian duties of sociability and restraint. Colonial history in the Americas also invites criticism of European universalism. The classroom question is therefore double and genuinely philosophical. Which principles deserve inheritance, and which exclusions must be rejected in inheriting them?\n\nSelf-defence illustrates both the strength and danger of rights language. A community attacked without justification may repel force with proportionate force. Grotius also allowed anticipatory action against certain and imminent threats. The evidentiary burden matters because fear can manufacture necessity. Modern law restricts anticipatory claims more tightly through the United Nations Charter. Yet debates over terrorism, cyber operations and weapons programs revive his problem. Waiting may invite destruction, while striking early may begin an unjust war [1].\n\nConduct rules protect persons who no longer threaten the opposing side. Prisoners, wounded soldiers and civilians should not become objects of revenge. Grotius urged moderation even where the voluntary law of nations permitted severity. His distinction between right and charity here has lasting importance. Armies may possess legal permissions that morality still asks them to renounce. Modern humanitarian law converts some of that counsel into binding prohibition. The conversion shows how moral criticism can harden into institutional rule.\n\nGood faith during war extends beyond formal treaties and armistices. Flags of truce, safe conducts and surrender terms depend on trust between enemies. Breaking them destroys the possibility of limiting future violence. Grotius therefore treated perfidy as an attack on society itself. Even a just belligerent damages the common order by deceiving under protected signs. Contemporary prohibitions on perfidy preserve this insight in codified form. Trust is not sentimentality here, but infrastructure for restraint under extreme hostility.\n\nPeace settlements raise questions of amnesty, restitution and security guarantees. Grotius preferred terms that removed causes of renewed conflict. Excessive exactions could humiliate the defeated and prepare the next war. At the same time, victims deserved recovery of property and protection from repetition. His counsel balances justice with the practical conditions of durable peace. Modern transitional justice faces the same tension after civil and international wars. Punishment, truth, reparations and reconciliation cannot all be maximized simultaneously.\n\nMaritime freedom also changed as technology and state capacity expanded. Coastal states later claimed territorial seas, exclusive economic zones and seabed resources. Grotius had denied ownership of the ocean because it could not be occupied. Modern law accepts layered jurisdiction without abandoning freedom of navigation. His principle survives as a presumption against enclosure of common spaces. Climate change now tests that presumption through Arctic routes and rising seas. Who benefits from newly open waters remains a question of justice [2].\n\nHumanitarian intervention brings the punitive strand into present politics. Kosovo, Libya and debates over Syria exposed conflicts between sovereignty and protection. Grotius would ask about cause, authority, intention and likely consequences. Modern institutions add Security Council authorization and regional legitimacy requirements. His framework cannot settle those institutional questions by itself. It can expose interventions driven by resource access or strategic advantage. It can also challenge indifference when governments massacre their own populations [12].\n\nSanctions and embargoes occupy a middle space between peace and war. Grotius discussed reprisals, detention of goods and coercive recovery of debts. Such measures could pressure wrongdoers without immediate battlefield violence. They could also punish ordinary people for decisions made by rulers. Modern sanctions raise identical concerns about proportionality and civilian harm. His framework asks whether coercion targets the injury or merely inflicts suffering. That question remains indispensable for evaluating economic statecraft today [1].\n\nCyberspace and outer space test old categories in new domains. Attribution, territory and civilian infrastructure are difficult to map onto earlier models. Grotius cannot supply technical rules for satellites or malicious software. His principles still ask who was injured and what response restores right. They also warn against treating every hostile act as grounds for war. Analogical reasoning must respect differences between domains while preserving moral limits. Inheritance here means adapting principles, not mechanically copying seventeenth-century permissions [9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this review was to examine Hugo Grotius and the making of natural law, just war and the law of nations. The method compared his major works with classic interpretations and recent critical scholarship. Twelve sources supported an analysis of sociability, subjective rights, punishment, neutrality and empire. The results show a thinker who grounded obligation in rational sociability rather than command alone. His framework limited resort to war and regulated conduct during hostilities. It treated peoples as bearers of enforceable claims against injury and exclusion. Those achievements explain his durable place in international legal thought.\n\nTherefore, Grotius should be read neither as a simple founder nor as a mere apologist for empire. His legacy is a contested grammar of order, rights and restraint. Its vocabulary still informs arguments about intervention, Hague courts and distributive fairness across borders. It also helps Brazilian students connect ethics, sovereignty and political thought. The same concepts that restrained violence could license commerce, appropriation and punitive force. Recognizing both movements is the beginning of mature historical judgment. Universality remains valuable only when those once excluded can claim it as equals.\n\nFuture teaching and research should keep doctrine and criticism in one frame. Students might compare a passage on sociability with evidence about colonial practice. They might test a modern intervention against cause, authority, intention and proportionality. Such exercises turn reverence for a classic into disciplined moral reasoning. Grotius then becomes neither monument nor villain, but an interlocutor. His questions about living together without a common ruler remain ours. Answering them justly requires extending his best principles beyond his own boundaries.\n\nThe enduring lesson is that order without justice becomes organized domination. Justice without institutions, however, can become a pretext for the strong. Grotius saw both dangers, even when his solutions remained incomplete. His sociability principle points toward institutions that include former outsiders as equals. His rights language gives those outsiders claims that power must answer. His war theory insists that even righteous causes require restraint. Critical inheritance means developing those insights against his own exclusions.\n\nFor contemporary philosophy, the value of Grotius lies in disciplined disagreement. He shows how opponents can share norms without sharing religion or government. He also shows how easily shared norms encode unequal status. Students should learn to hold those truths together without paralysis. Such judgment is essential for citizens of an interconnected and unequal world. The law of nations remains unfinished because its promise exceeds its institutions. Grotius helps name both the promise and the unfinished work.\n\nA classroom exercise can make the argument concrete for students. Learners might defend a maritime claim using sociability and freedom of communication. Another group could answer from Indigenous sovereignty and colonial dispossession. A third group could judge both claims by equal agency. The exercise teaches argument, evidence and perspective without relativism. It also shows why classic texts remain alive in democratic education. Grotius becomes a partner in inquiry rather than an authority to memorize.\n\nThe final judgment is therefore affirmative but conditional. Keep the insistence that enemies remain bound by common norms. Keep the claim that persons and peoples hold rights against power. Keep the demand that force answer to cause, authority and restraint. Reject every hierarchy that makes some peoples less than full agents. On those terms, his contested grammar can serve a more equal order. That conditional inheritance is the contribution this review recommends.\n\nThat honesty also matters for Brazil in a multipolar century. A country committed to peace still needs principles for judging coercion abroad. It needs language for rights, commons, climate duties and institutional reform. Grotius supplies part of that language, once criticism removes its hierarchies. The task is not to choose between memory and justice. It is to make memory answerable to justice for everyone."
+    }
+  ],
+  "declarations": {
+    "ethics": "This review analyses published texts and public sources only; no human participants, personal data or animal subjects were involved, so no ethics committee approval was required.",
+    "funding": "No external funding was received for this review.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources analysed are published works cited in the references; no new dataset was generated.",
+    "author_contributions": "Paulo Sérgio de Andrade conceived, researched and wrote the entire review.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": [
+        "Grotius, Hugo"
+      ],
+      "year": 2005,
+      "title": "The Rights of War and Peace (De Jure Belli ac Pacis, 1625)",
+      "source": "Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/grotius-the-rights-of-war-and-peace-1901-ed",
+      "database": "liberty fund",
+      "source_site": "oll.libertyfund.org"
+    },
+    {
+      "authors": [
+        "Grotius, Hugo",
+        "Armitage, David"
+      ],
+      "year": 2004,
+      "title": "The Free Sea (Mare Liberum, 1609)",
+      "source": "Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/grotius-the-free-sea",
+      "database": "liberty fund",
+      "source_site": "oll.libertyfund.org"
+    },
+    {
+      "authors": [
+        "Tuck, Richard"
+      ],
+      "year": 1999,
+      "title": "The Rights of War and Peace: Political Thought and the International Order from Grotius to Kant",
+      "source": "Oxford University Press",
+      "url": "https://global.oup.com/academic/product/the-rights-of-war-and-peace-9780198207166",
+      "database": "oxford academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": [
+        "Keene, Edward"
+      ],
+      "year": 2002,
+      "title": "Beyond the Anarchical Society: Grotius, Colonialism and Order in World Politics",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/beyond-the-anarchical-society/",
+      "database": "cambridge university press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Lesaffer, Randall",
+        "Nijman, Janne E."
+      ],
+      "year": 2021,
+      "title": "The Cambridge Companion to Hugo Grotius",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/cambridge-companion-to-hugo-grotius/",
+      "database": "cambridge university press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Straumann, Benjamin"
+      ],
+      "year": 2015,
+      "title": "Roman Law in the State of Nature: The Classical Foundations of Hugo Grotius' Natural Law",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/roman-law-in-the-state-of-nature/",
+      "database": "cambridge university press",
+      "source_site": "cambridge.org"
+    },
+    {
+      "authors": [
+        "Bull, Hedley"
+      ],
+      "year": 1977,
+      "title": "The Anarchical Society: A Study of Order in World Politics",
+      "source": "Macmillan",
+      "url": "https://link.springer.com/book/9780333185907",
+      "database": "springer",
+      "source_site": "link.springer.com"
+    },
+    {
+      "authors": [
+        "Nussbaum, Arthur"
+      ],
+      "year": 1954,
+      "title": "A Concise History of the Law of Nations",
+      "source": "Macmillan",
+      "url": "https://archive.org/details/concisehistoryof0000nuss",
+      "database": "macmillan",
+      "source_site": "archive.org"
+    },
+    {
+      "authors": [
+        "Kingsbury, Benedict",
+        "Roberts, Adam"
+      ],
+      "year": 1990,
+      "title": "Hugo Grotius and International Relations",
+      "source": "Oxford University Press",
+      "url": "https://global.oup.com/academic/product/hugo-grotius-and-international-relations-9780198277718",
+      "database": "oxford academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": [
+        "van Ittersum, Martine Julia"
+      ],
+      "year": 2006,
+      "title": "Profit and Principle: Hugo Grotius, Natural Rights Theories and the Rise of Dutch Power in the East Indies",
+      "source": "Brill",
+      "url": "https://brill.com/display/title/11407",
+      "database": "brill",
+      "source_site": "brill.com"
+    },
+    {
+      "authors": [
+        "Stelder, Mikki"
+      ],
+      "year": 2022,
+      "title": "The colonial difference in Hugo Grotius: rational man, slavery and Indigenous dispossession",
+      "source": "Postcolonial Studies",
+      "url": "https://doi.org/10.1080/13688790.2021.1979297",
+      "database": "taylor francis",
+      "source_site": "tandfonline.com"
+    },
+    {
+      "authors": [
+        "Carter, John"
+      ],
+      "year": 2021,
+      "title": "Reconsidering the Relationship Between Vitoria and Grotius's Contributions to the International Law and Natural Law Traditions",
+      "source": "Journal of Religious Ethics",
+      "url": "https://scholarship.stu.edu/faculty_articles/319/",
+      "database": "wiley",
+      "source_site": "scholarship.stu.edu"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Central Grotian doctrines, their grounding claims, practical functions and characteristic tensions.",
+      "source": "Author synthesis of Grotius [1][2], Tuck [3], Keene [4] and Stelder [11].",
+      "rows": [
+        [
+          "Doctrine",
+          "Grounding claim",
+          "Practical function",
+          "Main tension",
+          "Modern echo"
+        ],
+        [
+          "Sociability",
+          "Humans desire ordered association",
+          "Duties bind strangers without a sovereign",
+          "Thin consensus may hide power",
+          "International society and cooperation"
+        ],
+        [
+          "Subjective rights",
+          "Persons hold enforceable faculties",
+          "Claims to life, liberty and property",
+          "Rights can justify coercive recovery",
+          "Human rights and state responsibility"
+        ],
+        [
+          "Just war",
+          "Injury violates a protected right",
+          "Limits resort to and conduct in war",
+          "Punishment invites self-appointed judges",
+          "Self-defence and humanitarian law"
+        ],
+        [
+          "Free sea",
+          "Oceans resist private appropriation",
+          "Navigation and trade remain open",
+          "Openness served Dutch commercial empire",
+          "Law of the sea and global commons"
+        ],
+        [
+          "Neutrality",
+          "Non-parties must not aid injustice",
+          "Commerce continues without joining war",
+          "Impartiality conflicts with moral discrimination",
+          "Neutrality and sanctions law"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "$$J = \\frac{C \\cdot A \\cdot I \\cdot R}{H + D}$$ where $J$ is the strength of a Grotian just-war claim, $C$ is just cause, $A$ is legitimate authority, $I$ is right intention, $R$ is restraint in conduct, $H$ is disproportionate harm and $D$ is doubt about the alleged injury; justification strengthens only when cause, authority, intention and restraint hold together, and weakens as harm or doubt grows."
+  ]
+}
