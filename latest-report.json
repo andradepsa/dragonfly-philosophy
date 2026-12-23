@@ -1,12 +1,930 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "assurance-view-testimony",
+      "title": "The Assurance View of Testimony: Trust, Address, and Responsibility",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T11:27:00Z",
+      "published_long": "21 December 2026, 11:27 UTC (GMT)",
+      "abstract": "The objective of this article is to examine assurance view through assurance, testimony, and trust. The problem is that telling someone something offers assurance beyond transmitting evidence, which strains ordinary standards of coordination. The method is a structured analysis comparing evidence transmission with interpersonal assurance across contrasting cases. Cases include a friend assuring you that the bridge is safe and a witness addressing a court under oath. The analysis tests rival criteria against second-personal reasons and speaker accountability, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that testimony is just another piece of evidence is answered by showing that address creates responsibility and a distinctive right to trust. Findings also indicate that address and responsibility must be weighed together in promises, testimony, and professional advice. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for assurance view that practitioners can audit and revise. Its limits are explicit, since assurance can be abused by confident liars, and future work should test the framework in further domains.",
+      "keywords": [
+        "assurance",
+        "testimony",
+        "trust",
+        "address",
+        "responsibility"
+      ],
+      "code": "Fp7nrkSdsUyN"
+    },
+    {
+      "slug": "bootstrapping-problem-reliabilism",
+      "title": "The Bootstrapping Problem: Checking a Source With Itself",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:09:00Z",
+      "published_long": "21 December 2026, 17:09 UTC (GMT)",
+      "abstract": "The objective of this article is to examine bootstrapping through bootstrapping, reliabilism, and track record. The problem is that a source cannot certify itself by reporting its own success, which strains ordinary standards of responsibility. The method is a structured analysis comparing source checking with self-certification across contrasting cases. Cases include a fuel gauge repeatedly agreeing with itself and a student grading her own examination to prove competence. The analysis tests rival criteria against independence and track-record arguments, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that agreement across occasions is genuine evidence is answered by showing that self-agreement cannot raise warrant without independent anchoring. Findings also indicate that independence and instruments must be weighed together in instruments, audits, and self-assessment. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for bootstrapping that practitioners can audit and revise. Its limits are explicit, since all source validation faces some circularity, and future work should test the framework in further domains.",
+      "keywords": [
+        "bootstrapping",
+        "reliabilism",
+        "track record",
+        "independence",
+        "instruments"
+      ],
+      "code": "6NXbHjmVr5C0"
+    },
+    {
+      "slug": "condorcet-jury-theorem-epistemic-democracy",
+      "title": "The Condorcet Jury Theorem and the Epistemic Case for Democracy",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:33:00Z",
+      "published_long": "21 December 2026, 19:33 UTC (GMT)",
+      "abstract": "The objective of this article is to examine jury theorem through Condorcet, jury theorem, and democracy. The problem is that many moderately competent voters can outperform a single expert, which strains ordinary standards of revision. The method is a structured analysis comparing individual competence with collective competence across contrasting cases. Cases include a large jury deciding a factual question independently and citizens voting on a technical referendum. The analysis tests rival criteria against competence, independence, and correlation, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that voters are biased and correlated, so the theorem fails is answered by showing that institutions can protect independence and improve competence. Findings also indicate that competence and independence must be weighed together in democracy, juries, and referendums. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for jury theorem that practitioners can audit and revise. Its limits are explicit, since competence itself may be unequally distributed, and future work should test the framework in further domains.",
+      "keywords": [
+        "Condorcet",
+        "jury theorem",
+        "democracy",
+        "competence",
+        "independence"
+      ],
+      "code": "7BOW4uas0a8u"
+    },
+    {
+      "slug": "diversity-prediction-theorem-crowds",
+      "title": "The Diversity Prediction Theorem: Error, Diversity, and Crowd Wisdom",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:40:00Z",
+      "published_long": "21 December 2026, 10:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine diversity prediction through diversity, prediction, and crowds. The problem is that collective error falls when individual errors cancel, which strains ordinary standards of trust. The method is a structured analysis comparing average ability with cognitive diversity across contrasting cases. Cases include forecasters using different models for the same epidemic and a design team with varied disciplinary training. The analysis tests rival criteria against crowd error, average error, and diversity, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that diversity talk excuses weak expertise is answered by showing that the theorem shows diversity helps only with competent, independent estimates. Findings also indicate that error and independence must be weighed together in forecasting, design, and research teams. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for diversity prediction that practitioners can audit and revise. Its limits are explicit, since shared data can correlate supposedly diverse errors, and future work should test the framework in further domains.",
+      "keywords": [
+        "diversity",
+        "prediction",
+        "crowds",
+        "error",
+        "independence"
+      ],
+      "code": "NUsPmRFbwkN1"
+    },
+    {
+      "slug": "doxastic-voluntarism-belief-control",
+      "title": "Doxastic Voluntarism: Can We Choose What to Believe?",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:54:00Z",
+      "published_long": "21 December 2026, 12:54 UTC (GMT)",
+      "abstract": "The objective of this article is to examine doxastic voluntarism through doxastic voluntarism, belief, and control. The problem is that belief seems responsive to evidence rather than direct choice, which strains ordinary standards of calibration. The method is a structured analysis comparing direct control with indirect control across contrasting cases. Cases include trying to believe a coin landed heads for a reward and cultivating trust by seeking out contrary voices. The analysis tests rival criteria against attention, inquiry, and habit formation, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that ought implies can, so belief cannot be obligatory is answered by showing that agents control inquiry, attention, and exposure even if not belief itself. Findings also indicate that obligation and attention must be weighed together in ethics of belief and media habits. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for doxastic voluntarism that practitioners can audit and revise. Its limits are explicit, since indirect control can become self-manipulation, and future work should test the framework in further domains.",
+      "keywords": [
+        "doxastic voluntarism",
+        "belief",
+        "control",
+        "obligation",
+        "attention"
+      ],
+      "code": "ZHq7lBenqHST"
+    },
+    {
+      "slug": "duhem-problem-auxiliary-hypotheses",
+      "title": "The Duhem Problem: Testing Hypotheses With Auxiliary Assumptions",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:22:00Z",
+      "published_long": "21 December 2026, 16:22 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Duhem problem through Duhem, auxiliaries, and testing. The problem is that experiments test bundles of hypotheses, not isolated claims, which strains ordinary standards of correction. The method is a structured analysis comparing target hypothesis with auxiliary assumptions across contrasting cases. Cases include a telescope test depending on optics and atmospheric models and a drug trial depending on dosage and diagnostic criteria. The analysis tests rival criteria against bundles, blame assignment, and independent tests, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that no hypothesis is ever falsified is answered by showing that auxiliaries can be independently probed and revised at costs. Findings also indicate that falsification and bundles must be weighed together in physics, medicine, and climate science. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for Duhem problem that practitioners can audit and revise. Its limits are explicit, since protecting a theory can degenerate into immunization, and future work should test the framework in further domains.",
+      "keywords": [
+        "Duhem",
+        "auxiliaries",
+        "testing",
+        "falsification",
+        "bundles"
+      ],
+      "code": "xn1Lztwo06Vc"
+    },
+    {
+      "slug": "easy-knowledge-closure",
+      "title": "Easy Knowledge: Closure, Abominable Conjunctions, and Basic Sources",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:16:00Z",
+      "published_long": "21 December 2026, 18:16 UTC (GMT)",
+      "abstract": "The objective of this article is to examine easy knowledge through easy knowledge, closure, and deduction. The problem is that basic sources seem to generate knowledge of their own reliability too easily, which strains ordinary standards of trust. The method is a structured analysis comparing basic knowledge with closure across contrasting cases. Cases include seeing a red table and inferring it is not white under red light and hearing a report and concluding the speaker is reliable. The analysis tests rival criteria against closure, entailment, and competent deduction, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that closure principles must be false is answered by showing that easy knowledge reveals tension among closure, basing, and source trust. Findings also indicate that sources and skepticism must be weighed together in perception, testimony, and skepticism. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for easy knowledge that practitioners can audit and revise. Its limits are explicit, since restricting closure threatens ordinary reasoning, and future work should test the framework in further domains.",
+      "keywords": [
+        "easy knowledge",
+        "closure",
+        "deduction",
+        "sources",
+        "skepticism"
+      ],
+      "code": "xtXb4cREbd83"
+    },
+    {
+      "slug": "entity-realism-experimental-practice",
+      "title": "Entity Realism: Manipulation, Instruments, and Belief in Unobservables",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:05:00Z",
+      "published_long": "21 December 2026, 15:05 UTC (GMT)",
+      "abstract": "The objective of this article is to examine entity realism through entity realism, manipulation, and instruments. The problem is that experimenters can manipulate entities they cannot directly see, which strains ordinary standards of trust. The method is a structured analysis comparing theoretical belief with manipulative success across contrasting cases. Cases include spraying electrons to probe atomic structure and using viruses as tools in gene therapy research. The analysis tests rival criteria against intervention, robustness, and instrumentation, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that manipulation still depends on background theory is answered by showing that causal intervention gives a different warrant from representation. Findings also indicate that intervention and unobservables must be weighed together in particle physics and biotechnology. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for entity realism that practitioners can audit and revise. Its limits are explicit, since tools can work while their guiding picture fails, and future work should test the framework in further domains.",
+      "keywords": [
+        "entity realism",
+        "manipulation",
+        "instruments",
+        "intervention",
+        "unobservables"
+      ],
+      "code": "RepK2CCpMJgv"
+    },
+    {
+      "slug": "epistemic-circularity-source-validation",
+      "title": "Epistemic Circularity: Validating Reason, Memory, and Perception",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:30:00Z",
+      "published_long": "21 December 2026, 10:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine epistemic circularity through epistemic circularity, validation, and reason. The problem is that basic sources can only be validated by using those very sources, which strains ordinary standards of discrimination. The method is a structured analysis comparing premise circularity with rule circularity across contrasting cases. Cases include using memory to check a diary of past memories and reasoning about whether reason is trustworthy. The analysis tests rival criteria against basic sources and reflective endorsement, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that circular validation proves nothing is answered by showing that rule-circular support may still rationally sustain trust. Findings also indicate that memory and perception must be weighed together in logic, memory, and scientific method. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for epistemic circularity that practitioners can audit and revise. Its limits are explicit, since skeptics may demand an impossible external standpoint, and future work should test the framework in further domains.",
+      "keywords": [
+        "epistemic circularity",
+        "validation",
+        "reason",
+        "memory",
+        "perception"
+      ],
+      "code": "jqPI1ZnzhMVR"
+    },
+    {
+      "slug": "epistemic-exploitation-education-burdens",
+      "title": "Epistemic Exploitation: When Education Becomes Unpaid Burden",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:31:00Z",
+      "published_long": "21 December 2026, 13:31 UTC (GMT)",
+      "abstract": "The objective of this article is to examine epistemic exploitation through epistemic exploitation, labor, and burden. The problem is that marginalized people are pressed to educate those who harm them, which strains ordinary standards of responsibility. The method is a structured analysis comparing invited explanation with extracted education across contrasting cases. Cases include a student repeatedly asked to explain racism to classmates and an employee expected to train managers about her own exclusion. The analysis tests rival criteria against labor, consent, compensation, and uptake, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that asking questions is how ignorance is cured is answered by showing that demands can extract labor while protecting the asker's comfort. Findings also indicate that consent and education must be weighed together in universities, media, and diversity programs. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for epistemic exploitation that practitioners can audit and revise. Its limits are explicit, since voluntary teaching can be generous and transformative, and future work should test the framework in further domains.",
+      "keywords": [
+        "epistemic exploitation",
+        "labor",
+        "burden",
+        "consent",
+        "education"
+      ],
+      "code": "0iUXvy8Hjtav"
+    },
+    {
+      "slug": "epistemic-paternalism-cognitive-autonomy",
+      "title": "Epistemic Paternalism: Protecting Belief Without Usurping Autonomy",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:13:00Z",
+      "published_long": "21 December 2026, 19:13 UTC (GMT)",
+      "abstract": "The objective of this article is to examine epistemic paternalism through epistemic paternalism, autonomy, and interference. The problem is that interfering with inquiry can protect people from predictable error, which strains ordinary standards of accountability. The method is a structured analysis comparing paternalistic protection with cognitive autonomy across contrasting cases. Cases include a platform hiding misleading health claims from search results and a teacher withholding a seductive but false simplification. The analysis tests rival criteria against consent, transparency, and reversibility, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that adults have a right to form beliefs without interference is answered by showing that some interventions preserve future autonomy better than laissez-faire. Findings also indicate that protection and consent must be weighed together in platforms, education, and public health. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for epistemic paternalism that practitioners can audit and revise. Its limits are explicit, since protectors may mistake disagreement for incapacity, and future work should test the framework in further domains.",
+      "keywords": [
+        "epistemic paternalism",
+        "autonomy",
+        "interference",
+        "protection",
+        "consent"
+      ],
+      "code": "eQekE6taJgHV"
+    },
+    {
+      "slug": "epistemic-permissivism-uniqueness",
+      "title": "Epistemic Permissivism: Can Evidence Permit Rival Beliefs?",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T11:47:00Z",
+      "published_long": "21 December 2026, 11:47 UTC (GMT)",
+      "abstract": "The objective of this article is to examine permissivism through permissivism, uniqueness, and evidence. The problem is that the same evidence may rationally permit different credences, which strains ordinary standards of accountability. The method is a structured analysis comparing uniqueness with permissivism across contrasting cases. Cases include two jurors weighing identical testimony differently and scientists assigning different priors to a new effect. The analysis tests rival criteria against priors, standards, and intrapersonal uniqueness, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that rationality must give one verdict per evidence set is answered by showing that prior commitments and standards can legitimately differ. Findings also indicate that priors and rationality must be weighed together in juries, science, and disagreement. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for permissivism that practitioners can audit and revise. Its limits are explicit, since permissivism can license dogmatic priors, and future work should test the framework in further domains.",
+      "keywords": [
+        "permissivism",
+        "uniqueness",
+        "evidence",
+        "priors",
+        "rationality"
+      ],
+      "code": "xZX39kr7Ln4K"
+    },
+    {
+      "slug": "epistemic-risk-management-knowledge",
+      "title": "Epistemic Risk Management: Knowing Without Courting Error",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:06:00Z",
+      "published_long": "21 December 2026, 18:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine epistemic risk through epistemic risk, management, and error. The problem is that knowledge requires managing the risk of false belief, which strains ordinary standards of humility. The method is a structured analysis comparing risk elimination with risk management across contrasting cases. Cases include a mountaineer trusting a forecast before a summit attempt and a surgeon relying on a monitor during an operation. The analysis tests rival criteria against probability, severity, and mitigation, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that any risk of error defeats knowledge is answered by showing that competent agents reduce, monitor, and price epistemic risk. Findings also indicate that mitigation and competence must be weighed together in safety engineering and clinical practice. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for epistemic risk that practitioners can audit and revise. Its limits are explicit, since risk language can disguise vague standards, and future work should test the framework in further domains.",
+      "keywords": [
+        "epistemic risk",
+        "management",
+        "error",
+        "mitigation",
+        "competence"
+      ],
+      "code": "aB1twHzirjg1"
+    },
+    {
+      "slug": "fake-barn-environmental-luck",
+      "title": "Fake Barns and Environmental Luck in Perceptual Knowledge",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:56:00Z",
+      "published_long": "21 December 2026, 18:56 UTC (GMT)",
+      "abstract": "The objective of this article is to examine fake barn cases through fake barns, environmental luck, and perception. The problem is that a genuine barn is seen in a district filled with facades, which strains ordinary standards of transparency. The method is a structured analysis comparing intervening luck with environmental luck across contrasting cases. Cases include a traveller correctly identifying the only real barn nearby and a radiologist reading a genuine scan among simulated images. The analysis tests rival criteria against error proximity within the actual environment, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that perception worked perfectly, so knowledge should follow is answered by showing that the environment makes the same method easily produce error. Findings also indicate that discrimination and environment must be weighed together in perception, screening, and machine classification. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for fake barn cases that practitioners can audit and revise. Its limits are explicit, since how many facades defeat knowledge remains vague, and future work should test the framework in further domains.",
+      "keywords": [
+        "fake barns",
+        "environmental luck",
+        "perception",
+        "discrimination",
+        "environment"
+      ],
+      "code": "enkC2veQdRcN"
+    },
+    {
+      "slug": "feminist-empiricism-social-knowledge",
+      "title": "Feminist Empiricism: Social Criticism as an Epistemic Resource",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:52:00Z",
+      "published_long": "21 December 2026, 16:52 UTC (GMT)",
+      "abstract": "The objective of this article is to examine feminist empiricism through feminist empiricism, social knowledge, and criticism. The problem is that community criticism can correct bias inside empirical inquiry, which strains ordinary standards of scrutiny. The method is a structured analysis comparing individual empiricism with social empiricism across contrasting cases. Cases include a laboratory revising protocols after technicians challenge assumptions and a journal club exposing a field's narrow subject pool. The analysis tests rival criteria against venues, uptake, shared standards, and equality of authority, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that politics contaminates science when values enter is answered by showing that organized criticism can make values visible and answerable. Findings also indicate that bias and community must be weighed together in laboratories, journals, and research funding. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for feminist empiricism that practitioners can audit and revise. Its limits are explicit, since criticism needs institutions willing to respond, and future work should test the framework in further domains.",
+      "keywords": [
+        "feminist empiricism",
+        "social knowledge",
+        "criticism",
+        "bias",
+        "community"
+      ],
+      "code": "5qU8vkKvgz3F"
+    },
+    {
+      "slug": "group-knowledge-collective-belief",
+      "title": "Group Knowledge: When a Collective Believes What No Member Does",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:34:00Z",
+      "published_long": "21 December 2026, 12:34 UTC (GMT)",
+      "abstract": "The objective of this article is to examine group knowledge through group knowledge, collective belief, and aggregation. The problem is that committees can endorse conclusions no individual fully accepts, which strains ordinary standards of judgment. The method is a structured analysis comparing summative belief with collective belief across contrasting cases. Cases include a jury reaching a verdict through structured deliberation and a research consortium publishing a consensus statement. The analysis tests rival criteria against aggregation, commitment, and answerability, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that only individuals literally believe or know is answered by showing that joint commitment and procedure can constitute group attitudes. Findings also indicate that commitment and juries must be weighed together in juries, boards, and scientific consortia. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for group knowledge that practitioners can audit and revise. Its limits are explicit, since group talk can hide individual responsibility, and future work should test the framework in further domains.",
+      "keywords": [
+        "group knowledge",
+        "collective belief",
+        "aggregation",
+        "commitment",
+        "juries"
+      ],
+      "code": "sPP8UqkoCBgY"
+    },
+    {
+      "slug": "higher-order-evidence-epistemic-akrasia",
+      "title": "Higher-Order Evidence and the Puzzle of Epistemic Akrasia",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:21:00Z",
+      "published_long": "21 December 2026, 13:21 UTC (GMT)",
+      "abstract": "The objective of this article is to examine higher-order evidence through higher-order evidence, akrasia, and defeat. The problem is that evidence about one's own reasoning can undermine first-order evidence, which strains ordinary standards of correction. The method is a structured analysis comparing first-order evidence with evidence about evidence across contrasting cases. Cases include a pilot who learns that fatigue impairs her instrument reading and a juror told that a vivid exhibit biases deliberation. The analysis tests rival criteria against conciliation, steadfastness, and calibrated self-trust, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that rational agents should simply follow total evidence is answered by showing that levels of evidence interact through defeat, not simple addition. Findings also indicate that self-trust and conciliation must be weighed together in medicine, aviation, and judicial deliberation. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for higher-order evidence that practitioners can audit and revise. Its limits are explicit, since self-doubt can spiral into paralysis, and future work should test the framework in further domains.",
+      "keywords": [
+        "higher-order evidence",
+        "akrasia",
+        "defeat",
+        "self-trust",
+        "conciliation"
+      ],
+      "code": "AA57Lldh1kth"
+    },
+    {
+      "slug": "inductive-risk-values-science",
+      "title": "Inductive Risk: Values, Error Costs, and Accepting Hypotheses",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:59:00Z",
+      "published_long": "21 December 2026, 17:59 UTC (GMT)",
+      "abstract": "The objective of this article is to examine inductive risk through inductive risk, values, and error. The problem is that accepting a hypothesis risks errors whose costs are not purely epistemic, which strains ordinary standards of scrutiny. The method is a structured analysis comparing evidence strength with error cost across contrasting cases. Cases include a regulator deciding whether a chemical is safe enough and a clinician accepting a diagnosis before every test returns. The analysis tests rival criteria against false positives, false negatives, and stakes, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that values should enter only after science finishes is answered by showing that thresholds for acceptance already encode judgments about harm. Findings also indicate that thresholds and acceptance must be weighed together in regulation, medicine, and climate assessment. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for inductive risk that practitioners can audit and revise. Its limits are explicit, since stakeholder values can conflict without a neutral arbiter, and future work should test the framework in further domains.",
+      "keywords": [
+        "inductive risk",
+        "values",
+        "error",
+        "thresholds",
+        "acceptance"
+      ],
+      "code": "QSKpEXjLw9nO"
+    },
+    {
+      "slug": "intellectual-virtue-open-mindedness",
+      "title": "Open-Mindedness as an Intellectual Virtue Under Polarization",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T11:17:00Z",
+      "published_long": "21 December 2026, 11:17 UTC (GMT)",
+      "abstract": "The objective of this article is to examine open-mindedness through open-mindedness, intellectual virtue, and polarization. The problem is that serious engagement with rivals can threaten valued commitments, which strains ordinary standards of calibration. The method is a structured analysis comparing open-mindedness with empty neutrality across contrasting cases. Cases include a researcher reading the strongest version of a rival theory and a citizen hearing testimony that unsettles group loyalty. The analysis tests rival criteria against steel-manning, revision, and source appraisal, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that openness invites manipulation and false balance is answered by showing that virtue requires discrimination, courage, and proportionate revision. Findings also indicate that revision and courage must be weighed together in classrooms, newsrooms, and scientific controversies. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for open-mindedness that practitioners can audit and revise. Its limits are explicit, since some claims deserve dismissal rather than endless hearing, and future work should test the framework in further domains.",
+      "keywords": [
+        "open-mindedness",
+        "intellectual virtue",
+        "polarization",
+        "revision",
+        "courage"
+      ],
+      "code": "hmBTjD3oSbaM"
+    },
+    {
+      "slug": "knowledge-how-intellectualism-ability",
+      "title": "Knowing How: Intellectualism, Ability, and Practical Mastery",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:35:00Z",
+      "published_long": "21 December 2026, 15:35 UTC (GMT)",
+      "abstract": "The objective of this article is to examine knowledge-how through knowledge-how, ability, and intellectualism. The problem is that skilled action seems to outrun recitable propositions, which strains ordinary standards of trust. The method is a structured analysis comparing knowing that with knowing how across contrasting cases. Cases include a cyclist balancing through traffic without stating physics and a surgeon adjusting technique to unexpected tissue. The analysis tests rival criteria against performance, instruction, and transfer across situations, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that ability is only a disposition, not knowledge is answered by showing that manifestations of ability can be intelligent, assessable, and teachable. Findings also indicate that skill and mastery must be weighed together in craft, sport, surgery, and musical training. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for knowledge-how that practitioners can audit and revise. Its limits are explicit, since some abilities are reflexes rather than achievements, and future work should test the framework in further domains.",
+      "keywords": [
+        "knowledge-how",
+        "ability",
+        "intellectualism",
+        "skill",
+        "mastery"
+      ],
+      "code": "ZXJA8tVJUZ0r"
+    },
+    {
+      "slug": "lottery-paradox-belief-thresholds",
+      "title": "The Lottery Paradox and Thresholds for Rational Belief",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:00:00Z",
+      "published_long": "21 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine lottery paradox through lottery paradox, rational belief, and credence. The problem is that each ticket almost certainly loses, yet one ticket must win, which strains ordinary standards of trust. The method is a structured analysis comparing high probability with outright belief across contrasting cases. Cases include a fair lottery with one thousand tickets and a weather forecast assigning ninety-nine percent to dry skies. The analysis tests rival criteria against credence, threshold, and conjunctive closure, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that any fixed threshold licenses believing every ticket loses is answered by showing that a threshold view must also respect known conjunctions and defeat. Findings also indicate that threshold and conjunction must be weighed together in forecasting, testimony, and legal proof. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for lottery paradox that practitioners can audit and revise. Its limits are explicit, since thresholds shift with stakes and available alternatives, and future work should test the framework in further domains.",
+      "keywords": [
+        "lottery paradox",
+        "rational belief",
+        "credence",
+        "threshold",
+        "conjunction"
+      ],
+      "code": "UQMVtSHgISYB"
+    },
+    {
+      "slug": "meta-analysis-epistemic-synthesis",
+      "title": "Meta-Analysis as Epistemic Synthesis: Pooling Studies Without Flattening Them",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:43:00Z",
+      "published_long": "21 December 2026, 19:43 UTC (GMT)",
+      "abstract": "The objective of this article is to examine meta-analysis through meta-analysis, synthesis, and pooling. The problem is that pooling studies can reveal effects no single study can show, which strains ordinary standards of learning. The method is a structured analysis comparing single studies with synthesized evidence across contrasting cases. Cases include combining vaccine trials across countries and age groups and synthesizing classroom interventions with different measures. The analysis tests rival criteria against heterogeneity, weighting, and bias assessment, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that averaging flawed studies manufactures precision is answered by showing that heterogeneity, bias checks, and sensitivity analysis discipline pooling. Findings also indicate that heterogeneity and bias must be weighed together in medicine, education, and social policy. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for meta-analysis that practitioners can audit and revise. Its limits are explicit, since synthesis can hide context that practitioners need, and future work should test the framework in further domains.",
+      "keywords": [
+        "meta-analysis",
+        "synthesis",
+        "pooling",
+        "heterogeneity",
+        "bias"
+      ],
+      "code": "WMQA0xvx7zDK"
+    },
+    {
+      "slug": "phenomenal-conservatism-appearances",
+      "title": "Phenomenal Conservatism: Appearances as Prima Facie Justification",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:02:00Z",
+      "published_long": "21 December 2026, 16:02 UTC (GMT)",
+      "abstract": "The objective of this article is to examine phenomenal conservatism through phenomenal conservatism, seemings, and appearances. The problem is that things seeming a certain way can justify believing they are so, which strains ordinary standards of responsibility. The method is a structured analysis comparing seeming with believing across contrasting cases. Cases include a stick looking bent in clear water and a moral intuition that cruelty for fun is wrong. The analysis tests rival criteria against seemings, defeaters, and basing, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that seemings are too cheap to confer justification is answered by showing that defeasible justification from appearances explains starting points. Findings also indicate that justification and defeaters must be weighed together in perception, intuition, and memory. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for phenomenal conservatism that practitioners can audit and revise. Its limits are explicit, since cognitive penetration can manufacture seemings, and future work should test the framework in further domains.",
+      "keywords": [
+        "phenomenal conservatism",
+        "seemings",
+        "appearances",
+        "justification",
+        "defeaters"
+      ],
+      "code": "Jl6CO5mtVZz5"
+    },
+    {
+      "slug": "prediction-markets-information-aggregation",
+      "title": "Prediction Markets as Epistemic Machines for Aggregating Belief",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:26:00Z",
+      "published_long": "21 December 2026, 18:26 UTC (GMT)",
+      "abstract": "The objective of this article is to examine prediction markets through prediction markets, aggregation, and prices. The problem is that prices can aggregate dispersed information faster than committees, which strains ordinary standards of scrutiny. The method is a structured analysis comparing deliberation with market aggregation across contrasting cases. Cases include traders pricing an election outcome in real time and employees forecasting product launch delays internally. The analysis tests rival criteria against liquidity, diversity, and manipulation resistance, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that markets reward wealth and manipulation, not truth is answered by showing that incentives, diversity, and feedback can still improve aggregation. Findings also indicate that incentives and diversity must be weighed together in elections, business forecasting, and science replication. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for prediction markets that practitioners can audit and revise. Its limits are explicit, since thin markets produce confident-looking noise, and future work should test the framework in further domains.",
+      "keywords": [
+        "prediction markets",
+        "aggregation",
+        "prices",
+        "incentives",
+        "diversity"
+      ],
+      "code": "i5a5A3ryWlCX"
+    },
+    {
+      "slug": "preemptionism-total-evidence-testimony",
+      "title": "Preemptionism Versus Total Evidence in Learning from Experts",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:20:00Z",
+      "published_long": "21 December 2026, 10:20 UTC (GMT)",
+      "abstract": "The objective of this article is to examine preemptionism through preemptionism, testimony, and experts. The problem is that expert judgment may replace or merely join one's own reasoning, which strains ordinary standards of inquiry. The method is a structured analysis comparing preemptive deference with total evidence across contrasting cases. Cases include a patient weighing a specialist against her own reading and a judge hearing competing forensic experts. The analysis tests rival criteria against independence, track record, and reasons access, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that ignoring one's evidence is irrational surrender is answered by showing that preemption can prevent double counting and amateur overconfidence. Findings also indicate that total evidence and deference must be weighed together in medicine, courts, and policy advice. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for preemptionism that practitioners can audit and revise. Its limits are explicit, since experts can be captured, biased, or outside their domain, and future work should test the framework in further domains.",
+      "keywords": [
+        "preemptionism",
+        "testimony",
+        "experts",
+        "total evidence",
+        "deference"
+      ],
+      "code": "CIAkWftA3wNp"
+    },
+    {
+      "slug": "proper-functionalism-warrant",
+      "title": "Proper Functionalism: Warrant, Design Plans, and Cognitive Faculties",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:48:00Z",
+      "published_long": "21 December 2026, 14:48 UTC (GMT)",
+      "abstract": "The objective of this article is to examine proper functionalism through proper functionalism, warrant, and faculties. The problem is that warrant may require faculties working as they ought to work, which strains ordinary standards of correction. The method is a structured analysis comparing reliability with proper function across contrasting cases. Cases include memory operating in the environment it was shaped for and a thermometer accurate by accident in a broken room. The analysis tests rival criteria against function, environment, and truth-aimedness, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that design language smuggles theology into epistemology is answered by showing that function can be naturalized through selection and learning. Findings also indicate that design and function must be weighed together in perception, memory, and artificial cognition. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for proper functionalism that practitioners can audit and revise. Its limits are explicit, since malfunction and adaptation are hard to distinguish, and future work should test the framework in further domains.",
+      "keywords": [
+        "proper functionalism",
+        "warrant",
+        "faculties",
+        "design",
+        "function"
+      ],
+      "code": "2rTxgtkChdSb"
+    },
+    {
+      "slug": "proper-scoring-rules-honest-credence",
+      "title": "Proper Scoring Rules and the Epistemic Virtue of Honest Credence",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:19:00Z",
+      "published_long": "21 December 2026, 17:19 UTC (GMT)",
+      "abstract": "The objective of this article is to examine proper scoring rules through scoring rules, credence, and honesty. The problem is that forecasters should be rewarded for reporting beliefs they actually hold, which strains ordinary standards of calibration. The method is a structured analysis comparing accuracy with honesty across contrasting cases. Cases include a meteorologist assigning seventy percent to rain and a clinician estimating survival chances for a family. The analysis tests rival criteria against Brier scores, calibration, and sharpness, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that scores punish reasonable uncertainty is answered by showing that proper rules make honesty the optimal strategy in expectation. Findings also indicate that calibration and Brier must be weighed together in weather forecasting and medical prognosis. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for proper scoring rules that practitioners can audit and revise. Its limits are explicit, since scores can distort communication with non-experts, and future work should test the framework in further domains.",
+      "keywords": [
+        "scoring rules",
+        "credence",
+        "honesty",
+        "calibration",
+        "Brier"
+      ],
+      "code": "DC4vyhiRhfIO"
+    },
+    {
+      "slug": "publication-bias-file-drawer",
+      "title": "Publication Bias and the File Drawer: Missing Evidence in Science",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:36:00Z",
+      "published_long": "21 December 2026, 18:36 UTC (GMT)",
+      "abstract": "The objective of this article is to examine publication bias through publication bias, file drawer, and null results. The problem is that unpublished null results distort the visible evidence base, which strains ordinary standards of judgment. The method is a structured analysis comparing visible literature with missing studies across contrasting cases. Cases include antidepressant trials with unpublished negative outcomes and a field where only surprising findings reach journals. The analysis tests rival criteria against selection, effect inflation, and registries, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that peer review filters quality, not significance is answered by showing that selection on results inflates effects and misleads meta-analysis. Findings also indicate that selection and registries must be weighed together in medicine, psychology, and policy research. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for publication bias that practitioners can audit and revise. Its limits are explicit, since registries cannot capture every abandoned analysis, and future work should test the framework in further domains.",
+      "keywords": [
+        "publication bias",
+        "file drawer",
+        "null results",
+        "selection",
+        "registries"
+      ],
+      "code": "R7WeJMj6Heql"
+    },
+    {
+      "slug": "ravens-paradox-confirmation",
+      "title": "The Ravens Paradox: Confirmation by Irrelevant Instances",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T11:37:00Z",
+      "published_long": "21 December 2026, 11:37 UTC (GMT)",
+      "abstract": "The objective of this article is to examine ravens paradox through ravens paradox, confirmation, and instances. The problem is that a white shoe seems to confirm that all ravens are black, which strains ordinary standards of learning. The method is a structured analysis comparing instance confirmation with equivalence condition across contrasting cases. Cases include observing white shoes in a shop window and testing a drug by studying people who never took it. The analysis tests rival criteria against sampling, relevance, and Bayesian confirmation, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that confirmation theory has detached from scientific practice is answered by showing that relevance depends on background sampling and contrast classes. Findings also indicate that relevance and sampling must be weighed together in field biology and clinical trials. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for ravens paradox that practitioners can audit and revise. Its limits are explicit, since background assumptions can rescue almost any instance, and future work should test the framework in further domains.",
+      "keywords": [
+        "ravens paradox",
+        "confirmation",
+        "instances",
+        "relevance",
+        "sampling"
+      ],
+      "code": "rL49izOSxsHp"
+    },
+    {
+      "slug": "rebutting-undercutting-defeaters",
+      "title": "Rebutting and Undercutting Defeaters in Epistemic Justification",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:28:00Z",
+      "published_long": "21 December 2026, 14:28 UTC (GMT)",
+      "abstract": "The objective of this article is to examine epistemic defeaters through defeaters, rebutting, and undercutting. The problem is that new information can attack a conclusion or its supporting link, which strains ordinary standards of competence. The method is a structured analysis comparing rebutting defeat with undercutting defeat across contrasting cases. Cases include a red-looking wall revealed to stand under red lighting and a witness whose eyesight is shown to be unreliable. The analysis tests rival criteria against route reliability and conclusion support, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that every defeater merely adds contrary evidence is answered by showing that undercutters target reliability of a route, not truth of its output. Findings also indicate that justification and reliability must be weighed together in law, perception, and scientific instrumentation. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for epistemic defeaters that practitioners can audit and revise. Its limits are explicit, since defeater chains can regress without a stopping rule, and future work should test the framework in further domains.",
+      "keywords": [
+        "defeaters",
+        "rebutting",
+        "undercutting",
+        "justification",
+        "reliability"
+      ],
+      "code": "NL7f4vri9QmK"
+    },
+    {
+      "slug": "reliabilism-generality-problem",
+      "title": "The Generality Problem for Process Reliabilism",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:41:00Z",
+      "published_long": "21 December 2026, 13:41 UTC (GMT)",
+      "abstract": "The objective of this article is to examine generality problem through reliabilism, generality problem, and process types. The problem is that a belief-forming process can be typed narrowly or broadly, which strains ordinary standards of humility. The method is a structured analysis comparing token process with process type across contrasting cases. Cases include vision in daylight versus vision while tired and rushed and memory of breakfast versus memory under suggestion. The analysis tests rival criteria against type individuation and reference classes, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that reliability is undefined until types are fixed is answered by showing that relevant types can be fixed by cognitive architecture and environment. Findings also indicate that reliability and reference class must be weighed together in perception, memory, and machine learning audits. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for generality problem that practitioners can audit and revise. Its limits are explicit, since gerrymandered types can manufacture reliability, and future work should test the framework in further domains.",
+      "keywords": [
+        "reliabilism",
+        "generality problem",
+        "process types",
+        "reliability",
+        "reference class"
+      ],
+      "code": "FokuzjIUaX2c"
+    },
+    {
+      "slug": "simulation-epistemic-opacity-science",
+      "title": "Computer Simulation and Epistemic Opacity in Scientific Inference",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:12:00Z",
+      "published_long": "21 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine simulation opacity through simulation, opacity, and verification. The problem is that complex simulations can outrun their makers' understanding, which strains ordinary standards of accountability. The method is a structured analysis comparing transparent derivation with opaque simulation across contrasting cases. Cases include a climate model with millions of interacting parameters and a neural network predicting protein structures. The analysis tests rival criteria against verification, validation, sensitivity, and ensembles, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that opaque outputs cannot count as knowledge is answered by showing that verification, validation, and ensemble comparison can warrant trust. Findings also indicate that validation and ensembles must be weighed together in climate science and computational biology. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for simulation opacity that practitioners can audit and revise. Its limits are explicit, since opacity shifts trust toward institutions and code review, and future work should test the framework in further domains.",
+      "keywords": [
+        "simulation",
+        "opacity",
+        "verification",
+        "validation",
+        "ensembles"
+      ],
+      "code": "CSvvgGfQS2Y2"
+    },
+    {
+      "slug": "situated-knowledge-partial-perspective",
+      "title": "Situated Knowledge and the Epistemic Uses of Partial Perspective",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:38:00Z",
+      "published_long": "21 December 2026, 14:38 UTC (GMT)",
+      "abstract": "The objective of this article is to examine situated knowledge through situated knowledge, perspective, and partiality. The problem is that every view is from somewhere, yet some views reveal more, which strains ordinary standards of correction. The method is a structured analysis comparing view from nowhere with situated perspective across contrasting cases. Cases include a flood map drawn by residents who walk the streets daily and a satellite image that misses informal settlements. The analysis tests rival criteria against position, mediation, and accountability, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that partiality destroys objectivity is answered by showing that located vision can expose blind spots that abstraction hides. Findings also indicate that objectivity and location must be weighed together in cartography, fieldwork, and public health. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for situated knowledge that practitioners can audit and revise. Its limits are explicit, since celebrating perspective can excuse refusal to compare evidence, and future work should test the framework in further domains.",
+      "keywords": [
+        "situated knowledge",
+        "perspective",
+        "partiality",
+        "objectivity",
+        "location"
+      ],
+      "code": "tTgkjvDFNBaR"
+    },
+    {
+      "slug": "strong-objectivity-standpoint-methodology",
+      "title": "Strong Objectivity and Standpoint Methodology in Social Research",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:45:00Z",
+      "published_long": "21 December 2026, 15:45 UTC (GMT)",
+      "abstract": "The objective of this article is to examine strong objectivity through strong objectivity, standpoint, and reflexivity. The problem is that starting inquiry from marginalized lives can strengthen objectivity, which strains ordinary standards of learning. The method is a structured analysis comparing weak objectivity with strong objectivity across contrasting cases. Cases include a labor study beginning with night-shift cleaners and a housing inquiry led by tenants facing eviction. The analysis tests rival criteria against reflexivity, marginal starting points, and scrutiny, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that standpoints merely replace one bias with another is answered by showing that critical reflection on power can improve questions and evidence. Findings also indicate that power and methodology must be weighed together in sociology, policy research, and community science. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for strong objectivity that practitioners can audit and revise. Its limits are explicit, since no standpoint guarantees truth without testing, and future work should test the framework in further domains.",
+      "keywords": [
+        "strong objectivity",
+        "standpoint",
+        "reflexivity",
+        "power",
+        "methodology"
+      ],
+      "code": "r4ygz6Ijnrt1"
+    },
+    {
+      "slug": "structural-realism-continuity-structure",
+      "title": "Structural Realism: Continuity of Structure Across Theory Change",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:58:00Z",
+      "published_long": "21 December 2026, 14:58 UTC (GMT)",
+      "abstract": "The objective of this article is to examine structural realism through structural realism, structure, and theory change. The problem is that equations and relations may survive revolutions that discard entities, which strains ordinary standards of responsibility. The method is a structured analysis comparing entity realism with structural realism across contrasting cases. Cases include Fresnel equations surviving the death of the ether and network models persisting across biological theories. The analysis tests rival criteria against retention, mapping, and approximate truth, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that structure without entities is empty formalism is answered by showing that retained structure explains predictive success across change. Findings also indicate that equations and continuity must be weighed together in optics, physics, and systems biology. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for structural realism that practitioners can audit and revise. Its limits are explicit, since which structure counts as retained is disputed, and future work should test the framework in further domains.",
+      "keywords": [
+        "structural realism",
+        "structure",
+        "theory change",
+        "equations",
+        "continuity"
+      ],
+      "code": "WL5gDhZLDyio"
+    },
+    {
+      "slug": "tacit-knowledge-skill-transmission",
+      "title": "Tacit Knowledge: Skill, Apprenticeship, and What Manuals Cannot Say",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:15:00Z",
+      "published_long": "21 December 2026, 15:15 UTC (GMT)",
+      "abstract": "The objective of this article is to examine tacit knowledge through tacit knowledge, skill, and apprenticeship. The problem is that experts know more than they can tell, which strains ordinary standards of judgment. The method is a structured analysis comparing explicit knowledge with tacit knowledge across contrasting cases. Cases include a glassblower sensing temperature by color and resistance and a nurse recognizing deterioration before monitors alarm. The analysis tests rival criteria against demonstration, feedback, and subsidiary awareness, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that unstatable knowledge cannot be taught or assessed is answered by showing that apprenticeship transmits discrimination through guided practice. Findings also indicate that manuals and practice must be weighed together in craft, medicine, and laboratory technique. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for tacit knowledge that practitioners can audit and revise. Its limits are explicit, since tacitness can shield guild privilege from scrutiny, and future work should test the framework in further domains.",
+      "keywords": [
+        "tacit knowledge",
+        "skill",
+        "apprenticeship",
+        "manuals",
+        "practice"
+      ],
+      "code": "mMcs4fcFmyBp"
+    },
+    {
+      "slug": "understanding-beyond-knowledge",
+      "title": "Understanding Beyond Knowledge: Grasping How Things Hang Together",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:10:00Z",
+      "published_long": "21 December 2026, 10:10 UTC (GMT)",
+      "abstract": "The objective of this article is to examine understanding through understanding, grasp, and explanation. The problem is that knowing facts can leave their connections opaque, which strains ordinary standards of trust. The method is a structured analysis comparing propositional knowledge with objectual understanding across contrasting cases. Cases include a student memorizing dates without grasping historical causes and a mechanic who can diagnose novel engine failures. The analysis tests rival criteria against explanation, prediction, and intervention, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that understanding is only a larger pile of knowledge is answered by showing that grasp involves relations, counterfactuals, and explanatory control. Findings also indicate that counterfactuals and coherence must be weighed together in science education and clinical reasoning. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for understanding that practitioners can audit and revise. Its limits are explicit, since fluent narratives can simulate grasp without accuracy, and future work should test the framework in further domains.",
+      "keywords": [
+        "understanding",
+        "grasp",
+        "explanation",
+        "counterfactuals",
+        "coherence"
+      ],
+      "code": "VxoisRjBOmZI"
+    },
+    {
+      "slug": "willful-hermeneutical-ignorance",
+      "title": "Willful Hermeneutical Ignorance and Refused Interpretive Resources",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:24:00Z",
+      "published_long": "21 December 2026, 12:24 UTC (GMT)",
+      "abstract": "The objective of this article is to examine willful hermeneutical ignorance through hermeneutical ignorance, refusal, and uptake. The problem is that dominant hearers can refuse concepts that marginalized speakers offer, which strains ordinary standards of competence. The method is a structured analysis comparing hermeneutical gap with willful refusal across contrasting cases. Cases include a workplace dismissing a name for patterned exclusion and a clinic ignoring patients' vocabulary for recurring symptoms. The analysis tests rival criteria against uptake, credibility, and interpretive labor, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that no one can use concepts they have not yet learned is answered by showing that refusal differs from innocent absence when resources are available. Findings also indicate that credibility and concepts must be weighed together in workplaces, clinics, and public institutions. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for willful hermeneutical ignorance that practitioners can audit and revise. Its limits are explicit, since accusations of willfulness require evidence about access and motive, and future work should test the framework in further domains.",
+      "keywords": [
+        "hermeneutical ignorance",
+        "refusal",
+        "uptake",
+        "credibility",
+        "concepts"
+      ],
+      "code": "YEHysEWISTSS"
+    },
+    {
+      "slug": "zetetic-epistemology-norms-inquiry",
+      "title": "Zetetic Epistemology: Norms for Inquiry, Questions, and Attention",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:01:00Z",
+      "published_long": "21 December 2026, 13:01 UTC (GMT)",
+      "abstract": "The objective of this article is to examine zetetic epistemology through zetetic, inquiry, and questions. The problem is that epistemic norms govern not only belief but the conduct of inquiry, which strains ordinary standards of competence. The method is a structured analysis comparing doxastic norms with zetetic norms across contrasting cases. Cases include a researcher choosing which experiment to run next and a student deciding which question to ask in class. The analysis tests rival criteria against question selection, costs, and stopping rules, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that only beliefs can be epistemically assessed is answered by showing that questions, attention, and stopping rules shape what can be known. Findings also indicate that attention and norms must be weighed together in research design and education. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for zetetic epistemology that practitioners can audit and revise. Its limits are explicit, since inquiry norms may conflict with belief norms, and future work should test the framework in further domains.",
+      "keywords": [
+        "zetetic",
+        "inquiry",
+        "questions",
+        "attention",
+        "norms"
+      ],
+      "code": "ppwJcHn600h0"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "agnotology-produced-ignorance.json",
+      "reasons": [
+        "title too similar to published 'rawls-justice-fairness-veil-and-basic-structure' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'ignorance', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'socrates-elenchus-knowledge-ignorance-and-virtue' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'ignorance', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: agnotology-produced-ignorance | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'rawls-justice-fairness-veil-and-basic-structure' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'ignorance', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'socrates-elenchus-knowledge-ignorance-and-virtue' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'ignorance', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "animal-reflective-knowledge-sosa.json",
+      "reasons": [
+        "title too similar to published 'knowledge-justification-belief-truth-and-luck' (title word overlap 50%/19%, must be under 50%; shared words: ['and', 'belief', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'norms-of-assertion-knowledge-belief-and-warrant' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'belief', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: animal-reflective-knowledge-sosa | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'knowledge-justification-belief-truth-and-luck' (title word overlap 50%/19%, must be under 50%; shared words: ['and', 'belief', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'norms-of-assertion-knowledge-belief-and-warrant' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'belief', 'knowledge']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "evidentialism-epistemic-justification.json",
+      "reasons": [
+        "PDF missing title: expected text \"Evidentialism: Justification as Fit With One's Evidence\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: evidentialism-epistemic-justification | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Evidentialism: Justification as Fit With One's Evidence\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "experimenters-regress-replication.json",
+      "reasons": [
+        "PDF missing title: expected text \"The Experimenter's Regress: Replication, Competence, and Closure\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: experimenters-regress-replication | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Experimenter's Regress: Replication, Competence, and Closure\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "moores-paradox-belief-and-assertion.json",
+      "reasons": [
+        "PDF missing title: expected text \"Moore's Paradox: Belief, Assertion, and First-Person Authority\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: moores-paradox-belief-and-assertion | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Moore's Paradox: Belief, Assertion, and First-Person Authority\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "old-evidence-problem-bayesianism.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 197.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: old-evidence-problem-bayesianism | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 197.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "preface-paradox-authorial-fallibility.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: preface-paradox-authorial-fallibility | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "safety-sensitivity-epistemic-luck.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 197.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: safety-sensitivity-epistemic-luck | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref2' on page 10 undefined on input line 195.\n\n\nLaTeX Warning: Citation `ref1' on page 10 undefined on input line 197.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "transmission-failure-moorean-proof.json",
+      "reasons": [
+        "title too similar to published 'bioethics-consent-autonomy-and-medical-paternalism' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'consciousness-hard-problem-qualia-and-physicalism' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'mary-colour-room-knowledge-philosophy-review' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'robot-companion-elderly-loneliness-philosophy-review' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'drug-possession-decriminalization-harm-reduction-punishment' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'rescue-that-endangers-the-rescuer-and-the-limits-of-duty' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transmission-failure-moorean-proof | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bioethics-consent-autonomy-and-medical-paternalism' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'consciousness-hard-problem-qualia-and-physicalism' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'mary-colour-room-knowledge-philosophy-review' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'robot-companion-elderly-loneliness-philosophy-review' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'drug-possession-decriminalization-harm-reduction-punishment' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'rescue-that-endangers-the-rescuer-and-the-limits-of-duty' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'limits', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "unconceived-alternatives-theory-choice.json",
+      "reasons": [
+        "title too similar to published 'underdetermination-theory-choice-and-empirical-equivalence' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'choice', 'in', 'theory']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: unconceived-alternatives-theory-choice | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'underdetermination-theory-choice-and-empirical-equivalence' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'choice', 'in', 'theory']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "value-of-knowledge-swamping.json",
+      "reasons": [
+        "title too similar to published 'consciousness-hard-problem-qualia-and-physicalism' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'of', 'problem', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'environment-nature-value-animals-and-future-generations' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'god-arguments-faith-reason-and-evil' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'of', 'problem', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'socrates-elenchus-knowledge-ignorance-and-virtue' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'truth-correspondence-coherence-pragmatism-and-knowledge' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'mary-colour-room-knowledge-philosophy-review' (title word overlap 57%/24%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'perfect-forgery-painting-value-philosophy-review' (title word overlap 57%/27%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'ai-assisted-student-work-plagiarism-authorship-and-learning' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'memory-knowledge-past-preservation-justification' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'choosing-a-slower-train-to-watch-landscape-and-the-value-of-unhurried-time' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'learning-a-dead-language-for-pleasure-and-the-value-of-useless-knowledge' (title word overlap 71%/36%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'skepticism-brain-vat-closure-knowledge' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'situated-knowledge-partial-perspective' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: value-of-knowledge-swamping | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'consciousness-hard-problem-qualia-and-physicalism' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'of', 'problem', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'environment-nature-value-animals-and-future-generations' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'god-arguments-faith-reason-and-evil' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'of', 'problem', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'socrates-elenchus-knowledge-ignorance-and-virtue' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'truth-correspondence-coherence-pragmatism-and-knowledge' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'mary-colour-room-knowledge-philosophy-review' (title word overlap 57%/24%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n7. title too similar to published 'perfect-forgery-painting-value-philosophy-review' (title word overlap 57%/27%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper\n8. title too similar to published 'ai-assisted-student-work-plagiarism-authorship-and-learning' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper\n9. title too similar to published 'memory-knowledge-past-preservation-justification' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n10. title too similar to published 'choosing-a-slower-train-to-watch-landscape-and-the-value-of-unhurried-time' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper\n11. title too similar to published 'learning-a-dead-language-for-pleasure-and-the-value-of-useless-knowledge' (title word overlap 71%/36%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the', 'value']); choose a genuinely different topic/title, do not rename a repeated paper\n12. title too similar to published 'skepticism-brain-vat-closure-knowledge' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n13. title too similar to published 'situated-knowledge-partial-perspective' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'knowledge', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 2395120,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Fp7nrkSdsUyN",
+    "Dragonfly-6NXbHjmVr5C0",
+    "Dragonfly-7BOW4uas0a8u",
+    "Dragonfly-NUsPmRFbwkN1",
+    "Dragonfly-ZHq7lBenqHST",
+    "Dragonfly-xn1Lztwo06Vc",
+    "Dragonfly-xtXb4cREbd83",
+    "Dragonfly-RepK2CCpMJgv",
+    "Dragonfly-jqPI1ZnzhMVR",
+    "Dragonfly-0iUXvy8Hjtav",
+    "Dragonfly-eQekE6taJgHV",
+    "Dragonfly-xZX39kr7Ln4K",
+    "Dragonfly-aB1twHzirjg1",
+    "Dragonfly-enkC2veQdRcN",
+    "Dragonfly-5qU8vkKvgz3F",
+    "Dragonfly-sPP8UqkoCBgY",
+    "Dragonfly-AA57Lldh1kth",
+    "Dragonfly-QSKpEXjLw9nO",
+    "Dragonfly-hmBTjD3oSbaM",
+    "Dragonfly-ZXJA8tVJUZ0r",
+    "Dragonfly-UQMVtSHgISYB",
+    "Dragonfly-WMQA0xvx7zDK",
+    "Dragonfly-Jl6CO5mtVZz5",
+    "Dragonfly-i5a5A3ryWlCX",
+    "Dragonfly-CIAkWftA3wNp",
+    "Dragonfly-2rTxgtkChdSb",
+    "Dragonfly-DC4vyhiRhfIO",
+    "Dragonfly-R7WeJMj6Heql",
+    "Dragonfly-rL49izOSxsHp",
+    "Dragonfly-NL7f4vri9QmK",
+    "Dragonfly-FokuzjIUaX2c",
+    "Dragonfly-CSvvgGfQS2Y2",
+    "Dragonfly-tTgkjvDFNBaR",
+    "Dragonfly-r4ygz6Ijnrt1",
+    "Dragonfly-WL5gDhZLDyio",
+    "Dragonfly-mMcs4fcFmyBp",
+    "Dragonfly-VxoisRjBOmZI",
+    "Dragonfly-YEHysEWISTSS",
+    "Dragonfly-ppwJcHn600h0"
+  ]
 }
