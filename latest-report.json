@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "farmer-tests-ash-keeps-weevils-out-stored-beans",
-      "title": "A farmer tests whether ash keeps weevils out of stored beans",
+      "slug": "street-vendor-licence-hearing-own-language",
+      "title": "A street vendor asks for a licence hearing in her own language",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
+      "bncc": "EM13CHS605",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:03:00Z",
-      "published_long": "25 December 2026, 22:03 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a farmer testing whether ash keeps weevils out of stored beans and what that test teaches about evidence. The method reviews falsification, paradigms, social epistemology, causal capacities and agroecology, then applies a declared coding protocol to a composite storage season of divided containers, condition notes, damage counts, germination checks and neighbour review. The result is a new framework called store room falsification, in which inherited practice becomes a hypothesis that can fail, protection appears conditional on moisture, container, dose and food or seed purpose, and decision depends on cost and stakes. Evidence shows advance notes limiting excuses, social challenge improving sampling and heavy ash threatening germination. The conclusion is that local knowledge should be honoured through honest comparison, not romantic repetition or dismissal by extension advice that never inspected the sacks, counted the holes or tested whether seed beans still sprouted after storage.",
+      "published_at": "2026-12-25T22:04:00Z",
+      "published_long": "25 December 2026, 22:04 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a street vendor asking for a licence hearing in her own language and to ask what fairness requires when livelihood is at stake. The method reviews human rights, justice as fairness, capability, recognition, multicultural citizenship and deliberative legitimacy, then applies a declared coding protocol to a composite hearing of notice, interpretation, evidence, decision and appeal. The result is a new framework called hearing in own language as livelihood due process, requiring understandable notice, qualified interpretation, correction rights, plain reasons and appeal guidance. Evidence shows vendor competence becoming audible, officer photographs being challenged on timing, and legitimate health and passage regulation gaining strength through intelligible contest. The conclusion is that language access is due process, not favour, and cities should audit hearings accordingly for every informal worker whose stall, pitch, fee and family income depend on being understood clearly and respectfully by the state.",
       "keywords": [
-        "stored beans",
-        "weevils",
-        "ash treatment",
-        "falsification",
-        "farmer experimentation"
+        "street vendor",
+        "licence hearing",
+        "own language",
+        "due process",
+        "language access"
       ],
-      "code": "2Da5kdQPSrMD"
+      "code": "ZO24lIuIItXn"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47296,
+  "batch_inbox_bytes": 49344,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2Da5kdQPSrMD"
+    "Dragonfly-ZO24lIuIItXn"
   ]
 }
