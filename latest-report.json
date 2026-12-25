@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "refusing-transfusion-adult-faith-autonomy-hospital",
-      "title": "An adult refuses a transfusion on grounds of faith while doctors watch time narrow",
+      "slug": "bystander-films-assault-instead-intervening-help",
+      "title": "A bystander films an assault instead of intervening to help",
       "discipline": "Philosophy",
       "bncc": "EM13CHS501",
       "article_type": "theoretical",
@@ -10,47 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine whether doctors should honour an adult refusal of blood transfusion grounded in religious faith. The method is a theoretical analysis of autonomy, beneficence, religious freedom and clinical evidence about transfusion alternatives. The result is a qualified defence of honouring competent refusal while requiring careful checks for capacity, information and freedom from pressure. Evidence from patient blood management shows that alternatives can reduce transfusion need without removing every risk. The conclusion is that respect for autonomy does not mean abandonment at the bedside. Therefore clinicians should prepare bloodless strategies early, document the refusal clearly, relieve suffering and revisit consent without coercion. Forcing blood into a competent adult may save a life while violating bodily integrity, religious freedom and trust in medicine in ways that outlast the emergency itself. The analysis also considers pregnancy, adolescence, interpretation, staff conscience and bloodless care pathways, because respect for refusal must be prepared before crisis rather than improvised beside a deteriorating patient at night.",
+      "abstract": "The objective of this article is to examine a bystander who films an assault instead of intervening to help the victim. The method is a theoretical analysis of bystander research, duties of rescue, moral responsibility and the evidentiary value of recordings. The result is a distinction between filming as assistance, filming as avoidance and filming as participation in humiliation. Evidence from emergency research shows that presence of others can diffuse responsibility, while camera footage can also identify attackers and support prosecution. The conclusion is that recording is defensible only when direct help is unsafe or already underway and the recording is promptly shared for protection rather than entertainment. Therefore the bystander should call for help, recruit others, keep distance from danger and treat the phone as a tool of rescue. A camera held for amusement while a victim begs for aid fails a basic duty of reasonable assistance in public life today.",
       "keywords": [
-        "blood transfusion refusal",
-        "autonomy",
-        "religious freedom",
-        "medical ethics",
-        "patient blood management"
+        "bystander intervention",
+        "filming assault",
+        "duty of rescue",
+        "diffusion of responsibility",
+        "evidence"
       ],
-      "code": "PhFEu1jJG7Zl"
-    },
-    {
-      "slug": "whistleblower-copies-documents-before-resigning-loyalty",
-      "title": "A whistleblower copies documents before resigning and loyalty pulls two ways",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS504",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine whether an employee may copy internal documents before resigning to expose serious wrongdoing. The method is a theoretical analysis of loyalty, confidentiality, public interest and empirical research on whistleblowing inside organisations. The result is a conditional defence of copying that depends on gravity, necessity, proportionality and the failure of safer channels. Evidence from organisational studies shows that internal reports often meet silence, delay or retaliation against the reporter. The conclusion is that loyalty to an employer does not include loyalty to its crimes or dangerous secrets. Therefore copying narrowly selected evidence can be justified, while indiscriminate taking of private files cannot. A whistleblower should preserve proof, protect uninvolved colleagues, seek independent advice and disclose through the least harmful route that can still stop the wrongdoing in time. The analysis also considers digital copying, family costs, professional codes and the difference between preserving evidence and publishing accusations, because each factor changes what loyalty and confidentiality reasonably require from an employee who has discovered danger.",
-      "keywords": [
-        "whistleblowing",
-        "loyalty",
-        "confidentiality",
-        "public interest",
-        "organisational ethics"
-      ],
-      "code": "tYWruNA1uHUQ"
+      "code": "gwmO8uwFQq9M"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98269,
+  "batch_inbox_bytes": 49656,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-PhFEu1jJG7Zl",
-    "Dragonfly-tYWruNA1uHUQ"
+    "Dragonfly-gwmO8uwFQq9M"
   ]
 }
