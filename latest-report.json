@@ -1,43 +1,35 @@
 {
   "approved": [
     {
-      "slug": "ramp-ends-at-locked-door-accessibility-chain-school",
-      "title": "The ramp ends at a locked door: accessibility as a chain, not a feature",
+      "slug": "anonymous-donor-name-on-hospital-wing-vanity-gratitude",
+      "title": "An anonymous donor refuses a name on the hospital wing and gratitude changes shape",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS502",
-      "article_type": "case-study",
+      "bncc": "EM13CHS501",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:08:00Z",
-      "published_long": "25 December 2026, 19:08 UTC (GMT)",
-      "abstract": "The objective of this case study is to explain why a ramp that ends at a locked door is not accessibility, even when an institution can point to the ramp as a completed feature. The case follows an illustrative school route from bus stop to classroom, library, toilet and laboratory, identifying each link where a wheelchair user, a blind student or a student with chronic pain can be stopped. The method combines disability theory, universal design and capability reasoning with a chain audit of physical, informational, temporal and social barriers. The result is a finding that accessibility fails at the weakest link, while institutional reports often average links into a reassuring score. Evidence from rights frameworks shows that participation, not mere entry, is the relevant outcome. The conclusion is that schools should audit complete journeys with disabled students, publish broken links, assign repair owners and test the route again after each fix. This novel contribution reframes accessibility as a chain of permissions, offering a practical standard for inclusion that begins at the street and ends only when a student can learn, rest, socialise and leave with dignity.",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine what changes when a major donor refuses public naming on a hospital wing. The method is a theoretical analysis of gift exchange, prestige, gratitude and empirical research on charitable giving. The result is that anonymity can purify motive, protect recipients and redirect gratitude toward the institution and its staff. Evidence from economics shows that recognition often increases giving, so anonymity may also reduce funds available for care. The conclusion is that neither naming nor anonymity is morally innocent by default. Therefore hospitals should offer recognition without selling honour, and donors should examine whether humility, control or fear of obligation drives refusal. Gratitude remains possible without a plaque when patients, staff and citizens honour the gift through trustworthy stewardship, open accounts and care that visibly serves people who could never repay the benefactor in kind. The analysis also considers memorial naming, corporate branding, collective plaques and tax subsidy, because honour in public institutions shapes trust, equality and future giving long after the opening ceremony ends.",
       "keywords": [
-        "accessibility",
-        "disability rights",
-        "universal design",
-        "school inclusion",
-        "capability approach"
+        "anonymous giving",
+        "gratitude",
+        "prestige",
+        "philanthropy",
+        "gift exchange"
       ],
-      "code": "2PT4kuXxlIC9"
+      "code": "Zx1yKaOUzGm8"
     }
   ],
-  "rejected": [
-    {
-      "file": "who-may-speak-for-the-circle-ubuntu-dissent-representation.json",
-      "reasons": [
-        "title too similar to published 'spivak-subaltern-representation-and-who-can-speak' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'representation', 'speak', 'who']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: who-may-speak-for-the-circle-ubuntu-dissent-representation | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'spivak-subaltern-representation-and-who-can-speak' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'representation', 'speak', 'who']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93586,
+  "batch_inbox_bytes": 48377,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2PT4kuXxlIC9"
+    "Dragonfly-Zx1yKaOUzGm8"
   ]
 }
