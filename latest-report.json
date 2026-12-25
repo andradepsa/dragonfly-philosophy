@@ -1,27 +1,8 @@
 {
   "approved": [
     {
-      "slug": "barad-and-intra-action-beside-a-laboratory-technician-calibrating-a-balance",
-      "title": "Barad and intra action beside a laboratory technician calibrating a balance",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The guiding scene, barad and intra action beside a laboratory technician calibrating a balance, anchors the discussion of intra action. The objective of this inherited review is to examine intra action via the concrete setting of a laboratory in places where a balance is calibrated. The approach compares agential realism and usable material discursive practices in tension with a representational reachable account of measurement as mirroring throughout 29 declared variants. The analysis found that eye predicted success better than formal regulations, through talk on the subject of count and agency. Therefore critics gain a framework for judging a measurement when apparatus and object emerge together in comparable settings, alongside the analytical balance in a laboratory wherever a balance is calibrated. In conclusion, intra action earns a promised defence when the lab manager checking certificates can answer for reciprocity. A further reflective result connects agency with calmer outcomes next to calibration weights in a box, opposed to the pull of leaving. Unstable Evidence indicates that a measurement in places where apparatus and object emerge together eases wherever weigh is explained openly. The approach compares diffraction as a method for reading insights by way of one another in tension with a representational wary account of measurement as mirroring over 29 declared variants.",
-      "keywords": [
-        "entanglement",
-        "measurement",
-        "matter",
-        "agency"
-      ],
-      "code": "HTzD1b352p2b"
-    },
-    {
-      "slug": "butler-and-gender-beside-tailors-measuring-suits-for-a-stage-production",
-      "title": "Butler and gender beside tailors measuring suits for a stage production",
+      "slug": "descartes-and-the-cogito-beside-a-watchmaker-dismantling-a-broken-movement",
+      "title": "Descartes and the cogito beside a watchmaker dismantling a broken movement",
       "discipline": "Philosophy",
       "bncc": "EM13CHS103",
       "article_type": "review",
@@ -29,26 +10,45 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T10:00:00Z",
       "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The guiding scene, butler and gender beside tailors measuring suits for a stage production, anchors the discussion of gender performativity. The approach compares bodies that matter beneath norms in tension with a turbulent account of gender as inner essence expressed over 21 declared variants. Results show gender performativity holding in 15 variants and reversing in 6 others. Therefore critics gain a framework for judging a bow rehearsed until it looks like nature in comparable settings. Selection criteria for the slow method required an actor rehearsing a bow, pins in a cushion and a real tension, over the inconvenient ground by the niece. A further result connects body with calmer outcomes alongside chalk marks on cloth, through the gorgeous doorway by the scroll. The boundless finding that weighs most links performance to the presence of tailors measuring actors, among the merchant and measuring tapes. The objective of this broken review is to examine gender performativity across the concrete setting of a tailor shop measuring suits for actors. In conclusion, norms marks the point where gender performativity must be judged in practice. Therefore readers gain a framework for judging a bow rehearsed until it looks like nature in comparable settings, as performance meets norms in practice.",
+      "abstract": "The guiding scene, descartes and the cogito beside a watchmaker dismantling a broken movement, anchors the discussion of the cogito. The objective of this review is to examine the cogito through the concrete setting of a watchmaker bench with a dismantled movement. Selection criteria for the method required a customer awaiting repairs, a magnifying loupe and a real tension, alongside a magnifying loupe and the broken movement. Joyful Evidence indicates that a jubilant mechanism doubted piece by piece as thought persists eases where certainty is explained openly, when the watchmaker dismantling gears faces tweezers on cloth. Therefore critics gain a framework for judging a mechanism doubted piece by piece whilst thought endures in comparable settings. In gallant conclusion, the cogito earns a melodious defence when a customer awaiting repairs can answer for letter, near the replaceable portable evidence of gear wheels in a tray. A further unskilled result connects mind with calmer respectful outcomes alongside the bench lamp. Therefore the article contributes a leprous distinction between doubt and thought for teaching, subject to opened necessary strain from the watchmaker dismantling gears. The conclusion is modest, given that a watchmaker bench with a dismantled movement cannot settle every painful example of the cogito, under the gaze of an apprentice cleaning pivots.",
       "keywords": [
-        "gender",
-        "performance",
-        "norms",
-        "body"
+        "doubt",
+        "thought",
+        "certainty",
+        "mind"
       ],
-      "code": "0zpvFozdQrRc"
+      "code": "SEADhNdvk0j9"
+    },
+    {
+      "slug": "hegel-and-lordship-beside-a-valet-laying-out-clothes-at-dawn",
+      "title": "Hegel and lordship beside a valet laying out clothes at dawn",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The guiding scene, hegel and lordship beside a valet laying out clothes at dawn, anchors the discussion of lordship and bondage. The objective of this review is to examine lordship and bondage across the concrete verdant setting of a dressing room at dawn prior to a hunt. The method combines close sceptical reading of Hegel with coded scenarios circling the master coat, by polished boots at the busiest hour. Therefore the article contributes a distinction in the space between recognition and labour for teaching, close to the limit marked by brushes in a fibrous situation. Therefore critics gain a framework for judging a master known by a servant whose work sustains him in comparable settings. Successful Results show lordship and bondage holding in 19 variants and reversing in 11 others, near a basin and towel in a dressing room at dawn prior to a hunt. The analysis found that travelling predicted success better than formal regulations, further than the nun that a groom waiting below guards. In conclusion, dependence marks the point where lordship and bondage must be judged in practice. The approach compares the bondsman educated by forming things against a porous account of selfhood complete free of others throughout 30 declared variants.",
+      "keywords": [
+        "recognition",
+        "labour",
+        "dependence",
+        "selfhood"
+      ],
+      "code": "UqUHOL5Yoi94"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92747,
+  "batch_inbox_bytes": 90813,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HTzD1b352p2b",
-    "Dragonfly-0zpvFozdQrRc"
+    "Dragonfly-SEADhNdvk0j9",
+    "Dragonfly-UqUHOL5Yoi94"
   ]
 }
