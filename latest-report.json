@@ -1,56 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "after-admission-graduate-outcomes-prove-quotas",
-      "title": "After admission: what graduate outcomes can and cannot prove about quotas",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:07:00Z",
-      "published_long": "25 December 2026, 19:07 UTC (GMT)",
-      "abstract": "The objective of this theoretical analysis is to ask what graduate outcomes can and cannot prove about university quotas. Supporters point to graduates who succeed after admission through reserved places, while critics point to dropout or lower grades as proof of mismatch. The method examines the logic of evidence in affirmative action research, including selection, counterfactual comparison and the difference between individual benefit and institutional change. The analysis tests common claims against studies of selective admissions, bans on affirmative action and Brazilian quota experience. The result is a finding that graduate success refutes claims of inevitable failure, but does not by itself prove that a quota design is optimal. Evidence becomes informative only when the comparison group, time horizon and outcome are stated plainly. The conclusion is that quotas should be judged by a portfolio of outcomes: access, completion, learning, earnings, representation and effects on those not admitted. This novel contribution reframes graduate outcomes as evidence with limits, offering criteria for public argument that neither worships nor dismisses the testimony of those who finish.",
-      "keywords": [
-        "affirmative action",
-        "graduate outcomes",
-        "evidence",
-        "selection bias",
-        "university quotas"
-      ],
-      "code": "7mdcCl1brcvo"
-    },
-    {
-      "slug": "one-vote-unequal-harvests-rural-cooperative-bad-year",
-      "title": "One vote, unequal harvests: how a rural cooperative should share a bad year",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS102",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:06:00Z",
-      "published_long": "25 December 2026, 19:06 UTC (GMT)",
-      "abstract": "The objective of this theoretical analysis is to ask how a rural cooperative should share a bad year when members vote equally but harvests, debts and household needs are unequal. A drought, a price fall or a broken cold store rarely strikes every farm in the same way, yet the cooperative must decide one rule for losses, credit and relief. The method compares cooperative principles, commons governance and ownership theory, then tests candidate rules against three illustrative members with different land, labour and care burdens. The result is a finding that equal voting protects political standing, while equal loss sharing can quietly ruin the smallest member. Evidence from cooperative research shows that survival depends on rules members regard as fair before the shock arrives. The conclusion is that a cooperative should separate voice, contribution and need: one vote for governance, proportional contribution for ordinary costs, and a pre-agreed solidarity floor for catastrophic loss. This novel contribution extends cooperative ethics beyond the contrast with agribusiness, offering a bad-year protocol that can be debated in a calm season rather than improvised under pressure.",
-      "keywords": [
-        "cooperative governance",
-        "risk sharing",
-        "one member one vote",
-        "rural livelihoods",
-        "distributive fairness"
-      ],
-      "code": "wu1vhtpG0beK"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96163,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-7mdcCl1brcvo",
-    "Dragonfly-wu1vhtpG0beK"
-  ]
+  "code_check": []
 }
