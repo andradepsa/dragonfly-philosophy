@@ -1,74 +1,52 @@
 {
   "approved": [
     {
-      "slug": "philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14",
-      "title": "Mind and Justice in Youth Programmes: Concepts And Misconceptions",
+      "slug": "when-three-sources-are-really-one-independence-checks-newsroom-allegation",
+      "title": "When three sources are really one: independence checks before a newsroom publishes an allegation",
       "discipline": "Philosophy",
-      "bncc": "",
+      "bncc": "EM13CHS103",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T03:00:00Z",
-      "published_long": "25 December 2026, 03:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine mind and justice in youth programmes through the lens of concepts and misconceptions. The method reviews established literature in philosophical inquiry, compares contrasting cases, and analyses how concepts, evidence and practice interact in youth programmes. The result shows that mind and justice are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in youth programmes should plan mind and justice together, sequence activities deliberately, assess understanding formatively, and revisit concepts and misconceptions when designing future work. The article contributes a structured synthesis involving digital, protected, listeners and fair, practical implications and questions for further study of railway, oral, directly and transparency in philosophical inquiry. Attention to mind also supports equity and sustained participation in youth programmes.",
+      "published_at": "2026-12-25T17:00:00Z",
+      "published_long": "25 December 2026, 17:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine when three sources are really one source repeated, and what independence checks a newsroom should complete before it publishes an allegation. The problem is that counting voices can hide a shared origin. Three people may repeat one briefing, one leaked document, or one rumour, yet their agreement looks like confirmation. The method is a theoretical analysis of testimony, journalistic verification, and misinformation research, tested against a municipal allegation scenario with documents, witnesses, and a right of reply. The result is an independence ledger that records origin, access, incentive, and transmission path for every claim, then discounts agreement that travels along the same path. Evidence from the cited literature shows that corroboration gains force only when error sources differ. The conclusion therefore contributes a new framework for editors and students: publish the allegation when independent paths converge, qualify it when paths partly overlap, and hold it when three sources collapse into one. Independence, not arithmetic, is the epistemic unit that protects readers and the accused alike.",
       "keywords": [
-        "mind",
-        "justice",
-        "concepts",
-        "philosophy"
+        "source independence",
+        "testimony",
+        "verification",
+        "corroboration",
+        "newsroom ethics"
       ],
-      "code": "xDYcboZUQjEx"
-    },
-    {
-      "slug": "voting-rights-of-convicted-prisoners-and-civic-membership",
-      "title": "Voting rights of convicted prisoners and the meaning of civic membership",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS605",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T16:40:00Z",
-      "published_long": "25 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this article is to examine whether convicted prisoners should retain voting rights, and what exclusion reveals about civic membership. The problem is that imprisonment removes liberty of movement, yet the ballot concerns a different status, namely equal standing among citizens who authorize laws. The method is a structured philosophical review comparing citizenship theory, republican freedom, punishment theory and comparative electoral practice. Selection criteria favour arguments that distinguish custody from civil death, and evidence about scale, racial disparity, rehabilitation and public trust. The results show that blanket disenfranchisement rests on weak premises. It rarely follows from the sentence pronounced by a court, it falls unevenly across social groups, and it adds a civic penalty that judges seldom calibrate. Evidence also indicates that several democracies permit prisoner voting without administrative collapse or loss of electoral legitimacy. A narrower restriction, imposed individually for electoral offences and reviewed by a court, survives objections that a general ban cannot answer. The conclusion therefore supports a presumption of retained franchise during custody, with registration, secrecy and access arranged by electoral authorities rather than prison managers. This contribution offers a novel framework linking civic membership, proportionate punishment and institutional design for legislators, courts and teachers.",
-      "keywords": [
-        "prisoner voting",
-        "civic membership",
-        "disenfranchisement",
-        "punishment",
-        "democratic rights"
-      ],
-      "code": "frpzu4PVAFP7"
+      "code": "Vyl4TlCil9xp"
     }
   ],
   "rejected": [
     {
-      "file": "philosophy-language-justice-public-libraries-concepts-and-misconceptions-13.json",
+      "file": "philosophy-consciousness-justice-project-weeks-concepts-and-misconceptions-15.json",
       "reasons": [
-        "title too similar to published 'distributive-justice-equality-need-and-desert-in-public-policy' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'justice', 'public']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'justice', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-language-justice-public-libraries-concepts-and-misconceptions-13 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'distributive-justice-equality-need-and-desert-in-public-policy' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'justice', 'public']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-consciousness-justice-project-weeks-concepts-and-misconceptions-15 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'justice', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "philosophy-reason-justice-public-lectures-evidence-and-practice-12.json",
+      "file": "philosophy-determinism-justice-blended-courses-concepts-and-misconceptions-16.json",
       "reasons": [
-        "title too similar to published 'correlation-causation-and-evidence-in-public-argument' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'evidence', 'in', 'public']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'distributive-justice-equality-need-and-desert-in-public-policy' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'justice', 'public']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'whistleblowing-public-interest-loyalty-and-retaliation-protection' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'evidence', 'in', 'public']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'philosophy-ethics-justice-community-workshops-evidence-and-practice-0' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'justice', 'practice']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'philosophy-ethics-justice-community-workshops-evidence-and-practice-0' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'justice', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-reason-justice-public-lectures-evidence-and-practice-12 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'correlation-causation-and-evidence-in-public-argument' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'evidence', 'in', 'public']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'distributive-justice-equality-need-and-desert-in-public-policy' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'justice', 'public']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'whistleblowing-public-interest-loyalty-and-retaliation-protection' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'evidence', 'in', 'public']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'philosophy-ethics-justice-community-workshops-evidence-and-practice-0' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'justice', 'practice']); choose a genuinely different topic/title, do not rename a repeated paper\n5. abstract too similar to published 'philosophy-ethics-justice-community-workshops-evidence-and-practice-0' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-determinism-justice-blended-courses-concepts-and-misconceptions-16 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'justice', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 189225,
+  "batch_inbox_bytes": 143073,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xDYcboZUQjEx",
-    "Dragonfly-frpzu4PVAFP7"
+    "Dragonfly-Vyl4TlCil9xp"
   ]
 }
