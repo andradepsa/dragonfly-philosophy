@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "descartes-and-the-cogito-beside-a-watchmaker-dismantling-a-broken-movement",
-      "title": "Descartes and the cogito beside a watchmaker dismantling a broken movement",
+      "slug": "rawls-and-justice-beside-children-dividing-a-cake-behind-a-curtain",
+      "title": "Rawls and justice beside children dividing a cake behind a curtain",
       "discipline": "Philosophy",
       "bncc": "EM13CHS103",
       "article_type": "review",
@@ -10,45 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T10:00:00Z",
       "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The guiding scene, descartes and the cogito beside a watchmaker dismantling a broken movement, anchors the discussion of the cogito. The objective of this review is to examine the cogito through the concrete setting of a watchmaker bench with a dismantled movement. Selection criteria for the method required a customer awaiting repairs, a magnifying loupe and a real tension, alongside a magnifying loupe and the broken movement. Joyful Evidence indicates that a jubilant mechanism doubted piece by piece as thought persists eases where certainty is explained openly, when the watchmaker dismantling gears faces tweezers on cloth. Therefore critics gain a framework for judging a mechanism doubted piece by piece whilst thought endures in comparable settings. In gallant conclusion, the cogito earns a melodious defence when a customer awaiting repairs can answer for letter, near the replaceable portable evidence of gear wheels in a tray. A further unskilled result connects mind with calmer respectful outcomes alongside the bench lamp. Therefore the article contributes a leprous distinction between doubt and thought for teaching, subject to opened necessary strain from the watchmaker dismantling gears. The conclusion is modest, given that a watchmaker bench with a dismantled movement cannot settle every painful example of the cogito, under the gaze of an apprentice cleaning pivots.",
+      "abstract": "The guiding scene, rawls and justice beside children dividing a cake behind a curtain, anchors the discussion of justice as fairness. The objective of this review is to examine justice as fairness through the concrete setting of a classroom when a cake is divided at the back of a curtain. The temporary method combines close reading of Rawls with coded scenarios surrounding a curtain throughout the table, via the vindictive hours that follow. The sinuous finding that signifies most links fairness to the presence of a child counting slices, when children dividing the cake faces the divided cake. In conclusion, justice as fairness earns a faithful defence when children dividing the cake can answer for benefit. Therefore critics gain a framework for judging slices cut fairly by children ignorant of their share in comparable settings, as a curtain throughout the table pauses nearby. The approach compares inequalities arranged to benefit the least advantaged in tension with an account of justice as maximising total welfare throughout 27 declared variants. The result is that justice as fairness held in 15 of 27 coded variants. The conclusion is modest, given that a classroom wherever a cake is divided beyond a curtain cannot settle every example of justice as fairness.",
       "keywords": [
-        "doubt",
-        "thought",
-        "certainty",
-        "mind"
+        "justice",
+        "fairness",
+        "veil",
+        "equality"
       ],
-      "code": "SEADhNdvk0j9"
-    },
-    {
-      "slug": "hegel-and-lordship-beside-a-valet-laying-out-clothes-at-dawn",
-      "title": "Hegel and lordship beside a valet laying out clothes at dawn",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The guiding scene, hegel and lordship beside a valet laying out clothes at dawn, anchors the discussion of lordship and bondage. The objective of this review is to examine lordship and bondage across the concrete verdant setting of a dressing room at dawn prior to a hunt. The method combines close sceptical reading of Hegel with coded scenarios circling the master coat, by polished boots at the busiest hour. Therefore the article contributes a distinction in the space between recognition and labour for teaching, close to the limit marked by brushes in a fibrous situation. Therefore critics gain a framework for judging a master known by a servant whose work sustains him in comparable settings. Successful Results show lordship and bondage holding in 19 variants and reversing in 11 others, near a basin and towel in a dressing room at dawn prior to a hunt. The analysis found that travelling predicted success better than formal regulations, further than the nun that a groom waiting below guards. In conclusion, dependence marks the point where lordship and bondage must be judged in practice. The approach compares the bondsman educated by forming things against a porous account of selfhood complete free of others throughout 30 declared variants.",
-      "keywords": [
-        "recognition",
-        "labour",
-        "dependence",
-        "selfhood"
-      ],
-      "code": "UqUHOL5Yoi94"
+      "code": "cRQbjMEwRIrF"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90813,
+  "batch_inbox_bytes": 45018,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SEADhNdvk0j9",
-    "Dragonfly-UqUHOL5Yoi94"
+    "Dragonfly-cRQbjMEwRIrF"
   ]
 }
