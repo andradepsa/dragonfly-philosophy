@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "vaccine-mandates-public-health-liberty-tradeoff",
-      "title": "Vaccine Mandates: Liberty, Harm Duty Not Infect",
+      "slug": "parents-demand-access-teenager-location-history-missing-weekend",
+      "title": "Parents demand access to a teenager location history after a missing weekend",
       "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS504",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine compulsory vaccination policies and to defend a definite response to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include vaccine, liberty, duty, infect, each examined in the setting where it does practical work. Central concepts include euthanasia, assisted dying and assisted dying, each distinguished from neighbouring notions in Bioethics and Medical Ethics. The analysis reveals that mandates are justified by harm to others, not by paternalism. Findings from pandemic triage guidelines and cases such as an older man writing an advance directive after diagnosis indicates where inherited categories mislead appraisal. The outcome is a framework balancing present patient against years ahead patients without surrendering either principle entirely. Findings demonstrate that procedural justice, stated grounds and avenues of appeal change effects materially. The conclusion contributes a practical recommendation for pandemic triage guidelines and a research agenda for Bioethics and Medical Ethics. Hence, debates about capacity should be judged by justifications that survive objections, not by confidence. This study extends scholarship on compulsory vaccination policies by connecting theory with institutional practice.",
+      "published_at": "2026-12-25T23:20:00Z",
+      "published_long": "25 December 2026, 23:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine parents who demand access to a teenager location history after a missing weekend, and to ask what care requires when safety data becomes family evidence. The method reviews theories of privacy, autonomy, recognition and private government, then applies a declared coding protocol to a composite household dispute involving phones, fear and trust. The result shows that location history is never only information. It redistributes authority inside the family, turning protection into surveillance or, under strict limits, into a temporary bridge back to trust. The conclusion argues that this novel case extends ethics of technology toward intimate governance. Therefore the decisive question is not whether parents may know, but who sets the limits, who can contest them, and when the watching must end. That redistribution is traced through fear, scope, limits, voice and repair across eight weeks, so that protection can be distinguished from domination in ordinary family practice.",
       "keywords": [
-        "capacity",
-        "triage",
-        "assisted dying",
-        "bioethics and medical ethics",
-        "consent"
+        "parents",
+        "teenager location history",
+        "missing weekend",
+        "privacy",
+        "autonomy"
       ],
-      "code": "95EJsNNgJaLu"
-    },
-    {
-      "slug": "vagueness-language-precision-law-communication",
-      "title": "Precision and Vagueness in Law, Science and Everyday Communication",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine precision, vagueness and communication and to defend a precise reply to a persistent puzzle, a point that matters for legal indeterminacy. That puzzle asks when does linguistic precision help, and when does vagueness serve communication better, and it matters wherever judgement must be given before certainty arrives. The method is a structured comparative analysis of classic arguments, as the discussion of open texture shows, recent scholarship and carefully chosen test instances. In the end, in the sense relevant to operational definition, it distinguishes being vague from being unclear, reconstructs rival positions fairly and then tests each against shared scenarios. The central finding is that vagueness is often a feature enabling coordination across disagreement, at least on the account of operational definition defended here, while precision is required where stakes and measurement demand it, a point that matters for borderline case. Evidence from the cases makes visible that this interpretation elucidates both confident verdicts and the disagreements that surround them. The article also identifies where the proposal strains, which objections retain force and what further work would decide. In conclusion, whatever label one prefers for legal indeterminacy, the case contributes a novel framework that extends existing debate and offers teachers an usable map, a point that matters for borderline case.",
-      "keywords": [
-        "vagueness",
-        "precision",
-        "communication",
-        "law",
-        "semantics"
-      ],
-      "code": "afGN5b6jsRMy"
+      "code": "N5xzKtnJBiCU"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 86034,
+  "batch_inbox_bytes": 44106,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-95EJsNNgJaLu",
-    "Dragonfly-afGN5b6jsRMy"
+    "Dragonfly-N5xzKtnJBiCU"
   ]
 }
