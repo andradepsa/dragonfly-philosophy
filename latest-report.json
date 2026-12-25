@@ -1,36 +1,56 @@
 {
   "approved": [
     {
-      "slug": "who-may-cut-last-shade-tree-shared-pasture",
-      "title": "Who may cut the last shade tree on a shared pasture",
+      "slug": "clinic-gene-test-reveals-brother-risk-without-consent",
+      "title": "A clinic gene test also reveals a brother risk without his consent",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS501",
+      "bncc": "EM13CHS504",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:17:00Z",
-      "published_long": "25 December 2026, 21:17 UTC (GMT)",
-      "abstract": "The objective of this review is to ask who may cut the last shade tree on a shared pasture, and by what legitimate process. The method compares commons theory, access theory, capability ethics and indigenous stewardship perspectives against a concrete pasture decision involving livestock shade, fuelwood need, carbon, biodiversity and future users. The result shows that ownership language alone cannot settle the question, because shade is a shared flow of benefits while timber is a one time stock. The conclusion offers a new framework, the last tree test, whose contribution is a public checklist of need, alternatives, consent, compensation, replanting and review before irreversible cutting is allowed. Animals, children, women fuelwood collectors, poor herders and future users are treated as affected parties whose shade, health, labour and inheritance must be represented before consent can be called legitimate in a shared pasture meeting. Replacement planting, interim shelter and review of seedling survival are required before a cutting claim can pass that public test.",
+      "published_at": "2026-12-25T22:02:00Z",
+      "published_long": "25 December 2026, 22:02 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a clinic gene test that also reveals a brother risk without his consent and to ask who should carry that knowledge. The method reviews bioethics principles, joint account stewardship, confidentiality, liberty, capability, justice and governance, then applies a declared coding protocol to a composite case of preparation, implication, contact route, refusal and support. The result is a new framework called consent with kinship horizon, in which clinics map implicated relatives, preferred contact routes and refusal boundaries before testing, then use mediated invitation rather than ambush or silence. Evidence shows estrangement, messenger burden, discrimination risk and screening access changing what respectful disclosure requires. The conclusion is that sister care must not face a relative veto, brother right not to know must not be erased, and preparation before sampling is where respect is designed for sister, brother, mother and children who may inherit both risk and the memory of how knowledge travelled through their family.",
       "keywords": [
-        "commons",
-        "shade tree",
-        "pasture",
-        "environmental ethics",
-        "collective decision",
-        "livestock welfare"
+        "gene test",
+        "brother risk",
+        "consent",
+        "right not to know",
+        "genetic counselling"
       ],
-      "code": "UwvzgW7MCPnA"
+      "code": "6PVK04ogbVKf"
+    },
+    {
+      "slug": "elder-shares-seed-knowledge-refuses-company-contract",
+      "title": "An elder shares seed knowledge but refuses a company contract",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:05:00Z",
+      "published_long": "25 December 2026, 22:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine an elder who shares seed knowledge with neighbours and children but refuses a company contract offering money for exclusive access. The method reviews biopiracy critique, traditional knowledge governance, commons theory, capability and agroecology, then applies a declared coding protocol to a composite negotiation of authority, terms, benefit, exclusion and alternative sharing. The result is a new framework called custodial consent, requiring community process, excluded varieties, non exclusive use, independent advice, benefit sharing, withdrawal terms and protection of seed saving. Evidence shows collective and intergenerational authority making individual signature insufficient, while teaching within reciprocity conserves varieties through cultivation and memory. The conclusion is that refusal can protect sharing, biodiversity and future planting freedom, and just partnership must be redesigned accordingly before samples, stories or trait data travel beyond the fields and jars where custodians keep them alive for future planters and their children.",
+      "keywords": [
+        "seed knowledge",
+        "elder custodian",
+        "company contract",
+        "custodial consent",
+        "biopiracy"
+      ],
+      "code": "xBiQMdo21dIP"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49362,
+  "batch_inbox_bytes": 99668,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UwvzgW7MCPnA"
+    "Dragonfly-6PVK04ogbVKf",
+    "Dragonfly-xBiQMdo21dIP"
   ]
 }
