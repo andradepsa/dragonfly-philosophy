@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "street-vendor-licence-hearing-own-language",
-      "title": "A street vendor asks for a licence hearing in her own language",
+      "slug": "baker-leaves-unsold-bread-shelf-hungry-neighbours-dawn",
+      "title": "A baker leaves unsold bread on a shelf for hungry neighbours at dawn",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS605",
+      "bncc": "EM13CHS501",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:04:00Z",
-      "published_long": "25 December 2026, 22:04 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a street vendor asking for a licence hearing in her own language and to ask what fairness requires when livelihood is at stake. The method reviews human rights, justice as fairness, capability, recognition, multicultural citizenship and deliberative legitimacy, then applies a declared coding protocol to a composite hearing of notice, interpretation, evidence, decision and appeal. The result is a new framework called hearing in own language as livelihood due process, requiring understandable notice, qualified interpretation, correction rights, plain reasons and appeal guidance. Evidence shows vendor competence becoming audible, officer photographs being challenged on timing, and legitimate health and passage regulation gaining strength through intelligible contest. The conclusion is that language access is due process, not favour, and cities should audit hearings accordingly for every informal worker whose stall, pitch, fee and family income depend on being understood clearly and respectfully by the state.",
+      "published_at": "2026-12-25T22:26:00Z",
+      "published_long": "25 December 2026, 22:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a baker who leaves unsold bread on a shelf for hungry neighbours at dawn, and to ask what kind of act that leaving is. The method reviews virtue ethics, duty, utility, capability and care, then applies a declared coding protocol to a composite season of dawn shelves, neighbour testimony and shop accounts. The result is a new framework called dawn shelf ethics, in which waste becomes gift without humiliation, regularity turns generosity into a reliable expectation, anonymity protects dignity on both sides, and the baker refusal to count recipients keeps the act from becoming marketing. Evidence shows neighbours timing walks to the shelf, children sent without shame, and the baker baking two extra loaves on cold mornings while denying that he does so. The conclusion is that the shelf is a small moral institution. It feeds people, and it teaches a street how to receive without kneeling. Policy can protect the conditions for such shelves without compelling the goodness, and schools can teach ethics through routine provision as well as through dilemmas.",
       "keywords": [
-        "street vendor",
-        "licence hearing",
-        "own language",
-        "due process",
-        "language access"
+        "baker",
+        "unsold bread",
+        "gift shelf",
+        "virtue ethics",
+        "neighbourly duty"
       ],
-      "code": "ZO24lIuIItXn"
+      "code": "WBM4mRFRLBeZ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49344,
+  "batch_inbox_bytes": 42673,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ZO24lIuIItXn"
+    "Dragonfly-WBM4mRFRLBeZ"
   ]
 }
