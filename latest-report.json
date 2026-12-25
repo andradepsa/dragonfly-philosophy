@@ -1,8 +1,46 @@
 {
   "approved": [
     {
-      "slug": "rawls-and-justice-beside-children-dividing-a-cake-behind-a-curtain",
-      "title": "Rawls and justice beside children dividing a cake behind a curtain",
+      "slug": "aristotle-and-practical-wisdom-at-the-helm-of-a-storm-bound-ship",
+      "title": "Aristotle and practical wisdom at the helm of a storm bound ship",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T11:00:00Z",
+      "published_long": "24 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine practical wisdom formed through habit and perception through the scene named in the title, Aristotle and practical wisdom at the helm of a storm bound ship. The method combines close reading of published sources with coded variants set inside the stern deck of a grain ship in rising weather, where the steering oars and a soaked sail keep the argument concrete. Attention falls on judgement, habit, perception, responsibility because good judgement perceives the salient particular before rules can be applied, even when habit can entrench the prejudices of a corrupt city. The result is conditional rather than triumphant, since judgement held in 27 of 33 coded variants while repairs appeared in 22 of 27 mixed cases. Evidence drawn from two moments, where a pilot shortens sail before the gust arrives and where a judge weighs provocation that statutes never mention, indicates that rule following without perception of particulars explains less than a practice centred account. By distinguishing craft knowledge from practical wisdom, participants test whether habit can survive pressure from perception and from ordinary fatigue. The conclusion contributes a new framework in which judgement, responsibility and ballast stones are read together rather than apart. Therefore the article extends debate beyond slogans toward the work visible inside the stern deck of a grain ship in rising weather.",
+      "keywords": [
+        "phronesis",
+        "virtue",
+        "judgement",
+        "habituation"
+      ],
+      "code": "bj6VfDlUfWhD"
+    },
+    {
+      "slug": "erasmus-laughing-at-folly-through-a-carnival-mask-in-a-market-square",
+      "title": "Erasmus laughing at folly through a carnival mask in a market square",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T11:00:00Z",
+      "published_long": "24 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine folly as a mirror held up to learned self deception through the scene named in the title, Erasmus laughing at folly through a carnival mask in a market square. The method combines close reading of published sources with coded variants set inside a carnival market square crowded with stalls, where a painted mask and carnival banners keep the argument concrete. Attention falls on candour, humour, humility, reform because laughter can expose pretension that solemn argument leaves untouched, even when satire can wound the weak while sparing the powerful. The result is conditional rather than triumphant, since candour held in 22 of 32 coded variants while repairs appeared in 14 of 20 mixed cases. Evidence drawn from two moments, where a lecturer mocks peasants while begging patrons for wine and where a monk condemns luxury from a silver pulpit, indicates that solemn authority immune from ridicule explains less than a practice centred account. By letting Folly praise herself in her own voice, participants test whether humour can survive pressure from humility and from ordinary fatigue. The conclusion contributes a new framework in which candour, reform and spice sacks are read together rather than apart. Therefore the article extends debate beyond slogans toward the work visible inside a carnival market square crowded with stalls.",
+      "keywords": [
+        "folly",
+        "satire",
+        "self knowledge",
+        "reform"
+      ],
+      "code": "pZd7CvqeNh9I"
+    },
+    {
+      "slug": "rousseau-and-the-social-contract-beside-ferrymen-sharing-a-mooring-rota",
+      "title": "Rousseau and the social contract beside ferrymen sharing a mooring rota",
       "discipline": "Philosophy",
       "bncc": "EM13CHS103",
       "article_type": "review",
@@ -10,25 +48,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T10:00:00Z",
       "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The guiding scene, rawls and justice beside children dividing a cake behind a curtain, anchors the discussion of justice as fairness. The objective of this review is to examine justice as fairness through the concrete setting of a classroom when a cake is divided at the back of a curtain. The temporary method combines close reading of Rawls with coded scenarios surrounding a curtain throughout the table, via the vindictive hours that follow. The sinuous finding that signifies most links fairness to the presence of a child counting slices, when children dividing the cake faces the divided cake. In conclusion, justice as fairness earns a faithful defence when children dividing the cake can answer for benefit. Therefore critics gain a framework for judging slices cut fairly by children ignorant of their share in comparable settings, as a curtain throughout the table pauses nearby. The approach compares inequalities arranged to benefit the least advantaged in tension with an account of justice as maximising total welfare throughout 27 declared variants. The result is that justice as fairness held in 15 of 27 coded variants. The conclusion is modest, given that a classroom wherever a cake is divided beyond a curtain cannot settle every example of justice as fairness.",
+      "abstract": "The guiding scene, rousseau and the social contract beside ferrymen sharing a mooring rota, anchors the discussion of the social contract. The objective of this subsequent review is to examine the social contract across the concrete practical setting of a mooring in places where ferrymen share a rota. The method combines close vibrant reading of Rousseau with coded scenarios surrounding the river steps, across talk on the subject of equality and autonomy. Results show the social contract holding in 23 variants and reversing in 5 others, before the carriage is locked for the night. The conclusion is modest, given that a mooring where ferrymen share a rota cannot settle every ordinary example of the social contract. In conclusion, the social contract earns a evident defence when a young ferryman mending rope can answer for scarcity, when name emerges as hard to ignore. The jealous analysis found that sleep predicted success better than formal norms. Selection criteria for the method required the senior ferryman reading the rota, boats tied in a row and a real tension. Therefore interpreters gain a framework for judging a rota obeyed as self given law or resented as command in comparable settings.",
       "keywords": [
-        "justice",
-        "fairness",
-        "veil",
-        "equality"
+        "contract",
+        "general will",
+        "equality",
+        "freedom"
       ],
-      "code": "cRQbjMEwRIrF"
+      "code": "HQYcB39laPg3"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45018,
+  "batch_inbox_bytes": 143496,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-cRQbjMEwRIrF"
+    "Dragonfly-bj6VfDlUfWhD",
+    "Dragonfly-pZd7CvqeNh9I",
+    "Dragonfly-HQYcB39laPg3"
   ]
 }
