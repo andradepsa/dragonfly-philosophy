@@ -1,35 +1,81 @@
 {
   "approved": [
     {
-      "slug": "blind-musician-crossing-market-square-sound-landmarks",
-      "title": "A blind musician crosses the market square by sound landmarks",
+      "slug": "family-shares-dead-father-voice-clone-birthday-message",
+      "title": "A family shares a dead father voice clone in a birthday message",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS502",
+      "bncc": "EM13CHS504",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:28:00Z",
-      "published_long": "25 December 2026, 22:28 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a blind musician who crosses the market square by sound landmarks, and to ask what the square owes him beyond not tripping him. The method reviews capability, recognition, epistemic injustice, disability and phenomenology, then applies a declared coding protocol to a composite season of crossings, stallholder testimony and square alterations. The result is a new framework called audible citizenship, in which fountains, awnings, cobble changes and stall cries form a public map, stable sound is a form of access, and moving a stall without notice can erase a street as surely as closing it. Evidence shows the musician navigating faster than sighted shoppers at noon, losing his route when a fountain is silenced for repairs, and teaching stallholders to announce changes like roadworks. The conclusion is that access is not only ramps and rails. A square that keeps its sounds in place lets a blind citizen cross as an equal, not as a guest. Planners who treat sound changes as access changes, and who credit blind expertise, can pay that debt cheaply and produce equals rather than guests.",
+      "published_at": "2026-12-25T22:30:00Z",
+      "published_long": "25 December 2026, 22:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a family that shares a dead father voice clone in a birthday message, and to ask whose voice is speaking and who may authorise it. The method reviews information ethics, virtue and technology, digital afterlife, personal identity and grief, then applies a declared coding protocol to a composite year of family messages, consent disputes and listening occasions. The result is a new framework called borrowed voice ethics, in which a clone is treated as quotation rather than resurrection, consent is layered across the dead, the living and future listeners, labelling prevents deception, and occasions are rationed so that grief is accompanied rather than automated. Evidence shows delight at the first birthday hearing, unease when the clone jokes about events after the death, and relief when the family agrees rules for storage, labelling and silence. The conclusion is that a cloned voice can honour the dead only when the living refuse to pretend he has spoken. Borrowed honestly, the voice comforts. Borrowed carelessly, it ventriloquises grief. Families need manners for synthetic voices before delight decides for them, and platforms should make labelling, rationing and deletion easy rather than selling permanent presence.",
       "keywords": [
-        "blind musician",
-        "market square",
-        "sound landmarks",
-        "capability",
-        "recognition"
+        "voice clone",
+        "dead father",
+        "birthday message",
+        "digital afterlife",
+        "consent"
       ],
-      "code": "UndGsoIcD7B3"
+      "code": "10ZemChb3Lss"
+    },
+    {
+      "slug": "gardener-tests-moon-sowing-claim-two-bean-beds",
+      "title": "A gardener tests a moon sowing claim with two bean beds",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:32:00Z",
+      "published_long": "25 December 2026, 22:32 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a gardener who tests a moon sowing claim with two bean beds, and to ask what a fair test looks like when tradition, weather and pride all interfere. The method reviews falsification, paradigms, research programmes, social knowledge and error statistics, then applies a declared coding protocol to a composite season of sowing, measuring and neighbour argument. The result is a new framework called two bed fairness, in which the claim is stated before sowing, beds are matched and swapped, measurements are blinded where possible, confounders are logged rather than wished away, and the gardener agrees in advance what result would change his mind. Evidence shows moon bed beans sprouting first, soil moisture explaining the gap, a second sowing reversing the order, and the gardener keeping the almanac for its calendar while dropping its causal claim. The conclusion is that respect for tradition and respect for evidence are compatible. Two beds, honestly compared, let a gardener honour his grandfather without obeying him blindly. Schools can teach hypothesis testing with seeds and string, and streets can learn trust by watching a gardener honour a calendar while retiring its causal claim.",
+      "keywords": [
+        "gardener",
+        "moon sowing",
+        "bean beds",
+        "hypothesis testing",
+        "evidence"
+      ],
+      "code": "RcKVDQOxycLp"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "philosophy-aesthetics-truth-extension-programmes-history-and-development-85.json",
+      "reasons": [
+        "title too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'programmes']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-aesthetics-truth-extension-programmes-history-and-development-85 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'programmes']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-epistemology-truth-open-courses-history-and-development-83.json",
+      "reasons": [
+        "title too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-epistemology-truth-open-courses-history-and-development-83 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-logic-truth-maker-spaces-history-and-development-84.json",
+      "reasons": [
+        "title too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-logic-truth-maker-spaces-history-and-development-84 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44082,
+  "batch_inbox_bytes": 228399,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UndGsoIcD7B3"
+    "Dragonfly-10ZemChb3Lss",
+    "Dragonfly-RcKVDQOxycLp"
   ]
 }
