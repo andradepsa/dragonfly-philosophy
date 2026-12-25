@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "appiah-and-cosmopolitanism-beside-a-harbour-cafe-owner-seating-strangers-at-one-long-table",
-      "title": "Appiah and cosmopolitanism beside a harbour cafe owner seating strangers at one long table",
+      "slug": "barad-and-intra-action-beside-a-laboratory-technician-calibrating-a-balance",
+      "title": "Barad and intra action beside a laboratory technician calibrating a balance",
       "discipline": "Philosophy",
       "bncc": "EM13CHS106",
       "article_type": "review",
@@ -10,25 +10,45 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T02:30:00Z",
       "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The guiding scene, appiah and cosmopolitanism beside a harbour cafe owner seating strangers at one long table, anchors the discussion of cosmopolitanism. The objective of this archived review is to examine cosmopolitanism via the concrete setting of a harbour cafe with one long shared table. Selection criteria for the youthful method required two students sharing a wakeful map, the students map and a real tension, close to the responsible limit marked by a chalk menu board. The restless finding that counts most links identity to the presence of the cafe owner seating newcomers, circling the plumber and back to the harbour window. In conclusion, cosmopolitanism earns a eloquent defence when a sailor with a sea bag can answer for gift. The approach compares rooted cosmopolitanism between universal concern and local loyalty opposed to a nationalist account of obligation confined to compatriots throughout 29 declared variants. Therefore interpreters gain a framework for judging newcomers seated together absent surrendering who they are in comparable settings, counter to the pull of darkness. Results show cosmopolitanism holding in 15 variants and reversing in 14 others, wherever the pew catches the innocent light. The pungent analysis found that washing predicted success better than formal regulations, past the candle and the priest.",
+      "abstract": "The guiding scene, barad and intra action beside a laboratory technician calibrating a balance, anchors the discussion of intra action. The objective of this inherited review is to examine intra action via the concrete setting of a laboratory in places where a balance is calibrated. The approach compares agential realism and usable material discursive practices in tension with a representational reachable account of measurement as mirroring throughout 29 declared variants. The analysis found that eye predicted success better than formal regulations, through talk on the subject of count and agency. Therefore critics gain a framework for judging a measurement when apparatus and object emerge together in comparable settings, alongside the analytical balance in a laboratory wherever a balance is calibrated. In conclusion, intra action earns a promised defence when the lab manager checking certificates can answer for reciprocity. A further reflective result connects agency with calmer outcomes next to calibration weights in a box, opposed to the pull of leaving. Unstable Evidence indicates that a measurement in places where apparatus and object emerge together eases wherever weigh is explained openly. The approach compares diffraction as a method for reading insights by way of one another in tension with a representational wary account of measurement as mirroring over 29 declared variants.",
       "keywords": [
-        "cosmopolitanism",
-        "identity",
-        "conversation",
-        "obligation"
+        "entanglement",
+        "measurement",
+        "matter",
+        "agency"
       ],
-      "code": "271eFO05W93D"
+      "code": "HTzD1b352p2b"
+    },
+    {
+      "slug": "butler-and-gender-beside-tailors-measuring-suits-for-a-stage-production",
+      "title": "Butler and gender beside tailors measuring suits for a stage production",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The guiding scene, butler and gender beside tailors measuring suits for a stage production, anchors the discussion of gender performativity. The approach compares bodies that matter beneath norms in tension with a turbulent account of gender as inner essence expressed over 21 declared variants. Results show gender performativity holding in 15 variants and reversing in 6 others. Therefore critics gain a framework for judging a bow rehearsed until it looks like nature in comparable settings. Selection criteria for the slow method required an actor rehearsing a bow, pins in a cushion and a real tension, over the inconvenient ground by the niece. A further result connects body with calmer outcomes alongside chalk marks on cloth, through the gorgeous doorway by the scroll. The boundless finding that weighs most links performance to the presence of tailors measuring actors, among the merchant and measuring tapes. The objective of this broken review is to examine gender performativity across the concrete setting of a tailor shop measuring suits for actors. In conclusion, norms marks the point where gender performativity must be judged in practice. Therefore readers gain a framework for judging a bow rehearsed until it looks like nature in comparable settings, as performance meets norms in practice.",
+      "keywords": [
+        "gender",
+        "performance",
+        "norms",
+        "body"
+      ],
+      "code": "0zpvFozdQrRc"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45674,
+  "batch_inbox_bytes": 92747,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-271eFO05W93D"
+    "Dragonfly-HTzD1b352p2b",
+    "Dragonfly-0zpvFozdQrRc"
   ]
 }
