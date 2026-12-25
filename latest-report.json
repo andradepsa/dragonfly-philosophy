@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "baker-leaves-unsold-bread-shelf-hungry-neighbours-dawn",
-      "title": "A baker leaves unsold bread on a shelf for hungry neighbours at dawn",
+      "slug": "blind-musician-crossing-market-square-sound-landmarks",
+      "title": "A blind musician crosses the market square by sound landmarks",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS501",
+      "bncc": "EM13CHS502",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:26:00Z",
-      "published_long": "25 December 2026, 22:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a baker who leaves unsold bread on a shelf for hungry neighbours at dawn, and to ask what kind of act that leaving is. The method reviews virtue ethics, duty, utility, capability and care, then applies a declared coding protocol to a composite season of dawn shelves, neighbour testimony and shop accounts. The result is a new framework called dawn shelf ethics, in which waste becomes gift without humiliation, regularity turns generosity into a reliable expectation, anonymity protects dignity on both sides, and the baker refusal to count recipients keeps the act from becoming marketing. Evidence shows neighbours timing walks to the shelf, children sent without shame, and the baker baking two extra loaves on cold mornings while denying that he does so. The conclusion is that the shelf is a small moral institution. It feeds people, and it teaches a street how to receive without kneeling. Policy can protect the conditions for such shelves without compelling the goodness, and schools can teach ethics through routine provision as well as through dilemmas.",
+      "published_at": "2026-12-25T22:28:00Z",
+      "published_long": "25 December 2026, 22:28 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a blind musician who crosses the market square by sound landmarks, and to ask what the square owes him beyond not tripping him. The method reviews capability, recognition, epistemic injustice, disability and phenomenology, then applies a declared coding protocol to a composite season of crossings, stallholder testimony and square alterations. The result is a new framework called audible citizenship, in which fountains, awnings, cobble changes and stall cries form a public map, stable sound is a form of access, and moving a stall without notice can erase a street as surely as closing it. Evidence shows the musician navigating faster than sighted shoppers at noon, losing his route when a fountain is silenced for repairs, and teaching stallholders to announce changes like roadworks. The conclusion is that access is not only ramps and rails. A square that keeps its sounds in place lets a blind citizen cross as an equal, not as a guest. Planners who treat sound changes as access changes, and who credit blind expertise, can pay that debt cheaply and produce equals rather than guests.",
       "keywords": [
-        "baker",
-        "unsold bread",
-        "gift shelf",
-        "virtue ethics",
-        "neighbourly duty"
+        "blind musician",
+        "market square",
+        "sound landmarks",
+        "capability",
+        "recognition"
       ],
-      "code": "WBM4mRFRLBeZ"
+      "code": "UndGsoIcD7B3"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42673,
+  "batch_inbox_bytes": 44082,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WBM4mRFRLBeZ"
+    "Dragonfly-UndGsoIcD7B3"
   ]
 }
