@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "former-prisoner-asks-newspaper-remove-old-crime-report",
-      "title": "A former prisoner asks a newspaper to remove an old crime report",
+      "slug": "museum-returns-ceremonial-mask-community-makers",
+      "title": "A museum returns a ceremonial mask to the community that made it",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS504",
+      "bncc": "EM13CHS102",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a former prisoner who asks a newspaper to remove an old crime report from its online archive. The method is a theoretical analysis of rehabilitation, freedom of the press, public memory and the right to be forgotten. The result is a distinction between erasing history, limiting search visibility and adding context about a completed sentence. Evidence from data protection law and media ethics shows that permanent digital stigma can obstruct work, housing and reintegration long after punishment ends. The conclusion is that removal is strongest for old, minor offences where the person poses no current public risk and the report dominates search results. Therefore newspapers should review such requests through transparent criteria rather than treat archives as untouchable. Anonymisation, deindexing or updating may protect rehabilitation while preserving an accurate historical record for legitimate research and public accountability in serious cases. That balance protects both a citizen who has completed punishment and a public that still needs truthful records of serious wrongdoing.",
+      "abstract": "The objective of this article is to examine a museum returning a ceremonial mask to the community that made it. The method is a theoretical analysis of restitution, cultural property, colonial acquisition and competing claims of preservation and access. The result is a distinction between legal title, moral custody and living use, three ideas that public debate often merges. Evidence from restitution scholarship shows that a mask can be conserved as an object while its ceremonial meaning is interrupted. The conclusion is that return is strongest when acquisition was coercive, the makers remain identifiable and the object still carries communal duties. Therefore a museum should not treat possession, display and ownership as one simple right. It should publish provenance, hear the source community as a claimant rather than a guest, and accept that care can continue after transfer through loans, shared research and agreed conditions for fragile materials in some cases.",
       "keywords": [
-        "right to be forgotten",
-        "former prisoner",
-        "newspaper archive",
-        "rehabilitation",
-        "press freedom"
+        "museum restitution",
+        "ceremonial mask",
+        "cultural property",
+        "provenance",
+        "source community"
       ],
-      "code": "2qvQ7a0A2tAh"
+      "code": "jBHQb2OY1VVu"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50272,
+  "batch_inbox_bytes": 48215,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2qvQ7a0A2tAh"
+    "Dragonfly-jBHQb2OY1VVu"
   ]
 }
