@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "museum-returns-ceremonial-mask-community-makers",
-      "title": "A museum returns a ceremonial mask to the community that made it",
+      "slug": "village-chooses-new-well-repairing-only-bridge",
+      "title": "A village must choose between a new well and repairing its only bridge",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS102",
+      "bncc": "EM13CHS605",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a museum returning a ceremonial mask to the community that made it. The method is a theoretical analysis of restitution, cultural property, colonial acquisition and competing claims of preservation and access. The result is a distinction between legal title, moral custody and living use, three ideas that public debate often merges. Evidence from restitution scholarship shows that a mask can be conserved as an object while its ceremonial meaning is interrupted. The conclusion is that return is strongest when acquisition was coercive, the makers remain identifiable and the object still carries communal duties. Therefore a museum should not treat possession, display and ownership as one simple right. It should publish provenance, hear the source community as a claimant rather than a guest, and accept that care can continue after transfer through loans, shared research and agreed conditions for fragile materials in some cases.",
+      "abstract": "The objective of this article is to examine a village that must choose between drilling a new well and repairing its only bridge. The method is a theoretical analysis of distributive justice, capabilities, public goods and participatory decision making under scarcity. The result is a priority test based on urgency, basic needs, distribution of burdens, reversibility and access to alternatives. Evidence from development ethics shows that water, health, schooling and market access are connected capabilities rather than isolated projects. The conclusion is that neither project wins in the abstract; the just choice protects the most urgent basic capability while giving those who bear the loss a voice and a credible next step. Therefore the village should publish costs, map who benefits and who waits, and avoid letting wealthier households capture the decision. Scarcity does not remove justice; it makes fair procedure and honest sequencing morally necessary for communal life. That sequencing protects dignity when budgets cannot meet every basic need at once.",
       "keywords": [
-        "museum restitution",
-        "ceremonial mask",
-        "cultural property",
-        "provenance",
-        "source community"
+        "distributive justice",
+        "village well",
+        "bridge repair",
+        "capabilities",
+        "public goods"
       ],
-      "code": "jBHQb2OY1VVu"
+      "code": "debCFgPc9ttW"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48215,
+  "batch_inbox_bytes": 49768,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jBHQb2OY1VVu"
+    "Dragonfly-debCFgPc9ttW"
   ]
 }
