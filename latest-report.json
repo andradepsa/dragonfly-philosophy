@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "anonymous-donor-name-on-hospital-wing-vanity-gratitude",
-      "title": "An anonymous donor refuses a name on the hospital wing and gratitude changes shape",
+      "slug": "lottery-winner-family-claims-luck-desert-sharing",
+      "title": "A lottery winner faces family claims and luck tests ideas of desert",
       "discipline": "Philosophy",
       "bncc": "EM13CHS501",
       "article_type": "theoretical",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine what changes when a major donor refuses public naming on a hospital wing. The method is a theoretical analysis of gift exchange, prestige, gratitude and empirical research on charitable giving. The result is that anonymity can purify motive, protect recipients and redirect gratitude toward the institution and its staff. Evidence from economics shows that recognition often increases giving, so anonymity may also reduce funds available for care. The conclusion is that neither naming nor anonymity is morally innocent by default. Therefore hospitals should offer recognition without selling honour, and donors should examine whether humility, control or fear of obligation drives refusal. Gratitude remains possible without a plaque when patients, staff and citizens honour the gift through trustworthy stewardship, open accounts and care that visibly serves people who could never repay the benefactor in kind. The analysis also considers memorial naming, corporate branding, collective plaques and tax subsidy, because honour in public institutions shapes trust, equality and future giving long after the opening ceremony ends.",
+      "abstract": "The objective of this article is to examine what a lottery winner owes relatives who claim a share of the prize. The method is a theoretical analysis of moral luck, desert, family obligation and empirical studies of large windfalls. The result is a distinction between three claims that families often merge into one demand. A claim from need can ground help, a claim from past contribution can ground repayment, and a claim from kinship alone grounds much less. Evidence from lottery research also shows that sudden wealth changes health, work and relationships in uneven ways. The conclusion is that generosity remains a virtue while compulsory sharing needs a stronger ground than shared blood. Therefore the winner should answer need and contribution openly, set limits before resentment hardens, and treat the remaining fortune as stewardship rather than proof of personal worth or family entitlement in any defensible moral sense. The analysis also considers secrecy, children of the winner, collective poverty and the scale of the prize, because each factor can strengthen or weaken a family claim without changing the basic distinction between need, contribution and kinship alone.",
       "keywords": [
-        "anonymous giving",
-        "gratitude",
-        "prestige",
-        "philanthropy",
-        "gift exchange"
+        "lottery winnings",
+        "moral luck",
+        "desert",
+        "family obligation",
+        "distributive justice"
       ],
-      "code": "Zx1yKaOUzGm8"
+      "code": "l2hD1NoncXca"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48377,
+  "batch_inbox_bytes": 46005,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Zx1yKaOUzGm8"
+    "Dragonfly-l2hD1NoncXca"
   ]
 }
