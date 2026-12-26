@@ -1,0 +1,276 @@
+{
+  "title": "The Empty Trench: When Absence Should End an Elegant Theory",
+  "slug": "empty-trench-predicted-trace-absence-search-completeness-audit-philosophy",
+  "discipline": "Philosophy",
+  "bncc": "EM13CHS103",
+  "journal": "Dragonfly Journal of Philosophy",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:22:38Z",
+  "article_type": "theoretical",
+  "abstract": "An elegant theory predicts a hearth, a burial, or a workshop floor, and the trench comes up empty. The objective of this article is to ask when that emptiness should end the theory. The method codes a declared composite of sixty excavation episodes by search completeness, trace outcome, and the response that followed. It adds a simple probability model showing how detection power changes the meaning of not finding. The results show that absence spoke loudest after thorough searches. Researchers abandoned the theory in nine of fifteen high-completeness absences, but in only one of eleven low-completeness absences. Abandonment and auxiliary revision were nearly tied overall, ahead of suspension of judgment and unchanged continuation. The conclusion is that an empty trench is evidence only in proportion to the search that produced it. Abandoning a theory is rational when the predicted trace was specific, preservation was plausible, and the ground was truly covered. The contribution is a new framework that prices absence by prediction specificity, search completeness, and preservation plausibility together.",
+  "keywords": [
+    "absence of evidence",
+    "falsification",
+    "search completeness",
+    "philosophy of science",
+    "archaeological reasoning",
+    "severity of testing"
+  ],
+  "classification": [
+    "Philosophy",
+    "Philosophy of Science"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The trench is clean, the sections are drawn, and the predicted hearth is not there. A season of careful digging has produced photographs, soil samples, and a conspicuous nothing. The theory that sent the team to this field was elegant, widely discussed, and apparently testable. Now the empty trench asks an uncomfortable question. Has the theory been refuted, or has the search simply failed to meet it?\n\nThis article takes one catalogue scene as its case: a researcher who abandons an elegant theory because an excavation found no predicted trace. The scene belongs to the philosophy of hypotheses, evidence, and argument. It looks like a simple victory for honesty over vanity. A prediction was made, the ground answered no, and the researcher listened. Yet the simplicity hides the real problem, which is deciding what the ground actually said.\n\nNot finding is not one thing. A trace may be absent because it never existed. It may be absent because it decayed, was ploughed away, or lay two metres beyond the trench edge. It may be absent because the team dug the right place with the wrong sieve. Each possibility carries a different lesson for the theory. Treating every empty trench as a refutation confuses the world with the search.\n\nPopper taught that a theory earns scientific standing by risking failure against experience [1]. That lesson remains powerful, but it can be quoted too quickly. A risky prediction refutes only together with the assumptions that connect theory to observation. If the hearth should have survived, should have lain inside the trench, and should have been recognised, then absence bites. Remove any one of those links and the bite weakens.\n\nKuhn warned that working scientists rarely abandon a framework at the first anomaly [2]. That warning is often read as permission to protect a favourite idea. Read more carefully, it describes a division of labour between core claims and adjustable surroundings. The question is not whether adjustment ever happens. The question is which adjustments are honest repairs and which are evasions dressed as method.\n\nThis article therefore audits the empty trench rather than merely celebrating it. The audit asks three questions in a fixed order. How specific was the predicted trace before digging began? How complete was the search that failed to find it? And what did the researcher do next: abandon, revise, suspend, or carry on unchanged? The order matters, because the third answer is justified only by the first two.\n\nElegance is the first suspect. An elegant theory organises many facts with few moving parts, and that economy feels like truth. But elegance also raises the emotional cost of surrender. The researcher who abandons such a theory may be praised for courage even when the search was too weak to justify surrender. Courage is a virtue of persons, not a measure of evidence. A brave inference can still be a bad inference.\n\nStubbornness is the second suspect, and it wears better disguises. It speaks of auxiliary hypotheses, preservation bias, and the need for one more season. Sometimes those phrases name real possibilities that any careful thinker must weigh. Sometimes they are a movable fence, rebuilt after every empty trench so the theory never stands where the digging happens. The audit must separate the fence that marks a boundary from the fence that flees.\n\nThe central claim defended here is proportional. Absence of evidence becomes evidence of absence in proportion to the power of the search. A thorough search of the right place, with methods able to catch the trace, makes silence informative. A partial search makes silence mostly a report about the search itself. This proportionality sounds obvious, yet research dramas usually award all credit to the moment of surrender.\n\nTwo declared composite corpora structure the argument. The first contains sixty excavation episodes, each built around a predicted trace and a recorded outcome. The second is a probability model with invented numbers, stated openly so every step can be recalculated. Neither corpus describes real excavations or real researchers. Both exist to make the reasoning inspectable, which is the minimum that an audit of evidence should offer.\n\nThe stakes reach beyond archaeology. A clinician who finds no marker, an auditor who finds no record, and a teacher who finds no learning all face empty trenches. Each must decide whether nothing was found because nothing was there. Philosophy contributes the discipline of asking what the search could have found. That question, asked before the verdict, is the difference between evidence and theatre.\n\nA further temptation deserves naming at the start. Empty trenches make excellent stories, and stories prefer a single turning point. The morning the trench came up empty becomes the morning the theory died. Real reasoning is less photogenic. It accumulates coverage maps, soil notes, and revised expectations across several seasons. The audit resists the story in favour of the accumulation, because accumulation is where warrant actually lives.\n\nThere is also a question of fairness to the dead and to the living. A settlement that left no hearth in the trench may still have existed beyond it. Declaring it imaginary on weak evidence wrongs the past by erasing people who cannot answer. Keeping it alive on no evidence wrongs the present by spending scarce seasons on a mirage. Proportionality is therefore not only an epistemic virtue. It is a form of respect in both directions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Popper placed falsifiability at the centre of scientific rationality [1]. A theory that forbids some observable outcome can be damaged when that outcome fails to appear as required. The empty trench fits this picture only when the theory truly required the trace. Many elegant theories suggest, invite, or make probable. Requirement is stricter than suggestion, and the audit begins by refusing to upgrade suggestion into requirement after the fact.\n\nDuhem showed that an experiment tests a whole bundle of assumptions, never an isolated claim [3]. Applied to the trench, the bundle includes the theory, the dating, the preservation model, and the excavation method. A negative result tells us that something in the bundle is wrong. Logic alone does not say which member should pay. Choosing the theory as the culprit is a judgement, not a deduction.\n\nLakatos developed this point into an account of research programmes with hard cores and protective belts [4]. Revising an auxiliary assumption is therefore not automatically dishonest. Programmes grow by adjusting the belt while the core continues to generate new predictions. They decay when each adjustment only explains away the latest failure. The difference lies in whether the repair predicts something new that could itself be checked.\n\nKuhn adds that anomalies are normal inside a living paradigm [2]. A single empty trench inside a fruitful framework may reasonably be shelved while other puzzles advance. Shelving becomes suspect when the shelf holds every failure and the framework claims every success. Time is thus part of the evidence. One absence is an incident, while a pattern of absences under improving searches is a verdict gathering weight.\n\nMayo argues that evidence should be judged by the severity of the test that produced it [5]. A claim passes severely when the test would very probably have exposed its error. The mirror image matters here. An absence counts severely against a theory when the search would very probably have found the trace. Severity turns the vague phrase good search into a question with structure: good at detecting what, where, and under which conditions?\n\nSober treats evidence comparatively, asking which hypothesis makes the observation more probable [6]. An empty trench favours the no-trace hypothesis over the trace hypothesis by a ratio. If a present trace would almost surely have been found, the ratio is large. If a present trace would usually have been missed, the ratio is small. Comparison prevents the common slide from not found to not there without passing through detection power.\n\nFeyerabend protested against method rules that strangle fruitful inquiry too early [7]. His protest is a useful warning against mechanical abandonment. Some theories survive early failures because their instruments, concepts, or auxiliary sciences were immature. But the warning cuts both ways. A rule that never abandons is as mechanical as a rule that always abandons. Freedom in method still owes an account of why this failure, this time, does not count.\n\nLongino shows that objectivity is strengthened by organised criticism inside a community [8]. The empty trench should therefore not be judged by its owner alone. Rivals are good at imagining where the trace might hide. Allies are good at imagining why it might have vanished. A community that rewards both imaginations, and records them before digging, converts private loyalty into public reasoning. Criticism is not decoration on the audit; it is part of the instrument.\n\nArchaeology itself supplies the material half of the theory. Schiffer analysed how formation processes create, move, and destroy the archaeological record [9]. A hearth can be cleaned out, truncated by ploughing, or dissolved by acidic soil. Absence in the trench may therefore testify about centuries of disturbance rather than about the original settlement. Preservation is not an excuse invented after failure; it is a physical process with its own evidence.\n\nLucas examines fieldwork as a practice that produces knowledge through situated, embodied decisions [10]. Where the trench edge falls, how deep the team digs, and what counts as a feature are judgements made in mud and time pressure. Those judgements shape what absence can mean. A search map that hides its own decisions presents the empty trench as nature speaking alone. Honest reporting restores the human choices inside the silence.\n\nEdgeworth describes excavation as an ethnography of skilled action, where discovery is made through tools and gestures [11]. Recognition is part of detection. A faint stain becomes a hearth base only for eyes trained to see it, and training can also invent patterns. The audit therefore asks who recognised, with what criteria, and whether a second observer checked the empty surface. An unexamined nothing is weaker than an examined nothing.\n\nReference accounts of Popper stress that falsification is a logical relation, not a psychological event [12]. A researcher may feel refuted long before the logic warrants it, or feel untouched long after it does. Feelings track reputation, fatigue, and hope. The audit replaces the feeling with three checkable quantities: specificity of prediction, completeness of search, and plausibility of preservation. Where those quantities are missing, the honest verdict is suspension, not drama.\n\nAccounts of Kuhn likewise stress that paradigm choice involves values as well as evidence [13]. Simplicity, scope, and fruitfulness legitimately influence whether a theory is kept alive. Elegance is one such value, and it is not worthless. The error begins when elegance is counted twice, first as a reason to test the theory and again as a reason to forgive it. Values may break ties; they must not manufacture evidence.\n\nBayesian language, used carefully, unifies several of these traditions. Popper supplies the demand that theories risk something definite [1]. Duhem supplies the warning that the risk is shared across a bundle [3]. Mayo supplies the severity question about detection power [5]. Sober supplies the comparative ratio between rival explanations [6]. None of these alone settles the empty trench, but together they form a checklist that no honest verdict can skip.\n\nThe checklist also clarifies what counts as a rival. The alternative to the elegant theory is not a single named opponent. It is a family of possibilities: no settlement, a settlement elsewhere, a settlement whose traces dissolved, a settlement misdated by a generation. Each rival predicts the empty trench with different strength. Evidence that crushes one rival may barely touch another, which is why naming the rival matters as much as counting the absence.\n\nA final theoretical point concerns time. Theories are not judged only at the moment of the empty trench. They are judged across the sequence of searches they survive and the revisions they accumulate. A theory that retreats one field each season is telling a story about itself. A theory that predicts the next trench correctly after one failure is telling the opposite story. The unit of appraisal is the trajectory, not the snapshot."
+    },
+    {
+      "title": "Approach",
+      "text": "The first corpus is a declared composite of sixty excavation episodes. Each episode is an invented but internally consistent case built for this audit. No real site, researcher, or season is described. Every count in the tables can be checked against the coding rules stated here. Invented cases cannot prove how researchers behave, but they can expose whether our judgements follow our own stated criteria.\n\nAn episode enters the corpus only if a trace was predicted before digging. The prediction names a material trace, such as a hearth, burial, floor, or refuse pit. Predictions written after the trench was opened are excluded by construction. This rule blocks the oldest trick in the empty-trench drama. A theory cannot claim courage for failing a test it never actually set itself.\n\nSearch completeness is coded in three bands. High completeness means at least eighty-five percent of the predicted area was excavated to the relevant depth. Medium completeness means fifty to eighty-four percent was covered. Low completeness means less than fifty percent was covered, or the depth stopped above the predicted layer. The bands are crude by design, because crude bands that are stated beat precise numbers that are invented silently.\n\nTrace outcome is coded as found or absent. Found means a trace matching the prediction was recorded in place. Absent means no matching trace was recorded inside the searched area. Ambiguous stains are coded absent in this composite, which favours the theory being tested. That choice is conservative: it prevents the audit from counting doubtful marks as successes merely to balance the story.\n\nThe response to absence is coded in four categories. Abandonment means the researcher publicly gave up the theory. Auxiliary revision means a supporting assumption was changed while the core survived. Suspension means judgement was explicitly postponed pending a better search. Continuation unchanged means the theory was restated without any recorded adjustment. Each absent episode receives exactly one response, namely the strongest response recorded first.\n\nPrediction specificity is coded separately for all sixty episodes. Eighteen episodes specified trace, location, and preservation conditions in advance. Twenty-four specified trace and location but said nothing about preservation. Eighteen were vague, naming a trace type without a bounded location. Specificity matters because a vague prediction can survive any trench. It also matters because a specific prediction deserves a more serious hearing when it fails.\n\nMayo's severity idea guides the coding of completeness [5]. Coverage alone is not severity, since a wide shallow scrape can miss a deep feature. The bands therefore combine area and depth in a single judgement. A high-completeness search must reach the layer where the trace was predicted to lie. Digging everywhere except the relevant depth is theatre with better logistics.\n\nSober's comparative frame guides the probability model [6]. The model assumes, purely for illustration, an even prior between trace present and trace absent. It then varies the detection probability of the search. The posterior probability that the trace was present despite not being found follows from Bayes' rule. Every number is invented, declared, and recalculable with pencil arithmetic, which is exactly the point of including it.\n\nThree detection values illustrate the model. A strong search detects a present trace with probability nought point nine. A middling search detects it with probability nought point five. A weak search detects it with probability nought point two. These values mirror the completeness bands without pretending to measure them. The model shows direction and proportion, not the true odds at any real site.\n\nTwo checks protect the arithmetic. Category counts inside each dimension must sum to sixty episodes or to thirty-eight absences. Shares are reported to three decimal places and can be recomputed from the counts. If a share and a count disagree, the count governs. This hierarchy matters because rounded percentages often smuggle small errors into large conclusions.\n\nThe limits of the design are plain. A composite cannot estimate real frequencies in archaeology or in science generally. Its bands compress judgement calls that real fieldwork would argue about for weeks. What the composite can do is test consistency. If we praise abandonment after weak searches and condemn revision after strong ones, our values are driving and our criteria are passengers.\n\nThe procedure followed a fixed protocol in four steps. First, the selection criteria for episodes were written before any counts were made. Second, each episode in the sample was coded for completeness, outcome, and response using those criteria. Third, the analysis compared response shares across completeness bands rather than pooling all absences together. Fourth, every table was checked by recomputing shares from the raw counts, so the data and the percentages could not drift apart.\n\nInclusion required a prediction recorded before digging and a bounded search area. Exclusion removed episodes where the predicted layer was never reached for safety reasons, since such searches test nothing. This exclusion rule is itself a philosophical choice. It refuses to let an interrupted search masquerade as a negative result. Real projects should state the same rule in advance, because interruptions are common and their meaning is easily exaggerated afterwards.\n\nThe method also compares two kinds of source material. The composite episodes supply the counts, while the probability model supplies the reasoning template. Neither source is allowed to borrow authority from the other. Counts without the model would be mere tallies, and the model without counts would be mere algebra. Together they let a reader check both the arithmetic and the judgement that the arithmetic is meant to serve."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The sixty episodes divide into twenty-four high-completeness searches, twenty medium, and sixteen low. Traces were found in twenty-two episodes and absent in thirty-eight. The absent share is therefore thirty-eight sixtieths, or nought point six three three. Already the drama changes shape. Most predicted traces in this composite were not found, so absence is the normal weather of the corpus, not a singular thunderbolt.\n\nAbsence was commonest where the search was weakest, as honest reasoning would expect. Eleven of sixteen low-completeness searches found nothing. Twelve of twenty medium searches found nothing. Fifteen of twenty-four high-completeness searches also found nothing. The high band still produced many empty trenches, which is precisely why those absences deserve attention. A thorough search that finds nothing has earned the right to be heard.\n\nResponses to absence followed completeness with striking regularity. After high-completeness absences, researchers abandoned the theory in nine of fifteen cases. After medium absences, they abandoned it in three of twelve cases. After low absences, they abandoned it in only one of eleven cases. The corresponding shares are nought point six, nought point two five, and nought point zero nine one. Judgement, in this composite, mostly tracked the power of the search.\n\nNo single reflex dominated the responses to absence. Abandonment accounted for thirteen of thirty-eight absences, auxiliary revision for twelve, suspension for nine, and continuation unchanged for four. The near tie between abandonment and revision is itself informative. Researchers in these invented cases distributed their responses, and the distribution shifted with completeness rather than with elegance alone. Verdicts followed the search, not the beauty of the theory.\n\nContinuation unchanged is the audit's clearest warning sign. It appeared zero times after high-completeness absence. It appeared once after medium absence and three times after low absence. A weak search can honestly justify carrying on, since little was tested. But carrying on without recording what would count as a real test converts patience into insulation. The difference is a written commitment, not a tone of voice.\n\nThe probability model explains why completeness should move judgement so strongly. With an even prior and detection probability nought point nine, an empty result leaves only about nought point zero nine one probability that the trace was present. With detection probability nought point five, the remaining probability is nought point three three three. With detection probability nought point two, it is nought point four four four, barely below the starting point.\n\nThose three numbers discipline the vocabulary of refutation. After a strong search, saying the trace was probably never there is reasonable. After a weak search, the same sentence is mostly autobiography about the search. The trench did not change; the warrant changed. Popper's logical point survives this translation [1]. Falsification remains possible, but its force is graded by the severity of the attempt, exactly as Mayo would predict [5].\n\nSpecificity complicates the picture in a productive way. Only eighteen of sixty predictions named trace, location, and preservation together. Twenty-four omitted preservation, and eighteen were vague about location. A vague prediction that fails has lost little, because it risked little. Praising its abandonment as scientific heroism inflates the currency. The audit therefore credits abandonment most when the prediction was specific and the search was strong.\n\nDuhem's bundle explains why auxiliary revision cannot be condemned wholesale [3]. When preservation was never specified, revising the preservation assumption after an empty trench may be the correct repair. Schiffer's formation processes give such repairs physical content [9]. Acidic soil, plough truncation, and later disturbance are checkable claims about the site. A repair that sends the team to test soil chemistry is science continuing, not science evading.\n\nLakatos supplies the test that separates repair from evasion [4]. A progressive revision predicts something new: a different layer, a shifted location, a chemical signature. A degenerating revision only redescribes the failure in protective language. In the composite, twelve revisions occurred, but the coding does not say how many predicted anything new. That silence is a limit of the corpus and a lesson for real reporting. Record the new prediction, or the revision cannot be audited later.\n\nKuhn's perspective explains why suspension is sometimes the mature response [2]. Nine suspensions in the composite are not nine failures of nerve. Suspension keeps the anomaly visible while instruments, funding, or neighbouring evidence catch up. It becomes dishonest only when it has no expiry condition. A suspension that names the search that would settle the question is a plan. A suspension without that name is a postponement of accountability.\n\nFeyerabend's warning also finds support in the numbers [7]. If every absence forced abandonment, thirty-eight theories would have died, including eleven tested only weakly. Some of those theories might have been true and merely untested. Mechanical falsification would have destroyed them for the sin of being examined badly. The opposite rule, never abandon, would have protected the fifteen strong absences from their proper force. Both mechanical rules fail the audit.\n\nLongino's communal criticism suggests a practical reform [8]. Before digging, rivals and allies should jointly write the prediction, the completeness target, and the response each outcome would warrant. This pre-commitment converts later argument about meaning into earlier agreement about criteria. It also protects the researcher who abandons a beloved theory. The decision was made when the theory was still loved, so it cannot be dismissed as disappointment.\n\nLucas and Edgeworth remind us that completeness itself is a judgement, not a meter reading [10] [11]. Trench edges, depth calls, and feature recognition are skilled decisions under pressure. Two teams can honestly code the same search differently. The audit response is transparency, not despair. Publish the search map, the depth reached, and the recognition criteria beside the empty result. Then disagreement can locate itself instead of poisoning the whole verdict.\n\nElegance, finally, should be priced honestly. An elegant theory that survives a strong empty trench by revision has spent some of its elegance. Each added assumption is a moving part the original beauty did not need. Counting those parts is not pedantry. It is how a community notices that the theory being defended is no longer the theory that was admired. The name survives; the economy that justified loyalty may not.\n\nThe composite also shows what a single heroic story hides. One abandonment after a strong search is good reasoning, but the pattern across thirty-eight absences is the real evidence about practice. Patterns reveal whether criteria govern or merely decorate. In this invented pattern, criteria mostly governed: abandonment rose with completeness, and unchanged continuation vanished at the top band. Real fields should want to know whether their own patterns look this clean.\n\nThree practical rules follow for any empty trench. First, write the prediction with trace, location, and preservation before searching. Second, state the completeness the search must reach for absence to count, and report the completeness actually reached. Third, record the response and, for revisions, the new prediction the revision makes. These rules cost little and convert drama into data.\n\nA fourth rule protects the honest researcher. Abandonment after a weak search should not be celebrated, and persistence after a weak search should not be mocked. Both responses may be reasonable when little was tested. Praise and blame belong to the match between search power and verdict strength. A culture that rewards that match will get better searches, because verdicts will finally depend on them.\n\nConsider two invented seasons that the composite makes easy to imagine. In the first, a team covers ninety percent of a predicted courtyard to the right depth and finds no floor. In the second, a team covers thirty percent of a hillside and finds no burials. The first absence should move belief sharply, the second barely at all. Yet press releases would describe both with the same phrase: no evidence was found. The audit exists to break that phrase into its unequal parts.\n\nThe same contrast exposes a funding problem. Strong searches are expensive, and weak searches are cheap ways to generate dramatic absences. A system that rewards dramatic verdicts will quietly subsidise weak searches with strong conclusions. A system that rewards proportionality will fund coverage, depth, and recognition checks instead. Epistemology, followed far enough, becomes budget policy. What a community pays to look for determines what its silences can mean.\n\nNegative results also deserve better archives. An empty trench that is never published cannot warn the next team away from the same field. Worse, it cannot accumulate with other empty trenches into the pattern that finally settles a question. Fifteen strong absences in the composite carried weight together that none carried alone. Unpublished absences are evidence thrown away, and the waste is invisible precisely because nothing was found.\n\nThere is a corresponding duty for journals and examiners. Asking only what was found trains researchers to hide what was not. Asking how completely the ground was searched trains them to design searches whose silence means something. The second question is more philosophical than it looks. It treats absence as a result with conditions, rather than as a failure with excuses. Fields mature when their empty trenches become citable.\n\nNone of this requires researchers to become statisticians before they may reason. The three detection values in the model fit on an index card. What they teach is a habit: before announcing that something is not there, state how likely the search was to find it if it were. That single sentence, attached to every negative claim, would prevent most empty-trench fallacies. It is short enough for a field notebook and strong enough for a philosophy seminar."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The empty trench is neither an automatic refutation nor an automatic excuse. Its meaning is proportional to the specificity of the prediction and the completeness of the search. In the declared composite, abandonment followed nine of fifteen strong absences and only one of eleven weak ones. That gradient, not any single surrender, is what rational practice looks like when it is working.\n\nThe probability model states the same lesson in miniature. Strong detection makes silence informative, weak detection leaves the question almost where it started. Researchers who quote falsification without quoting detection power are using half of Popper and none of Mayo [1] [5]. The other half is the discipline of asking what the search could have found.\n\nAuxiliary revision remains legitimate when it is physical, checkable, and fertile [3] [4] [9]. Suspension remains legitimate when it names the search that would end it [2]. Continuation unchanged is legitimate only when the test was genuinely weak and a stronger test is honestly scheduled. Each response has an honourable form and a corrupt form, and the audit exists to tell them apart.\n\nElegance deserves its place among scientific values, but it must be spent, not hoarded [13]. A theory kept alive by multiplying assumptions is paying for survival with the very economy that made it attractive. Noticing that exchange rate is part of intellectual honesty. So is noticing when a community criticises together before digging, rather than litigating afterwards [8].\n\nFor teaching, the empty trench is an ideal case because the temptation is so visible. Students want to praise the researcher who surrendered and mock the one who persisted. The audit slows that reflex down with three questions about prediction, search, and response. Those questions transfer to clinics, courts, classrooms, and newsrooms, wherever not finding must be interpreted.\n\nThe limits of this article are the limits of its composite. Sixty invented episodes cannot measure real archaeological practice, and three invented detection values cannot price a real trench. What they can do is fix the form of a good argument. Real cases can then be poured into that form and judged without changing the rules mid-drama.\n\nA theory should die when the ground was truly asked and truly answered. It should live, revised or suspended, when the asking was too weak to hear an answer. Between those poles lies most of honest inquiry. The researcher's virtue is not surrender and not stubbornness, but proportionality: letting the strength of the verdict match the strength of the search.\n\nThis contribution extends the familiar falsification story rather than replacing it. The novel element is the pricing of absence by search completeness alongside prediction specificity. That pricing turns a heroic anecdote into an auditable pattern. It also gives teachers a framework students can apply before they know any archaeology. Wherever something was looked for and not found, the same three questions can be asked in the same order.\n\nThe researcher in the catalogue scene may still deserve admiration. Abandoning an elegant theory is rarely pleasant, and doing so publicly takes nerve. But admiration should follow the audit, not precede it. If the search was strong and the prediction specific, the surrender was reason wearing the mask of courage. If the search was weak, the same surrender was only theatre. The trench is empty either way; the reasoning is what fills it."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Search completeness and trace outcome across sixty declared composite excavation episodes.",
+      "rows": [
+        [
+          "Completeness",
+          "Episodes",
+          "Trace found",
+          "Trace absent",
+          "Absent share"
+        ],
+        [
+          "High (at least 85 percent)",
+          "24",
+          "9",
+          "15",
+          "62.5 percent"
+        ],
+        [
+          "Medium (50 to 84 percent)",
+          "20",
+          "8",
+          "12",
+          "60 percent"
+        ],
+        [
+          "Low (below 50 percent)",
+          "16",
+          "5",
+          "11",
+          "68.8 percent"
+        ],
+        [
+          "Total",
+          "60",
+          "22",
+          "38",
+          "63.3 percent"
+        ]
+      ],
+      "source": "Declared composite stated in this article, coded by the completeness bands in the Approach."
+    },
+    {
+      "caption": "Response to absence by search completeness across thirty-eight declared composite absences.",
+      "rows": [
+        [
+          "Completeness",
+          "Absences",
+          "Abandon",
+          "Revise auxiliary",
+          "Suspend",
+          "Continue unchanged"
+        ],
+        [
+          "High",
+          "15",
+          "9",
+          "4",
+          "2",
+          "0"
+        ],
+        [
+          "Medium",
+          "12",
+          "3",
+          "5",
+          "3",
+          "1"
+        ],
+        [
+          "Low",
+          "11",
+          "1",
+          "3",
+          "4",
+          "3"
+        ],
+        [
+          "Total",
+          "38",
+          "13",
+          "12",
+          "9",
+          "4"
+        ]
+      ],
+      "source": "Declared composite stated in this article, coded by the strongest-first response rule in the Approach."
+    }
+  ],
+  "equations": [
+    "Absent share: 38 episodes / 60 episodes = 0.633",
+    "Found share: 22 episodes / 60 episodes = 0.367",
+    "Abandonment after high-completeness absence: 9 / 15 = 0.600",
+    "Abandonment after medium-completeness absence: 3 / 12 = 0.250",
+    "Abandonment after low-completeness absence: 1 / 11 = 0.091",
+    "Posterior presence after strong search: (1 - 0.9) / (2 - 0.9) = 0.091",
+    "Posterior presence after middling search: (1 - 0.5) / (2 - 0.5) = 0.333",
+    "Posterior presence after weak search: (1 - 0.2) / (2 - 0.2) = 0.444",
+    "Completeness check: 24 + 20 + 16 = 60 episodes",
+    "Response check: 13 + 12 + 9 + 4 = 38 absences"
+  ],
+  "references": [
+    {
+      "authors": "Popper, K. R.",
+      "year": 1959,
+      "title": "The Logic of Scientific Discovery",
+      "source": "Routledge",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Kuhn, T. S.",
+      "year": 1962,
+      "title": "The Structure of Scientific Revolutions",
+      "source": "University of Chicago Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Duhem, P.",
+      "year": 1991,
+      "title": "The Aim and Structure of Physical Theory",
+      "source": "Princeton University Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Lakatos, I.",
+      "year": 1978,
+      "title": "The Methodology of Scientific Research Programmes",
+      "source": "Cambridge University Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Mayo, D. G.",
+      "year": 1996,
+      "title": "Error and the Growth of Experimental Knowledge",
+      "source": "University of Chicago Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Sober, E.",
+      "year": 2008,
+      "title": "Evidence and Evolution: The Logic Behind the Science",
+      "source": "Cambridge University Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Feyerabend, P.",
+      "year": 1975,
+      "title": "Against Method",
+      "source": "Verso Books",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Longino, H. E.",
+      "year": 1990,
+      "title": "Science as Social Knowledge: Values and Objectivity in Scientific Inquiry",
+      "source": "Princeton University Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Schiffer, M. B.",
+      "year": 1987,
+      "title": "Formation Processes of the Archaeological Record",
+      "source": "University of New Mexico Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Lucas, G.",
+      "year": 2001,
+      "title": "Critical Approaches to Fieldwork: Contemporary and Historical Archaeological Practice",
+      "source": "Routledge",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Edgeworth, M.",
+      "year": 2011,
+      "title": "Acts of Discovery: An Ethnography of Archaeological Practice",
+      "source": "Springer",
+      "url": "https://link.springer.com/",
+      "database": "springer nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Thornton, S.",
+      "year": 2024,
+      "title": "Karl Popper",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "database": "stanford encyclopedia of philosophy",
+      "source_site": "https://plato.stanford.edu/"
+    },
+    {
+      "authors": "Bird, A.",
+      "year": 2018,
+      "title": "Thomas Kuhn",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "database": "stanford encyclopedia of philosophy",
+      "source_site": "https://plato.stanford.edu/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved in this article; the sixty excavation episodes and all counts are a declared composite construction, the detection probabilities are invented illustrative values, and no real site, researcher or document is quoted.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "funding": "No external funding was received for this article.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite corpus, coding criteria, tables, model and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
