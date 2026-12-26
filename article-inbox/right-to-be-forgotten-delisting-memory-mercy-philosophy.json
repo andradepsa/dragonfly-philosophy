@@ -1,0 +1,231 @@
+{
+  "abstract": "Objective: This article asks whether people have a right to be forgotten when search engines make true but outdated information permanently and instantly findable. Method: The analysis applies proportionality tests to cases involving old debt, rehabilitation, childhood exposure, public office and historical wrongdoing, separating erasure, delisting, anonymisation and expiry as distinct remedies. Result: A limited, graded right is justified for ordinary people facing disproportionate, context-stripped exposure, while claims by powerful officials and perpetrators of serious wrongdoing fail where memory serves accountability. Findability, not mere existence in an archive, is often the harm. Conclusion: Therefore forgetting should be governed as a social practice with published criteria, equal access and independent review. The article contributes a new framework balancing memory and mercy without licensing censorship or historical amnesia. Equal access matters, because relief available only to those who can pay becomes privilege rather than right. Expiry by design, proactive fading of minor records and transparent reasons prevent capture by the powerful while preserving archives for history, journalism and justice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Political philosophy",
+    "Ethics of technology",
+    "Philosophy of identity"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "ForgettingClaim = Vulnerability * TimeElapsed / PublicRelevance",
+    "ExposureHarm = Findability * Sensitivity * ContextCollapse",
+    "RemedyStrength = HarmSeverity / RecordValue"
+  ],
+  "keywords": [
+    "right to be forgotten",
+    "delisting",
+    "privacy",
+    "memory",
+    "narrative identity",
+    "search engines"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:19:31Z",
+  "references": [
+    {
+      "authors": "Mayer-Schonberger, Viktor",
+      "database": "princeton university press",
+      "source": "Princeton University Press",
+      "source_site": "press.princeton.edu",
+      "title": "Delete: The Virtue of Forgetting in the Digital Age",
+      "url": "https://press.princeton.edu/books/hardcover/9780691138619/delete",
+      "year": 2009
+    },
+    {
+      "authors": "Rosen, Jeffrey",
+      "database": "stanford law review",
+      "source": "Stanford Law Review Online",
+      "source_site": "www.stanfordlawreview.org",
+      "title": "The right to be forgotten",
+      "url": "https://www.stanfordlawreview.org/online/privacy-paradox/the-right-to-be-forgotten/",
+      "year": 2012
+    },
+    {
+      "authors": "Court of Justice of the European Union",
+      "database": "european union",
+      "source": "Court of Justice of the European Union",
+      "source_site": "curia.europa.eu",
+      "title": "Google Spain SL and Google Inc. v Agencia Espanola de Proteccion de Datos and Mario Costeja Gonzalez, Case C-131/12",
+      "url": "https://curia.europa.eu/juris/liste.jsf?num=C-131/12",
+      "year": 2014
+    },
+    {
+      "authors": "Floridi, Luciano (editor)",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "doi.org",
+      "title": "The Onlife Manifesto: Being Human in a Hyperconnected Era",
+      "url": "https://doi.org/10.1007/978-3-319-04093-6",
+      "year": 2015
+    },
+    {
+      "authors": "Mill, John Stuart",
+      "database": "yale university press",
+      "source": "Yale University Press",
+      "source_site": "yalebooks.yale.edu",
+      "title": "On Liberty",
+      "url": "https://yalebooks.yale.edu/book/9780300096102/on-liberty/",
+      "year": 2003
+    },
+    {
+      "authors": "Schechtman, Marya",
+      "database": "cornell university press",
+      "source": "Cornell University Press",
+      "source_site": "www.cornellpress.cornell.edu",
+      "title": "The Constitution of Selves",
+      "url": "https://www.cornellpress.cornell.edu/book/9780801483267/the-constitution-of-selves/",
+      "year": 1996
+    },
+    {
+      "authors": "Acquisti, Alessandro; Brandimarte, Laura; Loewenstein, George",
+      "database": "science",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Privacy and human behavior in the age of information",
+      "url": "https://doi.org/10.1126/science.aaa1465",
+      "year": 2015
+    },
+    {
+      "authors": "Ausloos, Jef",
+      "database": "elsevier",
+      "source": "Computer Law and Security Review",
+      "source_site": "doi.org",
+      "title": "The right to be forgotten: Worth remembering?",
+      "url": "https://doi.org/10.1016/j.clsr.2012.03.006",
+      "year": 2012
+    },
+    {
+      "authors": "Ambrose, Meg Leta; Ausloos, Jef",
+      "database": "penn state university press",
+      "source": "Journal of Information Policy",
+      "source_site": "doi.org",
+      "title": "The right to be forgotten across the pond",
+      "url": "https://doi.org/10.5325/jinfopoli.3.2013.0001",
+      "year": 2013
+    },
+    {
+      "authors": "Koops, Bert-Jaap",
+      "database": "university of edinburgh",
+      "source": "SCRIPTed",
+      "source_site": "doi.org",
+      "title": "Forgetting footprints, shunning shadows: A critical analysis of the right to be forgotten in big data practice",
+      "url": "https://doi.org/10.2966/scrip.080311.338",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A search engine remembers what a community would once have forgotten. An old debt notice, a youthful arrest without conviction, an embarrassing photograph or a medical detail can greet every employer, neighbour and date. The information may be true. It may once have been lawfully published. Yet its permanent, instant retrievability changes its moral character. The problem examined here is whether people have a right to be forgotten, and what such a right could coherently require. Must truth be erased, or only made harder to find? Who decides, and against whose competing rights?\n\nHuman forgetting was never mere failure. In small communities, memory faded, context softened and people were allowed to become someone new. Viktor Mayer-Schonberger argued that digital storage reversed the default, making remembering cheap and forgetting difficult [1]. That reversal has benefits for accountability, history and science. It also freezes people at their worst documented moment. A society that cannot forget may become a society that cannot forgive, rehabilitate or experiment with identity.\n\nJeffrey Rosen warned that a right to be forgotten could become a tool for censoring lawful speech [2]. The warning identifies the central tension. One person's fresh start is another person's access to information. Journalists, historians, victims and voters may have legitimate reasons to remember. A right framed too broadly would let the powerful launder their records. A right framed too narrowly would abandon ordinary people to algorithmic permanence. The philosophical task is to find the principled middle.\n\nLaw has already moved, unevenly. In the Google Spain case, the Court of Justice of the European Union required search engines to delist certain inadequate, irrelevant or excessive personal information [3]. Delisting is not deletion of the source. The newspaper archive remains, but a name search no longer surfaces it first. That distinction between existence and findability is philosophically fertile. It suggests that forgetting in a digital age may mean restoring friction, not burning records.\n\nThe objective of this article is to defend a limited, graded right to be forgotten. The right protects ordinary people against disproportionate, outdated and context-stripped exposure. It does not protect public officials from relevant scrutiny, nor anyone from the historical record. The contribution is a new framework that separates erasure, delisting, anonymisation and expiry. Each remedy fits a different harm, and confusing them produces both censorship and cruelty. Precision about remedies is the key to balancing memory and mercy.\n\nThe argument proceeds through cases involving debt, crime, childhood, public office and historical wrongdoing. It asks how time, relevance, power and vulnerability change the balance. It also asks who should decide, since private search companies are uneasy judges of public memory. The conclusion is that forgetting should be a governed social practice, not a technical accident or a private favour. A society chooses what to remember easily, what to archive deeply and what to let fade.\n\nThe issue is not confined to Europe or to search engines. Mugshot websites, data brokers, school platforms, health apps and social media archives all decide what remains findable. Artificial intelligence systems trained on scraped text can reproduce personal details long after a source is removed. Forgetting must therefore be considered across an ecosystem, not only at the point of search. A delisted link that survives in a broker database and a model output has not really faded. Governance that ignores the ecosystem will promise relief it cannot deliver.\n\nThere is also a generational dimension. People who grew up online did not choose the archive that precedes them into adulthood. Parents posted photographs, schools published results, and platforms retained interactions from childhood. The adult inherits a searchable childhood she never consented to create. Earlier generations could reinvent themselves by moving city. Digital identity moves with the person and arrives before her. That asymmetry between past exposure and present selfhood is a central injustice the right to be forgotten addresses.\n\nSearch ranking is a form of editorial power, even when performed by algorithm. To rank one result first for a person's name is to propose a summary of that person. The summary may be technically accurate and morally misleading. Proportion is therefore not only about whether information exists, but about prominence. A society that understands ranking as power will govern it accordingly. It will ask who sets the order of memory, by what criteria, and with what appeal for those summarised unfairly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mayer-Schonberger's account begins with a change in defaults [1]. For most of history, forgetting was automatic and remembering required effort. Digital systems invert that relationship. Storage is cheap, copying is perfect and search is instant. The result is not simply more memory, but memory without context. A remark made for friends is read by employers. A debt repaid decades ago outranks a lifetime of work. Context collapse turns information into a permanent label, and labels resist the narrative change by which people grow.\n\nRosen's critique starts from free expression [2]. If individuals can compel removal of truthful information, the public record becomes negotiable. The danger is sharpest for the powerful, who have lawyers, reputation managers and motives to hide. A right designed for the vulnerable could be captured by those least in need of it. Any defence of forgetting must therefore include anti-capture safeguards. Public role, ongoing relevance and power asymmetry must weaken or defeat a claim. Otherwise mercy for the weak becomes amnesia for the strong.\n\nThe Google Spain judgement supplied a legal model of balancing [3]. The court weighed privacy against the public's interest in access, considering the nature of the information and the role of the person in public life. It placed duties on search engines as controllers of personal data. Philosophically, the judgement recognises findability as a distinct harm. Being archived is different from being the first result for one's name. That distinction allows a remedy that preserves the record while reducing disproportionate exposure.\n\nFloridi's work on the onlife condition deepens the point [4]. When online and offline life merge, informational identity becomes part of personal identity. How one is represented in data affects opportunities, relationships and self-understanding. Harm to informational identity is therefore not superficial embarrassment. It can constrain the ability to present oneself, revise one's story and participate as an equal. Forgetting, on this view, protects the conditions of self-authorship in a hyperconnected environment.\n\nMill supplies the counterweight [5]. Liberty of thought and discussion requires access to facts, including uncomfortable facts about others. A society that suppresses truthful information risks intellectual and moral stagnation. Yet Mill also defended individuality and experiments in living. Permanent exposure chills experimentation, because every failed attempt remains searchable. The Millian balance is thus internal, not a simple victory for memory. Expression needs information, and individuality needs room to change. Both values belong to the same liberal tradition.\n\nNarrative identity theory explains why change matters. Schechtman argued that persons constitute themselves through stories that integrate past, present and future [6]. A searchable fragment can hijack that story, forcing one episode to stand for the whole life. Rehabilitation, conversion, recovery and maturation all require narrative revision. If every revision is met by the same first search result, the social world refuses the new story. Forgetting can be understood as society's willingness to let a revised narrative be heard.\n\nBehavioural research complicates consent-based solutions. Acquisti and colleagues showed that privacy decisions are inconsistent, context-dependent and poorly informed [7]. People disclose casually, regret later, and cannot foresee how data will be combined. Telling individuals to simply never post, never err and never be photographed is unrealistic. Much searchable information is created by others: courts, newspapers, employers, former partners. A right to be forgotten addresses the gap between individual control and actual exposure. It is a corrective to a system where consent is thin and consequences are permanent.\n\nAusloos asked whether the right to be forgotten is worth remembering, and traced its roots in data protection principles [8]. Those principles include purpose limitation, data minimisation and retention limits. Information collected for one purpose should not automatically serve every later purpose forever. Ambrose and Ausloos compared European and American approaches, showing how legal cultures weight privacy and speech differently [9]. The comparison warns against treating one jurisdiction's balance as universal reason. It also shows that some balance is unavoidable; even speech-protective systems seal records, expunge convictions and anonymise victims.\n\nKoops offered a critical analysis that distinguishes several meanings of forgetting [10]. Deleting data, delisting links, anonymising records and letting information expire are different operations with different costs. Much confusion comes from using one slogan for all of them. A graded framework can assign the least intrusive remedy that addresses the harm. If findability is the harm, delisting suffices. If the data itself is unlawful, erasure fits. If research value remains, anonymisation preserves knowledge without naming. Precision dissolves some apparent conflicts.\n\nForgiveness provides a moral analogy, though not an identity. To forgive is not to pretend an offence never happened. It is to release the offender from a continuing debt while retaining knowledge of the past. Societies institutionalise similar release through limitation periods, spent convictions and bankruptcy discharge. These doctrines recognise that endless liability destroys the possibility of a future. Digital forgetting extends the same wisdom to reputation. The record can exist while its power to dominate a life is deliberately reduced.\n\nShame and stigma explain why exposure harms beyond practical disadvantage. A person repeatedly confronted with a stigmatising first result may internalise the label. Employers and neighbours also treat the label as a summary of character. Social identity narrows to the worst documented fact. Rehabilitation then requires fighting not only one's own past but an algorithmically refreshed public verdict. Mercy in this context is not sentimentality. It is a condition for moral change to be socially recognised and therefore sustainable.\n\nPrivacy theory has moved beyond secrecy toward contextual integrity. Information can be public in one context and still wrong to circulate in another. A court notice addressed to creditors is not addressed to a child's classmates decades later. A health fundraiser addressed to donors is not a permanent medical biography for insurers. Contextual integrity supports the relevance and proportionality tests. It asks whether the flow of information fits the norms and purposes of the context in which it now appears.\n\nReputation has always been a social good governed by norms of relevance and decay. Gossip fades, references age, and communities learn to discount old stories. Digital systems broke those norms by preserving prominence without decay. Restoring decay is not falsification. It is reinstating a social function that technology removed by accident. Expiry, delisting and anonymisation are tools for rebuilding proportion that informal memory once supplied automatically."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical analysis of cases, organised by a proportionality framework. Each case varies time elapsed, public role, sensitivity of information, ongoing relevance and vulnerability of the subject. Remedies are then matched to harms, from no action through delisting and anonymisation to erasure. The aim is not to draft legislation. It is to identify principles that legislation and platform policy should respect, and to expose where intuition changes with power and time.\n\nSelection criteria ensure the cases span the moral space. They include a private citizen with an old debt, a rehabilitated offender, a child photographed by others, a politician seeking to hide corruption, and a perpetrator of historical wrongdoing. Exclusion criteria remove cases of false information, which raise distinct duties of correction. Truth is assumed throughout, because the hard question is whether true information can become unjust to surface. If the framework works for truth, it will also illuminate falsity, where remedies are stronger.\n\nFive tests are applied to every claim. The relevance test asks whether the information still serves a legitimate public purpose. The proportionality test asks whether exposure is excessive compared with that purpose. The power test asks whether the claimant seeks protection from vulnerability or escape from accountability. The time test asks how long ago the events occurred and what change is evidenced. The remedy test asks for the least intrusive measure that repairs the harm. A claim strengthens as relevance falls, time passes, vulnerability rises and remedy narrows.\n\nThis procedure is replicable for policymakers and reviewers. Another reader can apply the same tests to a new case and locate disagreement precisely. If a claim is denied, the reason should name the failing test. If delisting is granted but erasure refused, the remedy test explains why. Transparency of reasons matters because decisions about memory are exercises of power. Search companies deciding silently, case by case, cannot supply democratic legitimacy. Published criteria and appeal routes are part of the right itself.\n\nThe approach also separates three holders of interests. The subject has interests in dignity, opportunity and narrative revision. The public has interests in accountability, safety and historical knowledge. Third parties, such as victims and journalists, have interests that may not align with either. A two-party balance between privacy and speech is therefore too simple. Victims may need memory for justice, while subjects need forgetting for rehabilitation. Frameworks must hold both claims without pretending one erases the other.\n\nNumbers give scale to the problem. Search engines process delisting requests in the millions, granting a substantial fraction and refusing others. Childhood images, financial records and criminal histories recur among the hardest categories. The volume shows that forgetting is not a boutique concern for celebrities. It is mass governance of reputation. At that scale, principles must be administrable, consistent and auditable. Philosophical clarity that cannot survive administration will fail the people it aims to protect.\n\nAdministration requires categories as well as principles. Minor offences, financial distress, health information, childhood material and non-consensual images recur often enough to support presumptive rules. Presumptions can be rebutted where public relevance is shown. Category-based defaults reduce cost, inconsistency and the advantage of wealthy claimants. They also make decisions auditable. A system that decides millions of cases by unstructured discretion will drift toward opacity and bias, however noble its stated principles.\n\nEvidence should discipline the framework over time. Do delisted people actually gain employment, housing and social participation? Do journalists lose access to material of genuine public importance? Are requests dominated by ordinary citizens or by reputation firms acting for the powerful? Transparency reports should answer such questions in aggregate. Without evidence, debate remains a contest of anecdotes. With evidence, thresholds for time, category and remedy can be adjusted rather than merely asserted.\n\nAppeal and correction mechanisms must run in both directions. Subjects need appeal against refusal, and publishers or public-interest groups need a route to challenge wrongful delisting. Secret removal of matters of public concern would undermine trust in the whole system. Notice to publishers, where safe and lawful, allows the record to be defended. Balancing rights requires procedures in which both sides can be heard, even if most routine cases are decided by category and default.\n\nMeasurement should include who benefits and who is refused. If relief flows mainly to professionals with advisers, the system is failing its equality purpose even if individual decisions look reasonable. Audits by category, outcome and representation can reveal capture. Publishing those audits allows reform of forms, defaults and outreach. A right administered in darkness will drift toward privilege. A right audited in public can be corrected toward its stated purpose. The reversal of defaults described by Mayer-Schonberger frames why such tests are needed at all [1]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider the old debt case that gave rise to Google Spain [3]. A private citizen's property was auctioned for debts long ago, and the notice remained the leading result for his name. The information was true and once relevant to creditors. Decades later, its main effect was stigma without public benefit. Delisting fits the harm precisely. The archive stays intact for anyone researching the auction itself. The name search stops functioning as a permanent punishment. Relevance has decayed, power is low, time has passed and remedy is narrow. All five tests favour relief.\n\nThe rehabilitated offender is harder. A person convicted of a serious crime serves the sentence, completes supervision and lives lawfully for twenty years. Employers still find the conviction first. Society claims to believe in rehabilitation, yet search results impose a lifelong collateral sentence. Victims and neighbours may argue that memory protects safety. The balance shifts with offence type, evidence of change and current risk. For many offences, delisting after a long law-abiding period honours rehabilitation without falsifying history. For ongoing risk, relevance remains high and the claim weakens.\n\nChildhood cases strengthen the right. Children cannot consent meaningfully to permanent exposure, and behavioural research shows even adults judge privacy poorly [7]. A photograph, school incident or medical fundraiser may follow a child into adulthood. Narrative identity is still forming, and the searchable fragment can define it from outside [6]. Here erasure or anonymisation may be justified, not only delisting. The subject did not choose the record, the public interest is usually minimal, and vulnerability is high. Protecting children from permanent labels is among the least controversial applications.\n\nThe politician case reverses the balance. A public official seeks delisting of reports about corruption, conflicts of interest or broken promises. Rosen's warning applies with full force [2]. The information remains relevant to voters, the claimant holds power, and the remedy would distort democratic accountability. Time alone does not cleanse relevance while the person seeks office. Even after leaving office, historical and journalistic interests persist. The power and relevance tests defeat the claim. A right to be forgotten must not become a right of rulers to be misremembered.\n\nHistorical wrongdoing is stronger still. Perpetrators of atrocities, collaborators and institutions that enabled them may prefer oblivion. Victims, descendants and society need memory for justice, education and prevention. Here forgetting would be a second injury. The subject's interest in reputation is outweighed by public and victim interests of the highest order. Archives should remain findable, and names should remain attached to deeds. This limit shows that the right defended here is not a general permission to edit the past. Some pasts must stay searchable precisely because they were once hidden.\n\nBetween these poles lie ordinary embarrassments: a drunken photograph, a failed business, a youthful political rant, a divorce reported in local news. Millian individuality supports room to outgrow such episodes [5]. Floridi's informational identity explains the harm when one episode dominates representation [4]. Delisting or expiry after a defined period can restore proportion. The record need not be destroyed. It needs to stop shouting. Much of digital forgetting is really a demand for proportion in ranking, not for metaphysical erasure.\n\nWho should decide these cases? Search engines currently act as first judges, applying legal criteria at scale. That arrangement is efficient but democratically thin. Companies have commercial incentives, limited accountability and no mandate to define public memory. A better model combines published criteria, independent review for contested cases, and transparency reports with reasons in aggregate. Courts should remain available for hard conflicts. The right to be forgotten, if it exists, should be governed as a public institution, not dispensed as customer service.\n\nExpiry deserves more attention as a design principle. Mayer-Schonberger proposed that information could carry expiration dates, prompting review rather than permanent retention [1]. Data protection principles of purpose limitation point the same way [8]. Not all data should expire; archives, science and history need permanence. But personal data collected for a transaction, a school year or a minor offence could default to review and fading. Designing for forgetting at collection time is fairer than forcing individuals to litigate memory later. Defaults shape outcomes more than heroic individual requests.\n\nObjections from free expression remain serious. Ambrose and Ausloos showed that American law protects truthful publication more strongly than European data protection law [9]. Delisting can be seen as restricting access to lawful speech, even if the source remains. The graded framework answers by narrowing claims, protecting public relevance and preferring delisting over erasure. It does not pretend the cost is zero. It argues that findability at scale is a new harm, and that some cost to frictionless access is justified to prevent permanent stigma. Honest trade-off beats denial.\n\nKoops's distinctions prevent remedy inflation [10]. If the harm is ranking, do not demand deletion. If the harm is unlawful data, do not settle for delisting. If research value exists, anonymise rather than destroy. Each remedy also has a different decision-maker and appeal path. This precision helps critics and defenders talk about the same thing. Many arguments against forgetting attack erasure of history, which this framework also rejects. Many arguments for forgetting defend relief from stigma, which delisting can supply. Clarifying remedies shrinks the battlefield to genuine conflicts.\n\nThe framework also handles self-posted information. A person who published opinions, images or confessions has a weaker claim than one exposed by others, because choice and consent were present. Yet consent at one age, in one context, need not govern every later context forever. Behavioural evidence on privacy regret supports some revisability [7]. The claim strengthens if the poster was young, the audience was limited, or the platform changed the terms of visibility. It weakens if the material was a public campaign on which others relied. Authorship matters, but it is not an irrevocable waiver of narrative change.\n\nA final consideration is equality. Wealthy claimants can hire lawyers and reputation firms, while ordinary people face forms and silence. If forgetting is available only to those who can pay, it becomes another privilege. Rosen's capture warning then returns in procedural form [2]. Equal access requires simple requests, clear criteria, free review and proactive expiry for common categories. Otherwise the right will protect the powerful in practice while preaching mercy in theory. Institutional design is therefore part of the moral argument, not an afterthought.\n\nNon-consensual intimate images present an especially strong claim. The material may have been created in trust and distributed as revenge. Here the harm is continuing violation, not merely stigma. Erasure, hash-based blocking and rapid delisting are justified, and the poster's expression interest deserves little weight. This case shows that the graded framework can support strong remedies. Grading does not mean always choosing the weakest response. It means matching remedy to harm, and some harms demand removal wherever the material appears.\n\nVictims of crime who were named in reporting occupy a different position. They did not choose publicity, and searchable reports can retraumatise and expose them to harassment. Anonymisation of archives and delisting from name searches can protect victims while preserving the record of the offence. The perpetrator's claim is weaker than the victim's, and the framework explains why. Vulnerability, consent and public relevance point in opposite directions for the two parties named in the same article. One report can therefore justify different remedies for different names.\n\nJournalistic archives require special care. News organisations document public life, and retroactive editing can distort history. Yet archives are now searchable in ways their creators never anticipated. A local report once read for a day now ranks forever. Solutions can preserve the article while reducing name-based findability for private individuals in old minor matters. Metadata, search indexing choices and anonymisation after defined periods are editorial tools, not censorship of the original reporting. The press can defend memory without defending permanent disproportion.\n\nArtificial intelligence complicates every remedy. Models may memorise personal data and reproduce it in answers, even after sources are delisted. Training data governance, output filtering and machine unlearning are emerging responses, none yet complete. Philosophically, the problem is the same: findability and context collapse, now through generation rather than linking. A right to be forgotten that stops at search results will become obsolete. Principles should be stated in terms of disproportionate exposure, so they can travel across technologies.\n\nCross-border conflict is unavoidable. One jurisdiction's delisting is another's protected speech, and global removal would export the stricter standard worldwide. Territorial remedies, with delisting applied where the right is recognised, are an imperfect compromise. They respect legal pluralism while giving practical relief where the subject lives. Ambrose and Ausloos showed that transatlantic disagreement reflects deeper values, not mere technical difference [9]. A philosophical framework should acknowledge pluralism rather than pretend one balance is reason itself.\n\nThe equality objection deserves a direct answer. If only the rich can obtain forgetting, the right is corrupt. The remedy is not to deny relief to everyone, which levels down into universal permanent exposure. The remedy is free, simple, proactive and category-based relief that ordinary people actually receive. Expiry defaults are especially equalising, because they require no lawyer and no request. A right that operates by design protects the inarticulate as well as the well advised.\n\nEmployment screening shows the practical bite of permanent memory. Automated background checks scrape court records, news and social media into a risk score. Errors and outdated minor matters can end applications before a human reviews them. The subject may never learn which record decided the outcome. Forgetting in this domain means expiry of minor records, accuracy duties and a right to contest automated summaries. Without those protections, rehabilitation is a promise that screening technology quietly revokes.\n\nHousing, credit and insurance raise similar concerns. Old financial distress can follow a person through broker databases long after debts are settled. Risk prediction may justify some retention, but indefinite retention of minor distress serves punishment more than prediction. Time limits force institutions to justify continued use with current evidence. That discipline benefits decision quality as well as dignity. Stale data misleads lenders and landlords too, by treating a changed person as a fixed risk.\n\nPolitical participation is also affected. Citizens who fear permanent exposure may avoid protest, donation, candidacy or controversial speech. The chilling effect is difficult to measure but easy to understand. A searchable past that can be weaponised by opponents discourages entry into public life, especially for those without wealth or institutional protection. Forgetting protections for ordinary political activity, distinct from office-holders' records, support democratic participation. Mercy for citizens and memory for rulers is a coherent democratic combination.\n\nForgiveness by institutions requires rituals of completion. A sentence served, a debt discharged and a treatment completed should mark an ending that systems respect. When databases ignore completion, they deny the moral meaning of having paid, served or recovered. Expiry dates and delisting give technical form to completion. They tell the person and the community that a chapter is closed. Societies need such closures, or every citizen becomes the sum of documented failures with no authorised way forward.\n\nEducational records illustrate the value of expiry. School disciplinary incidents, grades and youthful mistakes can persist in platforms long after graduation. Employers rarely need a decade-old school record, and the adult should not be governed by the child she was. Retention limits in education protect development itself. Young people take intellectual and social risks when they trust that failure will not be permanent. A system that remembers every stumble teaches caution, not learning.\n\nHealth information demands the strictest care. Diagnoses, treatment and genetic risk are sensitive, often disclosed under necessity rather than choice. Searchable exposure can deter people from seeking care or joining support communities. Delisting and erasure claims are therefore strong, while anonymised research use may remain valuable. The distinction between identifiable exposure and aggregate knowledge is crucial. Society can learn from health data without permanently naming the patients who supplied it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine whether a right to be forgotten can be defended without licensing censorship or historical amnesia. The method applied proportionality tests to cases varying time, relevance, power, vulnerability and remedy. The result is a limited, graded right. Ordinary people deserve relief from disproportionate, outdated and context-stripped exposure, usually through delisting or expiry rather than erasure. Public officials and perpetrators of serious wrongdoing have weak or defeated claims where memory serves accountability and justice. Therefore forgetting should be governed as a social practice with published criteria and independent review.\n\nThis conclusion honours both memory and mercy. Memory protects truth, victims, voters and history. Mercy protects rehabilitation, childhood, narrative revision and the chance to become someone new. A new framework was needed because slogans collapsed erasure, delisting, anonymisation and expiry into one demand. Separating remedies allows proportionate answers instead of all-or-nothing battles. Findability, not mere existence, is often the harm, and friction can be restored without burning the archive.\n\nThe contribution joins philosophy of identity to the governance of search. Informational identity, narrative selfhood and liberal individuality all support a space in which the past does not permanently outrank the present. Future work should test criteria across jurisdictions and audit decisions for capture by the powerful. Empirical study can show whether delisting actually restores opportunity. For now, the philosophical conclusion stands. A humane society remembers what it must, archives what it should, and lets the rest fade enough for people to live beyond their worst searchable moment.\n\nFor individuals, the practical meaning is a chance to be judged by a fuller story. For institutions, it is a duty to design retention, ranking and review with proportion in mind. For journalists and historians, it is a challenge to defend archives without defending every consequence of search. Each party gives up something: absolute permanence, absolute erasure, or absolute convenience. That mutual concession is the mark of a genuine balance rather than a slogan.\n\nFuture research should follow claimants over time, audit decisions for bias and capture, and test whether expiry defaults change behaviour at collection. Legal scholarship should clarify duties for data brokers and artificial intelligence systems. Philosophy should continue to ask what kind of memory a good society keeps. The answer proposed here is neither total recall nor organised amnesia. It is memory with proportion, mercy with limits, and a past that informs the present without imprisoning it.\n\nThe right to be forgotten, so understood, is not a right to deceive. It is a right not to be permanently reduced to a fragment. It leaves archives standing, history teachable and accountability intact where relevance endures. It asks only that prominence decay, context return and change be recognised. A memory system with those virtues serves truth better than one that shouts the oldest stigma first. Proportion is not the enemy of truth. It is truth placed in a human scale.\n\nDesigners of platforms share this responsibility with lawmakers. Defaults for retention, indexing and resurfacing old content are moral choices disguised as settings. A platform that resurfaces a painful memory for engagement has chosen prominence over proportion. Giving users meaningful control, and choosing humane defaults for those who never open settings, is part of building memory systems worthy of trust.\n\nOrdinary people should not need legal expertise to benefit from these principles. Simple requests, humane defaults and proactive expiry translate philosophy into lived relief. At the same time, journalists, historians and victims need assurance that memory serving justice will not be quietly removed. Published criteria, aggregate transparency and appeal in both directions supply that assurance. Trust in forgetting depends on visible limits. When limits are clear, mercy for the vulnerable no longer looks like amnesia for the powerful, and a society can remember and forgive in the same act of governance.\n\nChildren, victims, rehabilitated offenders and ordinary debtors illustrate why a single rule cannot govern every memory. Their claims differ in consent, vulnerability, relevance and remedy, and the framework honours those differences. Politicians and perpetrators illustrate the opposite limit, where memory protects democracy and justice against convenient forgetting. Holding both sets of cases together is the test of a mature position. A society confident in its memory can afford mercy where relevance has decayed. A society serious about mercy can still defend memory where accountability endures. The graded right proposed here aims at exactly that confidence, translating proportion into institutions, defaults and decisions that ordinary people can actually use.\n\nThat confidence must be earned repeatedly, through audited decisions, humane defaults and willingness to revise thresholds as evidence accumulates about employment, participation, journalism and capture by the powerful in practice. Proportion, practised consistently, is how memory becomes humane."
+    }
+  ],
+  "slug": "right-to-be-forgotten-delisting-memory-mercy-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Cases and proportionate remedies",
+      "rows": [
+        [
+          "Case",
+          "Relevance now",
+          "Power",
+          "Remedy"
+        ],
+        [
+          "Old private debt",
+          "Low",
+          "Low",
+          "Delisting from name search"
+        ],
+        [
+          "Rehabilitated offender",
+          "Declining",
+          "Low",
+          "Delisting after long law-abiding period"
+        ],
+        [
+          "Childhood exposure",
+          "Minimal",
+          "Very low",
+          "Erasure or anonymisation"
+        ],
+        [
+          "Politician corruption",
+          "High",
+          "High",
+          "No relief; accountability prevails"
+        ],
+        [
+          "Historical atrocity",
+          "Very high",
+          "Varied",
+          "No relief; memory for justice"
+        ]
+      ],
+      "source": "Author case analysis"
+    },
+    {
+      "caption": "Table 2. Five proportionality tests",
+      "rows": [
+        [
+          "Test",
+          "Question",
+          "Claim strengthens when"
+        ],
+        [
+          "Relevance",
+          "Does it serve a public purpose now?",
+          "Purpose has decayed"
+        ],
+        [
+          "Proportionality",
+          "Is exposure excessive?",
+          "Stigma exceeds benefit"
+        ],
+        [
+          "Power",
+          "Protection or escape from accountability?",
+          "Claimant is vulnerable"
+        ],
+        [
+          "Time",
+          "How long ago, with what change?",
+          "Long period, evidenced change"
+        ],
+        [
+          "Remedy",
+          "Least intrusive repair?",
+          "Delisting or expiry suffices"
+        ]
+      ],
+      "source": "Author framework"
+    }
+  ],
+  "title": "Remembered forever: the right to be forgotten, delisting and the balance of memory and mercy"
+}
