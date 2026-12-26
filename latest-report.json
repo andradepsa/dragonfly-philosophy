@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy",
-      "title": "Ranking tongues as evolved or primitive mistakes difference for hierarchy",
+      "slug": "good-appearance-in-a-job-advert-quietly-screens-out-black-applicants",
+      "title": "Good appearance in a job advert quietly screens out black applicants",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:24:30Z",
-      "published_long": "26 December 2026, 02:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why ranking tongues as evolved or primitive mistakes linguistic difference for a hierarchy of human worth. The method reviews language ideology, sociolinguistics and philosophy of race, then applies a declared argument analysis to school, media and policy examples where accent and grammar become proxies for intelligence. The result shows that the evolution metaphor smuggles a ladder into description, because change over time is confused with progress toward one prestige variety. Evidence from stigmatised dialects, bilingual classrooms and hiring interviews indicates that listeners often judge speakers before they evaluate claims. The conclusion argues that difference requires description without rank, while hierarchy requires political justification that the metaphor never supplies. This contribution extends conceptual criticism by separating three questions that public debate collapses, namely how languages change, how institutions reward varieties and why some speakers are heard as deficient. The stakes are practical, because a child corrected for home speech may learn silence faster than the curriculum that correction claims to defend.",
+      "published_at": "2026-12-26T02:25:30Z",
+      "published_long": "26 December 2026, 02:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how the phrase good appearance in a job advert can quietly screen out black applicants while preserving deniability for employers. The method reviews theories of discrimination, euphemism and institutional racism, then applies a declared argument analysis to composite adverts, interview notes and audit style comparisons. The result shows that vague aesthetic wording transfers judgement to gatekeepers, because applicants must guess which bodies, hair and accents will be read as professional. Evidence from callback gaps, grooming rules and customer preference claims indicates that neutrality of wording does not guarantee neutrality of effect. The conclusion argues that fair hiring requires criteria tied to tasks, published in advance and open to challenge. This contribution extends discrimination analysis by showing how a polite phrase can do exclusionary work before any formal interview begins, and why intention alone is the wrong test. A short phrase at the gate therefore shapes the whole competition, long before merit can be demonstrated in any fair or visible way.",
       "keywords": [
-        "language ideology",
-        "linguistic hierarchy",
-        "evolution metaphor",
-        "difference",
-        "racialisation"
+        "good appearance",
+        "job advert",
+        "racial exclusion",
+        "euphemism",
+        "hiring discrimination"
       ],
-      "code": "IagXfruENfQe"
+      "code": "IyC2BCfRaWGv"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46464,
+  "batch_inbox_bytes": 47104,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-IagXfruENfQe"
+    "Dragonfly-IyC2BCfRaWGv"
   ]
 }
