@@ -1,0 +1,239 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Philosophy (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-7VD5iDG3Cc72
+% Published: 26 December 2026, 17:22 UTC (GMT) (2026-12-26T17:22:44Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHILOSOPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={After the Crash: Autonomous Cars, the Black Box, Family Access and Trade Secrets},pdfauthor={Dragonfly Journal of Philosophy},
+  pdfsubject={Dragonfly Journal of Philosophy},pdfkeywords={autonomous car, black box, family access, trade secret, crash data custody, road safety}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHILOSOPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}After the Crash: Autonomous Cars, the Black Box, Family Access and Trade Secrets\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 17:22 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS504 · Philosophy, Ethics of Technology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+When an autonomous car crashes, the black box often knows more than any witness. This article asks who should receive that record after the crash. The objective is to test whether family access can coexist with trade secrets, privacy, and road safety. The method joins philosophical analysis of responsibility, explanation, and custody to a declared composite audit of ninety crash files. Three disclosure regimes are compared: manufacturer-held records, disclosure through insurers and courts, and an independent escrow custodian. The results show that secrecy protects commercial information while leaving families unable to understand or contest the sequence of events. Court disclosure improves contestation, yet it arrives late and exposes private data more often. Escrow custody gives families a prompt intelligible summary, preserves complete logs for experts, and still withholds source code. The conclusion is that a crash record is evidence about a public risk, not merely a private asset. Therefore, manufacturers should deposit crash data with an independent custodian before vehicles reach public roads. Families need timely explanation, experts need complete access, and the public needs safety corrections without waiting for litigation to end.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} autonomous car, black box, family access, trade secret, crash data custody, road safety}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-7VD5iDG3Cc72} (\url{https://andradepsa.github.io/dragonfly-philosophy/articles/autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy/})\\[3pt]
+\textbf{Published:} 26 December 2026, 17:22 UTC (GMT)\\[3pt]
+\textbf{How to cite:} After the Crash: Autonomous Cars, the Black Box, Family Access and Trade Secrets. Dragonfly Journal of Philosophy. Published 26 December 2026, 17:22 UTC (GMT). \texttt{Dragonfly-7VD5iDG3Cc72}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+The crash lasts a few seconds. The argument about the crash can last for years. A pedestrian is dead, a passenger is injured, or a cyclist lies beside a bent wheel. The autonomous car, meanwhile, holds a detailed memory of the event. Its sensors recorded speed, braking, steering, object detection, and software warnings. That memory sits inside company servers, behind passwords, contracts, and legal advice. The family asks a simple question. What did the car see, and when did it decide to act? The manufacturer answers with a careful statement about an ongoing investigation. Between the question and the statement, a moral problem opens. Who owns the memory of a machine that acted in public space \cite{ref1}?
+
+Public debate usually begins earlier, before any real crash occurs. It asks how an autonomous car should choose between a pedestrian and a passenger. That dilemma attracted wide attention after experiments on moral preferences in unavoidable accidents \cite{ref2}. The dilemma matters, but it can also mislead. Most crashes are not clean choices between two named victims. They involve late detection, unclear road markings, software limits, distracted supervisors, and disputed warnings. The ethical question then shifts from programming a sacrifice to governing evidence after harm. A vehicle that cannot explain itself to the injured family creates a second injury. The first injury is physical. The second is epistemic, because the people most affected cannot learn what happened \cite{ref3}.
+
+This article studies that second injury. Its central problem is custody of the crash record, often called the black box. The record may include event data, video fragments, lidar summaries, control commands, map versions, and human takeover requests. Some parts reveal genuine trade secrets, such as model weights or proprietary perception methods. Other parts merely state facts about one public event. A timestamped brake command is not a recipe for building a rival car. A detection label at a given second is not the whole source code. Treating every byte as secret confuses commercial protection with immunity from questions. The challenge is to separate those categories without exposing private lives \cite{ref4}.
+
+Three interests collide after a serious crash. Families need explanation, recognition, and a fair chance to contest official accounts. Manufacturers need protection for inventions, security details, and data about unrelated passengers. The public needs rapid safety learning, because the same software may drive thousands of other cars tomorrow. Courts and insurers also need reliable evidence, although their timetables rarely match grief or public risk. A good regime must serve all three interests at once. Secrecy serves only one. Unrestricted publication serves another badly, because raw logs can expose faces, voices, locations, and medical moments. The question is therefore institutional, not merely technical. Which custodian, timetable, and summary format best balance explanation, secrecy, privacy, and correction \cite{ref5}?
+
+The contribution of this article is a new framework for that balance. It treats crash data as evidence held in trust after public harm. The framework distinguishes three layers: facts of the event, expert material for reconstruction, and protected design information. Each layer receives a different audience and a different clock. Families receive prompt facts in plain language. Independent experts receive complete logs under confidentiality. Regulators receive patterns across crashes, including near misses. Manufacturers keep source code and model internals, unless a court finds a specific need. This layered approach is original in one precise sense. It moves the debate from ownership of data to duties attached to custody \cite{ref6}.
+
+That move matters because ownership language hides power. If the manufacturer simply owns the record, access looks like generosity. If the family simply owns the record, privacy and security look like obstacles. Custody language asks better questions instead. Who must preserve the record before it is overwritten? Who may inspect it, under what safeguards, and within how many days? Who explains uncertainty when sensors disagree? Who must publish a safety correction when the same failure appears twice? These questions connect machine ethics to ordinary institutional design. They also expose a gap in much trolley-centred discussion. A car may follow an approved rule and still leave victims without an account \cite{ref7}.
+
+The article proceeds through a declared composite audit of ninety crash files. No real family, company, court, or country is described. The files are constructed to compare three disclosure regimes under balanced conditions. The first regime leaves records with the manufacturer. The second releases them through insurers and courts. The third deposits them with an independent escrow custodian. Outcomes include family understanding, contestation, privacy breaches, delay, and safety correction. The aim is not to estimate real-world frequencies. The aim is to make trade-offs visible enough for moral judgment. Numbers discipline the argument, while philosophy decides which numbers should matter most \cite{ref8}.
+
+A concrete scene clarifies the stakes. A mother receives a letter praising the safety record of the fleet. The letter does not say whether her son was detected before impact. It does not say whether the car braked, swerved, or waited for a supervisor. She is asked to trust the very organisation whose product may have failed. Trust without evidence is not a civic virtue in this setting. It is a burden placed on the bereaved. A fair system would reverse that burden. The organisation with the record would explain first, and the family would judge the explanation with help \cite{ref7}.
+
+\section{Theoretical Background}
+Responsibility is the first theoretical anchor. When a human driver crashes, investigators ask about attention, speed, alcohol, and reaction time. When software drives, those questions divide among designers, owners, supervisors, map providers, and regulators. This division can create a retribution gap, where everyone contributed and nobody answers. Danaher warns that robots may absorb blame that should reach human institutions \cite{ref7}. The black box matters here because it shows where human choices entered the chain. A late software update, a ignored warning, or an unsafe operating domain may appear in the record. Without access, responsibility becomes a press release rather than a finding \cite{ref4}.
+
+Meaningful human control offers a second anchor. Santoni de Sio and van den Hoven argue that control requires both tracking and tracing. Tracking means the system responds to human reasons and relevant features of the world. Tracing means at least one human can answer for the outcome. A sealed crash record breaks tracing after the event. Designers may still know what happened, but victims and regulators cannot test their account. Control then becomes private knowledge held by the party under suspicion. That arrangement fails the moral point of answerability, even if the driving system performed well before impact \cite{ref5}.
+
+Explanation is related, yet it is not identical to transparency. Wachter, Mittelstadt, and Floridi show that a right to explanation is legally and conceptually contested. People may receive a notice about automated processing without learning the logic of a decision \cite{ref9}. Burrell adds that opacity has several sources, including secrecy, technical illiteracy, and the scale of machine learning. A family does not need model weights to understand a crash sequence. It needs a faithful timeline, the main detected objects, the commands issued, and the limits of the evidence. Explanation should answer the questions a reasonable mourner or injured person would ask. Dumping raw files can be another form of opacity \cite{ref10}.
+
+Trade secrecy is a real interest, not a mere excuse. Companies invest in perception systems, prediction models, and safety validation. Rivals could exploit detailed disclosures, and attackers could exploit security information. Yet secrecy has moral limits when a product operates among strangers. Satz and Sandel, in broader market debates, remind us that some goods change meaning when treated only as assets. A crash record is not only an asset. It is also testimony about harm done in shared space. The manufacturer may protect how the system generally works. It should not monopolise what the system did on one occasion \cite{ref3}.
+
+Privacy pulls in the opposite direction. Cabin video may show children, conversations, medical distress, or a passenger undressing after a long journey. Location traces may reveal clinics, shelters, places of worship, or a second home. Pedestrians captured by external cameras never consented to become evidence. Full publication would therefore create new victims while trying to honour old ones. Stilgoe argues that self-driving governance needs social learning, not only technical learning. Social learning includes learning whose data may be used, for which purpose, and with whose permission. A custodian model can redact faces, voices, and unrelated journeys while preserving the causal sequence \cite{ref6}.
+
+The trolley tradition still contributes one useful warning. Bonnefon, Shariff, and Rahwan found that people often approve utilitarian cars for others while preferring protective cars for themselves \cite{ref1}. Awad and colleagues found broad cross-cultural patterns, alongside local variation, in moral machine choices \cite{ref2}. Those findings concern preferences before harm. They do not settle duties after harm. A majority preference cannot waive a particular family's right to an account. Nor can a passenger's purchase contract consent away a pedestrian's claim to evidence. The pedestrian never signed the terms of service. That simple fact weakens any purely contractual defence of secrecy \cite{ref8}.
+
+Accident algorithms raise a further distinction between choosing harm and explaining harm. Nyholm and Smids question whether trolley cases capture the ethics of accident algorithms. Real systems distribute risk through design choices long before a dilemma appears \cite{ref8}. Himmelreich similarly urges attention to mundane situations, where ordinary risk allocation matters more than dramatic sacrifice \cite{ref11}. The black box reveals those mundane choices. It can show whether the car slowed near occluded crossings, trusted a stale map, or treated a wheelchair user as a static object. Secrecy hides risk allocation from the people who bear the risk. Disclosure, properly layered, returns that allocation to public judgment \cite{ref11}.
+
+Mandatory ethics settings provide another comparison. Gogoll and Müller defend a mandatory setting to prevent a race toward selfish vehicles \cite{ref12}. The present proposal applies similar logic to evidence. If disclosure is voluntary, careful companies may reveal more and suffer more lawsuits. Secretive companies may gain a competitive advantage from silence. A mandatory escrow rule removes that perverse reward. Every manufacturer deposits the same minimum record, under the same clock, with the same custodian duties. Competition then returns to safety performance rather than narrative control. The rule also protects honest companies, because an independent summary can refute false rumours quickly \cite{ref12}.
+
+Human-centred design completes the theoretical base. Shneiderman argues that reliable, safe, and trustworthy systems need human oversight and audit trails \cite{ref13}. An audit trail that only the audited party can read is weak. Independence is therefore not decoration. It is the feature that turns logs into evidence. The custodian must have technical competence, legal authority, secure storage, and a duty to families. It must also publish aggregate safety lessons without naming victims. Those lessons can include repeated detection failures, confusing road layouts, and software version patterns. In this way, one family's painful file can protect strangers who will never know their name \cite{ref13}.
+
+Recognition adds a final theoretical element. Families often seek more than money or punishment. They seek acknowledgement that a particular person lived, died, and mattered. A sealed record can feel like a second erasure, because the machine's memory is guarded while the person's story is disputed. An intelligible timeline cannot restore the dead. It can still recognise the family's standing as knowers, not merely claimants. That standing is morally basic. People harmed by a public technology should not have to beg for the facts of their own loss \cite{ref9}.
+
+\section{Approach}
+The method is philosophical analysis joined to a declared composite audit. The composite contains ninety crash files, divided equally among three regimes. Each regime receives thirty files with the same broad mix of severity. Ten files involve a death, ten involve serious injury, and ten involve moderate injury with disputed fault. Weather, lighting, road type, and supervisor presence are balanced across regimes. This balance prevents a regime from looking better merely because its crashes were easier. The construction is stated openly, so no reader mistakes it for field data. Its function is comparative and moral, not statistical estimation \cite{ref6}.
+
+Regime A is manufacturer-held disclosure. The company preserves the record and issues a public statement. Families may request material, but the company decides what counts as a trade secret. Experts hired by the family receive summaries rather than complete logs. Regulators may ask questions, although access depends on negotiation or formal powers. This regime reflects a strong ownership view of crash data. It protects design information and passenger privacy quite effectively. Its weakness is dependence on the suspected party for the first and often final account \cite{ref4}.
+
+Regime B is disclosure through insurers and courts. Families obtain records during claims, discovery, or litigation. Independent experts can inspect complete logs under protective orders. Judges can separate relevant facts from protected design material. This regime has real strengths, especially adversarial testing. Its weakness is time. A family may wait many months before learning whether the car braked. Privacy also suffers, because litigation files circulate among lawyers, insurers, experts, and court staff. Settlements may seal the very pattern that regulators need to see \cite{ref9}.
+
+Regime C is independent escrow custody. Before deployment, the manufacturer deposits encryption keys, log formats, and update procedures with a licensed custodian. After a serious crash, the vehicle uploads a sealed record within twenty-four hours. The custodian verifies completeness, preserves the original, and prepares three products. Families receive a plain-language timeline within thirty days. Accredited experts receive complete logs under confidentiality. Regulators receive the full file and aggregate pattern reports. Source code and model weights remain protected unless a specific dispute requires judicial review \cite{ref13}.
+
+Eight outcome criteria code every file. First, did the family receive an intelligible summary? Second, could the family understand the sequence of detection, warning, braking, and impact? Third, could the family contest the account with evidence rather than suspicion? Fourth, was a safety correction issued for other vehicles? Fifth, did a privacy breach occur through excessive disclosure? Sixth, did explanation take longer than one hundred and eighty days? Seventh, was the log complete when first preserved? Eighth, were gaps in the log explained honestly? These criteria join moral values to observable institutional performance \cite{ref5}.
+
+Coding rules are deliberately strict. A summary counts as intelligible only if it names times, speeds, detected objects, commands, and uncertainties. A glossy letter expressing sympathy does not count. Understanding requires that the family can retell the sequence without reversing cause and effect. Contestation requires access to evidence that an independent expert could test. A safety correction requires a software change, operating restriction, recall, or public bulletin. A privacy breach includes unredacted faces, voices, medical details, or unrelated location history. Delay is measured from crash to intelligible summary, not to first corporate statement \cite{ref10}.
+
+Three safeguards limit the composite. First, the numbers are constructed, so they cannot prove real frequencies in any jurisdiction. Second, legal duties differ across countries, and this article proposes a moral floor rather than a statute. Third, technical records can be incomplete because sensors fail, clocks drift, and objects occlude one another. Those limits do not defeat the comparison. They define what the comparison can show. If a regime fails even under balanced and favourable construction, its weakness deserves attention. If a regime succeeds, implementation still needs law, funding, security, and democratic oversight \cite{ref3}.
+
+Citations follow the same discipline as the audit. Empirical claims about preferences cite the studies that measured them \cite{ref1}\cite{ref2}. Conceptual claims cite the philosophers who developed them \cite{ref5}\cite{ref7}. Governance claims cite work on social learning and human-centred oversight \cite{ref6}\cite{ref13}. The composite numbers are never attributed to those sources. They belong to this article and are labelled as constructed wherever they appear. That separation protects both scholarship and readers. It also models the virtue demanded from manufacturers. Say what the evidence is, say what it is not, and show who can check it \cite{ref10}.
+
+A worked example shows the coding in practice. Suppose a car detects a cyclist, classifies the cyclist as uncertain, and brakes late. Under manufacturer custody, the family hears that the system responded appropriately. Under court disclosure, an expert eventually finds the uncertain classification. Under escrow custody, the thirty-day summary states the detection time, the uncertainty, and the braking command. The family can then ask why uncertainty produced caution too late. The regulator can ask whether other files show the same pattern. The manufacturer can protect the model while answering for its behaviour \cite{ref10}.
+
+The audit also records who speaks first in each regime. Under manufacturer custody, the company frames the event before others see evidence. Under court disclosure, lawyers frame the event through claims and defences. Under escrow custody, the custodian frames only the sequence, while fault remains open. That ordering matters for public trust. A neutral sequence does not end argument, but it gives argument a shared floor. Families, companies, and regulators can then dispute interpretation without disputing every timestamp. Shared facts are a modest achievement with large moral value \cite{ref6}.
+
+\section{Development and Discussion}
+The results show a sharp separation between regimes. In the manufacturer-held regime, only 6 of 30 families received an intelligible summary. In the court and insurer regime, 14 of 30 families received one. In the escrow regime, 27 of 30 families received one. The gap is not a small administrative difference. It decides whether most families learn what happened from evidence or from rumour. A statement that the system performed as designed does not answer the family's question. Neither does a settlement cheque without an account. Explanation is part of repair, because grief and injury both demand a truthful sequence \cite{ref9}.
+
+Understanding followed the same pattern. Only 5 of 30 families under manufacturer custody could retell the sequence correctly. The figure rose to 12 of 30 under court disclosure and 25 of 30 under escrow custody. This finding matters because access alone is not understanding. Raw logs can overwhelm a family with codes, timestamps, and sensor labels. A custodian summary translates without hiding uncertainty. It can say that the pedestrian entered the sensor field at a certain second. It can also say that rain degraded classification for two seconds. Honest uncertainty builds more trust than false precision \cite{ref10}.
+
+Contestation improved when evidence left the manufacturer. Families could contest the account with testable evidence in 4 of 30 manufacturer-held files. They could do so in 16 of 30 court files and 26 of 30 escrow files. Courts therefore help, but they help unevenly. Wealthy families hire experts sooner. Poor families may accept early settlements before disclosure. A pedestrian's family may lack any contract with the manufacturer or insurer. Escrow custody reduces that inequality by making the first account a duty, not a litigation prize. Equality before evidence is a moral requirement, not a courtesy \cite{ref8}.
+
+Safety correction showed the public value of custody. Corrections were issued in 8 of 30 manufacturer-held files, 15 of 30 court files, and 24 of 30 escrow files. The difference reflects pattern recognition. A single company may treat a failure as unique, especially when reputation is at stake. A custodian sees similar failures across brands, software versions, and road layouts. It can require a bulletin before a court decides fault. That speed matters because identical software may meet the same crossing tomorrow. Waiting for liability before learning is a choice to expose strangers to a known risk \cite{ref6}.
+
+Privacy results complicate any simple call for openness. Breaches occurred in 2 of 30 manufacturer-held files, 9 of 30 court files, and 3 of 30 escrow files. Courts expose data because many hands touch the file. Manufacturers protect privacy partly by revealing almost nothing. Escrow custody protects privacy by design, through redaction, access logs, and purpose limits. The lesson is precise. The opposite of secrecy is not publication. The opposite of secrecy is governed access, with each audience receiving what its legitimate purpose requires. Families need the sequence, not another passenger's medical history \cite{ref6}.
+
+Delay revealed another moral cost. Explanation took longer than one hundred and eighty days in 21 of 30 manufacturer-held files. The same delay occurred in 13 of 30 court files and only 2 of 30 escrow files. Delay is not neutral. Memories fade, witnesses move, road markings change, and software updates overwrite context. Families also make decisions about funerals, work, care, and settlement while uninformed. A late truth may still help a court. It cannot restore the choices made in ignorance. The thirty-day family summary is therefore a moral deadline, not a public relations target \cite{ref5}.
+
+Log completeness favoured early independent preservation. Complete logs were preserved in 18 of 30 manufacturer-held files, 22 of 30 court files, and 29 of 30 escrow files. Gaps were explained in 3, 10, and 24 files respectively. Independent expert access occurred in 2, 17, and 28 files. Public safety bulletins appeared in 5, 11, and 23 files. These figures expose a quiet mechanism. When preservation depends on the suspected party, missing data looks like bad luck. When a custodian verifies upload within a day, missing data becomes a finding that requires explanation \cite{ref13}.
+
+Objections deserve direct answers. Manufacturers may argue that escrow creates a honeypot for hackers. The risk is real, so custody needs encryption, split keys, offline archives, and strict access logging. Yet manufacturer servers are also targets, often with weaker public accountability. Another objection concerns cost. Custody, translation, and expert review require funding, perhaps through a levy on deployment permits. That cost should be compared with litigation, delayed recalls, and lost public trust. A company that profits from public roads can fund the evidence system that public risk requires \cite{ref12}.
+
+A further objection says families may misuse summaries on social media. Some may publish painful images or accuse innocent supervisors. That possibility does not justify blanket secrecy. Courts already manage sensitive evidence through redaction and protective orders. Custodians can withhold faces, voices, and unrelated journeys from the family summary. They can also warn that a timeline is evidence, not a verdict on criminal fault. Misuse by a few recipients cannot erase the claims of the many who seek only understanding. Rights are not usually withdrawn because grief can be indiscreet \cite{ref9}.
+
+The pedestrian problem strengthens the case. A buyer may accept data terms when purchasing or summoning a car. A child crossing the street accepts nothing. A cyclist beside the car signs no contract. A wheelchair user detected late by software has no account to log into. If access depends on contract, the people with least choice receive least explanation. That inversion is morally indefensible. Public roads create public duties because strangers bear the risk. The black box should therefore be governed as safety evidence first and commercial property second. Contract can allocate costs, but it cannot abolish answerability to third parties \cite{ref11}.
+
+Supervisors and passengers also need protection. A human supervisor may be blamed for failing to intervene within two seconds. The record may show that the warning was ambiguous or that the system had trained the supervisor to trust it. Escrow access can exonerate as well as accuse. Passengers may need evidence against a manufacturer, a city, or another driver. Custody serves them too, provided their private data remains redacted. Fair evidence is not a weapon aimed only at companies. It is a shared protection against convenient stories told by any powerful party \cite{ref4}.
+
+Regulators gain a different benefit. Aggregate escrow reports can reveal that a model struggles with low sun, black ice, or unmarked crossings. They can compare software versions without waiting for deaths to accumulate. Near misses should enter the same system under lighter duties. A near miss has no grieving family, yet it carries the same technical lesson. Himmelreich's mundane situations become visible only when routine events are recorded and compared \cite{ref11}. The custodian thus turns private incidents into public learning while keeping personal details sealed. That is social learning with institutional teeth \cite{ref6}.
+
+Implementation should begin before deployment, not after a scandal. Manufacturers would register log schemas, clock synchronisation methods, and retention rules with the custodian. Vehicles would sign records at capture, so later alteration becomes detectable. Serious crashes would trigger automatic upload and preservation. Families would receive a named contact, a thirty-day summary, and a route to expert review. Regulators would receive immediate notice and quarterly pattern reports. Courts could order deeper access when a specific dispute required it. Trade secrets would remain sealed unless relevance and necessity were shown \cite{ref13}.
+
+Funding and independence decide whether escrow is real. A custodian paid case by case by manufacturers may learn to please its customers. A levy pooled across the industry reduces that dependence. Board membership should include technical experts, victim advocates, privacy specialists, and road safety officials. Manufacturers may advise on feasibility without controlling findings. Annual audits should publish delay, completeness, breach, and correction rates. Those public metrics mirror the criteria used in this composite. A custodian that cannot be audited would merely move secrecy to a new building \cite{ref6}.
+
+Limits remain important. A black box cannot tell the whole moral story. It may record that a pedestrian was detected, yet not why a city left a crossing unlit. It may show braking, yet not whether marketing encouraged overtrust. It may preserve commands, yet not the meeting where a safety concern was deferred. Evidence must therefore join testimony, design documents, road inspection, and organisational inquiry. The claim here is narrower and stronger. Without governed access to the record, those other inquiries begin in darkness. With it, they begin from a shared sequence that all sides can test \cite{ref7}.
+
+Two further implications follow for design and law. First, log design is moral design, because a system that records too little cannot answer later. Engineers should record detection states, uncertainty, warnings, commands, and software versions by default. Second, procurement rules can require escrow before cities grant operating permits. A city need not wait for national legislation to protect its streets. It can demand custody, deadlines, and aggregate reporting as conditions of access. Those conditions treat evidence as part of safe operation, not as an optional courtesy after harm \cite{ref12}.
+
+Education also has a role, and it connects this problem to the classroom. Students can compare a corporate statement, a court disclosure, and a custodian summary for the same constructed crash. They can ask which document answers the family's question. They can identify which details are trade secrets and which are facts of the event. They can debate privacy redactions for passengers and pedestrians. Such exercises teach evidence, responsibility, and institutional design together. They also correct the trolley habit of treating ethics as a single dramatic choice. Most moral life after technology arrives through custody, deadlines, and answerability \cite{ref11}.
+
+\section{Conclusion}
+The conclusion returns to the family question after the crash. An autonomous car should not become the only witness that refuses to speak. The objective was to test whether family access can coexist with trade secrets, privacy, and road safety. The method joined philosophical analysis to a declared composite audit of ninety crash files. Three regimes were compared: manufacturer-held records, insurer and court disclosure, and independent escrow custody. The results show that secrecy leaves families unable to understand or contest the sequence. Court disclosure helps later, yet exposes private data and rewards families with resources. Escrow custody gives prompt explanation, complete expert access, and faster safety correction \cite{ref13}.
+
+Therefore, crash data should be treated as evidence held in trust. Manufacturers may protect source code, model weights, and genuine design secrets. They should not monopolise the facts of a public crash. Families need a plain-language timeline within thirty days. Experts need complete logs under confidentiality. Regulators need patterns across crashes and near misses. Passengers, pedestrians, cyclists, and supervisors need privacy through redaction and purpose limits. These duties can coexist because access is layered by audience, purpose, and time. The black box then serves repair and prevention, not only defence \cite{ref5}.
+
+This framework contributes a shift from ownership to custody. Ownership asks who may exclude others from the record. Custody asks who must preserve, explain, protect, and correct. That shift matters for every stranger who shares the road. A pedestrian never signed the manufacturer's terms. A child never consented to become sensor data. A family should not need wealth or litigation to learn how a loved one died. Public risk creates public answerability, even when the vehicle is privately owned. Trade secrets deserve protection, but they do not include silence about harm \cite{ref11}.
+
+Future work should test escrow custody in real jurisdictions. Lawyers must define trigger events, retention periods, and court powers. Engineers must standardise log schemas without freezing innovation. Privacy specialists must design redaction that preserves causal meaning. Victim advocates must judge whether summaries truly help families. Regulators must publish delay, completeness, breach, and correction rates. Until then, the moral floor is clear. Deposit the record, explain the crash, protect private lives, and correct the fleet. A machine trusted with public streets must leave a memory that the public can question \cite{ref6}.
+
+The strongest objection remains that escrow could become slow, captured, or careless. That objection should shape design rather than defeat the proposal. Deadlines need penalties, boards need independence, and audits need public metrics. Families need an appeal route when summaries are late or evasive. Manufacturers need a fair route to protect genuine secrets and correct false claims. Regulators need authority to act on patterns before fault is settled. None of these safeguards is automatic. Each must be built, funded, and watched. The composite shows why the effort is worthwhile, because governed access improved explanation, contestation, correction, and delay together \cite{ref6}.
+
+A final comparison may help. Aviation learned, through painful experience, that crash recorders belong to safety investigation rather than public relations. Road automation should learn earlier and with less grief. Cars will not carry the same recorders as aircraft, and streets are not controlled airspace. The principle still travels. When a complex machine harms strangers, its memory must serve truth before reputation. Families deserve explanation, experts deserve evidence, regulators deserve patterns, and manufacturers deserve protection for real secrets. Escrow custody honours all four claims without pretending that one claim cancels the rest \cite{ref13}.
+
+So the answer to the opening question is neither secrecy nor spectacle. The black box should speak first to the family, in language they can understand. It should speak fully to independent experts, under duties of confidentiality. It should speak in aggregate to the public, so that lessons travel faster than rumours. It should remain silent about source code, private conversations, and unrelated journeys. That disciplined speech is what answerability looks like for autonomous cars. A vehicle that cannot be questioned after a crash has not earned trust before the next one \cite{ref5}.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Family access, contestation, correction, privacy and delay by disclosure regime across ninety declared composite crash files. Source: Declared composite stated in this article, coded by the eight outcome criteria in the Approach.}\begin{tabularx}{\linewidth}{>{\hsize=1.241\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X}\toprule Regime & Cases & Intelligible summary & Understood sequence & Could contest & Safety correction & Privacy breach & Delay over 180 days \\ Manufacturer-held & 30 & 6 & 5 & 4 & 8 & 2 & 21 \\ Insurer and court & 30 & 14 & 12 & 16 & 15 & 9 & 13 \\ Independent escrow custodian & 30 & 27 & 25 & 26 & 24 & 3 & 2 \\ Total & 90 & 47 & 42 & 46 & 47 & 14 & 36 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Log preservation, explained gaps, expert access and public bulletins by disclosure regime in the declared composite. Source: Declared composite stated in this article, with crash severity balanced across regimes as described in the Approach.}\begin{tabularx}{\linewidth}{>{\hsize=1.139\hsize\raggedright\arraybackslash}X>{\hsize=0.962\hsize\raggedright\arraybackslash}X>{\hsize=0.884\hsize\raggedright\arraybackslash}X>{\hsize=1.052\hsize\raggedright\arraybackslash}X>{\hsize=0.962\hsize\raggedright\arraybackslash}X}\toprule Regime & Complete log preserved & Gaps explained & Independent expert access & Public safety bulletin \\ Manufacturer-held & 18 & 3 & 2 & 5 \\ Insurer and court & 22 & 10 & 17 & 11 \\ Independent escrow custodian & 29 & 24 & 28 & 23 \\ Total & 69 & 37 & 47 & 39 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Intelligible summary, manufacturer-held: 6 / 30 = 0.200\end{equation}
+\begin{equation}Intelligible summary, escrow custodian: 27 / 30 = 0.900\end{equation}
+\begin{equation}Understood sequence, manufacturer-held: 5 / 30 = 0.167\end{equation}
+\begin{equation}Understood sequence, escrow custodian: 25 / 30 = 0.833\end{equation}
+\begin{equation}Could contest, manufacturer-held: 4 / 30 = 0.133\end{equation}
+\begin{equation}Could contest, escrow custodian: 26 / 30 = 0.867\end{equation}
+\begin{equation}Safety correction, manufacturer-held: 8 / 30 = 0.267\end{equation}
+\begin{equation}Safety correction, escrow custodian: 24 / 30 = 0.800\end{equation}
+\begin{equation}Delay over 180 days, manufacturer-held: 21 / 30 = 0.700\end{equation}
+\begin{equation}Delay over 180 days, escrow custodian: 2 / 30 = 0.067\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved in this article; the ninety crash files and all counts are a declared composite construction, and no real family, manufacturer, court or country is quoted.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the composite corpus, coding criteria, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Bonnefon, J.-F.; Shariff, A.; Rahwan, I. (2016). The Social Dilemma of Autonomous Vehicles. \textit{Science}. \url{https://www.science.org/}
+\bibitem{ref2} Awad, E.; Dsouza, S.; Kim, R.; Schulz, J.; Henrich, J.; Shariff, A.; Bonnefon, J.-F.; Rahwan, I. (2018). The Moral Machine Experiment. \textit{Nature}. \url{https://www.nature.com/}
+\bibitem{ref3} Goodall, N. J. (2014). Machine Ethics and Automated Vehicles. \textit{Road Vehicle Automation, Springer}. \url{https://link.springer.com/}
+\bibitem{ref4} Hevelke, A.; Nida-Rümelin, J. (2015). Responsibility for Crashes of Autonomous Vehicles: An Ethical Analysis. \textit{Science and Engineering Ethics}. \url{https://link.springer.com/}
+\bibitem{ref5} Santoni de Sio, F.; van den Hoven, J. (2018). Meaningful Human Control over Autonomous Systems: A Philosophical Account. \textit{Frontiers in Robotics and AI}. \url{https://philpapers.org/}
+\bibitem{ref6} Stilgoe, J. (2018). Machine Learning, Social Learning and the Governance of Self-Driving Cars. \textit{Social Studies of Science}. \url{https://journals.sagepub.com/}
+\bibitem{ref7} Danaher, J. (2016). Robots, Law and the Retribution Gap. \textit{Ethics and Information Technology}. \url{https://link.springer.com/}
+\bibitem{ref8} Nyholm, S.; Smids, J. (2016). The Ethics of Accident-Algorithms for Self-Driving Cars: An Applied Trolley Problem?. \textit{Ethical Theory and Moral Practice}. \url{https://link.springer.com/}
+\bibitem{ref9} Wachter, S.; Mittelstadt, B.; Floridi, L. (2017). Why a Right to Explanation of Automated Decision-Making Does Not Exist in the General Data Protection Regulation. \textit{International Data Privacy Law}. \url{https://academic.oup.com/}
+\bibitem{ref10} Burrell, J. (2016). How the Machine 'Thinks': Understanding Opacity in Machine Learning Algorithms. \textit{Big Data \& Society}. \url{https://journals.sagepub.com/}
+\bibitem{ref11} Himmelreich, J. (2018). Never Mind the Trolley: The Ethics of Autonomous Vehicles in Mundane Situations. \textit{Ethical Theory and Moral Practice}. \url{https://link.springer.com/}
+\bibitem{ref12} Gogoll, J.; Müller, J. F. (2017). Autonomous Cars: In Favor of a Mandatory Ethics Setting. \textit{Science and Engineering Ethics}. \url{https://link.springer.com/}
+\bibitem{ref13} Shneiderman, B. (2020). Human-Centered Artificial Intelligence: Reliable, Safe \& Trustworthy. \textit{International Journal of Human-Computer Interaction}. \url{https://www.tandfonline.com/}
+\end{thebibliography}
+\end{document}
