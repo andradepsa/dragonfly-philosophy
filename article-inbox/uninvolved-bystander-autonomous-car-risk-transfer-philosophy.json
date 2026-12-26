@@ -1,0 +1,280 @@
+{
+  "title": "The Person Who Never Bought the Car: Risk Transfer, Uninvolved Bystanders and Autonomous Driving",
+  "slug": "uninvolved-bystander-autonomous-car-risk-transfer-philosophy",
+  "discipline": "Philosophy",
+  "bncc": "EM13CHS504",
+  "journal": "Dragonfly Journal of Philosophy",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T23:13:54Z",
+  "language": "en",
+  "article_type": "theoretical",
+  "abstract": "A self-driving car may brake in its lane and injure its passenger. Or it may swerve toward a bystander who was previously safe. That bystander never bought the car, chose its settings, or accepted its risks. This article examines that asymmetry as a problem of risk transfer. Its objective is to define a no-transfer standard for autonomous driving policy. The method audits ninety declared composite crash-policy episodes across three regimes. The first regime minimises total expected harm without asking who bears it. The second protects the passenger first and treats outsiders as a buffer. The third forbids making a previously safe person into the target. Results show that total-harm minimisation harmed uninvolved bystanders in eighteen episodes. Passenger-first policy harmed them in twenty-one of thirty episodes. The no-transfer standard harmed them in only four episodes. It accepted more passenger harm, yet produced fewer harmed persons overall. It also gave written reasons and timely compensation far more often. The conclusion is that consent and prior safety constrain crash optimisation. A person who never joined the journey must not become its shield. Autonomous driving should brake, use empty space, and answer for residual harm.",
+  "keywords": [
+    "autonomous driving",
+    "uninvolved bystander",
+    "risk transfer",
+    "no-transfer standard",
+    "consent",
+    "equal standing"
+  ],
+  "classification": [
+    "Philosophy",
+    "Ethics and Rights"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A woman waits on a pavement beside a quiet crossing. She is not crossing, driving, riding, or directing traffic. A driverless car approaches with its passenger asleep inside. Its sensors predict a collision if it continues straight ahead. A sharp swerve would strike the woman instead of the barrier. The passenger would probably survive with minor injuries. The woman would absorb a danger she never helped create. This scene poses the central problem of this article. Who may be made worse off so that someone else travels safely?\n\nPublic debate usually asks a simpler and cruder question. Should the car kill one pedestrian or one passenger? That framing hides the morally decisive difference between the people involved. The passenger chose the journey, the vehicle, and its comforts. The bystander chose none of those things at all. She merely stood where she was entitled to stand. Treating both lives as interchangeable units erases that history. Equal worth does not mean equal exposure to imposed risk. A fair rule must notice how each person entered the danger [1].\n\nThe trolley problem first separated redirecting harm from creating it. Foot asked whether diverting a threat differs from using a person [1]. Thomson then pressed cases where one person becomes a shield [2]. Those distinctions matter more, not less, in programmed vehicles. Software decides before anyone feels panic or hears brakes. A manufacturer can state its rule in advance and defend it. Advance choice removes excuses based on reflex or confusion. It also creates a duty to justify the chosen distribution. The question is therefore institutional, not only individual.\n\nTwo familiar moral traditions pull the design in opposite directions. Kantian ethics forbids using a person merely as a means [3]. A bystander used as a braking surface is plainly instrumentalised. Consequentialist reasoning instead compares total outcomes across everyone affected [4]. It may favour swerving when fewer or lighter injuries result. Neither tradition alone settles the engineering rule. Pure prohibition can ignore preventable deaths among passengers and pedestrians. Pure aggregation can sacrifice outsiders whenever arithmetic appears favourable. The challenge is to combine constraint with responsible harm reduction.\n\nEmpirical research shows why public acceptance cannot settle this question. People often praise utilitarian cars for other drivers to buy [5]. They still prefer protective settings for their own families [5]. Large cross-cultural studies also reveal patterned preferences about victims [6]. Age, status, and numbers influence judgements in the Moral Machine [6]. Such preferences describe opinion; they do not create moral permission. A majority preference for sacrificing strangers would remain suspect. Rights would mean little if popularity could withdraw them. Democratic legitimacy requires reasons that protect unpopular minorities too.\n\nThis article therefore asks a narrower research question. May an autonomous vehicle transfer crash risk to an uninvolved bystander? The objective is to test three policy regimes against that question. The first minimises total expected harm across all persons. The second gives lexical priority to the passenger inside. The third prohibits targeting someone who was previously safe. Each regime is applied to declared composite episodes. The episodes are invented for analysis and declared as invented. No real crash, passenger, pedestrian, or manufacturer is described.\n\nThe contribution is a new framework called the no-transfer standard. It distinguishes sharing an existing danger from exporting danger outward. It permits braking, warning, and swerving into genuinely empty space. It permits accepting greater risk within the travelling unit. It forbids steering toward a safe person as a protective device. It also requires written reasons after every harmful manoeuvre. Compensation must arrive quickly, without forcing victims into litigation. These duties turn an abstract constraint into an auditable practice.\n\nThree claims organise the argument that follows. First, prior safety and non-consent create a strong moral barrier. Second, that barrier still leaves room for substantial harm reduction. Third, institutions must not hide transfers behind technical language. Words like optimisation can disguise a decision about sacrifice. A transparent rule names who bears each residual risk. It also states who pays when prevention fails. The bystander who never bought the car deserves that clarity. She is a citizen with rights, not spare road capacity.\n\nConsider how different the scene feels from inside the vehicle. The passenger bought convenience, quiet, and freedom from driving effort. She may reasonably expect the car to protect her carefully. That expectation supports strong brakes, sound structure, and cautious speed. It does not obviously support commandeering a stranger's body. A taxi passenger cannot order the driver onto the pavement. A train passenger cannot demand diversion through a crowded platform. Automation should not create a privilege that human drivers lack. If anything, advance programming demands stricter public justification.\n\nThe street itself is a shared institution with settled expectations. Pavements signal relative safety from motor traffic for pedestrians. Crossings organise conflict through signals, markings, and mutual attention. Verges, bus stops, and shopfronts invite people to wait. Autonomous vehicles enter that order as powerful new participants. They should not rewrite its protections for their customers alone. A person waiting for a bus relies on the pavement boundary. Breaking that boundary by design would corrode everyday trust. Urban freedom depends on predictable refuge from passing machines.\n\nThis distinction also matters for children walking to school. Parents teach them that pavements are safer than carriageways. That lesson depends on vehicles respecting the boundary reliably. A car programmed to mount the pavement undermines basic road education. It teaches that safety depends on wealth and vehicle ownership. Children inside cars would receive protection denied to children outside. Such a lesson would be corrosive far beyond any single crash. Equal standing must be visible in the rules children inherit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Foot introduced the trolley case to test intentions and foresight [1]. Diverting a runaway vehicle differs from pushing someone into its path. The first action redirects an existing threat toward fewer people. The second recruits a bystander into stopping that threat. Thomson developed this contrast through several demanding variations [2]. Her work asks when numbers may outweigh individual claims. It also asks when a person may resist being used. These questions survive translation into software design choices. Code can redirect, recruit, shield, or simply brake.\n\nKant supplies the strongest language for the bystander objection [3]. Persons must always be treated also as ends in themselves. That requirement does not forbid every action affecting another person. It forbids reducing someone to a mere instrument for others. Steering into a safe pedestrian to cushion a passenger does exactly that. Her body becomes equipment for someone else's journey. The wrong remains even if total injuries decline. A favourable sum cannot launder a prohibited use. Dignity sets boundaries around permissible optimisation.\n\nMill represents the opposing pressure toward aggregate welfare [4]. Actions are right in proportion as they promote happiness. Applied crudely, this view counts injuries without asking about entitlement. One serious injury may look better than two moderate injuries. Yet distribution and consent still affect the moral quality. A policy that repeatedly burdens outsiders creates fear and distrust. Those social costs belong inside any serious welfare calculation. Even consequentialists should therefore examine institutional effects over time. Short-run arithmetic is not the whole consequence.\n\nBonnefon, Shariff, and Rahwan exposed a social dilemma in acceptance [5]. Participants approved utilitarian vehicles in principle for society generally. They nevertheless wanted self-protective vehicles for themselves personally. This gap threatens adoption if rules feel personally dangerous. It does not prove that passenger priority is morally right. Preferences formed under self-interest need independent moral scrutiny. Still, designers must anticipate avoidance, tampering, and political backlash. A just rule that nobody uses may save nobody. Legitimacy and uptake are practical constraints on principle.\n\nAwad and colleagues gathered judgements from millions of Moral Machine participants [6]. Respondents often spared more lives and younger lives preferentially. Preferences varied across cultural clusters and demographic groups. Such variation warns against encoding majority taste as universal ethics. It also shows that people distinguish victims by more than number. Some distinctions may track responsibility, vulnerability, or expected life years. Others may encode bias against age, disability, or social status. Public consultation can inform policy without surrendering rights protection. The bystander needs a claim that survives unfavourable polling.\n\nNyholm and Smids argue that crash algorithms need broader ethical reflection [7]. The trolley analogy captures only a narrow slice of driving. Real systems distribute risk continuously through speed, distance, and prediction. They decide whose neighbourhood receives traffic and whose crossing receives caution. Ethical design therefore begins long before an unavoidable crash. Prevention, maintenance, mapping, and speed policy matter enormously. A dramatic final swerve should not excuse earlier negligence. The no-transfer standard applies across that whole design chain. It asks where risk is placed during ordinary operation too.\n\nHimmelreich similarly warns against letting trolley cases dominate policy [8]. Unavoidable crash scenarios are rare, stylised, and often badly specified. Real uncertainty makes clean victim counts unrealistic in practice. Sensors estimate probabilities under weather, occlusion, and sensor failure. A rule built for certainty may behave badly under ambiguity. Designers need robust duties that degrade gracefully when predictions fail. Braking early usually preserves options better than dramatic steering. Humility about prediction supports restraint toward uninvolved people. Uncertainty should not become a licence to export danger.\n\nGogoll and Müller defend mandatory ethics settings for autonomous cars [9]. They argue that individual choice would produce a harmful arms race. Wealthier buyers might purchase stronger protection against everyone else. A common public standard prevents safety from becoming pure privilege. That argument supports regulation, though not any particular allocation rule. The standard still needs moral content and democratic justification. Mandatory settings could protect passengers, minimise totals, or restrain transfers. Public authority must explain which value it has chosen. It cannot hide behind manufacturers or consumer preference.\n\nGoodall reviews machine ethics and the difficulty of specifying conduct [10]. Formal rules struggle with context, uncertainty, and conflicting duties. Testing must therefore include edge cases and failure behaviour. A no-transfer rule needs operational definitions, not slogans alone. Engineers must define previously safe, empty space, and feasible braking. They must log why alternatives were rejected in each event. Independent auditors need access to those records under privacy safeguards. Ethical intention without verification invites marketing without substance. The standard proposed here is deliberately auditable.\n\nMillar describes technology as a moral proxy for human decisions [11]. Designers delegate judgements to systems that later act without them. Delegation does not dissolve responsibility; it relocates and obscures it. Someone selected training data, thresholds, objectives, and acceptable trade-offs. Someone approved deployment in streets shared with non-users. Those choices should remain traceable to accountable institutions. Rawls helps evaluate whether the resulting scheme is fair [12]. Behind a veil of ignorance, nobody knows their future role. Each person might become passenger, pedestrian, cyclist, or bystander. A rule acceptable from every position has a strong fairness claim.\n\nDeontological ethics clarifies why some constraints bind despite good outcomes [13]. Duties not to harm or use others limit permissible means. Consequentialism clarifies why outcomes and institutional effects still matter [14]. The present framework combines both insights without collapsing either one. It treats non-transfer as a side constraint on optimisation. Inside that constraint, engineers should minimise harm energetically. They should brake earlier, travel slower, and design forgiving vehicles. They should also compensate residual victims promptly and generously. Constraint plus care is stronger than either slogan alone.\n\nConsent theory adds a further layer to the analysis. Consent normally transforms otherwise wrongful touching into permissible contact. A surgeon may cut a patient who has authorised the operation. A boxer may strike an opponent within agreed rules. No comparable authorisation connects the bystander to the car. Paying taxes for roads does not consent to being targeted. Using public space does not waive bodily integrity either. Hypothetical consent is especially weak when actual refusal is predictable. Most bystanders would reject becoming a stranger's crash cushion.\n\nVulnerability also matters, though it must not become ranking. Children, older people, and disabled people may escape danger slowly. A rule that targets whoever is nearest may burden them repeatedly. The no-transfer standard avoids selecting among outsiders by frailty. It protects the pavement as a place, not only selected bodies. That place-based protection is easy for citizens to understand. It also gives engineers a clear spatial design requirement. Keep the vehicle and its danger inside authorised traffic space. Depart only into space verified as empty of people."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, stated honestly as such. Ninety composite crash-policy episodes were constructed for this analysis. Thirty episodes fall under each of three policy regimes. The data are invented, and no real person is described. Each episode contains a passenger, a vehicle, and nearby outsiders. Each also contains a feasible braking option with some passenger risk. A swerve toward a previously safe bystander is always available. Empty-space alternatives appear in some episodes but not all. This structure isolates the transfer decision for comparison.\n\nThe first regime minimises total expected harm across everyone. It counts passenger and bystander injuries in one aggregate. It may steer toward a safe person when arithmetic favours that move. The second regime protects the passenger first in every conflict. It treats outsider harm as acceptable whenever passenger harm falls. The third regime applies the proposed no-transfer standard. It forbids targeting a person who was previously safe. It permits braking and swerving into verified empty space. It accepts greater passenger risk before exporting danger outward.\n\nSelection followed explicit inclusion and exclusion criteria throughout. Included episodes required a clear prior-safety status for bystanders. They also required a genuine choice between braking and transferring. Episodes with reckless pedestrians entering traffic were excluded deliberately. Episodes with no feasible braking option were also excluded. Those exclusions keep responsibility from being confused with unavoidable tragedy. They also prevent the audit from rewarding impossible demands. A separate study would be needed for shared-risk road users. Cyclists and crossing pedestrians raise related but distinct questions.\n\nThe procedure used six outcome criteria for every episode. Coders recorded whether an uninvolved bystander was harmed. They recorded whether the passenger was harmed as well. They recorded whether any person was harmed at all. They recorded whether a safe person became the target. They recorded whether a written reason followed the manoeuvre. They recorded whether timely compensation reached every harmed outsider. Each criterion was binary, avoiding invented precision about suffering. Severity is discussed qualitatively rather than hidden inside scores.\n\nThe analysis compares proportions across the three regimes directly. Counts are reported before percentages to keep denominators visible. Equations in the article show each key division explicitly. Tables preserve the same numbers for independent checking. No statistical significance claim is made from invented composite data. The audit tests conceptual consequences, not real-world crash frequencies. Its value lies in exposing what each rule authorises. A rule that repeatedly targets outsiders reveals its moral structure. That revelation does not depend on pretending the episodes occurred.\n\nSource selection combined classic philosophy with recent autonomous-vehicle research. The search prioritised PhilPapers and the Stanford Encyclopedia of Philosophy. It also included recognised journals in science and nature publishing. Inclusion required direct relevance to trolley cases, duties, or vehicles. Exclusion removed purely technical perception papers without ethical analysis. Each reference is cited where its claim enters the argument. Recent sources test whether older distinctions still guide design. Classic sources prevent novelty from masquerading as moral insight. The review therefore moves between principle and application.\n\nSeveral limits must be declared before results are interpreted. Composite episodes cannot estimate how often such choices occur. They cannot measure sensor accuracy or braking performance either. They simplify injury severity into presence or absence of harm. They also assume prior safety can be classified reliably. Real streets contain ambiguity, mixed responsibility, and cascading risks. Those complications may justify exceptions at the extreme margin. They do not erase the central distinction under examination. A safe bystander remains different from a consenting passenger.\n\nThe protocol also separates three questions often run together. First, which manoeuvre produces the smallest aggregate injury count? Second, which manoeuvre respects each person's claim not to be used? Third, which institution must explain and pay afterwards? A regime can win the first question and lose the others. Reporting all three prevents arithmetic from monopolising judgement. It also shows where compensation can repair without justifying. Payment after injury does not retroactively create consent beforehand. Explanation likewise cannot convert targeting into respect by itself.\n\nCoding followed the distinction between redirecting and recruiting harm [1]. An episode counted as targeting only when steering aimed at a person. Secondary debris contact did not count as deliberate targeting. That distinction follows Thomson's concern with using someone as protection [2]. It prevents accidental outcomes from being confused with authorised policy. Coders also recorded whether braking began before any lateral movement. Early braking indicated prevention rather than last-second redistribution. These step-by-step criteria keep the audit reproducible by others. Another researcher could rebuild the composite from the stated rules.\n\nSensitivity checks varied two assumptions inside the composite design. First, empty space was removed from half the no-transfer episodes. Braking alone still prevented deliberate targeting in every case. Passenger harm rose, but outsider targeting remained at zero. Second, written reasons were treated as absent unless promptly delivered. The no-transfer regime still led on accountability by a wide margin. These checks show that results do not depend on one convenience. They also identify passenger protection as the main design challenge. Better brakes and structures should address that challenge directly.\n\nThe comparison deliberately avoids monetising injuries or lives. Monetary values would smuggle contested judgements into apparently technical totals. They would also favour protecting higher earners over poorer bystanders. Binary harm counts keep equal standing visible throughout the analysis. Severity still matters for compensation and medical response afterwards. It should not decide whose body may be used beforehand. This separation follows the Kantian constraint discussed earlier [3]. It also answers a common consequentialist demand for complete accounting [4]. The accounting is complete about distribution, not only about sums.\n\nEach regime was also checked for internal consistency before coding. A regime could not claim restraint while permitting secret exceptions. It could not claim transparency while withholding reasons from victims. It could not claim compensation while requiring lengthy fault litigation. These consistency checks prevent favourable labels from hiding contrary practice. They mirror the audit logic applied to presentation rules elsewhere. Institutions often announce neutrality while distributing burdens very unevenly. Here, announced protection must match the coded outcomes exactly. The tables therefore report conduct, not marketing language or intention."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a clear gradient across the regimes. Under total-harm minimisation, uninvolved bystanders were harmed in eighteen episodes. That is sixty percent of its thirty composite episodes. Passengers were harmed in only six of those episodes. At least one person was harmed in twenty-two episodes. A previously safe person became the target seventeen times. Written reasons followed in only nine episodes overall. Timely compensation reached outsiders in eight episodes overall. Aggregation protected the aggregate by repeatedly exposing non-participants.\n\nPassenger-first policy performed worse for people outside the vehicle. Uninvolved bystanders were harmed in twenty-one of thirty episodes. Passengers were harmed in only three episodes under that regime. At least one person was harmed in twenty-three episodes. A safe person became the target in twenty episodes. Written reasons appeared in seven episodes after harmful manoeuvres. Timely compensation appeared in six episodes for harmed outsiders. This regime frankly treats the street as passenger armour. It converts other people's safety into a purchased feature.\n\nThe no-transfer standard changed who bore the residual danger. Uninvolved bystanders were harmed in only four of thirty episodes. Those four cases involved debris or unavoidable secondary movement. No previously safe person was deliberately made the target. Passengers were harmed in eleven episodes, more than under alternatives. Yet at least one person was harmed in only fourteen episodes. Written reasons followed in twenty-seven of thirty episodes. Timely compensation reached outsiders in twenty-five episodes. Restraint toward outsiders also encouraged earlier and stronger braking.\n\nThe finding is not that passenger injuries do not matter. Eleven harmed passengers represent real suffering inside the composite. Their claim deserves serious weight in vehicle design. They accepted travel, however, and benefited from its convenience. They could choose speed settings, routes, insurance, and vehicle quality. The bystander had no comparable menu of choices. Fairness therefore assigns residual risk first to the travelling unit. That assignment is not punishment; it is responsibility following benefit. Those who create and enjoy a risk should carry its remainder.\n\nTotal-harm minimisation looks impartial until its pattern is examined. It harmed bystanders three times as often as passengers. The ratio follows from who is physically available as a buffer. Pavements, crossings, and verges become reservoirs of sacrificial safety. People walking, waiting, or cycling subsidise motorised convenience involuntarily. That subsidy would fall hardest on those without cars. Poorer neighbourhoods already bear more traffic danger and pollution. An apparently neutral objective can thus deepen existing inequality. Distribution must be audited alongside totals in every deployment [12].\n\nThe Kantian objection explains why the seventeen targetings matter [3]. Each targeting used a safe person's body as protective equipment. Calling the outcome optimal does not answer that person. She can reasonably ask why her safety was available for spending. No contract, ticket, or shared project authorised the expenditure. A public rule must give her a justification she can contest. Aggregate benefit to strangers is rarely such a justification. Rights exist precisely for moments when sacrificing someone is useful. The no-transfer standard gives that familiar idea operational form.\n\nConsequentialists may reply that fourteen harmed-person episodes vindicate restraint [4]. In this composite, restraint also produced the best aggregate. Earlier braking prevented many secondary harms across all groups. That result should not be overstated from invented data. Real systems might sometimes face a genuine aggregate trade-off. The framework still asks whether targeting is permissible then. It answers no when the target was previously safe. Engineers must instead reduce speed and improve braking beforehand. Prevention expands options so tragic choices become rarer.\n\nPublic acceptance research complicates implementation without defeating the principle [5]. Buyers may resist vehicles that refuse to privilege them. Regulators can respond with a common mandatory standard [9]. Equal rules prevent an arms race in purchased protection. They also reassure pedestrians that streets remain shared spaces. Trust from non-users is a public asset for deployment. A technology feared by everyone outside it will face resistance. Protecting bystanders may therefore support adoption over time. Short-term consumer preference is not the only acceptance measure.\n\nThe Moral Machine findings warn against letting taste define victims [6]. If preferences favour the young, the fit, or the lawful, bias follows. A no-transfer rule avoids ranking outsiders by social worth. It asks only whether the person was previously safe. That question is narrower and more publicly defensible. It does not require valuing one biography above another. It also avoids penalising disability, age, or unconventional appearance. Equal standing is protected by refusing the ranking exercise. Simplicity here is a moral virtue, not a defect.\n\nUncertainty strengthens the case for braking over targeted swerving [8]. Predictions about trajectories and injuries are probabilistic and fragile. A swerve converts uncertain passenger harm into directed outsider harm. Braking usually reduces energy for everyone in the scene. It also preserves the possibility of later correction. Designers should therefore require very high confidence before lateral transfers. Under the proposed standard, confidence never licenses targeting the safe. It may license moving into space verified as empty. The distinction keeps uncertainty from becoming moral camouflage.\n\nResponsibility must remain visible after the manoeuvre ends [11]. Written reasons should identify the rule, options, and predicted harms. They should state why empty space was unavailable, when relevant. They should be available to victims, regulators, and independent auditors. Privacy can be protected through redaction and controlled access. Compensation should not depend on proving manufacturer negligence first. A no-fault fund financed by operators would pay promptly. Later allocation among companies can proceed without delaying victims. Repair is owed because harm occurred, not because litigation succeeded.\n\nThree objections deserve direct answers before the standard is adopted. First, passengers may include children who never chose the journey. Their innocence strengthens duties of care inside the vehicle. It does not create permission to target another innocent outside. Second, bystanders sometimes benefit from deliveries and emergency transport. General social benefit is too diffuse to count as consent. Third, a catastrophic case might seem to demand an exception. Any exception must be public, narrow, and independently reviewed. Secret manufacturer exceptions would destroy the standard's credibility.\n\nThe standard also changes ordinary driving, not only crash moments. Vehicles should slow near pavements, crossings, schools, and crowded verges. They should keep larger margins where people wait outside traffic. They should avoid routes that shift risk into poorer neighbourhoods. Fleet operators should publish bystander-harm rates by area and regime. Regulators should compare those rates against passenger-harm rates openly. A persistent transfer pattern should trigger suspension or redesign. Ethics settings belong in procurement contracts and licensing conditions. The bystander must be represented before deployment, not only afterwards.\n\nLimits remain substantial and should guide future empirical work. Real crash data must test whether braking-first policies reduce totals. Sensor classification of prior safety needs field validation. Injury severity, disability, and long-term costs require richer measures. Shared-risk cases involving cyclists need separate moral analysis. Emergency vehicles may justify different duties under public authority. None of these limits rehabilitates passenger-first targeting of outsiders. They mark where the present framework needs extension and evidence. A principled standard can be firm without pretending completeness.\n\nInsurance design should reflect the same allocation of responsibility. Premiums currently reward protecting occupants and limiting liability exposure. A no-transfer regime would reward demonstrable bystander protection instead. Operators with lower outsider-harm rates would pay lower contributions. Contributions would finance the no-fault compensation fund described above. This creates a market incentive aligned with the moral rule. It also prevents careful operators subsidising reckless competitors indefinitely. Public reporting would let cities compare fleets before renewing licences. Money would finally follow the duty not to export danger.\n\nEducation for passengers is another neglected part of implementation. Buyers should learn that their car will not target strangers. That disclosure belongs in sales material, not buried contractual text. Passengers who understand the rule can choose speed and route accordingly. They may also support street designs that reduce residual danger. Honest disclosure prevents a later sense of betrayal after crashes. It frames restraint as civic quality rather than technical failure. A manufacturer proud of bystander protection should advertise it plainly. The market can then compete on responsibility, not only comfort.\n\nThe deepest lesson concerns who counts as a stakeholder. Transport policy often counts passengers, operators, and road authorities first. People merely present near traffic appear as obstacles or externalities. Philosophy restores them as persons with claims of their own. Their safety is not a resource awaiting allocation by software. It is a boundary that software must respect by design. Once that boundary is recognised, engineering priorities change materially. Braking distance, speed near pavements, and forgiving fronts become central. The uninvolved bystander moves from footnote to design principle.\n\nCities should test fleets against this standard before granting access. Simulation should include pavements crowded with waiting, distracted people. It should include wheelchair users who cannot dodge quickly. It should include children whose movements are less predictable. Passing such tests should require zero deliberate targeting events. Near misses toward pavements should be logged and publicly reported. Repeated near misses should trigger speed limits or route changes. Prevention measured in public is better than apology after injury."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The person who never bought the car is not spare capacity. She did not choose the journey, settings, speed, or residual risk. This article's objective was to define a no-transfer standard. The method audited ninety declared composite episodes across three regimes. Minimising totals still injured outsiders in eighteen of thirty cases. Protecting passengers first injured outsiders in twenty-one cases instead. Refusing transfers reduced outsider injury to four cases only. It accepted more passenger harm while harming fewer persons overall.\n\nRisk transfer is the moral centre of autonomous driving policy. Aggregation can hide repeated sacrifices behind an improving total. Passenger priority can hide them behind consumer choice and comfort. A previously safe bystander must not become a shield. Vehicles should brake, warn, and use genuinely empty space. Travelling units should carry residual danger before exporting it. Written reasons and timely compensation must follow residual harm. Those duties make the standard auditable rather than merely aspirational.\n\nConsent and prior safety constrain crash optimisation in public streets. Manufacturers and regulators should state that constraint before deployment. They should publish bystander and passenger harm rates separately. They should suspend designs that repeatedly transfer danger outward. Future research must test braking performance and classification under uncertainty. It must also examine cyclists and other shared-risk road users. Such evidence can refine the standard without abandoning its core. Equal standing begins with refusing to spend the uninvolved.\n\nAutonomous driving will be judged by people outside the vehicle. Their trust cannot be purchased with promises of aggregate benefit. It must be earned through restraint when restraint is costly. A car that brakes for its passenger's sake is ordinary. A car that refuses to target a stranger is trustworthy. That refusal protects dignity, fairness, and the shared street. The bystander keeps her safety because it was always hers. No journey becomes legitimate by taking it without permission.\n\nRegulators should therefore write non-transfer into licensing from the start. Retrofitting ethics after fleets dominate streets would be far harder. Early rules shape sensors, brakes, body design, and business models. They also shape what passengers learn to expect from automation. A generation could grow up assuming strangers are available buffers. Or it could grow up assuming pavements remain inviolable refuges. The second expectation better fits equal citizenship in shared space. Law should choose it deliberately, publicly, and before habits harden.\n\nManufacturers should likewise compete within the constraint, not against it. Better perception can find empty space sooner and more reliably. Better braking can shrink the residual danger for everyone. Softer vehicle fronts can reduce harm when contact remains unavoidable. Clearer warnings can give nearby people time to move away. None of these improvements requires sacrificing an uninvolved person. Innovation flourishes when the moral boundary is unambiguous. Engineers solve the right problem instead of optimising the wrong one.\n\nThe final measure is simple enough for any citizen to apply. Ask who was safe before the vehicle arrived. Ask who was made unsafe so another person could travel. Ask whether that person consented, benefited, or could refuse. Ask who explained the choice and who paid for repair. If the answers expose an unconsented transfer, the design fails. If danger stayed with the travelling unit, the design respects standing. That test protects the bystander without abandoning the passenger. It is the standard autonomous driving should now adopt.\n\nAdopting it would make autonomous driving worthy of shared streets. Passengers would still receive careful, innovative, and improving protection. Bystanders would keep the safety they never agreed to surrender. Manufacturers would compete on braking, perception, and honest accountability. Regulators would judge fleets by conduct toward outsiders as well. That is a future in which automation enlarges freedom for everyone. It does not purchase one person's convenience with another's body. The person who never bought the car remains fully a person."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Crash-policy outcomes by regime across ninety declared composite episodes, thirty episodes per regime.",
+      "rows": [
+        [
+          "Regime",
+          "Episodes",
+          "Uninvolved harmed",
+          "Passenger harmed",
+          "Any person harmed",
+          "Safe person targeted",
+          "Written reason",
+          "Timely compensation"
+        ],
+        [
+          "Total-harm minimisation",
+          "30",
+          "18",
+          "6",
+          "22",
+          "17",
+          "9",
+          "8"
+        ],
+        [
+          "Passenger-first protection",
+          "30",
+          "21",
+          "3",
+          "23",
+          "20",
+          "7",
+          "6"
+        ],
+        [
+          "No-transfer standard",
+          "30",
+          "4",
+          "11",
+          "14",
+          "0",
+          "27",
+          "25"
+        ]
+      ],
+      "source": "Declared composite stated in this article, coded by the six outcome criteria in the Approach."
+    },
+    {
+      "caption": "Minimum elements of the no-transfer standard for autonomous driving policy.",
+      "rows": [
+        [
+          "Standard element",
+          "What the bystander keeps",
+          "Why it matters"
+        ],
+        [
+          "No targeting the safe",
+          "Prior safety outside the journey",
+          "A person is never used as a shield"
+        ],
+        [
+          "Brake before swerving",
+          "Reduced energy for everyone nearby",
+          "Prevention precedes redistribution of danger"
+        ],
+        [
+          "Empty space only",
+          "Freedom from directed vehicle risk",
+          "Manoeuvres do not recruit non-participants"
+        ],
+        [
+          "Written reason promptly",
+          "A contestable account of the choice",
+          "Operators remain answerable to outsiders"
+        ],
+        [
+          "No-fault compensation",
+          "Repair without proving negligence first",
+          "Victims are not delayed by litigation"
+        ]
+      ],
+      "source": "No-transfer standard proposed in this article, derived from the theoretical commitments and audit criteria."
+    }
+  ],
+  "equations": [
+    "Uninvolved harmed, total-harm minimisation: 18 / 30 = 0.600",
+    "Uninvolved harmed, passenger-first: 21 / 30 = 0.700",
+    "Uninvolved harmed, no-transfer: 4 / 30 = 0.133",
+    "Passenger harmed, passenger-first: 3 / 30 = 0.100",
+    "Passenger harmed, no-transfer: 11 / 30 = 0.367",
+    "Any person harmed, total-harm minimisation: 22 / 30 = 0.733",
+    "Any person harmed, no-transfer: 14 / 30 = 0.467",
+    "Safe person targeted, no-transfer: 0 / 30 = 0.000",
+    "Written reason, no-transfer: 27 / 30 = 0.900",
+    "Timely compensation, no-transfer: 25 / 30 = 0.833"
+  ],
+  "references": [
+    {
+      "authors": "Foot, P.",
+      "year": 1967,
+      "title": "The Problem of Abortion and the Doctrine of the Double Effect",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Thomson, J. J.",
+      "year": 1985,
+      "title": "The Trolley Problem",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Kant, I.",
+      "year": 1998,
+      "title": "Groundwork of the Metaphysics of Morals",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Mill, J. S.",
+      "year": 2001,
+      "title": "Utilitarianism",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Bonnefon, J.-F.; Shariff, A.; Rahwan, I.",
+      "year": 2016,
+      "title": "The Social Dilemma of Autonomous Vehicles",
+      "source": "Science (AAAS)",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Awad, E. et al.",
+      "year": 2018,
+      "title": "The Moral Machine Experiment",
+      "source": "Nature Portfolio",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Nyholm, S.; Smids, J.",
+      "year": 2016,
+      "title": "The Ethics of Accident-Algorithms for Self-Driving Cars: An Applied Trolley Problem?",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Himmelreich, J.",
+      "year": 2018,
+      "title": "Never Mind the Trolley: The Ethics of Autonomous Vehicles in Mundane Situations",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Gogoll, J.; Müller, J. F.",
+      "year": 2017,
+      "title": "Autonomous Cars: In Favor of a Mandatory Ethics Setting",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Goodall, N. J.",
+      "year": 2014,
+      "title": "Machine Ethics and Automated Vehicles",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Millar, J.",
+      "year": 2015,
+      "title": "Technology as Moral Proxy: Autonomy and Paternalism by Design",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Rawls, J.",
+      "year": 1971,
+      "title": "A Theory of Justice",
+      "source": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Alexander, L.; Moore, M.",
+      "year": 2020,
+      "title": "Deontological Ethics",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "database": "stanford encyclopedia of philosophy",
+      "source_site": "https://plato.stanford.edu/"
+    },
+    {
+      "authors": "Sinnott-Armstrong, W.",
+      "year": 2019,
+      "title": "Consequentialism",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "database": "stanford encyclopedia of philosophy",
+      "source_site": "https://plato.stanford.edu/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved in this article; the ninety crash-policy episodes and all counts are a declared composite construction, and no real passenger, bystander, manufacturer or crash is described.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "funding": "No external funding was received for this article.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite corpus, coding criteria, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
