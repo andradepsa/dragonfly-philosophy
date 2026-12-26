@@ -1,86 +1,5 @@
 {
-  "approved": [
-    {
-      "slug": "a-village-assembly-votes-on-sharing-well-water-during-the-driest-month",
-      "title": "A village assembly votes on sharing well water during the driest month",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:45:00Z",
-      "published_long": "26 December 2026, 02:45 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a village assembly votes on sharing well water during the driest month without turning thirst into a majority weapon. The method reviews commons governance, theories of justice and capability accounts, then applies a declared assembly protocol to a composite village. The result shows that equal buckets can be unfair when households differ in size, illness, distance and stored rain, while need based shares fail without monitoring. Evidence from queues, rotas, exemptions and sanctions indicates that legitimacy grows when rules are revisable before the well fails. The conclusion argues that sharing water justly requires a floor for everyone, reasons for exceptions and a date to revisit the vote. This contribution extends commons theory by treating the assembly itself as infrastructure. Pipes, buckets and pumps matter, yet the meeting that argues, records and revises shares decides whether scarcity becomes solidarity, resentment or quiet theft at night.",
-      "keywords": [
-        "well water",
-        "village assembly",
-        "commons",
-        "justice",
-        "sharing rules"
-      ],
-      "code": "DH4kmtJfyElt"
-    },
-    {
-      "slug": "an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered",
-      "title": "An algorithm denies a loan and nobody can explain which fact mattered",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:43:00Z",
-      "published_long": "26 December 2026, 02:43 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what is owed to an applicant when an algorithm denies a loan and nobody can explain which fact mattered. The method reviews philosophy of technology, machine learning ethics and legal accounts of explanation, then applies a declared case protocol to a composite bank refusal. The result shows that a score, a generic reason list and a human signature can each look like accountability while answering different questions. Evidence from feature lists, counterfactuals, appeal routes and staff scripts indicates that explanation must support contest, correction and responsibility, not merely curiosity. The conclusion argues that the right at stake is practical: applicants need reasons they can act on and institutions need owners who can answer. This contribution extends explainability debates by separating intelligibility, justification and remedy. A denied loan is small beside a denied home, job or benefit, yet the same unanswered question repeats wherever automated judgement meets a person asking why.",
-      "keywords": [
-        "algorithmic decision",
-        "loan denial",
-        "explanation",
-        "opacity",
-        "accountability"
-      ],
-      "code": "iZRDNzHb26cO"
-    },
-    {
-      "slug": "neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools",
-      "title": "Neighbours forgive a thief who repairs the fence he broke stealing tools",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:41:00Z",
-      "published_long": "26 December 2026, 02:41 UTC (GMT)",
-      "abstract": "The objective of this review is to examine when neighbours may forgive a thief who repairs the fence he broke stealing tools, and what that repair must show before forgiveness is more than politeness. The method reviews restorative justice, moral repair and philosophical accounts of forgiveness, then applies a declared case protocol to a composite street dispute. The result shows that mending the fence settles property damage while leaving trust, apology and future risk unsettled, so neighbours forgive at different speeds for different reasons. Evidence from restitution, shame, repeated meetings and returned tools indicates that repair works when it is costly, public and connected to the wrong. The conclusion argues that forgiveness after repair is a graded social achievement, not a single feeling or a bargain. This contribution extends restorative accounts by separating forgiving the person, waiving punishment and restoring ordinary neighbourly reliance. A fence can be straightened in one afternoon, whereas reliance returns through borrowed ladders, watched houses and tools lent again without a speech.",
-      "keywords": [
-        "forgiveness",
-        "restorative justice",
-        "repair",
-        "theft",
-        "neighbours"
-      ],
-      "code": "lGrN6VG6dWtS"
-    },
-    {
-      "slug": "two-witnesses-remember-the-same-accident-and-both-pass-a-sincerity-test",
-      "title": "Two witnesses remember the same accident and both pass a sincerity test",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:47:00Z",
-      "published_long": "26 December 2026, 02:47 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how two witnesses can remember the same accident differently while both pass a sincerity test. The method reviews epistemology of testimony, eyewitness memory research and social epistemology, then applies a declared evidence protocol to a composite road accident. The result shows that sincerity certifies belief, not accuracy, so honest disagreement still requires corroboration, viewpoint reconstruction and calibrated confidence. Evidence from viewing angles, delay, suggestion and repeated questioning indicates that memory errors often enter after perception rather than during it. The conclusion argues that institutions should honour sincere witnesses without treating sincerity as proof. This contribution extends testimony theory by separating honesty, competence and independence as distinct evidential virtues. A court, classroom or newsroom that confuses those virtues will either accuse truthful people of lying or build verdicts on confident mistakes, and both failures damage trust in shared inquiry. Sincerity, competence and independence must therefore be assessed separately before testimony is trusted, discounted or used to judge another person in public life today.",
-      "keywords": [
-        "testimony",
-        "eyewitness memory",
-        "sincerity",
-        "evidence",
-        "disagreement"
-      ],
-      "code": "8IrdbZGOAuOX"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
       "file": "water-privatisation-commons-municipal-control.json",
@@ -93,14 +12,9 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 228014,
+  "batch_inbox_bytes": 42997,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-DH4kmtJfyElt",
-    "Dragonfly-iZRDNzHb26cO",
-    "Dragonfly-lGrN6VG6dWtS",
-    "Dragonfly-8IrdbZGOAuOX"
-  ]
+  "code_check": []
 }
