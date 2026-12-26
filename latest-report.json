@@ -1,123 +1,44 @@
 {
   "approved": [
     {
-      "slug": "children-voting-age-competence-inclusion-protection-philosophy",
-      "title": "Governed before eighteen: children, voting age and democratic inclusion",
+      "slug": "author-initiated-retraction-error-correction-scientific-integrity-philosophy",
+      "title": "Retracting your own error: author-initiated correction and scientific integrity",
       "discipline": "Philosophy",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T19:00:00Z",
-      "published_long": "26 December 2026, 19:00 UTC (GMT)",
-      "abstract": "Objective: This article examines whether children should vote in democratic elections and asks how political competence, inclusion and protection should be balanced. Method: The analysis reviews democratic theory and childhood studies, distinguishes competence from status and interest, and tests age thresholds, proxy voting, school elections and lowered voting ages against equality and safeguarding. Result: The argument shows that blanket exclusion of all minors is difficult to justify where children are governed, taxed through consumption, educated by the state and affected by long-term policy, although very young children cannot yet form or communicate an independent electoral choice. A lowered voting age, supported by civic education and secret ballots, is more defensible than parental proxy votes or competence tests for children alone. Conclusion: Children's suffrage should therefore be treated as a question of democratic inclusion with developmental limits, not as a reward for adult-like maturity. This contribution offers a new framework for separating the right to be represented from the capacity to cast a ballot oneself.",
+      "published_at": "2026-12-26T19:02:00Z",
+      "published_long": "26 December 2026, 19:02 UTC (GMT)",
+      "abstract": "Objective: This article asks when researchers must initiate retraction of their own work after discovering an honest error, and how journals and institutions should respond. Method: The analysis compares correction, retraction and expression of concern across coding, sample and clinical cases, assessing centrality, certainty, downstream risk, delay and voluntary initiation. Results: The evidence shows that retraction is required where the central claim is unreliable, correction where the conclusion survives, and urgent warning where users may be harmed during investigation. Error alone is not disgrace; delay after knowledge is the moral failure. Citation penalties and opaque notices presently punish self-correction and reward concealment. Conclusion: Scientific integrity therefore includes prompt repair of the record. A novel contribution is a self-correction credit rule: author-initiated retraction for honest error should count as evidence of integrity in hiring, promotion and funding decisions. The framework separates honest error, negligence, misconduct and concealment, because each requires a different moral and institutional response from editors, universities and funders.",
       "keywords": [
-        "children voting",
-        "voting age",
-        "democratic inclusion",
-        "political competence",
-        "childhood",
-        "representation"
+        "retraction",
+        "honest error",
+        "scientific integrity",
+        "self-correction",
+        "publication ethics",
+        "research record"
       ],
-      "code": "hA9BNIJ4XVo6"
-    },
-    {
-      "slug": "open-label-placebo-honesty-healing-ritual-deception-philosophy",
-      "title": "Honest pills and healing rituals: open-label placebo without deception",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T19:00:00Z",
-      "published_long": "26 December 2026, 19:00 UTC (GMT)",
-      "abstract": "Objective: This article examines open-label placebo treatment, in which a patient knowingly receives an inert pill, and asks whether honesty, healing ritual and clinical benefit can coexist without deception. Method: The analysis reviews placebo research and bioethical arguments, distinguishes belief, expectation, conditioning and care, and tests disclosure practices against autonomy, trust and non-maleficence. Result: The evidence and argument show that benefit need not depend on a false belief that an inert substance is pharmacologically active, although effects are variable, condition-specific and easily overstated. A transparent ritual can support symptom relief when uncertainty is disclosed, effective treatment is not displaced, and the patient can refuse without penalty. Conclusion: Open-label placebo is therefore neither a trick rescued by a label nor a general licence to prescribe inert treatments. Its ethical use requires honest framing, proportionate claims, monitoring, and respect for the patient's own interpretation of healing, ritual and care. This contribution offers a new framework for separating deception from suggestion in clinical practice.",
-      "keywords": [
-        "open-label placebo",
-        "deception",
-        "informed consent",
-        "healing ritual",
-        "autonomy",
-        "trust"
-      ],
-      "code": "hD2vjtyLz82l"
-    },
-    {
-      "slug": "street-photography-public-privacy-consent-visibility-philosophy",
-      "title": "Visible but not available: street photography, privacy and consent",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T19:00:00Z",
-      "published_long": "26 December 2026, 19:00 UTC (GMT)",
-      "abstract": "Objective: This article examines street photography in public places and asks when photographing strangers without consent respects privacy, dignity and freedom of expression. Method: The analysis reviews privacy theory, photographic criticism and public-space ethics, distinguishes seeing from recording and publishing, and tests cases involving crowds, vulnerability, children and online circulation. Result: The argument shows that being visible in public does not surrender every claim over one's image, although a general consent requirement would damage documentary, artistic and journalistic photography. Ethical practice depends on identifiability, vulnerability, purpose, context, circulation and the subject's practical ability to object or withdraw. Conclusion: Street photography is therefore defensible as a conditional practice, not as an unlimited right to take and publish. Photographers owe strangers restraint, contextual judgement and, where risk is serious, consent or non-publication. This contribution offers a new framework for separating public visibility from public availability in photographic ethics and in the everyday governance of shared urban space, platforms and public memory today.",
-      "keywords": [
-        "street photography",
-        "privacy",
-        "consent",
-        "public space",
-        "dignity",
-        "freedom of expression"
-      ],
-      "code": "udNG0EbGYzQL"
+      "code": "ZDwZ4gtMhZln"
     }
   ],
   "rejected": [
     {
-      "file": "philosophy-aesthetics-determinism-evening-classes-future-directions-247.json",
+      "file": "rumour-belief-official-silence-epistemic-caution-philosophy.json",
       "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-aesthetics-determinism-evening-classes-future-directions-247 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "philosophy-freedom-determinism-rural-communities-future-directions-249.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-freedom-determinism-rural-communities-future-directions-249 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "philosophy-justice-determinism-workplace-training-future-directions-250.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-justice-determinism-workplace-training-future-directions-250 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "philosophy-logic-determinism-study-groups-comparison-and-synthesis-246.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-logic-determinism-study-groups-comparison-and-synthesis-246 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "philosophy-politics-determinism-independent-study-future-directions-248.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-politics-determinism-independent-study-future-directions-248 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "philosophy-virtue-determinism-reading-circles-future-directions-251.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-virtue-determinism-reading-circles-future-directions-251 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rumour-belief-official-silence-epistemic-caution-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 416450,
+  "batch_inbox_bytes": 84946,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hA9BNIJ4XVo6",
-    "Dragonfly-hD2vjtyLz82l",
-    "Dragonfly-udNG0EbGYzQL"
+    "Dragonfly-ZDwZ4gtMhZln"
   ]
 }
