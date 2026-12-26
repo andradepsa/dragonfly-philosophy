@@ -1,56 +1,56 @@
 {
   "approved": [
     {
-      "slug": "ventilator-family-decision-midnight-icu",
-      "title": "Midnight Intensive Care: Families Deciding Ventilators",
+      "slug": "cemetery-gardener-keeps-watering-orphan-graves-no-family-visits",
+      "title": "A cemetery gardener keeps watering orphan graves no family visits",
       "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS501",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this essay is to examine family determinations on life support and to defend a definite account to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against attested cases. Key terms include midnight, intensive, care, deciding, ventilators, each examined in the setting where it does practical work. Central concepts include distributive justice, beneficence and informed consent, each distinguished from neighbouring notions in Bioethics and Medical Ethics. The analysis shows that families decide best when prognosis is translated into lived terms. Record from genetic counselling practice and cases such as a teenager refusing transfusion on religious grounds indicates where inherited categories mislead judgement. The result is a framework balancing scarcity against equal worth without surrendering either value entirely. Findings demonstrate that procedural justice, stated reasons and avenues of appeal change consequences materially. The conclusion contributes a institutional recommendation for genetic counselling conduct and a research agenda for Bioethics and Medical Ethics. Consequently, debates about autonomy should be judged by justifications that survive objections, not by confidence. This study extends scholarship on family determinations on life support by connecting framework with institutional conduct.",
+      "published_at": "2026-12-25T23:40:00Z",
+      "published_long": "25 December 2026, 23:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a cemetery gardener who keeps watering orphan graves that no family visits. The method reviews theories of care, virtue and attention, then applies a declared coding protocol to a composite year of watering rounds, contested plots and municipal budgets. The result shows that the gardener's fidelity was neither sentimentality nor waste: unvisited graves taught the cemetery what it owed the dead whom nobody claimed, and visitors read that care as a promise about their own future neglect. Managers who counted only paid plots missed the trust the watering created. The conclusion is that ethical foundations appear in maintenance nobody ordered. Therefore cemeteries should protect unclaimed care in budgets and rotas rather than treating it as a worker's private kindness. The contribution is a practical rota, water cap and stone register for cemeteries that want unclaimed care to survive one worker's retirement. Visitors, managers and the gardener himself all changed once the round was named, priced and written into the official card.",
       "keywords": [
-        "autonomy",
-        "informed consent",
-        "euthanasia",
-        "bioethics and medical ethics",
-        "research"
+        "orphan graves",
+        "cemetery gardener",
+        "care ethics",
+        "attention",
+        "maintenance"
       ],
-      "code": "yKsXkt2pFBaS"
+      "code": "AZEAXeR72VCT"
     },
     {
-      "slug": "video-calls-grandparents-intimacy-distance",
-      "title": "Video Calls Across Continents: Intimacy Distance",
+      "slug": "school-cafeteria-camera-counts-students-eating-alone-flags-loneliness",
+      "title": "A school cafeteria camera counts students eating alone and flags loneliness",
       "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS504",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine family communication through video calls and to defend a plain response to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include across, continents, intimacy, distance, each examined in the setting where it does practical work. Central concepts include synthetic media, surveillance capitalism and affordance, each distinguished from neighbouring notions in Philosophy of Technology and AI. The analysis shows that video presence sustains kinship and marks its absence simultaneously. Data from biometric identification bans and cases such as a warehouse worker paced by an algorithm indicates where inherited categories mislead judgement. The outcome is a framework balancing innovation against precaution without surrendering either value entirely. Findings demonstrate that procedural impartiality, stated reasons and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for school regulation on generative tools and a research agenda for Philosophy of Technology and AI. Hence, debates about explainability should be judged by reasons that survive objections, not by confidence. This study extends scholarship on family communication through video calls by connecting framework with institutional routine.",
+      "published_at": "2026-12-25T23:40:00Z",
+      "published_long": "25 December 2026, 23:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a school cafeteria camera that counts students eating alone and flags loneliness for staff intervention. The method reviews theories of surveillance, care and classification, then applies a declared coding protocol to a composite term of alerts, false positives and contested lunches. The result shows that the system rarely found lonely students: it found readers, new arrivals, fasting students and friends saving seats, while genuinely isolated students learned to perform company. Flags nevertheless changed how teachers saw the room, turning ordinary solitude into a case to be managed. The conclusion is that counting aloneness is not knowing loneliness, and care that begins with a camera must answer for its categories. Therefore schools should refuse loneliness scores, protect unobserved lunch time and fund human presence instead. The contribution is a practical distinction between detection and recognition for schools weighing wellbeing software against the labour of presence.",
       "keywords": [
-        "explainability",
-        "automation",
-        "alignment",
-        "philosophy of technology and ai",
-        "labour"
+        "cafeteria camera",
+        "loneliness flags",
+        "surveillance",
+        "chosen solitude",
+        "school care"
       ],
-      "code": "hvLjBoLm6lrm"
+      "code": "iBNk7tzVtJ6m"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85270,
+  "batch_inbox_bytes": 93316,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-yKsXkt2pFBaS",
-    "Dragonfly-hvLjBoLm6lrm"
+    "Dragonfly-AZEAXeR72VCT",
+    "Dragonfly-iBNk7tzVtJ6m"
   ]
 }
