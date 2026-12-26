@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year",
-      "title": "A contractor refuses a bribe and loses the largest tender of the year",
+      "slug": "a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names",
+      "title": "A journalist investigating a militia receives death threats and keeps publishing names",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:25:00Z",
-      "published_long": "26 December 2026, 03:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine foundations of ethics when a contractor refuses a bribe and loses the largest tender of the year. The method reviews virtue, duty, consequences, justice, practice and corruption equilibrium, then applies five coding categories to a declared composite school roof tender. The result shows habit and duty explaining refusal, short term consequences punishing it through payroll pressure, and unjust tender design requiring heroism. Evidence from thin envelope, rival victory, worker cost and future roof leaks indicates that praise without reform becomes moral outsourcing. The conclusion argues that transparent scoring, safe reporting, prompt payment and visible honest winners should make integrity normal. This contribution defends refusal without romanticising sacrifice. Honesty should not bankrupt honest firms, and envelope renamed consultancy is still bribe. Apprentices, suppliers, pupils and taxpayers all inherit the lesson taught by one returned envelope and one untouched coffee at lunch. Monday payroll, supplier patience and school roof rain test decide whether refusal becomes reform seed or private sacrifice consumed by praise.",
+      "published_at": "2026-12-26T03:27:00Z",
+      "published_long": "26 December 2026, 03:27 UTC (GMT)",
+      "abstract": "The objective of this review is to examine human rights when a journalist investigating a militia receives death threats and keeps publishing names. The method reviews liberty, public sphere, action, capabilities, framing and contemporary information threat, then applies five coding categories to a declared composite door photograph case. The result shows verified naming restoring deliberation while transferring risk to journalist, sources, family and residents. Evidence from documents, right of reply, source anonymity and editor protection indicates that courage without shield becomes moral outsourcing. The conclusion argues that press freedom requires legal defence, digital security, family safety, impartial investigation and community organisation. This contribution treats the byline as human rights infrastructure. Publish names with evidence, protect sources without exception, and shield the front door. Mother, editor, sources, residents and accused reply all belong in the protection bundle that makes continued publication defensible. Ordinary safety at the front door, not heroic exposure, is the final measure of whether freedom has been defended well.",
       "keywords": [
-        "bribe refusal",
-        "public tender",
-        "virtue ethics",
-        "corruption equilibrium",
-        "procurement justice"
+        "journalist threat",
+        "militia names",
+        "press freedom",
+        "human rights",
+        "source protection"
       ],
-      "code": "HVom4laVNnb1"
+      "code": "BOd30aokNSjP"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49200,
+  "batch_inbox_bytes": 51073,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HVom4laVNnb1"
+    "Dragonfly-BOd30aokNSjP"
   ]
 }
