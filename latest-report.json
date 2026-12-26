@@ -1,20 +1,36 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "gratitude-debt-gift-reciprocity-freedom-benefactor-philosophy.json",
-      "reasons": [
-        "theme already published or too similar to published 'gratitude-gifts-debt-recognition-and-relationships' title 'Gratitude, gifts and debt: recognition, reciprocity and free relationships' (title word overlap 43%/27%, must be under 40%; shared words: ['debt', 'gratitude', 'reciprocity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "promises-to-the-dying-fidelity-after-death-obligation-philosophy",
+      "title": "Promises to the dying: fidelity, obligation and care after death",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:21:00Z",
+      "published_long": "26 December 2026, 16:21 UTC (GMT)",
+      "abstract": "Objective: This article asks what fidelity requires when a promise is made to a dying person and can only be kept after death, when the promisee can no longer release, forgive or even know. Method: The analysis separates three questions that are often run together, namely whether the dead can be wronged, whether the living promisor remains bound, and what care for survivors and shared projects adds to obligation. It tests the resulting framework against cases involving a manuscript, a house, a secret and a family ritual. Results: The evidence from these cases shows that obligation survives death in a changed form rather than simply continuing or simply lapsing. The promisor owes fidelity to the commitment made to a living person, constrained by reasonable interpretation, proportionality and the claims of the living. Conclusion: Promises to the dying therefore bind as stewardship, not as obedience to a voice from the grave, and this conclusion protects both the meaning the dying sought and the freedom of those who remain.",
+      "keywords": [
+        "promises",
+        "dying",
+        "fidelity",
+        "posthumous wishes",
+        "obligation",
+        "grief"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gratitude-debt-gift-reciprocity-freedom-benefactor-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'gratitude-gifts-debt-recognition-and-relationships' title 'Gratitude, gifts and debt: recognition, reciprocity and free relationships' (title word overlap 43%/27%, must be under 40%; shared words: ['debt', 'gratitude', 'reciprocity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "X4eoDp1nMdGc"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42287,
+  "batch_inbox_bytes": 40140,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-X4eoDp1nMdGc"
+  ]
 }
