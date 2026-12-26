@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "workplace-surveillance-managerial-domination.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 164.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      "slug": "writer-deleting-chapter-attachment-revision",
+      "title": "Deleting Beloved Chapter: Attachment Revision",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine writers cutting cherished material and to defend a definite resolution to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against evidenced instances. Key terms include deleting, beloved, chapter, attachment, each examined in the setting where it does practical work. Central concepts include desire, weakness of will and habit, each distinguished from neighbouring notions in Philosophy of Action and Evaluative Psychology. The analysis shows that revision is grief disciplined by purpose. Evidence from restorative conferencing and scenarios such as a nurse staying late despite exhaustion indicates where inherited categories mislead assessment. The outcome is a framework balancing intention against outcome without surrendering either value entirely. Findings demonstrate that procedural fairness, stated justifications and avenues of appeal change results materially. The conclusion contributes a institutional recommendation for behaviour change programmes and a research agenda for Philosophy of Action and Normative Psychology. Consequently, debates about self-control should be judged by reasons that survive objections, not by confidence. This study extends scholarship on writers cutting cherished material by connecting theory with institutional conduct.",
+      "keywords": [
+        "self-control",
+        "desire",
+        "habit",
+        "philosophy of action and moral psychology",
+        "intention"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: workplace-surveillance-managerial-domination | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 164.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 166.\n\n\nLaTeX Warning: Citation ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "code": "uNCCNtaeoens"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42972,
+  "batch_inbox_bytes": 43583,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-uNCCNtaeoens"
+  ]
 }
