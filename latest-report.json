@@ -1,59 +1,36 @@
 {
   "approved": [
     {
-      "slug": "offensive-humor-jokes-moral-responsibility-teller-listener-philosophy",
-      "title": "Just a joke? Offensive humor, moral responsibility and the ethics of laughing",
+      "slug": "location-trail-revocation-receipt-consent-ledger-audit-philosophy",
+      "title": "Saying Stop Is Not Enough: Location Trails, Revocation Receipts and the Consent Ledger",
       "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
+      "bncc": "EM13CHS504",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:31:00Z",
-      "published_long": "26 December 2026, 13:31 UTC (GMT)",
-      "abstract": "Objective: This article asks when telling, enjoying or laughing at offensive humor is morally wrong, and who bears responsibility among teller, listener and audience. Method: The review compares philosophical accounts of comic moralism and immoralism with social-psychological research on disparagement humor, using cases of racist jokes, sexist workplace banter, satire aimed at power and reclaimed in-group humor. Result: The evidence and argument show that a joke can be funny and still wrongful when it communicates contempt, licenses prejudice or shifts conversational common ground against a disadvantaged group. Findings indicate that responsibility rises with power, repetition, audience uptake and foreseeable norm-setting effects, while laughter alone is weaker evidence of endorsement. The review also examines digital amplification, workplace norms, apology and counterspeech as ways responsibility is shared or repaired. Conclusion: Therefore just a joke is not a moral shield, but offence alone is not proof of wrongdoing. This original contribution offers a new framework separating funniness, offence, harm and complicity in offensive humor.",
+      "published_at": "2026-12-26T18:23:31Z",
+      "published_long": "26 December 2026, 18:23 UTC (GMT)",
+      "abstract": "A phone user withdraws permission for location tracking today. The application answers with one cheerful confirmation screen. Yet yesterday's trail may already sit with advertisers. Copies may also rest with brokers, analytics firms, and backups. This article asks what honest revocation must actually accomplish. Its objective is to define a revocation receipt standard. The method audits ninety declared composite revocation journeys carefully. Three regimes are compared across those ninety composite journeys. The first offers a delete button without further detail. The second sends an email confirmation after withdrawal. The third issues a receipt naming every downstream recipient. That receipt also records deletion dates and retained exceptions. The results show large gaps between reassurance and proof. Confirmed downstream deletion rose from 11 to 27 journeys. Users who understood remaining copies rose from 8 to 26. Reappearing location-based advertisements fell from 21 journeys to 4. The conclusion is that revocation without receipts is theatre. Consent becomes meaningful only when withdrawal travels downstream too. This contribution offers a novel consent-ledger model for platforms. It treats the location trail as borrowed, never owned.",
       "keywords": [
-        "offensive humor",
-        "jokes",
-        "moral responsibility",
-        "disparagement humor",
-        "prejudice",
-        "laughter"
+        "location data",
+        "consent revocation",
+        "revocation receipt",
+        "consent ledger",
+        "privacy",
+        "downstream deletion"
       ],
-      "code": "U6jwxsOpHhaK"
+      "code": "JfqiUuG0H5Ff"
     }
   ],
-  "rejected": [
-    {
-      "file": "exam-cheating-everyone-does-it-unfair-system-normalisation-audit-philosophy.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/13 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[12]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'student-cheating-everyone-cheats-unfair-system-philosophy-review' title 'Everyone Cheats and the System Is Unfair: Student Cheating, Neutralisation, and the Ethics of Assessment' (title word overlap 50%/31%, must be under 40%; shared words: ['cheats', 'everyone', 'system', 'unfair']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: exam-cheating-everyone-does-it-unfair-system-normalisation-audit-philosophy | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/13 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[12]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'student-cheating-everyone-cheats-unfair-system-philosophy-review' title 'Everyone Cheats and the System Is Unfair: Student Cheating, Neutralisation, and the Ethics of Assessment' (title word overlap 50%/31%, must be under 40%; shared words: ['cheats', 'everyone', 'system', 'unfair']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "right-not-to-know-genetic-risk-autonomy-chosen-ignorance-philosophy.json",
-      "reasons": [
-        "repeated series theme: title starts with 'the right' like 3 already published in this discipline ['right-to-be-forgotten-search-results-memory-and-public-record', 'right-to-disconnect-after-hours-messages', 'right-to-repair-ownership-manufacturers']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: right-not-to-know-genetic-risk-autonomy-chosen-ignorance-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'the right' like 3 already published in this discipline ['right-to-be-forgotten-search-results-memory-and-public-record', 'right-to-disconnect-after-hours-messages', 'right-to-repair-ownership-manufacturers']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "self-forgiveness-moral-repair-wrongdoing-victim-standing-philosophy.json",
-      "reasons": [
-        "PDF missing title: expected text 'Can wrongdoers forgive themselves? Self-forgiveness, moral repair and the victim' not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: self-forgiveness-moral-repair-wrongdoing-victim-standing-philosophy | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text 'Can wrongdoers forgive themselves? Self-forgiveness, moral repair and the victim' not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 172747,
+  "batch_inbox_bytes": 48524,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-U6jwxsOpHhaK"
+    "Dragonfly-JfqiUuG0H5Ff"
   ]
 }
