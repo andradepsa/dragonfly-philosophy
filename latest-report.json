@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "riverine-midwives-keep-birth-register-municipal-office-refuses-stamp",
-      "title": "Riverine midwives keep a birth register that the municipal office refuses to stamp",
+      "slug": "ventilator-family-decision-midnight-icu",
+      "title": "Midnight Intensive Care: Families Deciding Ventilators",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS605",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:55:00Z",
-      "published_long": "25 December 2026, 21:55 UTC (GMT)",
-      "abstract": "The objective of this review is to examine riverine midwives who keep a birth register that the municipal office refuses to stamp, and to ask what a stamp does to a child who plainly exists. The method reviews theories of legal identity, recognition, documentation and human rights, then applies a declared coding protocol to a composite river district of births, journeys, refusals and school enrolments. The result shows that the register was accurate, witnessed and useless at the exact points where the state demanded its own mark: clinic, school and benefit office each treated an unstamped truth as no truth at all. Midwives were not outside the state; they were its unpaid memory, refused authority while being relied upon for knowledge. The conclusion is that identity is a relation between witness and institution, not a property a baby carries alone. Therefore registration systems should recognise trusted witnesses before punishing families for distance.",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this essay is to examine family determinations on life support and to defend a definite account to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against attested cases. Key terms include midnight, intensive, care, deciding, ventilators, each examined in the setting where it does practical work. Central concepts include distributive justice, beneficence and informed consent, each distinguished from neighbouring notions in Bioethics and Medical Ethics. The analysis shows that families decide best when prognosis is translated into lived terms. Record from genetic counselling practice and cases such as a teenager refusing transfusion on religious grounds indicates where inherited categories mislead judgement. The result is a framework balancing scarcity against equal worth without surrendering either value entirely. Findings demonstrate that procedural justice, stated reasons and avenues of appeal change consequences materially. The conclusion contributes a institutional recommendation for genetic counselling conduct and a research agenda for Bioethics and Medical Ethics. Consequently, debates about autonomy should be judged by justifications that survive objections, not by confidence. This study extends scholarship on family determinations on life support by connecting framework with institutional conduct.",
       "keywords": [
-        "birth register",
-        "midwives",
-        "legal identity",
-        "human rights",
-        "recognition"
+        "autonomy",
+        "informed consent",
+        "euthanasia",
+        "bioethics and medical ethics",
+        "research"
       ],
-      "code": "6bJlTdUWALNo"
+      "code": "yKsXkt2pFBaS"
+    },
+    {
+      "slug": "video-calls-grandparents-intimacy-distance",
+      "title": "Video Calls Across Continents: Intimacy Distance",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine family communication through video calls and to defend a plain response to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include across, continents, intimacy, distance, each examined in the setting where it does practical work. Central concepts include synthetic media, surveillance capitalism and affordance, each distinguished from neighbouring notions in Philosophy of Technology and AI. The analysis shows that video presence sustains kinship and marks its absence simultaneously. Data from biometric identification bans and cases such as a warehouse worker paced by an algorithm indicates where inherited categories mislead judgement. The outcome is a framework balancing innovation against precaution without surrendering either value entirely. Findings demonstrate that procedural impartiality, stated reasons and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for school regulation on generative tools and a research agenda for Philosophy of Technology and AI. Hence, debates about explainability should be judged by reasons that survive objections, not by confidence. This study extends scholarship on family communication through video calls by connecting framework with institutional routine.",
+      "keywords": [
+        "explainability",
+        "automation",
+        "alignment",
+        "philosophy of technology and ai",
+        "labour"
+      ],
+      "code": "hvLjBoLm6lrm"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46569,
+  "batch_inbox_bytes": 85270,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6bJlTdUWALNo"
+    "Dragonfly-yKsXkt2pFBaS",
+    "Dragonfly-hvLjBoLm6lrm"
   ]
 }
