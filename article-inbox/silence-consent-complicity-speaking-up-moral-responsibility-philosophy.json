@@ -1,0 +1,211 @@
+{
+  "abstract": "Objective: This article asks when silence becomes consent or complicity, and when it remains prudence, privacy or resistance, so that the duty to speak up can be judged fairly. Method: The analysis distinguishes silence as absence of speech, silence as a signal others reasonably rely on, and silence that materially enables wrongdoing, then tests that distinction against a junior doctor who notices unsafe practice, a neighbour who hears repeated abuse, and a citizen watching democratic norms erode. Result: The evidence and argument show that silence is morally charged only under conditions of knowledge, capacity, role, reasonable cost and foreseeable reliance, and that institutions often manufacture silence and then blame individuals for it. Conclusion: Therefore speaking up should be treated as a shared institutional duty, with protected channels, fair burdens and honour for those who raise concerns, rather than a heroic demand placed on the most vulnerable witness. The contribution is a framework that condemns culpable silence without converting every quiet person into an accomplice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Ethics",
+    "Political philosophy",
+    "Social philosophy"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "CulpableSilence = Knowledge * Capacity * RoleDuty * ForeseeableReliance / ReasonableCost",
+    "SpeakingUpDuty = SeverityOfHarm * ProbabilitySpeechHelps - UnfairBurdenOnSpeaker"
+  ],
+  "keywords": [
+    "silence",
+    "complicity",
+    "speaking up",
+    "consent",
+    "moral responsibility",
+    "whistleblowing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:10:00Z",
+  "references": [
+    {
+      "authors": "Arendt, Hannah",
+      "source": "Viking Press",
+      "title": "Eichmann in Jerusalem: A Report on the Banality of Evil",
+      "url": "https://www.penguinrandomhouse.com/books/657701/eichmann-in-jerusalem-by-hannah-arendt/",
+      "year": 1963
+    },
+    {
+      "authors": "King, Martin Luther, Jr.",
+      "source": "Martin Luther King, Jr. Research and Education Institute",
+      "title": "Letter from Birmingham Jail",
+      "url": "https://kinginstitute.stanford.edu/letter-birmingham-jail",
+      "year": 1963
+    },
+    {
+      "authors": "Stanley, Jason",
+      "source": "Random House",
+      "title": "How Fascism Works: The Politics of Us and Them",
+      "url": "https://www.penguinrandomhouse.com/books/562462/how-fascism-works-by-jason-stanley/",
+      "year": 2018
+    },
+    {
+      "authors": "Beerbohm, Eric",
+      "source": "Princeton University Press",
+      "title": "In Our Name: The Ethics of Democracy",
+      "url": "https://press.princeton.edu/books/hardcover/9780691146576/in-our-name",
+      "year": 2012
+    },
+    {
+      "authors": "Anderson, Elizabeth",
+      "source": "Princeton University Press",
+      "title": "Private Government: How Employers Rule Our Lives (and Why We Don't Talk about It)",
+      "url": "https://press.princeton.edu/books/hardcover/9780691176512/private-government",
+      "year": 2017
+    },
+    {
+      "authors": "Kutz, Christopher",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511570632",
+      "source": "Cambridge University Press",
+      "title": "Complicity: Ethics and Law for a Collective Age",
+      "year": 2000
+    },
+    {
+      "authors": "May, Larry",
+      "source": "University of Chicago Press",
+      "title": "Sharing Responsibility",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo3619787.html",
+      "year": 1992
+    },
+    {
+      "authors": "Lepora, Chiara; Goodin, Robert E.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199677907.001.0001",
+      "source": "Oxford University Press",
+      "title": "On Complicity and Compromise",
+      "year": 2013
+    },
+    {
+      "authors": "Noelle-Neumann, Elisabeth",
+      "database": "wiley",
+      "doi": "10.1111/j.1460-2466.1974.tb00967.x",
+      "source": "Journal of Communication",
+      "title": "The spiral of silence: a theory of public opinion",
+      "year": 1974
+    },
+    {
+      "authors": "Fricker, Miranda",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780198237907.001.0001",
+      "source": "Oxford University Press",
+      "title": "Epistemic Injustice: Power and the Ethics of Knowing",
+      "year": 2007
+    },
+    {
+      "authors": "Dotson, Kristie",
+      "database": "wiley",
+      "doi": "10.1111/j.1527-2001.2011.01177.x",
+      "source": "Hypatia",
+      "title": "Tracking epistemic violence, tracking practices of silencing",
+      "year": 2011
+    },
+    {
+      "authors": "Medina, José",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Epistemology of Resistance: Gender and Racial Oppression, Epistemic Injustice, and Resistant Imaginations",
+      "url": "https://global.oup.com/academic/product/the-epistemology-of-resistance-9780199929023",
+      "year": 2013
+    },
+    {
+      "authors": "Mill, John Stuart",
+      "source": "Yale University Press",
+      "title": "On Liberty",
+      "url": "https://yalebooks.yale.edu/book/9780300098712/on-liberty/",
+      "year": 2003
+    },
+    {
+      "authors": "Near, Janet P.; Miceli, Marcia P.",
+      "database": "springer",
+      "doi": "10.1007/BF00382668",
+      "source": "Journal of Business Ethics",
+      "title": "Organizational dissidence: the case of whistle-blowing",
+      "year": 1985
+    },
+    {
+      "authors": "Vandekerckhove, Wim; Tsahuridu, Eva E.",
+      "database": "springer",
+      "doi": "10.1007/s10551-010-0416-2",
+      "source": "Journal of Business Ethics",
+      "title": "Risky rescues and the duty to blow the whistle",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In a hospital meeting, a junior doctor notices that a senior colleague has again signed off a procedure without the required check. Others may have noticed too. The chair moves to the next item. The junior doctor calculates, in a few seconds, the cost of speaking: embarrassment, a reputation for disloyalty, perhaps a damaged reference. She says nothing. No patient is harmed that day. Yet something has happened in the room. A norm has been tested and found unenforced, and everyone present has learned a little more about what may pass without comment.\n\nScenes like this tempt a simple verdict: silence is complicity. The slogan has force because wrongdoing often depends on witnesses who look away. Hannah Arendt's account of bureaucratic evil showed how ordinary functionaries, neither fanatics nor monsters, could sustain atrocity through routine obedience and thoughtlessness [1]. Martin Luther King Jr., writing from a Birmingham jail, expressed disappointment not only with violent opponents but with moderates who preferred order to justice and counselled waiting [2]. In both cases, silence and delay were not neutral. They supplied the social permission in which harm continued.\n\nYet the slogan, applied without distinction, becomes unjust. A person may be silent because she does not know, because she is gathering facts, because speaking would endanger a victim, because the matter is private, because she has already reported through a channel others cannot see, or because she is the one being harmed and owes nobody a public performance of pain. Silence can also be resistance: refusing to inform on the persecuted, refusing to repeat a slur, refusing to give an interrogator the names he wants. A philosophy that treats every quiet person as an accomplice will blame the vulnerable for the conditions that silenced them, while letting institutions that punish speech escape scrutiny.\n\nThis article therefore asks a narrower question: under what conditions does silence become consent or complicity, and what duty to speak up follows? The answer proposed is conditional. Silence is culpable when a person knows or should know of serious wrongdoing, has a realistic capacity to act, occupies a role that carries responsibility, can foresee that others will rely on her silence as permission or that harm will continue because of it, and can act at a cost that is reasonable to demand. Where those conditions fail, silence may be prudent, private, resistant or simply human. Where they hold, not speaking is a moral act with consequences, and it should be judged as one.\n\nThree cases test the framework. The junior doctor has professional knowledge and a role duty, but faces hierarchy and career risk. The neighbour who hears repeated abuse through a wall has no professional role, uncertain knowledge and a victim whose safety may be affected by intervention. The citizen watching democratic norms erode — courts disparaged, elections doubted without evidence, minorities scapegoated — faces diffuse harm and the question whether any individual voice matters. Jason Stanley's analysis of fascist politics shows how such erosion proceeds through normalisation, in which each outrageous claim becomes background for the next [3]. Eric Beerbohm argued that citizens bear a share of responsibility for what their democracy does in their name [4]. The cases differ enough to prevent a single rule from doing all the work.\n\nConsent requires special care. In some settings silence genuinely functions as agreement: a committee that asks for objections and hears none may proceed; a person who watches a friend take her car keys every week without protest may be taken to permit it. In other settings silence must never be read as consent, above all where power, fear, incapacity or ambiguity are present. The difference lies in whether the silent person had a fair opportunity to object, understood that silence would be taken as agreement, and could object without unreasonable cost. Institutions often manufacture the appearance of consent by making objection exhausting and then treating exhaustion as endorsement. A fair framework must ask not only whether someone spoke, but whether speaking was realistically available.\n\nThe duty to speak up, on this account, is shared before it is individual. Employers, hospitals, schools, parties and platforms design the channels, incentives and retaliation risks that determine whether truth travels upward. Elizabeth Anderson described the workplace as a form of private government in which employees are subject to authority they rarely contest [5]. Where that government punishes dissent, exhorting individuals to be brave is a way of privatising an institutional failure. The primary duty is to build conditions in which speaking is normal, protected and effective; the individual duty then becomes fair to demand. Courage remains admirable. A system that requires heroism for routine safety is already broken.\n\nThe contribution is a framework that holds two truths together. Silence can enable grave harm, and those who knowingly lend it may share responsibility. Silence can also protect privacy, safety and resistance, and those who demand speech may themselves be exercising power. Judging well requires attention to knowledge, capacity, role, reliance, cost and institutional design. With those conditions in view, we can condemn culpable silence without converting every quiet person into an accomplice, and we can honour speaking up without making martyrdom the price of conscience.\n\nEveryday language already contains the distinction this article formalises. We say that a friend's silence after bad news was respectful, that a witness's silence in court was contempt, that a crowd's silence after a slur was chilling, and that a prisoner's silence under interrogation was brave. The same absence of speech carries opposite moral meanings because context supplies knowledge, power, expectation and cost. Philosophy's task is not to replace that contextual judgement with a slogan, but to make its reasons explicit enough to be challenged. When someone is blamed for not speaking, we should be able to say which condition made speech a duty. When someone is excused, we should be able to say which condition was absent. Without that discipline, accusations of complicity become weapons in ordinary disagreement, and genuine complicity hides inside the noise."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The philosophy of complicity begins where individual causation runs out. Many harms are produced by crowds, bureaucracies, markets and electorates in which no single participant makes the decisive difference. Christopher Kutz argued that complicity should be understood through participatory intention: a person can be accountable for a collective project she knowingly joins, even if her contribution is small [6]. Larry May explored shared responsibility for groups whose members fail to act against foreseeable harm [7]. Chiara Lepora and Robert Goodin distinguished complicity from compromise, asking when association with wrongdoing taints the associate and when engagement may be justified to reduce harm [8]. These accounts matter for silence because the silent witness rarely causes the whole harm. Her contribution is permission, normalisation or the withholding of a check that might have interrupted it.\n\nArendt's banality of evil remains the darkest reference point. The functionary who processes forms, the neighbour who decides not to ask where the family across the street went, the professional who treats an unjust order as a technical problem — none need hate the victims. Thoughtlessness and role obedience suffice [1]. The lesson is not that every bystander is a murderer. It is that moral responsibility does not require monstrous motive. A person can become part of a harmful system by reliably not noticing, not asking and not objecting, especially where her role exists precisely to notice, ask and object. Professional silence is therefore different from private reticence. The auditor, doctor, teacher, officer and editor hold positions whose social purpose includes speaking when something is wrong.\n\nPublic opinion research adds a mechanism. Elisabeth Noelle-Neumann's spiral of silence proposed that people who perceive their view as losing ground become less willing to express it, which makes the view appear weaker still and accelerates its disappearance from public speech [9]. The theory has been debated and refined, but its core insight is recognisable in meetings, classrooms and online platforms. Each person's silence is evidence for others that speaking would be lonely or deviant. The first speaker therefore carries a disproportionate cost and confers a disproportionate benefit: she breaks the appearance of unanimity. Institutions that want truth should lower that first-speaker cost through anonymous channels, rotating devil's-advocate roles, leaders who invite dissent before announcing their own view, and visible protection for those who raise concerns.\n\nEpistemic injustice complicates the picture from the other side. Miranda Fricker showed how prejudice can cause a speaker's testimony to receive less credibility than it deserves, and how gaps in shared concepts can prevent a person from making her experience intelligible even to herself [10]. Kristie Dotson analysed practices of silencing in which audiences fail to meet speakers halfway, so that speech is produced but not taken up [11]. José Medina developed an epistemology of resistance, attending to how oppressed people create counter-knowledge under conditions designed to discredit them [12]. Together these works warn against a naive duty to speak. Some people have spoken, repeatedly, and been ignored, mocked or punished. Their later silence is not consent. It is evidence about the audience.\n\nMill's defence of free discussion supplies the positive case for speech. John Stuart Mill argued that silencing an opinion robs humanity whether the opinion is true, false or partly true, because truth emerges and stays alive through contest [13]. Applied to organisations, the point is practical as well as noble. A hospital that cannot hear that a check is being skipped, a company that cannot hear that a product is unsafe, a party that cannot hear that a claim is false, will learn through disaster what it refused to learn through dissent. Speaking up is an error-correction system. Suppressing it does not produce loyalty; it produces ignorance with good manners.\n\nWhistleblowing research shows why that system so often fails. Janet Near and Marcia Miceli framed whistleblowing as organisational dissidence and studied the conditions under which employees report wrongdoing and organisations respond [14]. Wim Vandekerckhove and Eva Tsahuridu asked whether there is a duty to blow the whistle, weighing the rescuer's risk against the harm prevented [15]. The recurring finding is that retaliation, futility and loyalty conflicts silence people more effectively than any formal ban. Anderson's account of private government explains the background power: employees who can be scheduled, evaluated, transferred or dismissed at managerial discretion do not speak as free citizens inside the firm [5]. A duty to speak that ignores that government asks the least protected to subsidise everyone else's conscience.\n\nDemocratic complicity extends the argument to citizens. Beerbohm argued that democratic citizens share responsibility for state action because it is done in their name and they possess, collectively, the means to change it [4]. Stanley showed how authoritarian politics normalises cruelty through propaganda, anti-intellectualism and the marking of an out-group [3]. King's letter remains the moral classic of the moderate who agrees with the goal but objects to the timing [2]. None of these accounts implies that each citizen must protest every injustice at maximum volume. They imply that a pattern of comfortable silence, especially by those with standing and safety, helps decide which norms survive. Citizenship includes some duty to keep the public world speakable for others.\n\nThe theoretical background thus converges on a conditional view. Complicity theory explains how small contributions and omissions can share responsibility [7][6][8]. The spiral of silence explains how individual reticence aggregates into false unanimity [9]. Epistemic injustice explains why some silence is produced by audiences and institutions rather than chosen by speakers [12][10][11]. Mill, King, Stanley and Beerbohm explain why speech matters for truth, justice and democracy [13][2][3][4]. The task is to convert that convergence into tests fair enough to apply to a doctor, a neighbour and a citizen without flattening their differences.\n\nA further resource is the distinction between complicity and mere association. People belong to families, firms, parties, nations and professions that do wrongs they did not choose and cannot single-handedly stop. If association alone tainted, moral life would become a search for purity that only withdrawal could satisfy, and withdrawal would often abandon the victims inside the institution. The relevant questions are closer to the ground. Did the person know? Did she benefit from the wrong and protect that benefit? Did her role give her a check she declined to use? Did she help conceal, normalise or repeat it? Did she use available channels, support those harmed, or refuse the parts of cooperation that made her a participant? Those questions allow a nurse to remain in an imperfect hospital while reporting unsafe practice, a citizen to remain in an imperfect democracy while defending its norms, and an employee to compromise on tactics without becoming complicit in fraud. Purity is not the standard. Answerability is."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is conceptual analysis disciplined by cases and literature. The three cases were selected by explicit criteria of contrast in role, knowledge and cost. The junior doctor has professional duty and direct observation but faces hierarchy. The neighbour has proximity without professional role and must weigh uncertain knowledge against a victim's safety. The citizen faces diffuse, long-term harm where individual speech seems ineffective. Inclusion required a realistic opportunity to act and a foreseeable connection between silence and harm; exclusion removed cases of pure private reticence, where no one is wronged by another's quiet. Sources were compared across complicity theory, public opinion research, epistemic injustice and whistleblowing studies, so that the framework would not be built from slogans.\n\nFive tests are then applied. Knowledge asks what the person knew or should have known, given her position and the evidence available. Capacity asks what actions were realistically open: speaking in the meeting, reporting through a channel, calling for help, documenting, refusing cooperation, voting, protesting or supporting those who speak. Role asks whether a professional, parental, civic or organisational position carries a special duty to notice and act. Reliance asks whether others foreseeably take silence as permission, or whether harm continues because a check was withheld. Cost asks what speaking would reasonably demand, including retaliation, danger, livelihood and the safety of victims. Culpable silence requires a strong showing across the tests, not a single dramatic factor.\n\nThe procedure also distinguishes forms of action that the phrase speaking up often merges. Public accusation is only one option, and sometimes the worst one. A doctor may raise the matter privately with the senior colleague, document it, use a safety reporting system or escalate to a regulator. A neighbour may call emergency services during an incident, offer the victim a safe contact, or report a pattern without confronting the abuser. A citizen may vote, donate, join, write, attend, or simply refuse to repeat a dehumanising claim in company where it would otherwise pass. The duty is to act effectively and proportionately, not to perform the loudest available gesture. Where public speech would endanger a victim or destroy evidence, quiet action may be the responsible form of voice.\n\nEvidence constrains the argument in both directions. Research on whistleblowing and organisational dissidence shows that retaliation and futility are predictable, so cost cannot be treated as cowardice [14][15]. Research on the spiral of silence shows that each act of speech changes the environment for others, so benefit cannot be measured only by immediate success [9]. Epistemic injustice research shows that some speakers are disbelieved before they begin, so the burden of speech is unequal [10][11]. A fair framework uses those findings to assign duties upward to institutions and outward to those with safety and standing, rather than downward to those already at risk.\n\nTwo objections are built into the approach. The first is that conditional duties are too weak: by the time knowledge, capacity, role, reliance and cost are assessed, everyone will find an excuse. The reply is that the tests are meant to expose excuses, not manufacture them. A senior professional with clear knowledge, safe channels and a role duty will fail every attempt at self-exoneration. The second objection is that any duty to speak violates freedom of conscience or privacy. The framework answers by protecting private silence and resistant silence, and by requiring action proportionate to role and harm. It does not demand that people disclose their inner lives. It demands that those positioned to prevent serious harm not lend their silence to it without justification.\n\nScope is limited to moral responsibility, not legal liability. Law may impose reporting duties in specific roles and jurisdictions, and may protect whistleblowers in ways this article recommends but does not catalogue. Moral judgement can be broader than law where a person could easily have helped, and narrower where law demands reporting that would endanger a victim. The aim is a defensible account of when silence speaks, whom it implicates, and how institutions should share the burden of voice so that conscience does not depend on heroism.\n\nThe analysis also treats time as a moral variable. Silence in the first moment of shock differs from silence maintained for months after knowledge has settled and channels have been identified. A doctor who freezes in a meeting but reports that evening has acted. A neighbour who needs a week to understand a pattern and find a safe service has not necessarily failed. A citizen who misses one outrage but organises before an election has not consented to erosion. Conversely, delay can become the mechanism by which harm completes itself: evidence disappears, victims leave, norms harden, and the moment when objection would have been cheap passes. The tests are therefore applied across a reasonable window, not to a single frozen instant. What matters is whether the person used the window to verify, prepare and act, or used it to let responsibility expire.\n\nA related distinction separates speaking to the wrongdoer, speaking to an authority, speaking to the victim and speaking to the public. Each audience changes risk and effectiveness. Confronting an abusive neighbour may endanger the victim; informing a specialist service may protect her. Accusing a senior doctor in a meeting may trigger defensiveness; a documented safety report may trigger audit. Correcting a false claim in a family chat may preserve a relationship while refusing permission; a public denunciation may harden the very identity that spreads the claim. The duty to speak up is thus not a duty to choose the most visible audience. It is a duty to choose an audience and form through which truth can do its work at proportionate cost."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Return to the junior doctor. Knowledge is strong: she saw the skipped check and understands its purpose. Capacity is real but constrained: she can speak in the meeting, approach the colleague, document the pattern or use a safety system. Role duty is high, because medicine's social licence depends on professionals policing safety when hierarchy would prefer quiet. Reliance is foreseeable: if a junior doctor says nothing, others learn that the check is optional and the senior colleague learns that reputation protects him. Cost is the contested factor. Embarrassment and a reputation for disloyalty are real, but they are the ordinary costs of professional integrity; loss of livelihood through retaliation would be an institutional failure that shifts blame upward. On the framework, she has a duty to act, though not necessarily to accuse publicly in the meeting. A documented report through a protected channel may discharge it better. If no such channel exists or previous reporters were punished, the hospital shares culpability for her silence.\n\nThe neighbour's case is harder because intervention can help or harm. Hearing shouting and breaking objects through a wall does not give certain knowledge, and confronting a possible abuser may escalate danger for the victim after the neighbour leaves. Yet repeated sounds of violence, a child crying, and a pattern of fear in the hallway create a duty to do something proportionate: call emergency services during an incident, note dates, offer the victim a discreet way to make contact, or report concerns to a service that understands domestic abuse. What the neighbour must not do is convert uncertainty into a permanent excuse. The tests calibrate action rather than abolish it. Knowledge may be partial, capacity limited and cost significant, but severity is high and low-risk actions exist. Silence that simply preserves the neighbour's comfort while a pattern continues is morally charged, even if the neighbour is not complicit in the abuse itself.\n\nThe citizen case tests efficacy. One person objecting to a dehumanising joke at work, a false election claim in a family chat or a leader's attack on courts will rarely change national politics. If duty required decisive effect, almost nobody would have one, and the spiral of silence would complete itself [9]. Kutz's participatory account and Beerbohm's democratic responsibility help here: citizens contribute to a public environment, and the environment is partly constituted by what passes without objection [6][4]. The duty is therefore modest and cumulative. Refuse to repeat the claim. Correct the record where one has standing. Support institutions and journalists who verify. Vote and organise. Protect the colleague who is being marked as an outsider. Stanley's warning is that normalisation proceeds by small permissions [3]; resistance likewise proceeds by small refusals that keep another norm visible.\n\nInstitutions decide whether these individual duties are fair. A hospital with anonymous safety reporting, feedback to reporters, sanctions for retaliation and leaders who thank people for raising concerns will hear about skipped checks early. A company that promotes only agreeable messengers will hear about disaster late. Anderson's private government is the background condition: where employees lack voice in the rules governing them, silence is a rational survival strategy [5]. Reform therefore includes protected channels, independent investigation, anti-retaliation enforcement, and representation that gives workers collective voice. Near and Miceli's research tradition shows that organisational response determines whether dissidence improves the organisation or merely identifies the dissenter for punishment [14]. Leaders who ask for candour while rewarding silence are not unlucky. They are getting the behaviour their incentives designed.\n\nAudiences have duties too. Fricker and Dotson show that speech can fail because hearers withhold credibility or uptake [10][11]. A meeting in which a woman, a junior employee or a minority colleague raises a concern and is talked over has not satisfied the duty to speak; it has revealed a duty to listen. Medina's resistant epistemologies remind us that marginalised people often know the institution's failures first, because they bear them first [12]. Organisations should therefore audit whose concerns are believed, whose are labelled emotional or disloyal, and whose silence is later blamed. The person who spoke and was ignored is not complicit. The audience that made speaking futile may be.\n\nConsent, finally, must be protected from manufactured silence. A workplace consultation in which objections must be submitted to the manager being criticised, a classroom where disagreement risks grades, a platform whose report button leads nowhere — each produces quiet that leaders may cite as agreement. Fair consent requires a realistic opportunity to object, understanding that silence will count as agreement, and freedom from unreasonable cost. Where those conditions are absent, silence should be read as a warning about the process, not as endorsement of the outcome. This principle protects both individuals and institutions: decisions that survive genuine opportunity for dissent are stronger than decisions protected from it.\n\nWhat, then, should we say to the person who stayed silent? The framework permits several honest sentences. To the powerful professional who knew, could act safely and chose comfort: your silence helped. To the frightened employee in a retaliatory workplace: the institution failed you before you failed it. To the victim who did not report: you owed nobody a performance, and the blame belongs to the person who harmed you and the systems that made reporting unsafe. To the citizen who objects sometimes and rests sometimes: citizenship is a practice, not a permanent alarm, but do not let comfort become a pattern of permission. Moral judgement becomes more precise, not weaker, when it can distinguish these sentences.\n\nSpeaking up should therefore be honoured without being romanticised. Vandekerckhove and Tsahuridu's question about a duty to blow the whistle captures the tension: rescue can be risky, and risk affects duty [15]. A society that praises whistleblowers in speeches while allowing them to lose careers in practice is outsourcing conscience to the brave. Better to build channels, protections and norms that make early, ordinary voice effective, so that dramatic whistleblowing becomes rare. The goal is not a world in which everyone talks constantly. It is a world in which serious wrongdoing cannot count on the silence of those positioned to stop it, and in which quiet people are not blamed for the fears that institutions created.\n\nDigital platforms have created a new theatre for these questions. A person who sees harassment in a group chat, a false claim spreading through a feed, or a colleague being mocked in a channel can report, object, support the target privately, or scroll past. The costs of objecting are often social rather than physical, but they are not imaginary: screenshots travel, employers search names, and pile-ons punish the person who interrupts the entertainment. Platforms, like hospitals and firms, design whether voice is effective. Reporting tools that vanish into silence teach users that objection is futile. Moderation that protects targets, explains decisions and sanctions repeat offenders teaches the opposite. The individual duty online is usually modest — do not amplify, report where reporting works, support the person targeted, correct falsehood where one has standing — but the aggregate of modest duties decides whether a digital public space remains habitable.\n\nFamilies present the intimate version. Adult children may know that a parent is being financially exploited by a sibling, that a partner's drinking has become dangerous, or that a relative's cruelty at gatherings depends on everyone laughing along. Loyalty, gratitude and fear of rupture make silence tempting, and privacy norms supply a respectable vocabulary for avoidance. Yet family standing can also make speech uniquely effective: the trusted daughter, the respected uncle, the sibling who will be believed. The framework does not demand public exposure of family pain. It asks whether knowledge, capacity and reliance have quietly converted loyalty into permission. Sometimes the responsible act is a private conversation, sometimes involving a doctor, bank, mediator or protective service, sometimes refusing to attend unless a boundary is honoured. What it cannot be, where serious harm is known and safe action exists, is indefinite peace purchased with someone else's suffering.\n\nReligious and civic communities face a similar temptation to protect reputation by silencing witnesses. When an institution teaches that loyalty requires discretion, victims learn that their pain is a threat to the community's image, and offenders learn that image management will contain the consequences. The moral failure is then double: the original harm and the organised quiet around it. Communities that want trust must separate pastoral care from investigation, give witnesses channels outside the local hierarchy, and treat disclosure as protection of the community's soul rather than betrayal of it. The same holds for universities, sports clubs, parties and charities. An institution's reputation is not a person. It does not suffer as victims suffer, and it must not be fed with their silence.\n\nThere is also a duty not to demand speech as proof of loyalty or innocence. Survivors may choose privacy. Employees may need time before reporting. Citizens may abstain from a protest for reasons of health, caring duties or judgement about tactics. A movement that treats every absence as betrayal will reproduce the coercion it opposes and drive away the cautious allies it needs. The framework's conditions protect that freedom. Where knowledge is uncertain, cost unreasonable, role absent or action ineffective, silence is not complicity. Holding that line is not softness. It is what makes the accusation of complicity mean something when the conditions truly hold.\n\nApology and repair also belong to the ethics of silence. A person who recognises that her earlier quiet enabled harm is not finished by feeling guilty. She can acknowledge what she failed to do, support the person harmed, correct the record she allowed to stand, and help change the channel or norm that made silence easy. Such repair does not rewrite the past, but it refuses to let silence have the final word. Institutions should make that path possible without demanding public self-destruction, because fear of humiliation is another reason witnesses stay quiet. Accountability that allows return produces more truth than accountability designed only to shame."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to ask when silence becomes consent or complicity, and when it remains prudence, privacy or resistance. The method distinguished silence as absence of speech, silence as a signal others rely on, and silence that enables wrongdoing, then tested that distinction against a junior doctor, a neighbour hearing abuse and a citizen watching democratic norms erode. The result is that silence is culpable only under conditions of knowledge, capacity, role, reasonable cost and foreseeable reliance, and that institutions often manufacture silence before blaming individuals for it. Therefore speaking up should be a shared institutional duty, with protected channels and fair burdens, rather than a heroic demand on the most vulnerable witness.\n\nWhat this framework offers is a way to name culpable quiet precisely, while leaving innocent quiet in peace. It asks who knew, who could act, whose role required action, who relied on the quiet, and what speaking would have cost. With those questions answered honestly, silence can be judged in its real forms: prudent, private, resistant or complicit. The aim is a public world in which wrongdoing cannot count on permission, victims are not blamed for fear, and voice is ordinary enough that conscience rarely needs martyrdom.\n\nInstitutions that want earlier warning should measure themselves by simple questions. Can a junior person raise a concern without identifying herself to the person criticised? Does she learn what happened after she reported? Are retaliators sanctioned more reliably than dissenters? Do leaders hear bad news before it becomes public? Whose voices are believed, and whose are managed? A hospital, firm, school, party or platform that can answer those questions well will need fewer heroes. A citizenry that protects journalists, courts, election workers and unpopular speakers will need fewer dramatic rescues. Silence will still occur, as it should in private life and prudent judgement. It will no longer be the reliable ally of wrongdoing.\n\nThe final test can be stated as a question to carry into meetings, families, platforms and public life: if everyone in my position stayed silent, what would that silence protect? Where the answer is privacy, safety, due process or resistance to unjust power, quiet may be honourable. Where the answer is a skipped safety check, an abused neighbour, a corrupted institution or a democracy learning to accept cruelty, silence has already spoken. The duty then is not to become fearless. It is to find the proportionate act — report, document, support, refuse, correct, organise — through which conscience becomes audible enough to matter. That is the standard by which silence, consent and complicity should finally be judged in practice."
+    }
+  ],
+  "slug": "silence-consent-complicity-speaking-up-moral-responsibility-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Forms of silence and their moral assessment",
+      "rows": [
+        [
+          "Form",
+          "Example",
+          "Assessment",
+          "Primary duty"
+        ],
+        [
+          "Prudent silence",
+          "Waiting for facts before accusing",
+          "Often justified",
+          "Verify, then act"
+        ],
+        [
+          "Private silence",
+          "Not sharing one's own grief",
+          "Protected",
+          "Respect boundaries"
+        ],
+        [
+          "Resistant silence",
+          "Refusing to inform on the persecuted",
+          "Can be courageous",
+          "Protect the vulnerable"
+        ],
+        [
+          "Complicit silence",
+          "Knowing, able, role-bound, yet enabling harm",
+          "Culpable",
+          "Speak, report, or refuse cooperation"
+        ]
+      ],
+      "source": "Author framework"
+    }
+  ],
+  "title": "When silence speaks: consent, complicity and the duty to speak up"
+}
