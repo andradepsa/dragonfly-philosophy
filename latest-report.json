@@ -1,56 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "a-beekeeper-tests-whether-hive-losses-follow-pesticide-spraying-or-dry-flowering",
-      "title": "A beekeeper tests whether hive losses follow pesticide spraying or dry flowering",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:20:00Z",
-      "published_long": "26 December 2026, 01:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a beekeeper who tests whether hive losses follow pesticide spraying or dry flowering. The method reviews falsification, paradigms, causal capacities and values in science theories, then applies a declared protocol to a composite apiary record of 64 hives across three seasons. The result shows that neither single cause survives the evidence, because losses cluster where spraying dates, drought stress and mite loads overlap. Hives near sprayed fields but with irrigated forage fare better than hives far from spraying during severe dry flowering. The conclusion is that good hypothesis testing in field conditions means designing comparisons that can disappoint every favourite explanation. Therefore the beekeeper notebook becomes a philosophy lesson: evidence disciplines loyalty, whether loyalty is to chemicals, climate or the keeper own first guess. Prediction registers, hostile readability and graduated remedies are therefore treated as parts of testing itself, not as administrative decoration around it.",
-      "keywords": [
-        "beekeeper",
-        "hive losses",
-        "hypothesis testing",
-        "pesticide spraying",
-        "dry flowering"
-      ],
-      "code": "kPJCbPotuBri"
-    },
-    {
-      "slug": "a-factory-chimney-is-photographed-as-progress-while-laundry-blackens-nearby",
-      "title": "A factory chimney is photographed as progress while laundry blackens nearby",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS102",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:20:00Z",
-      "published_long": "26 December 2026, 01:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a factory chimney photographed as progress while laundry blackens on nearby lines. The method reviews critical theory, modernity and development theories, then applies a declared coding protocol to a composite archive of 96 photographs, captions and residents accounts. The result shows that progress is a framing decision before it is a fact, because the same smoke reads as employment from the factory gate and as soot from the washing line. Official captions count jobs and output, while residents count rewashing, coughs and curtains that never stay white. The conclusion is that a just idea of progress must include the laundry line inside the photograph, not crop it out. Therefore development should be judged by who bears its visible and invisible costs, and by whether those people can answer back. Viewpoint, counting and cropping are therefore treated as philosophical acts, not merely photographic techniques, throughout the analysis that follows here.",
-      "keywords": [
-        "progress",
-        "factory chimney",
-        "laundry line",
-        "development",
-        "framing"
-      ],
-      "code": "Dyv9AsftWfTd"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93665,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-kPJCbPotuBri",
-    "Dragonfly-Dyv9AsftWfTd"
-  ]
+  "code_check": []
 }
