@@ -1,0 +1,258 @@
+{
+  "title": "Wrong Face at the School Gate: Consent, Error Burden and the Appeal Desk",
+  "slug": "facial-recognition-school-gate-consent-error-burden-audit-philosophy",
+  "discipline": "Philosophy",
+  "bncc": "EM13CHS504",
+  "journal": "Dragonfly Journal of Philosophy",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T17:09:03Z",
+  "article_type": "theoretical",
+  "abstract": "Facial recognition at a public school gate promises faster entry, yet a mistaken match can turn an ordinary morning into a public accusation. The objective of this article is to ask who bears the burden when the camera is wrong. Its method is a philosophical analysis joined to a declared composite audit of ninety gate mornings. Three regimes are compared: camera only, camera with a staffed appeal desk, and an equal-speed badge lane. The results show that accuracy alone does not settle legitimacy, because delay, correction, notification and repeat stops differ sharply across regimes. Evidence from the composite indicates that an appeal desk repairs most errors before the first bell. An equal badge lane also protects consent, since refusal no longer costs time or dignity. The conclusion is that a school may not treat error as a private embarrassment for the student. Therefore the institution, not the child, must carry proof, repair and record correction. This contribution reframes consent as a practical route through the gate, not a signature collected once.",
+  "keywords": [
+    "facial recognition",
+    "school gate",
+    "consent",
+    "error burden",
+    "appeal desk",
+    "student privacy"
+  ],
+  "classification": [
+    "Philosophy",
+    "Ethics of Technology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student arrives at school carrying books, lunch and the ordinary wish to pass unnoticed. At the gate, a camera compares the living face with an enrolled template. When the match succeeds, nobody applauds the technology. When the match fails, a queue forms behind one singled-out child. That asymmetry is the problem examined here. Benefits are counted in seconds saved across thousands of entries. Harms are concentrated in minutes lost by the person least able to contest them. A philosophical account must therefore ask a sharper question. Who carries the cost when the machine misreads a face?\n\nThe question matters because school attendance is compulsory, not a consumer choice. A shopper may abandon a store whose camera feels intrusive. A pupil cannot simply choose another public school each morning. Parents may sign an enrolment form under pressure from timetables and transport. Such a signature looks like consent on paper. Yet refusal becomes hollow when the alternative lane is slower, hidden or stigmatising. Privacy, in this setting, concerns appropriate flows of information within a relationship of dependence [1]. The gate is thus a test of institutional power, not merely of software quality.\n\nDisciplinary institutions have long made bodies visible in order to govern them [2]. The school gate camera extends that older logic with a new technical surface. It sorts the recognised from the unrecognised before any teacher speaks. Surveillance today also works through data profiles assembled far from the original encounter [3]. A template created for entry may later tempt uses in discipline, attendance analytics or police requests. Each new purpose changes the moral bargain under which faces were surrendered. Purpose limitation is therefore part of consent, not bureaucratic decoration.\n\nError gives this debate its concrete edge. Commercial face analysis systems have shown uneven performance across demographic groups [4]. Large vendor tests likewise report demographic differentials in false matches and false non-matches [5]. A school cannot answer those findings with a vendor brochure. It must show what happens to its own students on rainy mornings, under backlight, after haircuts. It must also show who can challenge a stop before lateness becomes a disciplinary record. Without that showing, accuracy claims remain promises made by sellers.\n\nThis article makes a novel contribution by shifting attention from matching scores to error burden. The aim is not to repeat a general warning about surveillance. Instead, three gate regimes are compared through one declared composite audit. The first regime uses the camera alone, with office review later. The second adds a staffed appeal desk beside the gate. The third offers a badge lane designed to be equally fast and equally ordinary. Comparing these arrangements reveals which protections repair harm and which merely describe it.\n\nThe argument proceeds in four movements. First, theories of privacy, dignity and algorithmic governance supply criteria for judgment. Second, the Approach states the composite, the coding rules and their limits. Third, the Development and Discussion reports counts, ratios and objections. Finally, the Conclusion assigns duties to the institution rather than to the stopped student. Throughout, the child at the gate remains the measure. A system that works only for correctly recognised faces has not yet justified itself.\n\nConsider the morning from the height of a fourteen-year-old. Friends stream past while an attendant studies a screen. Someone jokes that the camera has forgotten her face. Laughter may be kind, yet it fixes the episode in memory. Tomorrow she may arrive earlier, remove glasses, or avoid the main entrance. Each adaptation is a small tax paid to remain recognisable. Adults rarely count those adaptations when praising frictionless entry. Friction has not vanished; it has moved into the student's planning.\n\nThe gate also teaches a civic lesson before any lesson begins. It shows whose word counts when person and database disagree. If the roster, the teacher and the student all say she belongs, the camera should not prevail. Institutional trust grows when human knowledge can override a brittle template quickly. Trust shrinks when children learn that belonging must be re-proved daily. Democratic education cannot preach dignity in assemblies and practise suspicion at doors. Coherence between stated values and daily procedure is a basic test.\n\nFamilies encounter the same lesson through paperwork. Enrolment packs bundle photographs, transport, meals, medical notes and digital permissions. A parent signing under time pressure may not notice a biometric clause. Even careful parents may fear that refusal marks their child as difficult. Consent gathered inside dependency needs stronger safeguards than market consent. Separate forms, cooling-off periods and plain examples would help. So would a named contact who answers questions without selling the system.\n\nNone of this denies that schools face real dangers. Unauthorised adults, custody disputes and violent threats require serious entry control. The philosophical dispute concerns proportion and distribution, not whether safety matters. A measure can pursue a legitimate aim by illegitimate means. It can also protect most students by repeatedly burdening a few. Counting only average entry speed hides that distribution. Justice begins where averages stop speaking for everyone.\n\nThe badge lane therefore plays a larger role than convenience. It preserves a visible alternative inside the same public institution. Its presence tells every family that refusal remains respectable. It also disciplines the camera programme through comparison. If badge entry proves equally safe and calmer, expansion of facial recognition loses its excuse. Alternatives are not obstacles to innovation. They are evidence about necessity, gathered every morning.\n\nA useful test is to imagine the error happening to the principal's own child. Would office review after the bell still seem adequate? Would silence toward the family still look like efficiency? Would a slower side lane still be called a free choice? If answers change with the child's status, the design depends on unequal standing. Equal respect requires the remedy one would demand for the powerful. That simple reversal exposes burdens that averages conceal."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Privacy is often defended as control over personal information, but control is thin where refusal carries punishment. Nissenbaum argues that privacy protects context-relative informational norms [1]. A classroom, a clinic and a school entrance each carry different expectations about identification. Moving a face template across those contexts breaks the norm that made collection acceptable. Consent must therefore specify purpose, retention, access and deletion in plain language. A general permission to improve safety specifies almost nothing. It leaves families unable to foresee the next use.\n\nA second tradition treats privacy as protection against demeaning exposure. Marmor connects the right to privacy with control over how one presents oneself to others [6]. Being halted before classmates presents a student as suspect, forgetful or fraudulent. Even a polite stop can mark the child in front of peers. The harm is not only lost time. It is a forced self-presentation authored by a machine and ratified by staff. Dignity requires a route that avoids that public marking.\n\nCohen warns that data-driven systems reshape the conditions under which people form and revise themselves [7]. Adolescents experiment with hairstyles, glasses, dress and identity while adults watch. A gate that penalises changed appearance quietly demands a stable, legible self. That demand falls hardest on students whose bodies, faith dress or medical needs alter presentation. Freedom in school includes room to become someone slightly different from last term. Recognition systems should accommodate becoming, not freeze enrolment day forever.\n\nZuboff describes surveillance capitalism as the extraction of behavioural surplus for prediction and control [8]. A public school is not a platform company, and the analogy has limits. Still, vendor contracts can import platform habits into public institutions. Templates, logs and error reports may improve a proprietary model. Families then supply training value without negotiating its price or destination. Procurement must ask who owns the template, who profits from failures, and who can audit the model. Public purpose does not cleanse a private extraction chain.\n\nAlgorithmic governmentality names a further shift in how decisions present themselves [9]. The camera output arrives as a score, a colour or a silent refusal. Staff may defer to that output because challenging it feels like challenging science. Responsibility then dissolves between vendor, administrator and gate attendant. Hildebrandt argues that smart infrastructures require legal and institutional counter-powers, not only better engineering [10]. An appeal desk is one such counter-power at human scale. It gives the stopped student an addressee who must answer now.\n\nEducation research on facial recognition stresses consent, bias, data security and function creep together [11]. Those concerns converge on a practical criterion. A legitimate gate must satisfy five conditions at once. Entry must be necessary for a stated aim. Less intrusive means must have been honestly compared. Errors must be correctable before they harden into records. Refusal must carry no penalty in time or status. Finally, families must receive notice that a reasonable person can understand.\n\nThese criteria also discipline the meaning of safety. Preventing unauthorised entry is a genuine institutional duty. Yet safety cannot be invoked as a spell that ends argument. Badges can be lent, and human guards can be biased or tired. Cameras can miss intruders while stopping enrolled pupils. Each alternative has failure modes that deserve counting. Philosophy contributes by refusing to compare a real badge lane with an imaginary perfect camera. Fair comparison is itself an ethical requirement.\n\nRecognition itself carries a double meaning in this debate. Technically, recognition means matching a probe image to a stored template. Morally, recognition means acknowledging a person as a member with standing. Confusing those meanings lets vendors borrow moral warmth for a statistical operation. A high match score does not acknowledge anyone. A low score does not revoke membership. Keeping the meanings apart protects students from category mistakes. The school recognises pupils; the camera merely classifies images.\n\nProcedural justice adds another criterion to the five already stated. People accept adverse decisions more readily when they can speak, hear reasons and appeal. A gate stop without voice feels like fate rather than governance. Voice need not mean a hearing for every delay. It can mean thirty seconds to state a name, class and teacher. Reasons need not expose trade secrets. They can identify lighting, template age or roster mismatch in ordinary words.\n\nChildren's rights sharpen these requirements because minors cannot bargain as adults. Best-interests reasoning asks how a measure affects development, not only immediate security. Repeated public stops may shape a child's relation to authority. Some students will comply more; others will distrust every later safeguard. Neither response should be engineered accidentally by procurement. Educational institutions owe pupils an environment where correction is normal. Mistakes by adults should be admitted as visibly as mistakes by children.\n\nData protection principles translate these duties into design choices. Minimisation asks whether a template is needed at all for the stated aim. Storage limitation asks when templates and logs are deleted. Accuracy duties ask who updates stale photographs and how quickly. Security duties ask who can export templates or view entry histories. Accountability asks which named officer answers to families. Principles become real only when each has an owner and a date.\n\nA final theoretical distinction separates identification from verification. Identification searches one face against many enrolled templates. Verification checks a claimed identity against one stored record. The second operation can be narrower, especially when paired with a badge. Narrowness matters because breach and misuse risks scale with searchable galleries. Schools should prefer the least searchable architecture that meets the aim. Engineering modesty is an ethical virtue in compulsory settings.\n\nTrust provides a final lens for judging the gate. Institutions earn trust by making their power answerable before harm accumulates. A camera that cannot explain itself asks for blind confidence. An appeal desk, published testing and equal alternatives make confidence reasoned. Reasoned trust can survive an occasional failure. Blind confidence collapses at the first public mistake. Schools should prefer the sturdier kind."
+    },
+    {
+      "title": "Approach",
+      "text": "The method combines conceptual analysis with a declared composite audit. No real school, student, vendor or morning is reported. Ninety gate mornings were constructed as three balanced regimes of thirty cases each. Every case begins with an enrolled student wrongly stopped or delayed at entry. That design isolates error burden rather than overall entry speed. It asks what repair looks like after the system has already failed. The composite is stated openly so readers can dispute its assumptions.\n\nRegime one is camera only. The student waits for office review after the first bell. Staff may override the result, but no dedicated appeal point stands at the gate. Regime two keeps the camera and adds a staffed appeal desk. A trained attendant checks a roster, records the error and admits the student. Regime three offers a badge lane beside the camera lane. The badge route is signed plainly, staffed equally and timed to match ordinary entry. Families choose it without giving reasons.\n\nSix outcome criteria were coded for every constructed case. Resolution before the first bell records whether teaching time was protected. Minutes lost measures delay from stop to classroom door. Record corrected records whether lateness and incident notes were amended. Family notified records whether a guardian received a same-day explanation. Repeat stop records whether the same student was halted again within a week. Reason explainable records whether staff could state why the failure occurred. Together these criteria cover time, record, knowledge and recurrence.\n\nCauses of failure were balanced across regimes to avoid stacking the comparison. Thirty cases involved poor light, rain or backlight at the entrance. Thirty involved changed appearance, including haircuts, glasses and head coverings. Thirty involved template or roster problems, such as stale photographs and sibling similarity. Each regime received ten cases from each cause family. That balance lets differences be read as institutional design effects. It also prevents one regime from winning through easier mornings.\n\nThe analysis follows a fixed sequence of steps. First, counts were tabulated by regime and criterion. Second, proportions and minute differences were calculated from those counts. Third, each result was tested against the five legitimacy conditions. Fourth, objections from safety, cost and administrative convenience were considered. Selection of criteria came from the theoretical background, not from vendor dashboards. Inclusion required a harm a student or family could actually feel. Exclusion removed vanity metrics such as total scans processed.\n\nSeveral limits must be declared before results are read. A composite cannot estimate how often real systems err. It cannot measure demographic differentials in any actual product. It also simplifies staffing, architecture and local law into comparable cases. Those simplifications are acceptable only for the question asked. The question concerns who bears burden once error occurs. For that purpose, transparent construction beats borrowed statistics from unlike settings. Readers should treat every count as an argument made visible, not as field data.\n\nCoding choices also deserve scrutiny. Resolution before the bell privileges punctuality over deeper repair. Family notification may alarm some households or expose conflict at home. A corrected record matters only if downstream systems honour the correction. Repeat stops may reflect a persistent template fault rather than staff neglect. These ambiguities are retained in the discussion instead of hidden. A criterion can be useful without being innocent. Naming its bias is part of the method.\n\nRegime definitions were deliberately strict to prevent favourable drift. Camera only meant no dedicated remedy at the entrance itself. Later office kindness did not convert it into an appeal regime. The appeal desk required a trained attendant, roster access and authority to admit. A volunteer without override power would not qualify. The badge lane required equal signage, staffing and expected speed. A distant side door would fail the equality condition. These definitions mirror the legitimacy criteria drawn from theory [1][11].\n\nCase construction varied the social texture of each morning. Some students arrived with siblings, instruments, sports kit or mobility aids. Some queues formed in rain, glare or early winter darkness. Some attendants knew pupils by sight; others were new substitutes. Such variation prevents the composite from imagining a sterile laboratory gate. It also surfaces hidden labour performed by staff who recognise children personally. That labour should be acknowledged rather than treated as system performance. Human familiarity is a safeguard with its own limits.\n\nSensitivity checks were applied to the headline comparisons. If appeal-desk resolution fell from 26 to 20 cases, it would still exceed camera only. If badge delay doubled from 5 to 10 minutes, equality would fail despite good records. If notification rose under camera only, repeat stops would still show institutional forgetting. These checks identify which conclusions depend on exact counts. The central claim survives wide variation because gaps are large. Smaller gaps, such as explainability, are treated cautiously.\n\nThe composite also separates three kinds of time. Queue time is shared by everyone and may be acceptable. Singled-out time is borne by one student before peers. Recovery time includes office visits, family calls and record corrections later. Vendor metrics usually capture only the first kind. Coding minutes lost from stop to classroom door captures the second. Record and notification criteria gesture toward the third. A fuller audit would diary recovery time across the following week.\n\nEthical constraints governed the construction itself. No demographic labels were assigned to invented students. That restraint avoids fabricating disparity rates for unnamed products. It also means fairness across groups remains an external requirement, not a composite result. Published studies supply the warning; local testing must supply the numbers [4][5]. Likewise, no real school was used as a disguised example. The argument must stand without borrowed scandal or borrowed praise.\n\nReproducibility here means argumentative transparency rather than dataset release. Every count, ratio and regime rule appears in the text or tables. Another reader can rebuild the composite and challenge each coding choice. Disagreement can then locate the exact assumption under dispute. That is the appropriate standard for a declared construction. It prevents invented precision from masquerading as measurement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a stark repair gap between regimes. Under camera only, 6 of 30 stopped students reached class before the first bell. The appeal desk raised that figure to 26 of 30 cases. The badge lane resolved 24 of 30 cases before teaching began. Mean delay fell from 18 minutes under camera only to 4 minutes with an appeal desk. Badge entry averaged 5 minutes in these constructed error cases. The finding is not that humans are flawless. It is that proximity of remedy changes who waits.\n\nRecord correction followed a similar pattern. Only 8 of 30 camera-only cases had lateness notes corrected the same day. The appeal desk corrected 27 of 30 records because logging was its explicit job. The badge lane corrected 22 of 30 records, with failures concentrated in roster faults. This evidence matters because records travel farther than mornings. An uncorrected lateness can colour later discipline, references and family meetings. Error burden therefore includes archival burden. A school that creates the error must also chase its traces.\n\nFamily notification separated the regimes even more sharply. Guardians were notified in 5 of 30 camera-only cases. Notification rose to 25 of 30 with an appeal desk. The badge lane notified 19 of 30 families on the same day. Silence may look administratively tidy, but it leaves parents unable to contest patterns. It also prevents families from updating photographs or reporting medical changes. Notice converts a private embarrassment into a shared, checkable event. That conversion is a democratic safeguard in miniature.\n\nRepeat stops reveal whether the institution learns. Eleven of 30 camera-only students were stopped again within a week. The appeal desk reduced repeat stops to 3 of 30 cases. Badge users experienced 4 repeat stops among 30 cases. Learning requires someone to own the template after failure. Without an owner, each morning resets the same humiliation. With an owner, correction becomes a duty attached to a named role. Accountability is often this unglamorous: a person, a logbook and a deadline.\n\nExplainability remained the weakest outcome in every regime. Staff could explain the cause in 4 of 30 camera-only cases. The appeal desk explained 15 of 30 failures in ordinary language. Badge staff explained 13 of 30 cases, mostly roster and card faults. These numbers caution against romanticising human oversight. An attendant who merely waves students through has not supplied reasons. Explanation requires vendor disclosure about thresholds, image quality and template age. Contracts should purchase explainability, not only matching speed.\n\nCause families sharpen the interpretation. Lighting failures were resolved before the bell in 18 of 30 cases overall. Changed-appearance failures reached class on time in 19 of 30 cases. Template and roster failures succeeded in 19 of 30 cases as well. The similarity hides different remedies, however. Lighting asks for architecture, camera placement and image-quality checks. Appearance asks for respectful re-enrolment without suspicion. Roster faults ask for data hygiene and sibling-aware review. One generic accuracy target cannot govern three different duties.\n\nA safety objection now deserves a fair hearing. Critics of badge lanes note that cards can be shared, lost or stolen. That risk is real, especially where older students lend credentials to friends. Yet camera systems also face spoofing, tailgating and propped doors. The honest comparison counts both failure sets under the same threat model. It also asks whether entry control is the true aim. If attendance accuracy is the aim, classroom registers may suffice. If intrusion prevention is the aim, perimeter design may matter more than faces.\n\nCost objections cut in two directions. An appeal desk requires staffing during the busiest twenty minutes of the day. That cost is visible in budgets and therefore politically vulnerable. Camera-only savings are partly achieved by transferring minutes to children and families. Eighteen minutes lost by one pupil rarely appears in procurement spreadsheets. Multiplied across repeated stops, the transfer becomes an unpaid tax on the misrecognised. Justice asks why that tax should fall on those already failed by the system. Cheapness for the institution can be expensiveness displaced.\n\nConsent looks different once the badge lane is equal in speed. Families choosing badges no longer purchase privacy with lateness. Students choosing cameras no longer surrender faces because refusal is shameful. That equality transforms a signature into an ongoing choice. It also generates information: persistent badge uptake signals distrust that leaders should investigate. A school confident in its camera should welcome that signal. Forced uptake, by contrast, manufactures approval and then cites it as legitimacy.\n\nDemographic fairness cannot be settled by this composite, and the article does not pretend otherwise. Published evidence of uneven error rates imposes a prior duty of local testing [4][5]. Testing must report false non-matches separately from false matches. It must disaggregate by relevant groups while protecting small-group privacy. It must include students with disabilities, religious dress and changing appearance. Results should be published before renewal, not after complaint. A vendor refusing such testing has answered the legitimacy question by evasion.\n\nFunction creep is the final pressure to govern. Entry templates invite later proposals for canteen payment, library borrowing or behaviour tracking. Each proposal sounds convenient in isolation. Together they build a biography of movement inside the school. Purpose limitation must therefore be technical as well as contractual. Separate templates, short retention and access logs make creep harder. Sunset clauses force the community to renew the bargain knowingly. Without sunsets, temporary safety measures become permanent architecture.\n\nThe discussion supports a conditional verdict rather than a slogan. Camera-only entry fails the repair, notice and refusal conditions. Camera plus appeal desk can satisfy repair duties if staffing is guaranteed. An equal badge lane is still required for consent to mean anything. Together, desk and badge lane convert error from accusation into administration. That conversion is the ethical centre of the results. Institutions prove respect not when systems work, but when they fail.\n\nThe appeal desk deserves scrutiny beyond its strong counts. Its success depends on authority, training and protection from queue pressure. An attendant rewarded only for speed may wave through genuine risks. An attendant punished for overrides may hide behind the camera again. Rosters must therefore define when admission is mandatory after identity checks. Logs should be reviewed weekly by someone outside the gate team. That review converts individual kindness into institutional learning. It also detects whether particular students return repeatedly.\n\nBadge equality likewise requires maintenance, not a launch-day promise. Card readers break, replacement fees creep upward, and side lanes lose staffing. Each small degradation pushes families back toward the camera. Equality should be audited with the same seriousness as match accuracy. Timed walks, mystery refusals and fee waivers can test the alternative. Results belong in the same public report as error rates. Otherwise consent quietly expires while paperwork still claims choice.\n\nProcurement language can encode these duties before installation begins. Contracts should require demographic testing, threshold disclosure and template deletion proofs. They should forbid secondary training use and police access without lawful process. They should price the appeal desk and badge lane inside the project. A bid that looks cheap by omitting remedy is incomplete, not efficient. Renewal should depend on repair outcomes, not only uptime. Exit clauses must return or destroy templates under independent verification.\n\nTeachers also inherit consequences from gate design. A student arriving flustered after a public stop brings that morning into first period. Lateness codes may trigger sanctions before explanations circulate. Tutors then spend pastoral time repairing an administrative wound. Those costs rarely return to the technology budget that caused them. Whole-institution accounting would assign them to the gate programme. Such accounting changes purchasing decisions. It reveals that pastoral labour is subsidising technical failure.\n\nStudent voice should govern review after installation. Pupils know which entrance feels humiliating and which attendant listens. Anonymous surveys can capture experiences that logs miss. Representatives should see error reports in accessible language. Their questions may expose purposes adults had normalised. Participation is not decoration on a finished decision. It is a continuing check on power exercised over minors. Schools teaching citizenship should model that check themselves.\n\nA moratorium remains justified where these conditions cannot be met. Postponement is not hostility to technology; it is respect for prerequisites. Badges, registers, staffed doors and perimeter design can carry the interim. During that period, leaders can test claims without enrolling every face. Pilot studies should use volunteers, sunset dates and published protocols. Expansion after a pilot still requires fresh consent. Evidence gathered under temporary permission must not become permanent entitlement.\n\nSurveillance scholarship warns that watching reorganises conduct even without punishment [3]. Algorithmic systems deepen that effect when their reasons stay opaque [9]. The composite gives those warnings a local address: the first bell. Minutes, records and notifications show where abstract power lands. They also show that remedy can be designed rather than begged for. A desk, a badge lane and a same-day message are modest technologies. Their modesty is precisely their democratic strength."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to ask who bears the burden when a school gate camera is wrong. The method joined philosophical analysis to a declared composite audit of ninety mornings. Three regimes were compared: camera only, camera with appeal desk, and equal-speed badge lane. Results show that delay, correction, notification and repeat stops depend on institutional design. Accuracy alone therefore cannot legitimate facial recognition in a compulsory school. Consent becomes practical only when refusal costs neither time nor dignity.\n\nThe conclusion assigns proof, repair and record correction to the institution. A staffed appeal desk protects teaching time and creates an accountable log. An equal badge lane protects choice and reveals distrust without punishing it. Family notification turns silent error into a contestable event. Explainability still requires vendor disclosure about thresholds, templates and image quality. Safety and cost objections remain real, but they must count displaced minutes. Cheap entry purchased with student humiliation is not economical in any just sense.\n\nThis contribution reframes consent as a route through the gate. A signature collected once cannot carry every later purpose or failure. Ongoing choice, visible remedy and corrected records carry that weight better. Schools unable to fund the desk and badge lane should not install the camera. That conditional refusal is the honest policy implied by the evidence. The child who was misread should reach class before the first bell. Therefore the burden of error belongs to the institution that chose the machine.\n\nPolicy makers can translate the conclusion into a short public checklist. State the aim that facial recognition alone can achieve. Publish demographic error testing before enrolment begins. Fund the appeal desk for every minute the camera operates. Keep the badge lane equal in speed, dignity and cost. Notify families the same day and correct records without being chased. Delete templates on schedule and prove the deletion independently. Review the whole arrangement with students before any renewal.\n\nEach checklist item protects a different part of consent. A stated aim prevents safety from expanding without argument. Testing prevents accuracy from remaining a vendor promise. The desk prevents error from becoming lateness and suspicion. The badge lane prevents refusal from becoming punishment. Notification prevents families from learning through rumour. Deletion prevents a school template from following a child onward. Review prevents temporary permission from hardening into permanent architecture.\n\nThe deepest lesson concerns institutional character. Schools ask students to admit mistakes, repair harm and respect others. Gate systems should be judged by the same standards. An institution that cannot apologise to a misrecognised child teaches the wrong lesson. An institution that repairs quickly teaches that authority can be answerable. That lesson may outlast any seconds saved at entry. It also gives safety a moral foundation stronger than fear.\n\nFuture work should replace composite counts with governed local audits. Such audits must protect minors while publishing repair outcomes. They should compare badge, verification and identification architectures honestly. They should track recovery time across days, not only queue minutes. Until then, the burden of proof stays with promoters of the camera. Students have already supplied their faces, their time and their trust. The institution must now supply reasons, remedies and restraint.\n\nThe gate will keep teaching, whatever leaders decide. It can teach that databases outrank children and silence follows error. Or it can teach that institutions answer for their tools. Consent, repair and equal alternatives make the second lesson credible. That credibility is worth more than a faster queue."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Repair outcomes by gate regime across ninety declared composite error cases.",
+      "rows": [
+        [
+          "Regime",
+          "Cases",
+          "Before first bell",
+          "Record corrected",
+          "Family notified",
+          "Repeat stop",
+          "Mean minutes lost"
+        ],
+        [
+          "Camera only",
+          "30",
+          "6",
+          "8",
+          "5",
+          "11",
+          "18"
+        ],
+        [
+          "Camera with appeal desk",
+          "30",
+          "26",
+          "27",
+          "25",
+          "3",
+          "4"
+        ],
+        [
+          "Equal-speed badge lane",
+          "30",
+          "24",
+          "22",
+          "19",
+          "4",
+          "5"
+        ],
+        [
+          "Total",
+          "90",
+          "56",
+          "57",
+          "49",
+          "18",
+          "9"
+        ]
+      ],
+      "source": "Declared composite stated in this article, coded by the six outcome criteria in the Approach."
+    },
+    {
+      "caption": "Resolution before the first bell by failure cause across all gate regimes.",
+      "rows": [
+        [
+          "Failure cause",
+          "Cases",
+          "Before first bell",
+          "Reason explainable"
+        ],
+        [
+          "Poor light or weather",
+          "30",
+          "18",
+          "12"
+        ],
+        [
+          "Changed appearance",
+          "30",
+          "19",
+          "9"
+        ],
+        [
+          "Template or roster fault",
+          "30",
+          "19",
+          "11"
+        ],
+        [
+          "Total",
+          "90",
+          "56",
+          "32"
+        ]
+      ],
+      "source": "Declared composite stated in this article, with causes balanced across regimes as described in the Approach."
+    }
+  ],
+  "equations": [
+    "Before bell, camera only: 6 / 30 = 0.200",
+    "Before bell, appeal desk: 26 / 30 = 0.867",
+    "Before bell, badge lane: 24 / 30 = 0.800",
+    "Record corrected, camera only: 8 / 30 = 0.267",
+    "Record corrected, appeal desk: 27 / 30 = 0.900",
+    "Family notified, camera only: 5 / 30 = 0.167",
+    "Family notified, appeal desk: 25 / 30 = 0.833",
+    "Repeat stop, camera only: 11 / 30 = 0.367",
+    "Repeat stop, appeal desk: 3 / 30 = 0.100",
+    "Minutes saved per case, appeal desk over camera only: 18 - 4 = 14"
+  ],
+  "references": [
+    {
+      "authors": "Nissenbaum, H.",
+      "year": 2010,
+      "title": "Privacy in Context: Technology, Policy, and the Integrity of Social Life",
+      "source": "Stanford University Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Foucault, M.",
+      "year": 1977,
+      "title": "Discipline and Punish: The Birth of the Prison",
+      "source": "Pantheon Books",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Lyon, D.",
+      "year": 2018,
+      "title": "The Culture of Surveillance: Watching as a Way of Life",
+      "source": "Polity Press",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Buolamwini, J.; Gebru, T.",
+      "year": 2018,
+      "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+      "source": "Proceedings of Machine Learning Research",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "database": "semantic scholar",
+      "source_site": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "authors": "Grother, P.; Ngan, M.; Hanaoka, K.",
+      "year": 2019,
+      "title": "Face Recognition Vendor Test Part 3: Demographic Effects",
+      "source": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/publications/face-recognition-vendor-test-part-3-demographic-effects",
+      "database": "semantic scholar",
+      "source_site": "https://www.nist.gov/publications/face-recognition-vendor-test-part-3-demographic-effects"
+    },
+    {
+      "authors": "Marmor, A.",
+      "year": 2015,
+      "title": "What Is the Right to Privacy?",
+      "source": "Philosophy and Public Affairs",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Cohen, J. E.",
+      "year": 2019,
+      "title": "Between Truth and Power: The Legal Constructions of Informational Capitalism",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Zuboff, S.",
+      "year": 2019,
+      "title": "The Age of Surveillance Capitalism",
+      "source": "PublicAffairs",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Rouvroy, A.; Berns, T.",
+      "year": 2013,
+      "title": "Algorithmic Governmentality and Prospects of Emancipation",
+      "source": "Law, Culture and the Humanities",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Hildebrandt, M.",
+      "year": 2015,
+      "title": "Smart Technologies and the End(s) of Law",
+      "source": "Edward Elgar Publishing",
+      "url": "https://philpapers.org/",
+      "database": "philpapers",
+      "source_site": "https://philpapers.org/"
+    },
+    {
+      "authors": "Andrejevic, M.; Selwyn, N.",
+      "year": 2020,
+      "title": "Facial Recognition Technology in Schools: Critical Questions and Concerns",
+      "source": "Learning, Media and Technology",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved in this article; the ninety gate mornings and all counts are a declared composite construction, and no real school, student, family, vendor or city is quoted.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "funding": "No external funding was received for this article.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite corpus, coding criteria, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
