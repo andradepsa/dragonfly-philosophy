@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "good-appearance-in-a-job-advert-quietly-screens-out-black-applicants",
-      "title": "Good appearance in a job advert quietly screens out black applicants",
+      "slug": "a-medicine-tested-on-poor-volunteers-remains-unaffordable-after-approval",
+      "title": "A medicine tested on poor volunteers remains unaffordable after approval",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:25:30Z",
-      "published_long": "26 December 2026, 02:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how the phrase good appearance in a job advert can quietly screen out black applicants while preserving deniability for employers. The method reviews theories of discrimination, euphemism and institutional racism, then applies a declared argument analysis to composite adverts, interview notes and audit style comparisons. The result shows that vague aesthetic wording transfers judgement to gatekeepers, because applicants must guess which bodies, hair and accents will be read as professional. Evidence from callback gaps, grooming rules and customer preference claims indicates that neutrality of wording does not guarantee neutrality of effect. The conclusion argues that fair hiring requires criteria tied to tasks, published in advance and open to challenge. This contribution extends discrimination analysis by showing how a polite phrase can do exclusionary work before any formal interview begins, and why intention alone is the wrong test. A short phrase at the gate therefore shapes the whole competition, long before merit can be demonstrated in any fair or visible way.",
+      "published_at": "2026-12-26T02:26:30Z",
+      "published_long": "26 December 2026, 02:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine the injustice that arises when a medicine tested on poor volunteers remains unaffordable to their community after approval. The method reviews research ethics, global health justice and theories of exploitation, then applies a declared argument analysis to a composite trial with consent forms, pricing decisions and follow up care. The result shows that valid consent at enrolment does not settle fairness at distribution, because risk, data and profit travel in opposite directions. Evidence from recruitment patterns, patent pricing and interrupted treatment indicates that benefit sharing must be planned before the first volunteer is enrolled. The conclusion argues that post trial access is part of the ethical design, not charity added after success. This contribution extends trial ethics by linking scientific validity, background poverty and affordable supply into one accountable sequence of decisions. The host community is not a laboratory backdrop, and its members remain patients, neighbours and citizens after the research team has departed with its results.",
       "keywords": [
-        "good appearance",
-        "job advert",
-        "racial exclusion",
-        "euphemism",
-        "hiring discrimination"
+        "clinical trial",
+        "post trial access",
+        "poor volunteers",
+        "medicine pricing",
+        "research ethics"
       ],
-      "code": "IyC2BCfRaWGv"
+      "code": "epw10beROiPM"
+    },
+    {
+      "slug": "empires-proclaim-universal-rights-while-governing-colonies-overseas",
+      "title": "Empires proclaim universal rights while governing colonies overseas",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:27:30Z",
+      "published_long": "26 December 2026, 02:27 UTC (GMT)",
+      "abstract": "The objective of this review is to examine the contradiction of empires that proclaim universal rights while governing colonies overseas without equal political standing. The method reviews human rights history, political philosophy and decolonisation studies, then applies a declared argument analysis to declarations, colonial administration and anti colonial appropriations of rights language. The result shows that hypocrisy did not simply empty universal claims, because colonised peoples seized those claims and forced empires to answer in their own vocabulary. Evidence from petitions, constitutions and independence movements indicates that universality became a weapon as well as a promise. The conclusion argues that rights should be judged by who can invoke them effectively, not only by the sincerity of their authors. This contribution extends rights theory by treating contradiction as a historical mechanism that can expand, as well as betray, emancipation. The argument therefore refuses both cynicism about declarations and innocence about power, keeping promise and betrayal inside the same historical frame for judgement.",
+      "keywords": [
+        "universal rights",
+        "empire",
+        "colonies",
+        "declaration",
+        "hypocrisy"
+      ],
+      "code": "9PjT8Lpl3BeA"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47104,
+  "batch_inbox_bytes": 97501,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-IyC2BCfRaWGv"
+    "Dragonfly-epw10beROiPM",
+    "Dragonfly-9PjT8Lpl3BeA"
   ]
 }
