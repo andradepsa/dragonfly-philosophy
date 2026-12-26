@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "city-dashboard-calls-neighbourhood-smart-residents-queue-water",
-      "title": "A city dashboard calls the neighbourhood smart while residents queue for water",
+      "slug": "fisherwomen-test-mangrove-planting-closed-season-returned-crabs",
+      "title": "Fisherwomen test whether mangrove planting or closed season returned crabs",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS102",
+      "bncc": "EM13CHS103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T23:40:00Z",
       "published_long": "25 December 2026, 23:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a city dashboard that calls a neighbourhood smart while residents queue for water. The method reviews theories of development, state simplification and conceptual critique, then applies a declared coding protocol to a composite year of indicators, queues and contested maps. The result shows that smartness measured what sensors could count, while water, shade and repair waited outside the frame. Residents trusted the queue more than the dashboard because the queue told the truth about mornings. Officials trusted the dashboard because it travelled well to funders. The conclusion is that development concepts govern what a city can see. Therefore dashboards should publish their exclusions, count queues and let residents rename the indicators. The contribution is a practical conceptual audit, exclusions panel, queue count and resident naming right, for cities tempted by smart labels. Residents, officials and funders all changed what they could say once exclusions were published and plain measures replaced vendor indices on the public screen.",
+      "abstract": "The objective of this review is to examine fisherwomen who test whether mangrove planting or a closed season brought back the crabs. The method reviews theories of hypothesis, evidence and argument, then applies a declared coding protocol to a composite year of traps, tides and contested counts. The result shows that neither intervention alone explained the return: planting sheltered juveniles, closure protected breeders, and rainfall decided which effect appeared first. Women who kept counts by moon and mud corrected officials who counted only by calendar. The conclusion is that good argument begins by refusing single causes. Therefore coastal policy should fund local counting, state rival hypotheses and let evidence revise pride. The contribution is a practical protocol, rival predictions by creek and life stage, shared moon-and-mud counting and compensation tied to evidenced sacrifice. Fisherwomen, project staff and fisheries officers all revised their claims once predictions were stated in advance and counts were shared by creek, moon and life stage in public.",
       "keywords": [
-        "smart city",
-        "dashboard",
-        "water queue",
-        "development concept",
-        "conceptual critique"
+        "fisherwomen",
+        "mangrove planting",
+        "closed season",
+        "crabs",
+        "rival hypotheses"
       ],
-      "code": "1CbJv6B7TaE0"
+      "code": "52j0Llm4cYfn"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47936,
+  "batch_inbox_bytes": 48580,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1CbJv6B7TaE0"
+    "Dragonfly-52j0Llm4cYfn"
   ]
 }
