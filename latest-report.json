@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-market-inspector-fines-stalls-blocking-ramps-yet-exempts-delivery-motorcycles",
-      "title": "A market inspector fines stalls blocking ramps yet exempts delivery motorcycles",
+      "slug": "parents-dispute-a-fertility-clinic-ranking-embryos-by-predicted-height",
+      "title": "Parents dispute a fertility clinic ranking embryos by predicted height",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS502",
+      "bncc": "EM13CHS504",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T00:50:00Z",
       "published_long": "26 December 2026, 00:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a market inspector who fines stalls blocking ramps yet exempts delivery motorcycles from the same rule. The method reviews egalitarian, recognition and epistemic theories, then applies a declared coding protocol to a composite season of 26 Saturdays and 312 ramp obstructions. The result shows selective enforcement ranking persons while claiming only to rank obstructions, as stallholders and disabled shoppers bore costs that speed escaped. Complaints from below were discounted, pitch scarcity was punished, and a rented loading bay pushed deliveries onto the slope. The conclusion is that design before punishment, with protected ramps, timed deliveries and shared authorship, best honours equal standing. Therefore managers should audit every obstruction alike and rebuild the routine with those it governs. Care, deliberation and the pedagogy of enforcement deepen the diagnosis without changing its practical remedy. Audit, redesign and shared authorship together convert a ranking routine into a common one.",
+      "abstract": "The objective of this review is to examine parents who dispute a fertility clinic ranking embryos by predicted height with scores and stars. The method reviews enhancement, disability and reproductive theories, then applies a declared coding protocol to a composite year of 240 counselling encounters. The result shows design manufacturing preference while claiming neutral information, as ancestry limits were hidden and unequal access sold advantage. Disability advocates exposed expressive harm, refusal carried stigma, and a pilot redesign with ranges and independent counselling reduced manufactured demand. The conclusion is that honesty before ranking best protects parental freedom, equal welcome and children from specification. Therefore regulators should govern claims, defaults and pricing rather than policing parental worthiness. Care, deliberation and grief deepen the diagnosis without changing its practical remedy. Audit, redesign and shared authorship convert a ranking report into a common one. That expected honesty is the remedy's lasting measure of success for families.",
       "keywords": [
-        "selective enforcement",
-        "ramp access",
-        "recognition",
-        "epistemic injustice",
-        "market justice"
+        "embryo ranking",
+        "predicted height",
+        "enhancement ethics",
+        "disability critique",
+        "choice architecture"
       ],
-      "code": "cqr6p9oPWgXW"
-    },
-    {
-      "slug": "twins-born-aboard-a-night-ferry-challenge-a-school-form-demanding-birthplace-papers",
-      "title": "Twins born aboard a night ferry challenge a school form demanding birthplace papers",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS605",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:50:00Z",
-      "published_long": "26 December 2026, 00:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine twins born aboard a night ferry who challenge a school form demanding birthplace papers. The method reviews statelessness, membership and human rights theories, then applies a declared coding protocol to a composite span of six years and 47 office encounters. The result shows documentary exclusion ranking documented children as real while jurisdictional ambiguity, funding audits and credibility hierarchies compounded missed schooling. Provisional kindness reversed under audit, whereas an enrol-first redesign with provisional numbers and shared authorship repaired inclusion. The conclusion is that membership before paperwork best honours equal dignity and the right to have rights. Therefore officials should register first, protect funding and let institutions argue jurisdiction without holding childhood hostage. Care, deliberation and ordinary childhood goods deepen the diagnosis without changing its remedy. Audit, redesign and shared authorship convert a gatekeeping form into a common one. That expected arrival is the remedy's lasting measure.",
-      "keywords": [
-        "statelessness",
-        "birthplace papers",
-        "school enrolment",
-        "human rights",
-        "membership"
-      ],
-      "code": "06KUUwBGD6YE"
+      "code": "Esd4QL5hg5vk"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94138,
+  "batch_inbox_bytes": 48382,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-cqr6p9oPWgXW",
-    "Dragonfly-06KUUwBGD6YE"
+    "Dragonfly-Esd4QL5hg5vk"
   ]
 }
