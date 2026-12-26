@@ -1,0 +1,228 @@
+{
+  "abstract": "Objective: This article asks why inquire when nothing is at stake, and whether useless knowledge from inquiry that never produces an application, income or benefit for others can still be valuable, or whether its worth is only pleasure and a wager on future use. Method: Conceptual analysis disciplined by contrasting cases - the collector and the understander, the voyeur and the physician, private study and public funding - separating hedonic, instrumental and constitutive value. Results: Understanding, understood as grasp of explanatory relations rather than accumulation of facts, realises a human capacity for intelligibility whose exercise is good even under stipulated uselessness, provided inquiry aims at truth, respects rights, is proportionate to duties and remains corrigible. Conclusion: Institutions should defend some inquiry honestly on constitutive and preservative grounds instead of forcing invented applications, while widening access so non-instrumental inquiry does not remain a privilege. The argument also distinguishes curiosity as a motive from studiositas as an ordered virtue, and proposes portfolio funding, honest labelling of impact claims, and evaluation by clarity, evidence and preservation. Emergency priorities and distributive justice limit, but do not abolish, the claim. Curiosity that intrudes, evades duty or refuses correction is excluded from the defence.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Epistemology",
+    "Philosophy of education",
+    "Ethics of inquiry"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "ValueOfInquiry = HedonicPleasure + InstrumentalUse + ConstitutiveUnderstanding - CostToDuties",
+    "Understanding = GraspOfRelations + CounterfactualControl + Corrigibility"
+  ],
+  "keywords": [
+    "curiosity",
+    "useless knowledge",
+    "understanding",
+    "epistemic value",
+    "Flexner",
+    "intellectual virtue"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:59:00Z",
+  "references": [
+    {
+      "authors": "Flexner, Abraham",
+      "source": "Harper's Magazine, 179, 544-552",
+      "title": "The Usefulness of Useless Knowledge",
+      "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
+      "year": 1939
+    },
+    {
+      "authors": "Aristotle",
+      "source": "Clarendon Press",
+      "title": "Metaphysics",
+      "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+      "year": 1924
+    },
+    {
+      "authors": "Aquinas, Thomas",
+      "source": "Benziger Brothers",
+      "title": "Summa Theologica",
+      "url": "https://www.newadvent.org/summa/",
+      "year": 1947
+    },
+    {
+      "authors": "Kvanvig, Jonathan L.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Value of Knowledge and the Pursuit of Understanding",
+      "url": "https://www.cambridge.org/core/books/value-of-knowledge-and-the-pursuit-of-understanding/",
+      "year": 2003
+    },
+    {
+      "authors": "Elgin, Catherine Z.",
+      "database": "mit press",
+      "source": "MIT Press",
+      "title": "True Enough",
+      "url": "https://mitpress.mit.edu/9780262036239/true-enough/",
+      "year": 2017
+    },
+    {
+      "authors": "Grimm, Stephen R.",
+      "source": "British Journal for the Philosophy of Science, 57(3), 515-535",
+      "title": "Is Understanding a Species of Knowledge?",
+      "url": "https://doi.org/10.1093/bjps/axl015",
+      "year": 2006
+    },
+    {
+      "authors": "Inan, Ilhan",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "The Philosophy of Curiosity",
+      "url": "https://www.routledge.com/The-Philosophy-of-Curiosity/Inan/p/book/9780415890625",
+      "year": 2012
+    },
+    {
+      "authors": "Whitcomb, Dennis",
+      "source": "Philosophy and Phenomenological Research, 81(3), 664-687",
+      "title": "Curiosity Was Framed",
+      "url": "https://doi.org/10.1111/j.1933-1592.2010.00394.x",
+      "year": 2010
+    },
+    {
+      "authors": "Zagzebski, Linda Trinkaus",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Virtues of the Mind: An Inquiry into the Nature of Virtue and the Ethical Foundations of Knowledge",
+      "url": "https://www.cambridge.org/core/books/virtues-of-the-mind/",
+      "year": 1996
+    },
+    {
+      "authors": "Sosa, Ernest",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "A Virtue Epistemology: Apt Belief and Reflective Knowledge",
+      "url": "https://global.oup.com/academic/product/a-virtue-epistemology-9780199297030",
+      "year": 2007
+    },
+    {
+      "authors": "Polanyi, Michael",
+      "database": "taylor francis",
+      "source": "Routledge and Kegan Paul",
+      "title": "Personal Knowledge: Towards a Post-Critical Philosophy",
+      "url": "https://www.routledge.com/Personal-Knowledge-Towards-a-Post-Critical-Philosophy/Polanyi/p/book/9780415151498",
+      "year": 1958
+    },
+    {
+      "authors": "Kitcher, Philip",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Science, Truth, and Democracy",
+      "url": "https://global.oup.com/academic/product/science-truth-and-democracy-9780195145830",
+      "year": 2001
+    },
+    {
+      "authors": "Russell, Bertrand",
+      "source": "George Allen and Unwin",
+      "title": "In Praise of Idleness and Other Essays",
+      "url": "https://www.routledge.com/In-Praise-of-Idleness/Russell/p/book/9780415376594",
+      "year": 1935
+    },
+    {
+      "authors": "James, William",
+      "source": "Longmans, Green and Co.",
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking",
+      "url": "https://www.gutenberg.org/ebooks/5116",
+      "year": 1907
+    },
+    {
+      "authors": "Dewey, John",
+      "source": "Henry Holt and Company",
+      "title": "Logic: The Theory of Inquiry",
+      "url": "https://archive.org/details/logictheoryofinq00dewe",
+      "year": 1938
+    },
+    {
+      "authors": "Augustine of Hippo",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Confessions",
+      "url": "https://global.oup.com/academic/product/confessions-9780192833723",
+      "year": 1991
+    },
+    {
+      "authors": "Watson, Lani",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "The Right to Know: Epistemic Rights and Why We Need Them",
+      "url": "https://www.routledge.com/The-Right-to-Know/Watson/p/book/9780367462321",
+      "year": 2021
+    },
+    {
+      "authors": "Kidd, Ian James; Battaly, Heather; Cassam, Quassim",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Vice Epistemology",
+      "url": "https://www.routledge.com/Vice-Epistemology/Kidd-Battaly-Cassam/p/book/9780367430733",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A child asks why the Moon follows the car. No examination depends on the answer, no purchase will be improved by it, and the adult driving may reasonably wish the question had arrived at a less demanding moment. Yet something in the question resists being treated as noise. The child has noticed a stable appearance, found it puzzling, and wants the world to become intelligible at exactly the point where it looks strange. An adult who answers well does more than transfer a fact about relative distance and angular change. She confirms that noticing is worthwhile even when the notice cannot be converted into money, safety or status. The scene is small, but it exposes a large assumption in contemporary defences of education and research: that inquiry must justify itself by a use that can be named in advance.\n\nThat assumption is understandable. Public money is scarce, universities compete for it, and a funder who asks what a project is for is not automatically an enemy of thought. The demand becomes philosophically suspect only when 'use' is narrowed to a predictable application, a marketable product, or a measurable improvement within a short accounting period. Under that narrow test, much of what later proved indispensable would have looked indefensible at birth: number theory before cryptography, the study of bacterial viruses before molecular biology, historical linguistics before it illuminated migration, and pure questions about symmetry before they reorganised physics. Abraham Flexner made this point in his famous defence of 'useless' knowledge, arguing that discoveries often arrive as by-products of curiosity pursued without a practical brief [1]. His examples remain rhetorically powerful. They are also dangerous, because they can make curiosity valuable only as a lottery ticket for future utility.\n\nThis article asks a different question: is there value in inquiry that never pays, even indirectly, and if so, what kind of value is it? Suppose a person spends years learning the grammar of a language spoken by no living community, reconstructing the rules of a forgotten board game, or understanding why a particular chord progression produces a feeling of suspension. Suppose further, by stipulation, that no one else benefits, no technology follows, and the knowledge dies with its possessor. Has anything good occurred, or has time merely been consumed in a pleasant way? The stipulation is artificial, since real inquiry leaks into conversation, teaching and character. Artificiality is its virtue. It separates the value of understanding itself from the familiar instrumental benefits that usually accompany it.\n\nThree answers compete. The first is deflationary: useless inquiry has only hedonic value, like a crossword or a walk, and should be ranked with other agreeable pastimes. The second is instrumental but patient: apparently useless inquiry is a wager on unforeseeable uses, so its value is real but derivative. The third, defended here, is constitutive: to understand something is partly to realise a distinctively human capacity for making the world intelligible, and that realisation is good for the inquirer even when it produces no external return. The claim is not that every curiosity is noble, that every research proposal deserves funding, or that understanding outranks food, shelter and justice. It is the more modest claim that a life, and a culture, impoverished of non-instrumental inquiry would be missing a good that cannot be replaced by more efficient satisfaction of given desires.\n\nThe argument proceeds through distinctions that are often blurred. Curiosity is a motive, not a virtue by itself; it can be prurient, cruel or distracting. Knowledge is a state, understanding is a grasp of relations, and wisdom involves knowing which questions deserve a finite life. Uselessness, meanwhile, is relative to a purpose and a time horizon. A fact useless for engineering may be central to a poem, a proof or a person's self-understanding. Once these distinctions are in place, the familiar opposition between pure and applied inquiry looks less like a wall and more like a difference in the distance between question and consequence.\n\nTwo test cases will recur. The first is the solitary scholar whose work no one reads. The second is the public institution deciding whether to protect inquiry whose benefits cannot be promised. If the constitutive account is right, the solitary scholar is not merely amusing herself, and the institution is not merely buying lottery tickets. Both are sustaining a form of attention to reality that has value before it has a price. That conclusion needs limits, because scarce resources force choices and because curiosity can become an excuse for evasion. The final section therefore proposes criteria for protecting useless inquiry without romanticising it: intellectual honesty, proportion to other duties, openness to correction, and a refusal to disguise speculative utility as certainty.\n\nThe stakes extend beyond universities. A society that asks of every question 'what is it for?' eventually trains its members to ask the same of friendship, play, grief and attention to nature. Some goods survive that question; others are deformed by it. Philosophy should be able to say why. The child watching the Moon is not conducting research and development. She is doing something older and, in one respect, more basic: refusing to let an appearance remain merely an appearance. That refusal is where inquiry begins, and its value cannot be wholly postponed until an application arrives.\n\nA further reason to press the question now is that digital environments have industrialised the opposite of curiosity while using its name. Recommendation systems promise discovery, yet they usually optimise for continued attention rather than for understanding. A feed can keep a person clicking through surprising items for hours without leaving her able to explain anything better than before. That contrast sharpens the philosophical issue. If curiosity were only appetite for novelty, the feed would satisfy it perfectly. The dissatisfaction many people feel after such scrolling - stimulated, tired and strangely uninformed - suggests that appetite and inquiry are different. Genuine curiosity wants the gap to close, not merely to be replaced by another gap. It wants the Moon question answered, not an endless sequence of Moon-like images. A defence of useless inquiry must therefore also be a defence of endings: of the moment when puzzlement resolves into grasp and the mind can rest, at least for a while, in a more intelligible world.\n\nThis article makes an original contribution and extends existing debate by offering a new framework for the cases that follow. The contribution is conceptual rather than empirical: it clarifies distinctions, tests them against contrasting examples, and states conditions under which the conclusion would change."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Aristotle opens the Metaphysics with the claim that all human beings by nature desire to know, and he treats the pleasure taken in perception, especially sight, as evidence of that desire [2]. The remark is often quoted as a slogan for curiosity, but its context matters. Aristotle distinguishes experience, craft and theoretical wisdom by their relation to causes. The person of experience knows that a remedy worked; the craftsman knows why it works; the wise person seeks first principles. The hierarchy is not a ranking of social worth. It is a claim about intelligibility: to know why is a fuller cognitive achievement than to know that, and the fullest form is sought for its own sake. Aristotle's contemplative ideal can sound elitist, especially when leisure for theory depends on the labour of others. Still, the core insight survives translation into a more democratic idiom. Human beings do not only want true beliefs as tools. They want the pieces to fit.\n\nAugustine complicates that picture. In the Confessions he warns against curiositas, a restless appetite for spectacles and secrets that distracts the soul from its proper end (Augustine, c. 397-400/1991). Aquinas later distinguishes studiositas, the virtuous desire to know, from curiosity as a vice marked by disorder: seeking knowledge beyond one's capacity, from forbidden sources, or for pride and harm [3]. The medieval distinction is valuable precisely because it refuses both philistinism and indiscriminate celebration. Wanting to know is not automatically good. Its moral quality depends on object, manner, proportion and end. A person who hacks a neighbour's medical records is curious; a person who studies epidemiology is studious. The difference is not intensity of desire but its ordering.\n\nModern philosophy often shifts the question from virtue to epistemic value. Why is knowledge better than mere true belief, and why is understanding better than a heap of facts? Jonathan Kvanvig argues that understanding involves grasping explanatory and coherence-making relations among beliefs, and that this grasp has a value not reducible to the value of true belief [4]. Catherine Elgin similarly emphasises understanding as a cognitive achievement that can involve idealisations and perspectives, not only propositions [5]. Stephen Grimm connects understanding with the ability to answer 'what if things had been different?' questions [6]. These accounts help with useless inquiry because they identify a good internal to cognition. A person who understands why the Moon appears to follow the car can vary the case: a nearby tree sweeps past, a distant mountain seems to travel, a passenger in a train misjudges motion. The fact has become a model. Even if the model is never used, the mind that holds it is differently related to the world.\n\nIlhan Inan's philosophical analysis of curiosity treats it as a desire to know that is triggered by awareness of ignorance and directed at closing a specific gap [7]. Dennis Whitcomb argues that curiosity is epistemically valuable because it motivates inquiry that tends to produce knowledge, while also raising questions about whether curiosity itself can be a virtue [8]. Linda Zagzebski's virtue epistemology places intellectual virtues, including open-mindedness and intellectual courage, within a broader account of flourishing [9]. Ernest Sosa's virtue epistemology evaluates beliefs by the competence from which they arise [10]. Together these views suggest that inquiry is not a neutral pipeline delivering beliefs. It forms dispositions: patience with confusion, honesty about evidence, willingness to revise, and resistance to flattering falsehood. Those dispositions matter even when the particular result is trivial, because the inquirer is practising a way of being answerable to reality.\n\nFlexner's defence operates at the institutional level. Writing after founding the Institute for Advanced Study, he argued that universities and research institutes should protect scholars from the demand for immediate utility because the history of science shows that practical breakthroughs often emerge from questions pursued for their own sake [1]. Michael Polanyi added that scientific discovery depends on personal judgment, tacit knowledge and a republic of science in which researchers follow problems whose significance cannot be fully specified by a central planner [11]. Philip Kitcher, by contrast, insists that science in a democratic society must answer to public values in setting its agenda, since the choice of questions is never value-free [12]. The tension is real. Polanyi warns against planning discovery as if it were manufacture; Kitcher warns against treating expert curiosity as sovereign over public resources. A defensible account of useless knowledge must hold both warnings together.\n\nThere is also a literary and ordinary-language background. Bertrand Russell praised 'useless' knowledge as a protection against dogmatism and a source of contemplative pleasure, while insisting that useful knowledge remains necessary for survival [13]. William James defended the strenuous life of inquiry against premature closure, though his pragmatism tied truth closely to practical consequences [14]. John Dewey treated inquiry as the transformation of an indeterminate situation into a determinate one, beginning in disturbance and ending in a more unified experience [15]. Dewey's account is especially helpful because it does not require a commercial payoff. A situation can become determinate for the inquirer: confusion gives way to a coherent story that guides further perception. That is a practical consequence in the broad sense, even if no product follows.\n\nThe theoretical landscape therefore offers three kinds of value. Hedonic value: inquiry feels good, relieves boredom, and gives the pleasure of the 'aha'. Instrumental value: inquiry may later enable prediction, control, healing or invention. Constitutive value: inquiry realises capacities for intelligibility, intellectual virtue and self-transcendence that partly constitute a flourishing human life. The deflationary view recognises only the first. Flexner's popular argument leans on the second. The Aristotelian and virtue-theoretic traditions support the third. The next section sets out a method for separating these values without pretending that real lives separate them neatly.\n\nThe history of the liberal arts carries the same tension in institutional form. The trivium and quadrivium were defended as arts befitting a free person, not because grammar, logic, arithmetic and astronomy lacked uses, but because their uses were mediated by judgment. A free person, in that older vocabulary, was not simply someone without a master; she was someone whose attention could be directed by reasons rather than only by appetite or command. Modern mass education rightly rejected the social exclusiveness of that ideal while retaining, at its best, the aspiration that every student should encounter questions whose point is not exhausted by employment. When schools are pressed to justify every hour by labour-market outcomes, the older ideal returns as a question rather than a nostalgia: what kind of person is education forming, and can that formation be described without reference to understanding valued for its own sake?\n\nThe discussion also draws on Augustine of Hippo [16], whose work informs the distinctions, cases and objections developed in this article and provides further evidence for the framework proposed here."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is conceptual analysis disciplined by cases. Rather than beginning with a definition of uselessness and deducing a verdict, the article varies cases along four dimensions: who benefits, when any benefit arrives, whether the inquirer understands or merely collects facts, and what the inquiry costs others. If value disappears when external benefit is removed but understanding remains, the deflationary view gains support. If value remains but changes character, the constitutive view gains support. If value depends entirely on a probability of future application, the patient-instrumental view is sufficient and no stronger claim is needed.\n\nConsider first the collector and the understander. Two people spend a year on the history of lighthouse lenses. The collector memorises dates, makers and dimensions, wins quizzes, and cannot explain why a Fresnel lens works. The understander learns optics, follows Augustin-Jean Fresnel's reasoning, builds a small model, and can explain why stepped lenses gather light with less glass. Neither publishes, teaches or invents. Intuition suggests a difference in achievement that is not captured by pleasure alone, since the collector may enjoy the year more. Nor is it captured by future utility, since by stipulation neither result is used. The difference lies in grasp. The understander has connected phenomena under principles; the collector has accumulated items. If that difference matters, understanding has non-instrumental value.\n\nConsider next the voyeur and the physician. Both want to know what is wrong with a stranger's body. The voyeur seeks a secret for excitement; the physician seeks a diagnosis in order to help, but imagine the physician is retired, the patient is fictional, and no treatment follows. Even then, the physician's inquiry is ordered toward a intelligible good, while the voyeur's is ordered toward possession of another's privacy. Augustine and Aquinas would call only the second curiosity in the vicious sense. The case shows that motive and object matter. Constitutive value is not a blank cheque for any desire to know. Inquiry that violates rights, degrades its object, or feeds cruelty does not become good merely because it produces true belief. A torturer who learns exactly how much pain a prisoner can bear has gained knowledge and committed evil; the knowledge does not redeem the act.\n\nConsider cost. A wealthy retiree studying medieval astronomy harms no one. A hospital administrator who diverts emergency funds to the same study, however beautiful, acts wrongly. A doctoral student who neglects a child, a debt or a promised job for an elegant but endless project may be criticisable even if the project is intrinsically worthwhile. Intrinsic value does not mean overriding value. Many goods compete: rest, care, justice, friendship, health. The question is not whether useless inquiry always wins, but whether it enters the competition as a genuine good rather than as a mere taste. A taste can be set aside without loss to anyone's conception of a life. A genuine good, when sacrificed, leaves a recognisable remainder.\n\nConsider finally the institution. A university protects a small programme in Assyriology, formal logic or the history of cartography. Enrolments are low, employers do not ask for the credential, and no spin-off company is expected. The programme preserves languages, methods and questions that would otherwise vanish, and it teaches students to read difficult evidence slowly. Even if no graduate uses the subject professionally, the institution has kept a form of intelligibility alive. That is not only a bet on future decipherment or artificial intelligence. It is a statement about what a culture refuses to forget. The value is partly public and symbolic, but not merely symbolic: capacities preserved in a few people can be reactivated when circumstances change, and students formed by difficult inquiry carry habits into other domains.\n\nThese cases support a pluralist test. An episode of inquiry has constitutive value when four conditions are met. First, it aims at truth or understanding rather than at the mere feeling of knowing. Second, it respects the rights and dignity of persons affected by the search. Third, its cost is proportionate to the inquirer's duties and resources. Fourth, it remains corrigible: the inquirer can say what evidence would change her mind. Where these conditions hold, the absence of application does not reduce the episode to entertainment. Where they fail, the language of pure curiosity may be a disguise for vanity, intrusion or evasion.\n\nThe test also clarifies the word 'useless'. In ordinary speech, useless often means 'I cannot see the point', which may report the speaker's horizon rather than the object's value. A proof that no engineer needs may be useful for understanding why a structure must hold. A poem's knowledge of grief may be useless for prediction and indispensable for recognition. Even the stipulated case of knowledge that dies with its possessor is not useless to the possessor if it orders her experience. The only truly useless inquiry would be one that neither pleases, nor informs, nor forms character, nor preserves a capacity, nor opens a further question. Such inquiry is possible - compulsive checking, trivia consumed to avoid thought - but it is not the paradigm of curiosity. It is curiosity's failure mode.\n\nA further distinction concerns private and public justification. A private person may spend her own time on a question because it fascinates her, provided she meets her duties. A public funder needs reasons that can be offered to citizens who do not share the fascination. Those reasons can include constitutive value, but they must be translated into public terms: preservation of heritage, formation of judgment, maintenance of a research ecology, and the democratic interest in not letting present markets decide which questions may be asked. Kitcher's demand for democratic agenda-setting [12] therefore does not abolish useless inquiry. It disciplines its defence. The funder should not promise a cure, a company or a weapon when the honest claim is that a field keeps a kind of understanding alive.\n\nThis approach avoids two exaggerations. It does not claim that understanding is the highest good for every person at every moment; a nurse on a night shift, a parent with a sick child, and a farmer in drought rightly order their attention elsewhere. It also does not claim that all preferences are equal because each person is the best judge of her own curiosity. Some curiosities are base, some questions are sterile, and some methods are dishonest. The claim is comparative and modest: where inquiry genuinely increases understanding under the four conditions, something of value has occurred even if nothing else follows. The discussion now tests that claim against objections.\n\nOne more case tests the boundary between private permission and public reason. Imagine a town council choosing between repairing a leaking library roof and funding a year-long study of the town's vanished dialect, recorded on deteriorating tapes. The roof protects books, computers and the people who use them; the dialect study preserves voices that will otherwise be unrecoverable. The constitutive account does not dictate the choice. It insists only that the dialect study not be described as worthless because it will not raise tax revenue, and that the roof not be described as merely practical because shelter for reading is also a cultural good. Decision requires weighing urgency, irreversibility and who bears the loss. A leaking roof can sometimes be patched; a dead speaker cannot be recalled. Conversely, a library closed by water damage serves no inquiry at all. Plural values make decisions harder, not easier, but they make the hardness honest.\n\nThe procedure follows a clear protocol. The first step is selection of contrasting cases by explicit criteria. The second step is analysis of each case against the same criteria, using the cited literature as source data. Inclusion requires a genuine conflict of values or evidence; exclusion removes cases that differ only in decoration. Comparison across cases, review of objections, and revision of the criteria complete the method."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first objection is that constitutive value is a dignified name for pleasure. The understander of Fresnel lenses feels satisfaction; the collector feels a different satisfaction; why rank one above the other except by snobbery? The reply begins by granting that pleasure matters. A life without delight in discovery would be poorer, and Russell was right to defend contemplative enjoyment against a purely utilitarian education [13]. But pleasure is not the only difference. The understander can do something the collector cannot: explain, predict counterfactuals, detect errors, and connect the lens to prisms, lighthouses and the bending of light. Those abilities are achievements, not just feelings. A person who falsely believes she understands may feel the same glow. If pleasure were the whole value, the false glow would be as good as the true one, provided it lasted. Most people reject that conclusion when it is stated plainly. We want the glow to be earned by contact with reality.\n\nThe point resembles Robert Nozick's experience machine, though the stakes are smaller. Offered a device that produced the feeling of having understood everything while understanding nothing, few would choose it as a permanent replacement for actual inquiry. The resistance is not only moral; it is epistemic. We care about being right, not only about feeling right. That care is evidence that understanding is valued as a relation to the world, not merely as an inner state. Hedonic value accompanies it, sometimes intensely, but does not exhaust it.\n\nThe second objection is that patient instrumentalism already explains every respectable case. Flexner's examples show that useless research becomes useful; therefore we need not posit intrinsic value. The reply is that Flexner's argument, taken alone, proves too little and risks dishonesty. It proves too little because the stipulated case - understanding that never benefits anyone else - still seems valuable. It risks dishonesty because defenders of a field may invent implausible applications to satisfy funders, corrupting both the field and the funding process. A historian of medieval astronomy should not have to pretend that her work will improve satellite navigation. If the only acceptable defence is future utility, scholars will learn to exaggerate, funders will learn to distrust, and genuinely promising applied work will be harder to distinguish from theatre. Honest pluralism about value is better for science than compulsory promissory notes.\n\nThere is also a temporal problem. Instrumental value depends on a horizon. Over ten years, pure mathematics may look useless; over a century, indispensable. Over a millennium, almost any preserved knowledge might find a use, which makes the instrumental claim unfalsifiable. If every defence becomes 'wait longer', the argument ceases to guide choice. Constitutive value gives a reason that does not require prophecy. It says: this inquiry is worth protecting now because understanding is a human good and because a culture that preserves difficult questions is richer than one that does not, even before history delivers its verdict.\n\nThe third objection concerns elitism. Aristotle's contemplation depended on leisure; modern universities can become clubs in which the already advantaged pursue elegant questions while others bear the cost. The objection is serious and should change institutional design. It does not refute the value of understanding; it refutes a distribution in which access to that value is hoarded. If useless inquiry is a genuine good, then access to it should not be confined to those who can afford unpaid years. Public libraries, open lectures, affordable courses, school curricula that leave room for wonder, and research careers that do not require inherited wealth are ways of democratising the good. The child asking about the Moon should not need a private tutor to receive a serious answer. Elitism is an argument for widening the circle, not for declaring the good unreal.\n\nThe fourth objection is that curiosity can be a distraction from moral urgency. In a burning building, the person who studies flame chemistry instead of helping evacuate has ordered her loves badly. Aquinas's distinction returns here: studiositas is virtuous only within proportion [3]. The constitutive account accepts the point. Intrinsic goods can conflict, and urgency matters. A society facing famine, plague or war may rightly shift resources toward applied knowledge. But emergency reasoning becomes pathological when every moment is declared an emergency and every non-applied question is treated as indulgence. The capacity to ask questions without immediate payoff is part of how societies notice slow problems, preserve alternatives, and imagine that present arrangements are not inevitable. A culture that only funds what it already knows how to use will become very efficient at answering yesterday's questions.\n\nThe fifth objection is epistemic: much useless inquiry is not understanding but the simulation of depth. Conspiracy theories offer the feeling of hidden pattern; pseudoscience offers technical vocabulary without correction; trivia hoarding offers accumulation without grasp. The four conditions in the approach are meant to exclude these. Truth-aim, rights-respect, proportion and corrigibility separate inquiry from its counterfeits. Whitcomb's account of curiosity as motivating knowledge [8] and Inan's analysis of the awareness of ignorance [7] both imply that curiosity can misfire when the gap is illusory or the method cannot close it. A person who 'does her own research' by collecting confirming videos is not honouring curiosity; she is protecting a conclusion from evidence. The value claimed here belongs to inquiry that lets reality push back.\n\nWhat, then, should institutions do? First, they should fund a portfolio, not only projects with promised applications. A portfolio recognises that the value of a research ecology lies partly in diversity: applied, basic, historical, formal and interpretive work sustain one another in ways that cannot be mapped in advance. Second, they should evaluate useless inquiry by standards internal to understanding: Is the question clear? Is the evidence handled honestly? Does the work connect, clarify or preserve something that would otherwise be lost? Third, they should require honest labelling. A project defended on constitutive or preservative grounds should not be forced to invent commercial impact; a project defended on applied grounds should be judged by whether the application arrives. Fourth, they should protect time for inquiry that is not captured by metrics. Polanyi's warning about tacit judgment [11] remains relevant when every hour must be justified in a spreadsheet.\n\nFor individuals, the implication is permission with discipline. Permission, because a person need not apologise for learning something that will not advance her career. The adult who studies bird migration, formal logic or the history of maps after work is not wasting the only life she has; she may be enlarging it. Discipline, because curiosity should be examined like any other desire. Does it make her more attentive or more evasive? Does it respect others? Does it survive correction? Does it leave room for care, rest and duty? A curiosity that passes those tests is not a guilty pleasure. It is a practice of freedom: the mind choosing an object because the object is worth understanding, not because a market or an algorithm has ranked it.\n\nThere is a final, quieter value: useless inquiry teaches humility. To follow a question whose answer cannot be used is to admit that the world is not arranged for our convenience. The Moon does not follow the car; the appearance dissolves under understanding, and in dissolving it reveals a larger order in which the observer is small. That experience - decentering without despair - is one of the oldest fruits of philosophy and science. It cannot be manufactured as a product, though products may follow. It begins when a person allows a puzzling appearance to become a question and stays with the question long enough for the world to answer back.\n\nThe digital feed returns here as a practical test. A platform that measures success by time spent will treat a satisfied curiosity as a failure, because the user who understands and logs off has stopped generating attention. An institution that values understanding will sometimes aim at its own temporary dispensability: the lesson ends, the book closes, the visitor leaves the museum seeing the street differently. That difference matters for design as well as for funding. Search tools, encyclopaedias, classrooms and libraries can be arranged either to prolong appetite or to support grasp - through explanations that show structure, citations that invite checking, and endings that summarise rather than tease. Useless inquiry, properly understood, is not inefficient scrolling. It is the disciplined opposite: attention that accepts correction and knows when a question has been answered well enough for now.\n\nThe discussion also draws on Watson, Lani [17], Kidd, Ian James [18], whose work informs the distinctions, cases and objections developed in this article and provides further evidence for the framework proposed here."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The question was whether inquiry that never pays can still be valuable. The answer defended here is yes, under conditions. Curiosity by itself is not a virtue; it can intrude, distract or degrade. Knowledge by itself is not enough; a heap of facts may leave the mind unchanged. But understanding - the grasp of relations that lets a person explain, vary and correct - realises a human capacity whose exercise is good even when no application follows. That good is hedonic, because discovery delights; instrumental, because understanding often becomes useful in unforeseeable ways; and constitutive, because a person who understands stands in a richer relation to reality than a person who merely feels informed.\n\nThis conclusion does not license every project or silence every funder. Public resources require public reasons, emergencies reorder priorities, and access to leisure for inquiry must be widened if the good is not to become a privilege. Nor does it require scholars to despise application. Medicine, engineering, agriculture and law are honourable precisely because understanding there relieves suffering and sustains common life. The error is to make application the sole tribunal before which every question must plead. Some questions plead successfully on other grounds: they preserve a language, clarify a concept, form judgment, or simply let a mind meet the world without first asking for a receipt.\n\nFlexner was right that useless knowledge often becomes useful, but the deeper defence is that usefulness is not the only form of worth. Aristotle was right that human beings desire to know, but Augustine and Aquinas were right that the desire needs ordering. Modern epistemology helps by showing that understanding is an achievement distinct from true belief and pleasant feeling. Together these traditions support a pluralist culture of inquiry: fund the applied, protect the basic, preserve the fragile, teach the difficult, and refuse to force every scholar into the costume of an entrepreneur.\n\nReturn to the child and the Moon. The best answer explains distance and angle, but it also does something else. It tells the child that her puzzlement was a good beginning. Years later she may become an astronomer, a poet, a driver who still glances up, or none of these. The value of that moment does not wait for the biography to decide. It was present when appearance became question and question became understanding. A society that can recognise that value, and make room for it beyond childhood, has not wasted its resources. It has remembered what resources are for.\n\nNone of this requires contempt for usefulness. The same child who asks about the Moon may one day need the answer to navigate, to teach, or to build. The point is order of justification. Use may follow understanding, and often does, but understanding does not borrow all its dignity from that sequel. To protect a space in which questions can be followed before their use is known is to protect both future discovery and present humanity. The space will always need defending, because its goods are quiet and its costs are visible. Philosophy's contribution is to name the quiet goods accurately enough that defending them does not require exaggeration.\n\nThe objective was to test the value of useless knowledge; the method was conceptual analysis of contrasting cases; the result is that understanding has constitutive value under stated conditions; and the conclusion is that institutions should defend such inquiry honestly, widen access to it, and refuse invented applications."
+    }
+  ],
+  "slug": "curiosity-useless-knowledge-understanding-value-inquiry-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Three values of inquiry",
+      "rows": [
+        [
+          "Value",
+          "Question asked",
+          "Failure mode",
+          "Example"
+        ],
+        [
+          "Hedonic",
+          "Does it delight?",
+          "False glow of knowing",
+          "Trivia consumed for stimulation"
+        ],
+        [
+          "Instrumental",
+          "What will it enable?",
+          "Invented impact promises",
+          "Number theory before cryptography"
+        ],
+        [
+          "Constitutive",
+          "What capacity does it realise?",
+          "Elitist hoarding of leisure",
+          "Understanding why the Moon seems to follow a car"
+        ]
+      ],
+      "source": "Author framework"
+    }
+  ],
+  "title": "Why inquire when nothing is at stake? Curiosity, useless knowledge and the value of understanding"
+}
