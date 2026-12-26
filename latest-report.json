@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "cemetery-gardener-keeps-watering-orphan-graves-no-family-visits",
-      "title": "A cemetery gardener keeps watering orphan graves no family visits",
+      "slug": "city-dashboard-calls-neighbourhood-smart-residents-queue-water",
+      "title": "A city dashboard calls the neighbourhood smart while residents queue for water",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS501",
+      "bncc": "EM13CHS102",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T23:40:00Z",
       "published_long": "25 December 2026, 23:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a cemetery gardener who keeps watering orphan graves that no family visits. The method reviews theories of care, virtue and attention, then applies a declared coding protocol to a composite year of watering rounds, contested plots and municipal budgets. The result shows that the gardener's fidelity was neither sentimentality nor waste: unvisited graves taught the cemetery what it owed the dead whom nobody claimed, and visitors read that care as a promise about their own future neglect. Managers who counted only paid plots missed the trust the watering created. The conclusion is that ethical foundations appear in maintenance nobody ordered. Therefore cemeteries should protect unclaimed care in budgets and rotas rather than treating it as a worker's private kindness. The contribution is a practical rota, water cap and stone register for cemeteries that want unclaimed care to survive one worker's retirement. Visitors, managers and the gardener himself all changed once the round was named, priced and written into the official card.",
+      "abstract": "The objective of this review is to examine a city dashboard that calls a neighbourhood smart while residents queue for water. The method reviews theories of development, state simplification and conceptual critique, then applies a declared coding protocol to a composite year of indicators, queues and contested maps. The result shows that smartness measured what sensors could count, while water, shade and repair waited outside the frame. Residents trusted the queue more than the dashboard because the queue told the truth about mornings. Officials trusted the dashboard because it travelled well to funders. The conclusion is that development concepts govern what a city can see. Therefore dashboards should publish their exclusions, count queues and let residents rename the indicators. The contribution is a practical conceptual audit, exclusions panel, queue count and resident naming right, for cities tempted by smart labels. Residents, officials and funders all changed what they could say once exclusions were published and plain measures replaced vendor indices on the public screen.",
       "keywords": [
-        "orphan graves",
-        "cemetery gardener",
-        "care ethics",
-        "attention",
-        "maintenance"
+        "smart city",
+        "dashboard",
+        "water queue",
+        "development concept",
+        "conceptual critique"
       ],
-      "code": "AZEAXeR72VCT"
-    },
-    {
-      "slug": "school-cafeteria-camera-counts-students-eating-alone-flags-loneliness",
-      "title": "A school cafeteria camera counts students eating alone and flags loneliness",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS504",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:40:00Z",
-      "published_long": "25 December 2026, 23:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a school cafeteria camera that counts students eating alone and flags loneliness for staff intervention. The method reviews theories of surveillance, care and classification, then applies a declared coding protocol to a composite term of alerts, false positives and contested lunches. The result shows that the system rarely found lonely students: it found readers, new arrivals, fasting students and friends saving seats, while genuinely isolated students learned to perform company. Flags nevertheless changed how teachers saw the room, turning ordinary solitude into a case to be managed. The conclusion is that counting aloneness is not knowing loneliness, and care that begins with a camera must answer for its categories. Therefore schools should refuse loneliness scores, protect unobserved lunch time and fund human presence instead. The contribution is a practical distinction between detection and recognition for schools weighing wellbeing software against the labour of presence.",
-      "keywords": [
-        "cafeteria camera",
-        "loneliness flags",
-        "surveillance",
-        "chosen solitude",
-        "school care"
-      ],
-      "code": "iBNk7tzVtJ6m"
+      "code": "1CbJv6B7TaE0"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93316,
+  "batch_inbox_bytes": 47936,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AZEAXeR72VCT",
-    "Dragonfly-iBNk7tzVtJ6m"
+    "Dragonfly-1CbJv6B7TaE0"
   ]
 }
