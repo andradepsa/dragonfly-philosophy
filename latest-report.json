@@ -1,12 +1,56 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "a-football-scout-overlooks-girls-training-on-the-same-muddy-pitch-as-boys",
+      "title": "A football scout overlooks girls training on the same muddy pitch as boys",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:20:00Z",
+      "published_long": "26 December 2026, 01:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a football scout who overlooks girls training on the same muddy pitch as boys. The method reviews justice, capability, epistemic injustice and social norm theories, then applies a declared coding protocol to a composite season of trials, scout reports and player accounts. The result shows that overlooking is an institutional act, not a private oversight, because report forms, trial formats and pathway assumptions filter girls out before talent is fairly seen. Girls produce equal evidence under harder conditions and receive unequal reading of that evidence. The conclusion is that equality in sport requires redesigning who is watched, how performance is recorded and which futures scouts are trained to imagine. Therefore the muddy pitch becomes a philosophy lesson: justice begins with attention, and attention can be audited. Recording rate, projection grammar and pathway offers are therefore treated as justice evidence, not as administrative detail surrounding real selection.",
+      "keywords": [
+        "football scout",
+        "girls training",
+        "equality",
+        "attention",
+        "opportunity"
+      ],
+      "code": "RRKqKQSdz8k0"
+    },
+    {
+      "slug": "a-goalkeeper-admits-handling-the-ball-outside-the-area-before-the-referee-decides",
+      "title": "A goalkeeper admits handling the ball outside the area before the referee decides",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS501",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:20:00Z",
+      "published_long": "26 December 2026, 01:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a goalkeeper who admits handling the ball outside the area before the referee decides. The method reviews virtue, duty, consequence and social norm theories, then applies a declared coding protocol to a composite season of 38 matches, referee reports and player accounts. The result shows that confession costs a penalty and earns a different victory, because opponents, teammates and spectators revise what winning means when honesty arrives before enforcement. The admission works only where a community can honour it without making honesty a losing strategy for every future match. The conclusion is that sporting ethics is moral philosophy under time pressure, testing whether character survives when silence would probably succeed. Therefore the goalkeeper raised hand should be read as an argument: rules need witnesses, and the first witness can be the offender. Visibility, stakes and institutional response are therefore treated as parts of the moral act, not as background surrounding a pure intention.",
+      "keywords": [
+        "goalkeeper",
+        "confession",
+        "sporting ethics",
+        "honesty",
+        "fair play"
+      ],
+      "code": "j6VtdoAj9ClI"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 95493,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-RRKqKQSdz8k0",
+    "Dragonfly-j6VtdoAj9ClI"
+  ]
 }
