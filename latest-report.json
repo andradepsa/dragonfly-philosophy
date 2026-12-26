@@ -1,20 +1,101 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "implicit-bias-responsibility-control-awareness-repair-philosophy",
+      "title": "Responsible without choosing: implicit bias, awareness and the duty of repair",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T17:07:00Z",
+      "published_long": "26 December 2026, 17:07 UTC (GMT)",
+      "abstract": "Objective: This article asks whether a person can be morally responsible for implicit bias that operates quickly, without endorsement and sometimes against sincere egalitarian belief. Method: The analysis distinguishes blame for having an association, responsibility for acting on it, and forward-looking duties to redesign decisions once the risk is known. Result: The findings show that lack of direct control weakens blame for the association itself, while awareness, role power and repeated opportunity strengthen accountability for procedures and repair. Evidence from intervention research indicates that brief attempts to erase associations fade, whereas structured review, blinded stages and feedback change outcomes more reliably. Conclusion: Therefore the article contributes a new framework of graduated responsibility that avoids both excuse and moral panic. It assigns individuals duties of vigilance and repair, institutions duties of design and audit, and reserves the strongest blame for negligence, denial and discriminatory action after warning. The account protects victims, treats agents fairly and gives institutions concrete duties that can be audited in hiring, grading, clinical care and promotion decisions over time.",
+      "keywords": [
+        "implicit bias",
+        "moral responsibility",
+        "awareness",
+        "control",
+        "repair",
+        "discrimination"
+      ],
+      "code": "iq01ojzP8pjD"
+    },
+    {
+      "slug": "kitsch-sentimentality-aesthetic-autonomy-taste-philosophy",
+      "title": "Tears on cue: kitsch, sentimentality and the autonomy of taste",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T17:08:00Z",
+      "published_long": "26 December 2026, 17:08 UTC (GMT)",
+      "abstract": "Objective: This article asks why kitsch can move people sincerely while still inviting criticism, and whether enjoying it compromises the autonomy of taste. Method: The analysis distinguishes ready-made emotion, borrowed prestige and moral self-congratulation across cases involving greeting cards, memorial images, patriotic spectacle and artificial intelligence generated nostalgia. Result: The findings show that kitsch is not simply bad art or popular art, but a mode of address that supplies feeling before perception and rewards the audience for already agreeing. Evidence from aesthetic theory indicates that pleasure, beauty and value can come apart, so sincere tears neither vindicate nor condemn a work by themselves. Conclusion: Therefore the article contributes a new framework for judging kitsch by the freedom it leaves to notice, dissent and revise emotion. It defends occasional sentimental pleasure while criticising designs that manufacture innocence, obedience or grief for sale. The account respects ordinary audiences, distinguishes manipulation from popular pleasure and gives creators, critics, platforms and institutions practical tests for emotional design in public and private life.",
+      "keywords": [
+        "kitsch",
+        "sentimentality",
+        "aesthetic autonomy",
+        "taste",
+        "emotion",
+        "popular art"
+      ],
+      "code": "2tQ8FlQfUf9V"
+    },
+    {
+      "slug": "simondon-metaphor-in-public-deliberation",
+      "title": "Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T14:51:00Z",
+      "published_long": "24 December 2026, 14:51 UTC (GMT)",
+      "abstract": "This article examines metaphor in the work of Simondon, situated within philosophy of individuation, in public deliberation. The objective is to clarify what metaphor means in public deliberation and why standard readings remain incomplete. The method combines close reconstruction, comparison with neighbouring concepts and analysis of pronunciation, criticism and intervention. The study reviews the primary texts alongside recent scholarship in aesthetics. Results show that metaphor is best understood as a practice involving intention, priority and conviction rather than a static property. The findings indicate that Simondon anticipates contemporary debates about civilisation and version. Evidence from the cases discussed demonstrates variation in compassion, resentment and neighbourliness in public deliberation. The conclusion therefore contributes a novel framework, an original advance for research on metaphor. Further attention to unfairness, mindedness and population sharpens the interpretation of metaphor in public deliberation. Further attention to deception, sainthood and realism sharpens the interpretation of metaphor in public deliberation. Further attention to nominalism, anthropocentrism and responsibility sharpens the interpretation of metaphor in public deliberation. Keywords of the argument include history, meaning and social practice, impartiality, biology and presupposition.",
+      "keywords": [
+        "metaphor",
+        "aesthetics",
+        "simondon",
+        "in public deliberation",
+        "philosophy"
+      ],
+      "code": "NiusV6yuvLI6"
+    }
+  ],
   "rejected": [
     {
-      "file": "expert-deference-epistemic-trespassing-democratic-judgment-philosophy.json",
+      "file": "fanon-ritual-through-embodied-experience.json",
       "reasons": [
-        "theme already published or too similar to published 'lay-deference-expertise-and-epistemic-authority' title 'Lay Deference, Expertise, and Epistemic Authority' (title word overlap 40%/17%, must be under 40%; shared words: ['epistemic', 'expertise']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: expert-deference-epistemic-trespassing-democratic-judgment-philosophy | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'lay-deference-expertise-and-epistemic-authority' title 'Lay Deference, Expertise, and Epistemic Authority' (title word overlap 40%/17%, must be under 40%; shared words: ['epistemic', 'expertise']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fanon-ritual-through-embodied-experience | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "habermas-care-ethics-through-translation.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: habermas-care-ethics-through-translation | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "hui-deliberative-democracy-through-migration-and-displacement.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hui-deliberative-democracy-through-migration-and-displacement | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45374,
+  "batch_inbox_bytes": 278233,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-iq01ojzP8pjD",
+    "Dragonfly-2tQ8FlQfUf9V",
+    "Dragonfly-NiusV6yuvLI6"
+  ]
 }
