@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "waiting-rooms-existential-time-bureaucracy",
-      "title": "Waiting Rooms: Bureaucratic Time Suspended Existence",
+      "slug": "ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy",
+      "title": "Ranking tongues as evolved or primitive mistakes difference for hierarchy",
       "discipline": "Philosophy",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine enforced waiting in offices and clinics and to defend a explicit account to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced cases. Key terms include bureaucratic, suspended, existence, each examined in the setting where it does practical work. Main concepts include facticity, being-towards-death and bad faith, each distinguished from neighbouring notions in Existentialism and Phenomenology. The analysis indicates that waiting rooms teach whose time counts as valuable. Evidence from ethics of attention in caregiving and instances such as a patient hearing a terminal diagnosis in a corridor indicates where inherited categories mislead judgement. The result is a framework balancing self against other without surrendering either value entirely. Findings demonstrate that procedural justice, stated grounds and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for design of memorial spaces and a research agenda for Existentialism and Phenomenology. Therefore, debates about absurd should be judged by justifications that survive objections, not by confidence. This study extends scholarship on enforced waiting in offices and clinics by connecting model with institutional conduct.",
+      "published_at": "2026-12-26T02:24:30Z",
+      "published_long": "26 December 2026, 02:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine why ranking tongues as evolved or primitive mistakes linguistic difference for a hierarchy of human worth. The method reviews language ideology, sociolinguistics and philosophy of race, then applies a declared argument analysis to school, media and policy examples where accent and grammar become proxies for intelligence. The result shows that the evolution metaphor smuggles a ladder into description, because change over time is confused with progress toward one prestige variety. Evidence from stigmatised dialects, bilingual classrooms and hiring interviews indicates that listeners often judge speakers before they evaluate claims. The conclusion argues that difference requires description without rank, while hierarchy requires political justification that the metaphor never supplies. This contribution extends conceptual criticism by separating three questions that public debate collapses, namely how languages change, how institutions reward varieties and why some speakers are heard as deficient. The stakes are practical, because a child corrected for home speech may learn silence faster than the curriculum that correction claims to defend.",
       "keywords": [
-        "absurd",
-        "bad faith",
-        "otherness",
-        "existentialism and phenomenology",
-        "self"
+        "language ideology",
+        "linguistic hierarchy",
+        "evolution metaphor",
+        "difference",
+        "racialisation"
       ],
-      "code": "mRZsk5uw0rZO"
+      "code": "IagXfruENfQe"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 41758,
+  "batch_inbox_bytes": 46464,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mRZsk5uw0rZO"
+    "Dragonfly-IagXfruENfQe"
   ]
 }
