@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "blind-accordionist-moved-station-pitch-sighted-performers-keep-using",
-      "title": "Blind accordionist is moved from a station pitch that sighted performers keep using",
+      "slug": "riverine-midwives-keep-birth-register-municipal-office-refuses-stamp",
+      "title": "Riverine midwives keep a birth register that the municipal office refuses to stamp",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS502",
+      "bncc": "EM13CHS605",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:25:00Z",
-      "published_long": "25 December 2026, 21:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a blind accordionist who is moved from a station pitch that sighted performers keep using, and to ask when a neutral rule becomes unequal treatment. The method reviews theories of disability, recognition, equality and public space, then applies a declared coding protocol to a composite station dispute involving permits, complaints, acoustics and enforcement. The result shows that the rule invoked against the accordionist, obstruction, was enforced by sight: officials saw a blind man with a case and imagined blockage, while sighted performers with larger equipment were read as ambience. Equality failed not through a stated ban but through discretionary perception. The musician did not ask for pity or exemption from safety; he asked for the same measurement applied to everyone. The conclusion is that justice in public space requires auditable discretion. Therefore enforcement should record obstruction, duration and alternatives before moving any performer.",
+      "published_at": "2026-12-25T21:55:00Z",
+      "published_long": "25 December 2026, 21:55 UTC (GMT)",
+      "abstract": "The objective of this review is to examine riverine midwives who keep a birth register that the municipal office refuses to stamp, and to ask what a stamp does to a child who plainly exists. The method reviews theories of legal identity, recognition, documentation and human rights, then applies a declared coding protocol to a composite river district of births, journeys, refusals and school enrolments. The result shows that the register was accurate, witnessed and useless at the exact points where the state demanded its own mark: clinic, school and benefit office each treated an unstamped truth as no truth at all. Midwives were not outside the state; they were its unpaid memory, refused authority while being relied upon for knowledge. The conclusion is that identity is a relation between witness and institution, not a property a baby carries alone. Therefore registration systems should recognise trusted witnesses before punishing families for distance.",
       "keywords": [
-        "disability",
-        "blind accordionist",
-        "station pitch",
-        "equality",
-        "public space"
+        "birth register",
+        "midwives",
+        "legal identity",
+        "human rights",
+        "recognition"
       ],
-      "code": "TMStQjDq1Qm8"
+      "code": "6bJlTdUWALNo"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47262,
+  "batch_inbox_bytes": 46569,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TMStQjDq1Qm8"
+    "Dragonfly-6bJlTdUWALNo"
   ]
 }
