@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "parents-demand-access-teenager-location-history-missing-weekend",
-      "title": "Parents demand access to a teenager location history after a missing weekend",
+      "slug": "night-porter-without-documents-seeks-pension-credit-twenty-years-work",
+      "title": "Night porter without documents seeks pension credit for twenty years of work",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS504",
+      "bncc": "EM13CHS605",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T23:20:00Z",
       "published_long": "25 December 2026, 23:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine parents who demand access to a teenager location history after a missing weekend, and to ask what care requires when safety data becomes family evidence. The method reviews theories of privacy, autonomy, recognition and private government, then applies a declared coding protocol to a composite household dispute involving phones, fear and trust. The result shows that location history is never only information. It redistributes authority inside the family, turning protection into surveillance or, under strict limits, into a temporary bridge back to trust. The conclusion argues that this novel case extends ethics of technology toward intimate governance. Therefore the decisive question is not whether parents may know, but who sets the limits, who can contest them, and when the watching must end. That redistribution is traced through fear, scope, limits, voice and repair across eight weeks, so that protection can be distinguished from domination in ordinary family practice.",
+      "abstract": "The objective of this review is to examine a night porter without documents who seeks pension credit for twenty years of work, and to ask what justice owes to labour that institutions refused to record. The method reviews theories of human rights, recognition, capability and structural injustice, then applies a declared coding protocol to a composite claim involving employers, neighbours, archives and old age. The result shows that missing documents are not missing work. They are evidence of a system that benefited from invisibility and now demands proof from the person it kept invisible. The conclusion argues that this novel case extends rights theory toward undocumented old age. Therefore pension credit is not charity for a forgotten worker, but repayment of a debt that the record itself helped to hide. That debt is traced through witness, archive, denial, burden and repair, so that evidentiary justice can be distinguished from both charity and fraud control in undocumented old age.",
       "keywords": [
-        "parents",
-        "teenager location history",
-        "missing weekend",
-        "privacy",
-        "autonomy"
+        "night porter",
+        "without documents",
+        "pension credit",
+        "twenty years of work",
+        "human rights"
       ],
-      "code": "N5xzKtnJBiCU"
+      "code": "63TYADQb0DkU"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44106,
+  "batch_inbox_bytes": 44085,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-N5xzKtnJBiCU"
+    "Dragonfly-63TYADQb0DkU"
   ]
 }
