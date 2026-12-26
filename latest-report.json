@@ -1,20 +1,56 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "zhuangzi-butterfly-dream-identity-transformation.json",
-      "reasons": [
-        "title too similar to published 'zhuangzi-dream-butterfly-freedom-transformation-and-perspective' (title word overlap 50%/27%, must be under 50%; shared words: ['butterfly', 'transformation', 'zhuangzi']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon",
+      "title": "A city counts trees planted but not shade where bus passengers wait at noon",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:21:00Z",
+      "published_long": "26 December 2026, 03:21 UTC (GMT)",
+      "abstract": "The objective of this review is to test a city that counts trees planted but not shade where bus passengers wait at noon against development as freedom. The method reviews capabilities, urban space, heat vulnerability and social infrastructure, then applies five coding categories to a declared composite city with ten thousand saplings and unshaded queues. The result shows that input totals hide distribution, burden, displacement and maintenance failure, while shade minutes at stops reveal whether canopy becomes capability. Evidence from avenue rows, locked garden shade, noon timing and rent effects indicates that planting for photographs can coexist with heat punishment. The conclusion argues that cities should report shade per passenger, survival, felling and tenure protection before celebrating totals. This contribution treats noon shade as a philosophical test of development. Count relief where people wait, plant hottest stops first, and water what was planted. An elderly passenger shifting two metres into building shadow audits the city more honestly than a brass plaque beside sapling rows.",
+      "keywords": [
+        "urban shade",
+        "bus passengers",
+        "capabilities",
+        "development metric",
+        "heat justice"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: zhuangzi-butterfly-dream-identity-transformation | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'zhuangzi-dream-butterfly-freedom-transformation-and-perspective' (title word overlap 50%/27%, must be under 50%; shared words: ['butterfly', 'transformation', 'zhuangzi']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "CKNR8up5lwwg"
+    },
+    {
+      "slug": "a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest",
+      "title": "A school garden trial separates watering shade and luck in the tomato harvest",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:23:00Z",
+      "published_long": "26 December 2026, 03:23 UTC (GMT)",
+      "abstract": "The objective of this review is to show how a school garden trial separates watering, shade and luck in the tomato harvest. The method reviews experimental logic, falsification, paradigms, causal capacities and severe testing, then applies five coding categories to a declared composite trial of twelve replicated beds. The result shows watering helping mainly in sun, shade protecting fruit from damage, and luck explaining one neglected bed that rain rescued. Evidence from predictions, notebook records, several harvest measures and a prior sharing rule indicates that red fruit alone proves little. The conclusion argues that causal humility can be learned with crates, records and shared food. This contribution treats luck as a variable to design against rather than a joke after results. Ask what caused the harvest, what else could explain it, and what would change your mind. Notebook, rain gauge, labour roster and taste panel keep credit fair when crates tempt every group to claim the whole harvest.",
+      "keywords": [
+        "school garden",
+        "causal evidence",
+        "tomato harvest",
+        "falsifiability",
+        "luck"
+      ],
+      "code": "OffjVvHoPZoV"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43307,
+  "batch_inbox_bytes": 94541,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-CKNR8up5lwwg",
+    "Dragonfly-OffjVvHoPZoV"
+  ]
 }
