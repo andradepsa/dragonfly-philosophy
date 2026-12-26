@@ -1,56 +1,56 @@
 {
   "approved": [
     {
-      "slug": "a-medicine-tested-on-poor-volunteers-remains-unaffordable-after-approval",
-      "title": "A medicine tested on poor volunteers remains unaffordable after approval",
+      "slug": "warehouse-algorithm-pacing-worker-body",
+      "title": "Paced Algorithm: Warehouse Work Measured Body",
       "discipline": "Philosophy",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:26:30Z",
-      "published_long": "26 December 2026, 02:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the injustice that arises when a medicine tested on poor volunteers remains unaffordable to their community after approval. The method reviews research ethics, global health justice and theories of exploitation, then applies a declared argument analysis to a composite trial with consent forms, pricing decisions and follow up care. The result shows that valid consent at enrolment does not settle fairness at distribution, because risk, data and profit travel in opposite directions. Evidence from recruitment patterns, patent pricing and interrupted treatment indicates that benefit sharing must be planned before the first volunteer is enrolled. The conclusion argues that post trial access is part of the ethical design, not charity added after success. This contribution extends trial ethics by linking scientific validity, background poverty and affordable supply into one accountable sequence of decisions. The host community is not a laboratory backdrop, and its members remain patients, neighbours and citizens after the research team has departed with its results.",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine algorithmic management in warehouses and to defend a definite response to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced cases. Key terms include paced, measured, body, each examined in the setting where it does practical work. Core concepts include alignment, mediation and attention economy, each distinguished from neighbouring notions in Philosophy of Technology and AI. The analysis demonstrates that algorithmic pacing injures by increments no manager ordered. Record from biometric identification bans and examples such as a hiring tool rejecting applicants with career gaps indicates where inherited categories mislead assessment. The result is a framework balancing access against dependence without surrendering either good entirely. Findings demonstrate that procedural equity, stated reasons and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for biometric identification bans and a research agenda for Philosophy of Technology and AI. Therefore, debates about explainability should be judged by justifications that survive objections, not by confidence. This study extends scholarship on algorithmic management in warehouses by connecting account with institutional practice.",
       "keywords": [
-        "clinical trial",
-        "post trial access",
-        "poor volunteers",
-        "medicine pricing",
-        "research ethics"
+        "explainability",
+        "automation",
+        "machine moral status",
+        "philosophy of technology and ai",
+        "responsibility"
       ],
-      "code": "epw10beROiPM"
+      "code": "83MKcbEC1g3O"
     },
     {
-      "slug": "empires-proclaim-universal-rights-while-governing-colonies-overseas",
-      "title": "Empires proclaim universal rights while governing colonies overseas",
+      "slug": "watchmaker-argument-design-paley-precursors",
+      "title": "The Watch Heath: Design Arguments Darwin",
       "discipline": "Philosophy",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:27:30Z",
-      "published_long": "26 December 2026, 02:27 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the contradiction of empires that proclaim universal rights while governing colonies overseas without equal political standing. The method reviews human rights history, political philosophy and decolonisation studies, then applies a declared argument analysis to declarations, colonial administration and anti colonial appropriations of rights language. The result shows that hypocrisy did not simply empty universal claims, because colonised peoples seized those claims and forced empires to answer in their own vocabulary. Evidence from petitions, constitutions and independence movements indicates that universality became a weapon as well as a promise. The conclusion argues that rights should be judged by who can invoke them effectively, not only by the sincerity of their authors. This contribution extends rights theory by treating contradiction as a historical mechanism that can expand, as well as betray, emancipation. The argument therefore refuses both cynicism about declarations and innocence about power, keeping promise and betrayal inside the same historical frame for judgement.",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this paper is to examine inferring a designer from organised complexity and to defend a clear response to a persistent problem. The technique combines conceptual analysis, comparison of rival accounts, and testing against recorded scenarios. Key terms include heath, darwin, each examined in the setting where it does practical work. Principal concepts include overall will, communal contract and overall will, each distinguished from neighbouring notions in Early Modern Philosophy. The analysis shows that the watchmaker argument disappoints where reproduction with variation begins. Evidence from critiques of colonial justification and examples such as a wax candle melting beside a window indicates where inherited categories mislead appraisal. The outcome is a framework balancing mind against body without surrendering either worth entirely. Findings demonstrate that procedural fairness, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for theories of representation in government and a research agenda for First Modern Philosophy. Therefore, debates about tabula rasa should be judged by arguments that survive objections, not by confidence. This study extends scholarship on inferring a designer from organised complexity by connecting account with institutional conduct.",
       "keywords": [
-        "universal rights",
-        "empire",
-        "colonies",
-        "declaration",
-        "hypocrisy"
+        "tabula rasa",
+        "primary qualities",
+        "social contract",
+        "early modern philosophy",
+        "belief"
       ],
-      "code": "9PjT8Lpl3BeA"
+      "code": "gFmkSM8KN3cf"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97501,
+  "batch_inbox_bytes": 85446,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-epw10beROiPM",
-    "Dragonfly-9PjT8Lpl3BeA"
+    "Dragonfly-83MKcbEC1g3O",
+    "Dragonfly-gFmkSM8KN3cf"
   ]
 }
