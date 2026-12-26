@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "whistleblowing-confidentiality-public-interest",
-      "title": "Whistleblowing Confidentiality: When Loyalty Truth Overrides Contract",
+      "slug": "widow-garden-partner-planted-grief-continuity",
+      "title": "Keeping Her Garden: Grief, Continuity Living Memorials",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:30:00Z",
       "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this paper is to examine disclosing wrongdoing despite confidentiality duties and to defend a clear account to a persistent problem. The technique combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include whistleblowing, loyalty, truth, overrides, contract, each examined in the setting where it does practical work. Principal concepts include deontology, moral demandingness and beneficence, each distinguished from neighbouring notions in Normative Ethics. The analysis shows that confidentiality loses its force when it shields serious common harm. Data from charitable giving guidance and examples such as a city funding parks while shelters lack beds indicates where inherited categories mislead appraisal. The result is a framework balancing outcomes against duties without surrendering either value entirely. Findings demonstrate that procedural justice, stated reasons and avenues of appeal change consequences materially. The conclusion contributes a concrete recommendation for charitable giving guidance and a research agenda for Normative Ethics. Therefore, debates about integrity should be judged by justifications that survive objections, not by confidence. This study extends scholarship on disclosing wrongdoing despite confidentiality duties by connecting theory with institutional practice.",
+      "abstract": "The objective of this article is to examine tending a dead partner's garden and to defend a plain resolution to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include keeping, continuity, memorials, each examined in the setting where it does practical work. Principal concepts include mourning, authenticity and grief, each distinguished from neighbouring notions in Death, Meaning and the Good Life. The analysis demonstrates that a garden memorial grows, unlike stone. Data from education for old age and scenarios such as a mountaineer turning back metres from a summit indicates where inherited categories mislead evaluation. The conclusion is a framework balancing narrative unity against episodic living without surrendering either value entirely. Findings demonstrate that procedural impartiality, stated grounds and avenues of appeal change outcomes materially. The conclusion contributes a applied recommendation for life review therapy and a research agenda for Death, Meaning and the Good Life. Therefore, debates about immortality should be judged by grounds that survive objections, not by confidence. This study extends scholarship on tending a dead partner's garden by connecting theory with institutional conduct.",
       "keywords": [
-        "integrity",
-        "moral status",
-        "virtue ethics",
-        "normative ethics",
-        "right"
+        "immortality",
+        "narrative identity",
+        "flourishing",
+        "death, meaning and the good life",
+        "suffering"
       ],
-      "code": "Ls5wJJeJY5So"
+      "code": "5LvXutglShn1"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43893,
+  "batch_inbox_bytes": 41534,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Ls5wJJeJY5So"
+    "Dragonfly-5LvXutglShn1"
   ]
 }
