@@ -1,0 +1,222 @@
+{
+  "abstract": "Objective: this review examines presentism, eternalism, the passage of time, and temporal becoming, asking whether only the present exists or whether past, present, and future are equally real. Method: the analysis compares A-theory and B-theory accounts through controlled cases involving relief that an ordeal is over, truths about dinosaurs, relativity of simultaneity, growing-block and shrinking-block models, and the experience of temporal flow. Result: the evidence from these cases shows that presentism best honours becoming and the specialness of now, whereas eternalism best honours relativistic physics and the truth of past and future claims, and neither advantage is decisive without a prior decision about which data are fundamental. Conclusion: therefore the dispute is not settled by a single argument. It is a choice between explanatory priorities, and progress consists in making the costs of each priority explicit. This contribution offers a cost-accounting framework that separates ontological, semantic, physical, and experiential questions that are often run together in debates about time.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy",
+    "Metaphysics of time"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks the editors and maintainers of the open reference works cited here for keeping scholarly resources publicly accessible.",
+    "author_contributions": "The author conceived the review on presentism, eternalism, and temporal becoming, selected and compared the sources, developed the arguments and cases, and wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest in relation to the works, publishers, or institutions discussed.",
+    "data_availability": "All material comes from the cited published sources and the hypothetical cases shown in the article. No new dataset was generated or analysed.",
+    "ethics": "This review discusses published philosophical arguments and hypothetical cases. It involved no human participants, animals, or personal data, so no ethics approval was required.",
+    "funding": "This work received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [],
+  "keywords": [
+    "presentism",
+    "eternalism",
+    "passage of time",
+    "temporal becoming",
+    "relativity of simultaneity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:40:00Z",
+  "references": [
+    {
+      "authors": "Prior, Arthur N.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0031819100029685",
+      "source": "Philosophy",
+      "title": "Thank Goodness That's Over",
+      "year": 1959
+    },
+    {
+      "authors": "McTaggart, John M. E.",
+      "database": "oxford academic",
+      "doi": "10.1093/mind/XVII.4.457",
+      "source": "Mind",
+      "title": "The Unreality of Time",
+      "year": 1908
+    },
+    {
+      "authors": "Markosian, Ned",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "title": "Time",
+      "url": "https://plato.stanford.edu/entries/time/",
+      "year": 2022
+    },
+    {
+      "authors": "Sider, Theodore",
+      "database": "oxford academic",
+      "doi": "10.1093/0199244436.001.0001",
+      "source": "Oxford University Press",
+      "title": "Four-Dimensionalism: An Ontology of Persistence and Time",
+      "year": 2001
+    },
+    {
+      "authors": "Bourne, Craig",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199212804.001.0001",
+      "source": "Oxford University Press",
+      "title": "A Future for Presentism",
+      "year": 2006
+    },
+    {
+      "authors": "Baron, Sam; Miller, Kristie",
+      "database": "polity",
+      "source": "Polity Press",
+      "title": "An Introduction to the Philosophy of Time",
+      "url": "https://www.politybooks.com/bookdetail?book_slug=an-introduction-to-the-philosophy-of-time--9780745663601",
+      "year": 2015
+    },
+    {
+      "authors": "Zimmerman, Dean W.",
+      "database": "wiley",
+      "doi": "10.1111/j.1746-8361.2005.tb00320.x",
+      "source": "Dialectica",
+      "title": "The A-theory of Time, the B-theory of Time, and Taking Tense Seriously",
+      "year": 2005
+    },
+    {
+      "authors": "Crisp, Thomas M.",
+      "database": "wiley",
+      "doi": "10.1111/1468-0068.00439",
+      "source": "Nous",
+      "title": "Presentism and the Grounding Objection",
+      "year": 2003
+    },
+    {
+      "authors": "Ingram, David; Tallant, Jonathan",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "title": "Presentism",
+      "url": "https://plato.stanford.edu/entries/presentism/",
+      "year": 2018
+    },
+    {
+      "authors": "Mozersky, M. Joshua",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780198718765.001.0001",
+      "source": "Oxford University Press",
+      "title": "Time, Language and Ontology",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A patient waits for a painful operation scheduled for Monday. On Tuesday, recovering, she says with relief: thank goodness that is over. The relief seems rational. Yet what exactly is she relieved about? The operation still occurred on Monday. Its pain is not erased by being past. If past, present, and future events are all equally real, arranged along a four-dimensional order, then the operation's being earlier than her relief is a permanent fact, and nothing about the operation itself has changed. Why, then, does its pastness matter so much? Arthur Prior used this kind of case to defend the idea that temporal becoming is real: events genuinely move from future to present to past, and only the present fully exists [1]. Can that commonsense picture withstand relativistic physics and McTaggart's logic, or is it an illusion useful only to creatures who inhabit time from within?\n\nThe question can be stated precisely. Presentism holds that only present objects and events exist. Dinosaurs do not exist, although it is true that they did. Future eclipses do not exist, although they will. Eternalism holds that past, present, and future objects and events all exist, differing only in their temporal location relative to us, much as distant places exist although they are not here. Between these poles sit growing-block views, on which past and present exist but the future does not, and shrinking-block views, on which present and future exist while the past drops away. Closely related is the distinction between the A-series, which orders events as past, present, and future, and the B-series, which orders them as earlier than, later than, and simultaneous with [2].\n\nThe objective of this review is not to crown a winner by fiat. It is to map the costs. Presentism pays in physics and in the grounding of truths about the past. Eternalism pays in explaining becoming, relief, deliberation, and the felt asymmetry between past and future. Growing-block views attempt to buy becoming while keeping a real past, but they face the question of how we know we are at the growing edge. Each theory can answer its critics, but the answers reveal commitments elsewhere. A review that merely lists arguments for and against therefore misses the structure of the debate. The contribution offered here is a new framework for cost accounting across four domains: ontology, semantics, physics, and experience. The framework extends standard surveys by forcing every alleged advantage to be booked against the domain in which its price is paid [3].\n\nWhy does the dispute matter outside metaphysics? Because it touches memory, regret, planning, and responsibility. If the future already exists, deliberation can look like discovering a fixed outcome rather than creating one. If the past does not exist, regret can look like sorrow over nothing. If only the present exists, personal persistence becomes a puzzle about how a person who existed yesterday relates to the person who exists today. These are not merely verbal worries. They shape how people understand freedom, loss, and hope. Philosophy of time is therefore continuous with ordinary life, even when its arguments use relativity and formal logic [4].\n\nA clarification will prevent a common confusion. Presentism is not the claim that nothing changes, and eternalism is not the claim that everything happens at once. Presentists affirm change and indeed insist on it: what exists genuinely alters as time passes. Eternalists affirm temporal order and duration: events are earlier and later, causes precede effects, and lives unfold along worldlines. The disagreement concerns what exists and whether becoming is fundamental. It does not concern whether Monday precedes Tuesday. Both sides agree on the calendar. They disagree about what the calendar represents [5].\n\nThe review proceeds by testing each view against the same cases. Relief that an ordeal is over tests becoming. Truths about dinosaurs test grounding. Relativity of simultaneity tests physical compatibility. The growing block tests compromise. The experience of flow tests whether phenomenology is evidence or artefact. By holding the cases fixed, the analysis makes trade-offs visible. A theory may win on physics and lose on experience, or win on experience and lose on semantics. The final assessment therefore takes the form of a balance sheet rather than a knockout. That is not evasion. In metaphysics, where no experiment directly observes ontology, explicit balance sheets are often the most honest form of progress [6].\n\nEveryday language appears to take sides in the dispute before philosophy begins. We say that the future is ahead of us, that the past is behind us, and that time flies, drags, heals, and runs out. Spatial metaphors make time sound like a landscape through which a traveller moves, which favours eternalism. Verbs of passage make time sound like a river carrying events from existence into oblivion, which favours presentism. Neither metaphor is innocent. Each smuggles an ontology into ordinary speech and then presents that ontology as common sense. One task of a careful review is therefore linguistic hygiene: to notice when an argument depends on a picture rather than on a reason. Pictures can guide inquiry, but they cannot replace the cost accounting that the subject requires [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The modern debate begins with J. M. E. McTaggart, who argued that time is unreal. McTaggart distinguished the A-series, in which events are past, present, and future, from the B-series, in which events are earlier and later than one another. He argued that the A-series involves contradiction, because every event must be past, present, and future, yet those properties are incompatible. He also argued that the B-series alone cannot capture change, because earlier-than relations never alter. If neither series works, time itself is an illusion. Few philosophers accept McTaggart's conclusion, but his distinction still organises the field. A-theorists defend irreducible tense and becoming. B-theorists defend a tenseless order in which past, present, and future are perspectival, like here and there [2].\n\nArthur Prior became the leading defender of tense. For Prior, tensed statements such as the operation is over express facts that cannot be translated without loss into tenseless statements about dates. Relief is rational because the world itself has changed: the operation has moved from present to past, and that movement is not merely a change in the speaker's location. Prior's presentism follows naturally. If becoming is real and the present is privileged, then what exists is what is present. Past things have existed and future things will exist, but existence itself is present-tense. The view is intuitive, economical in one sense, and deeply aligned with ordinary speech. Its costs appear when we ask what makes statements about the past true now, and how a privileged present fits with relativistic physics [1].\n\nTheodore Sider defends the opposing eternalist and four-dimensionalist picture. Objects persist by having temporal parts, just as they have spatial parts. A person is a four-dimensional whole composed of stages, and dinosaurs, present people, and future eclipses all exist within the same spacetime order. Sider argues that presentism struggles with cross-temporal relations. If only present things exist, how can a present person stand in the relation of admiring a past philosopher, or of being taller than a past rival, or of causing a future effect? Relations seem to require relata. Eternalism supplies the relata by granting existence across time. It also fits naturally with the block-universe interpretation of relativity, in which spacetime is a four-dimensional manifold and simultaneity is frame-dependent [4].\n\nDean Zimmerman and other presentists reply that the alleged costs can be paid with careful metaphysics. Truths about the past can be grounded in present traces, in tensed properties of the world, or in primitive past-tense facts. Cross-temporal relations can be paraphrased using tensed operators: it was the case that a philosopher existed whom I now admire. Relativity can be accommodated by distinguishing metaphysical simultaneity from operational simultaneity, or by adopting a preferred foliation that physics does not detect. These replies are not free. Each adds structure or primitives. The debate therefore becomes comparative: which theory's total package of primitives is more acceptable? Presentists accuse eternalists of multiplying existents and explaining away becoming. Eternalists accuse presentists of multiplying primitives and explaining away physics [7].\n\nTruthmaker theory sharpens the semantic cost. Thomas Crisp pressed the grounding objection: if presentism is true, what in present reality makes it true that dinosaurs existed? Present fossils are evidence, but evidence is not truthmaking, because a world could contain fossil-like objects without dinosaurs, at least in principle. The presentist may posit primitive tensed facts, or present properties such as the world having been a certain way. Critics respond that such properties are the past smuggled back under another name. Defenders respond that every theory has primitives, and tensed primitives may be exactly what a theory of time should have. The exchange shows why cost accounting matters. The question is not whether presentism has a cost here. It does. The question is whether eternalism's costs elsewhere are lower [8].\n\nCraig Bourne developed presentism with attention to both physics and semantics, arguing that a presentist can accept much of relativity while retaining a privileged present at the metaphysical level. His work illustrates a general strategy: distinguish what physics measures from what metaphysics asserts. Operational procedures for synchronising clocks may be frame-relative, while becoming itself proceeds along a single cosmic present. Critics object that an undetectable privileged present is scientifically idle. Bourne and allies reply that metaphysical structure need not be detectable to be real, and that eternalism also posits structure, namely the full block, that no observer surveys. The standoff is instructive. Both sides accuse the other of positing more than experience shows. Both are right, which is why experience alone cannot settle the matter [5].\n\nCompromise views attempt to capture becoming without surrendering the past. The growing-block theory holds that past and present exist, while the future is genuinely open and does not yet exist. Becoming is the growth of the block at its present edge. This honours relief, because the operation is now safely inside the block's past, and it honours grounding, because dinosaurs exist in the block and can make truths true. Its famous difficulty is epistemic: if most of the block is past, and past observers had experiences just like ours, how do we know that we are at the edge rather than buried in the block's interior? Defenders propose that consciousness or becoming marks the edge, but critics find the answer circular. Shrinking-block and moving-spotlight views face mirror-image difficulties about what the spotlight adds to a block that already contains everything [9].\n\nRecent encyclopaedia syntheses emphasise that the debate has fragmented into sub-questions. One question is ontological: what exists? Another is semantic: are tensed truths reducible? Another is physical: does relativity require eternalism? Another is experiential: does flow reveal reality or reflect cognition? A philosopher may be an eternalist about ontology, a primitivist about tense, and a realist about flow, or any other combination. This fragmentation is progress, because it prevents a single argument from being treated as decisive across all domains. It also motivates the framework used here, in which each case is assigned to the domain where its force is greatest, and victories are not allowed to migrate silently between domains [3].\n\nCausal asymmetry adds a further theoretical strand. Causes precede their effects, records exist of the past but not of the future, and entropy increases toward the future in closed systems. Some philosophers argue that these asymmetries explain why the past feels fixed and the future open, without requiring an ontological difference between them. On that view, becoming is the shadow cast by thermodynamics and causation on creatures who remember in one direction. Other philosophers reply that causal order itself presupposes temporal becoming, because a cause must bring its effect into existence rather than merely stand earlier in a static array. The dispute is difficult to resolve because each side can treat the other's explanatory base as derivative. Cost accounting helps by asking which asymmetries a theory explains and which it merely assumes [10].\n\nThe semantics of tense supplies a parallel strand. Tenseless theorists propose truth conditions using dates and relations: an utterance of it is raining now is true when rain occurs at the time of utterance. Tensed theorists object that this captures truth conditions while omitting cognitive significance, since a person can know the date of an event without knowing whether it is present. The debate resembles disputes about indexicals such as I and here, where location matters to action even when the underlying facts are impersonal. If tense is only indexical, eternalism gains support. If tense marks a feature of reality itself, presentism or another A-theory gains support. Semantics alone cannot decide the issue, but it locates one of the joints at which the theories separate [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "McTaggart's A-series and B-series frame the dispute, so the literature gathered here is organised around the positions his paradox forced into being. Prior defends tense and the relief felt when suffering is past; Sider articulates the eternalist block; Zimmerman and Bourne answer presentist difficulties; Crisp presses the grounding problem; and the encyclopaedia surveys guard against neglecting growing-block hybrids [2]. Popular exposition and physics that never asks what exists were set aside. Their exclusion reflects the ontological focus of the inquiry, not a judgement that they are worthless. What counts as evidence throughout is argumentative: paradoxes, cases, and the costs each theory must openly carry.\n\nFive scenarios recur as a common examination paper. Relief asks why an event's pastness should matter if that event still exists somewhere in the block. Dinosaurs ask what presently grounds truths about creatures long extinct. Relativity asks whether any frame can privilege one global present. The growing edge asks how block inhabitants could know they occupy its boundary. Flow asks whether lived passage reveals becoming or merely reflects memory looking backward and anticipation looking forward. Baron and Miller's survey helps keep these questions distinct [6]. An answer succeeds only when it faces its scenario squarely, without denying the phenomenon or smuggling in a primitive that does no other work.\n\nOntology, semantics, physics, and experience were then kept in separate ledgers, because arguments migrate between them too easily. Ontology concerns what exists. Semantics concerns what makes tensed statements true. Physics concerns compatibility with relativity and cosmology. Experience concerns the phenomenology of flow, relief, regret, and anticipation. Arguments were booked to the domain in which they operate. For example, the relativity argument is primarily physical, and its force depends on how directly metaphysics must mirror physical theory. The relief argument is primarily experiential and semantic, and its force depends on whether relief requires metaphysical change or only a change in the subject's temporal location. This separation prevents a common fallacy in the literature: winning in one domain and claiming victory in all [3].\n\nEach temporal ontology was finally marked against three standards, none treated as automatically decisive. The first is explanatory adequacy: does the theory explain becoming, truth, and persistence without contradiction? The second is physical compatibility: can the theory coexist with relativity without positing structure that physics rules out, as opposed to structure physics merely does not detect? The third is phenomenological fidelity: does the theory respect the asymmetry between past and future as lived, or explain it away in a principled manner? No theory was required to maximise all three. The analysis instead recorded trade-offs, because the central finding is that trade-offs are unavoidable. Criteria were fixed before assessment to avoid tailoring standards to a preferred outcome [4].\n\nInterpretation of temporal evidence observed a pair of restraints. Temporal intuitions were respected as phenomena for a theory to accommodate or explain away, not crowned as infallible metaphysics. The feeling that the future is open may reflect ignorance rather than ontology, just as the feeling that the Earth is stationary reflects location rather than astronomy. Second, physical theory was treated as a constraint, not as a metaphysical oracle. Relativity constrains simultaneity and causal structure with great authority. Whether it settles the existence of future events is a further interpretive step, and that step must be argued rather than assumed. Holding both safeguards together is the methodological heart of the review: neither common sense nor physics is allowed to win by default [10].\n\nTwo persistent caricatures also had to be cleared away before the theories could be compared fairly. Eternalism says future events exist; it does not by itself say that agents cannot influence them, any more than the existence of a distant city prevents travel. Presentism says only the present exists; it does not say that the present is whatever a subject feels it to be. These distinctions matter because popular discussion often rejects eternalism for implying helplessness and rejects presentism for implying that history is invented. Neither implication follows. The analysis therefore evaluates the theories themselves, not their caricatures. That discipline is especially important where the subject touches hope and regret, because caricatures are emotionally tempting on both sides [7].\n\nA note on evidence is appropriate because the subject invites overclaiming from both directions. No telescope observes the non-existence of the future, and no introspection observes a four-dimensional block. Evidence arrives indirectly: through the success of physical theories, the coherence of semantic theories, the explanatory power of accounts of memory and deliberation, and the resistance of certain judgements to revision. The review therefore weights arguments by integration rather than by rhetorical force. An argument that connects ontology with physics, causation, and experience earns more credit than one that wins a local point by isolating time from everything else. This standard is demanding, but the subject leaves no simpler one available [4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a stable pattern of trade-offs rather than a decisive victory. Begin with relief. Prior's patient is glad that the operation is over. The presentist explanation is direct: the operation no longer exists, its pain is not part of present reality, and becoming has carried the patient beyond it. The eternalist explanation is subtler: the operation exists at its temporal location, but the patient now occupies a later location from which the operation is past, and relief tracks the patient's position rather than a change in the operation. Critics ask whether position alone can explain the intensity of relief, since the patient always knew the operation would be earlier than Tuesday. Defenders reply that indexical knowledge matters throughout life: knowing that a meeting is on Monday differs from knowing that it is today, and relief is similarly indexical. The evidence indicates that relief favours presentism in simplicity, but does not refute eternalism, because indexical attitudes are independently necessary [1].\n\nThe dinosaur case reverses the advantage. It is true that dinosaurs existed, that some were larger than any present land animal, and that their extinction preceded human evolution. Eternalism grounds these truths straightforwardly: dinosaurs exist in the past region of spacetime and bear the relevant properties and relations. Presentism must find present grounds. Fossils, geological strata, and present traces are evidence, but the grounding objection asks whether they necessitate the truths they support. If a presentist posits primitive past-tense facts, the truths are grounded, but at the cost of accepting tensed primitives as fundamental. If the presentist instead posits present properties of the world, such as having-contained-dinosaurs, critics suspect that the past has been reintroduced in disguise. The finding is not that presentism fails. It is that presentism pays a semantic price exactly where eternalism pays none [8].\n\nRelativity of simultaneity is the most frequently cited physical argument. In special relativity, whether distant events are simultaneous depends on the observer's frame of motion. There is no frame-independent global present slicing spacetime into a universal now. Eternalists argue that a privileged present is therefore scientifically obsolete: physics has shown that now is perspectival, like here. Presentists reply that operational simultaneity and metaphysical becoming are different notions. A preferred foliation could exist even if no measurement detects it, and some interpretations of quantum theory and cosmology already tolerate preferred structure. The cost accounting is delicate. Eternalism fits the standard interpretation of relativity with less added structure. Presentism remains compatible only by adding structure that physics does not require. Compatibility is not the same as equal support. On physical grounds, eternalism is ahead, though not by logical knockout [5].\n\nThe growing-block compromise initially looks attractive because it keeps a real past for grounding and an open future for becoming. Dinosaurs exist, so truths about them are grounded. Future eclipses do not yet exist, so deliberation and hope retain their openness. Relief is honoured, because the operation has entered the settled past. The difficulty is the growing-edge problem. If the block contains a vast past, then most observers who ever exist are located in the block's interior, with experiences indistinguishable from ours. What reason have we to believe that we are at the present edge rather than at a past location that merely feels present? Appeals to consciousness do not obviously help, because past observers were conscious too. Defenders may accept that we cannot know we are at the edge, while insisting that we are. Critics regard that concession as a serious epistemic cost. The compromise therefore buys ontological balance at an epistemic price, illustrating the review's central pattern: costs move, they do not vanish [9].\n\nExperience of flow presents a similar migration of costs. Time seems to pass. The present feels vivid, the past recedes, and the future approaches. Presentists and A-theorists treat this phenomenology as a perception of becoming itself. Eternalists treat it as a product of cognitive architecture: memory gives access to earlier stages, anticipation models later stages, and consciousness integrates a moving window of information along a worldline. The eternalist explanation is plausible and aligns with neuroscience, but it must explain why the illusion is so systematic and why its direction matches thermodynamic and causal asymmetries. The presentist explanation is direct but must explain why becoming is experienced at a rate, and what that rate could mean. A second per second is not an informative rate. Both sides therefore face a residual puzzle. Flow favours A-theory in fidelity and B-theory in integration with cognitive science [3].\n\nPersistence and personal identity cut across the debate in instructive ways. Eternalist four-dimensionalism explains persistence through temporal parts: a person endures by having stages at different times, unified by causal and psychological continuity. Presentism must explain how a person who exists now is the same person who existed yesterday, when yesterday's person no longer exists. Presentists typically appeal to tensed identity statements and to the present person's history as a primitive feature. Neither approach is absurd. Four-dimensionalism pays by fragmenting persons into stages that critics find counterintuitive. Presentism pays by making historical facts primitive. The case of a person who changes radically, through injury, conversion, or dementia, shows why both costs matter. We want to say that the same person persists through change, and we want to say that the past person is genuinely gone in some respects. Each theory honours one desire more naturally than the other [4].\n\nDeliberation and freedom supply a final test. If future events already exist, is deliberation pointless? Eternalists answer no: deliberation is part of the causal process by which future outcomes come about, and an agent who does not know the future must deliberate to act well. The existence of tomorrow's decision does not make today's reasoning idle, just as the existence of a destination does not make driving idle. Presentists answer that an open future gives deliberation its full meaning: alternatives are genuinely unsettled until chosen. Both answers preserve the practice of deliberation. They differ in metaphysical gloss. The practical upshot is smaller than popular discussion suggests, which is itself a finding. Ontology of time matters profoundly for interpretation, but it rarely licenses despair or complacency in action [7].\n\nAn objection to the cost-accounting framework itself must be considered. Critics may say that listing trade-offs evades the philosophical task of deciding which theory is true. The reply is that cost accounting is a stage in deciding, not a substitute for it. Once costs are made explicit, a philosopher can argue that physical compatibility should outweigh phenomenological fidelity, or the reverse, and that argument will be clearer for knowing what is being weighed. Without the accounting, such weighting happens covertly, as when a single favoured argument is treated as decisive. The framework therefore advances the debate even for readers who ultimately choose a side. It converts a contest of slogans into a comparison of total packages [10].\n\nA second objection concerns the status of primitives. Every theory in this debate posits something fundamental: tensed facts, a block universe, a growing edge, or a preferred foliation. If primitives are unavoidable, perhaps cost comparison is arbitrary. The reply is that primitives differ in number, integration, and independent motivation. A primitive that also explains memory, causation, and thermodynamic asymmetry earns more credit than one introduced solely to save a theory. A primitive that conflicts with well-confirmed physics costs more than one that merely goes beyond it. These are judgement calls, but they are not arbitrary. They resemble theory choice throughout science and metaphysics, where simplicity, coherence, and explanatory scope are weighed together [6].\n\nWhat emerges is a disciplined standoff, each ontology winning ground the other must concede. Eternalism leads on physics and grounding. Presentism leads on becoming and phenomenological fidelity. Growing-block views balance ontology while incurring epistemic cost. No view dominates across all domains, and arguments that appear decisive usually presuppose a weighting of domains that opponents do not share. Recognising this structure is not scepticism about time. It is clarity about where disagreement really lies: not over the calendar, not over whether change occurs, but over which features of our situation are fundamental and which are perspectival. That clarity is the precondition for any future resolution [2].\n\nMemory provides a concrete test of integration. Remembering yesterday's conversation feels like contact with something that was real and is now gone, whereas imagining tomorrow's conversation feels like construction. Eternalism explains the difference through causal traces: present brain states were caused by past events, while no comparable traces arrive from the future. Presentism explains the difference ontologically: the remembered event belonged to a present that has ceased, while the imagined event belongs to a future that has not begun. Both explanations work. The eternalist account integrates memory with causation and neuroscience. The presentist account integrates memory with the felt finality of loss. Which integration matters more depends on whether one regards phenomenology as a clue to ontology or as a phenomenon to be explained by other means. The case therefore reinforces the balance-sheet result rather than breaking it [7].\n\nRegret and anticipation display the same structure with practical stakes. Regret treats a past action as fixed yet still significant, while anticipation treats a future action as open yet already reason-giving. If the past does not exist, regret must be directed at a truth about what was, not at an existing object. If the future already exists, anticipation must be directed at an outcome that is real but unknown and partly dependent on present deliberation. Neither attitude becomes irrational under either ontology. What changes is the metaphysical story told about the attitude. That finding should temper claims that one ontology alone makes human life intelligible. People regretted, planned, hoped, and deliberated long before the metaphysics was formulated, and they will continue under either verdict. Philosophy clarifies the story; it does not license the attitudes from scratch [9].\n\nConsider a predicted eclipse, timed to the minute years in advance. The eternalist has a straightforward story: the eclipse already occupies its future location in the block, and astronomers describe an event that exists tenselessly. The presentist must instead ground the prediction in present positions, motions, and laws, treating the eclipse itself as not yet real. A critic may object that this makes successful prediction mysterious, because present facts seem too thin to fix so precise a future [8]. Ingram and Tallant note that presentists can appeal to law-governed dispositions of present matter rather than to future truthmakers [9]. That reply works best where dynamics are deterministic and well understood, as celestial mechanics largely is. It works less comfortably for a future free choice, such as whether a friend will keep tomorrow's appointment. There the presentist can welcome genuine openness, while the eternalist must explain how an existing future choice remains the agent's own. Mozersky's work on tense and ontology warns against demanding one grounding story for every future-tense truth [10]. Eclipses and appointments may therefore pull in opposite directions. That divergence is instructive rather than embarrassing: it shows that predictive success alone cannot settle whether the future exists, because each ontology explains a different kind of future-directed success more naturally."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Relief, extinct dinosaurs, relativistic simultaneity, the growing edge, and experienced flow have served as the shared tribunal for presentism, eternalism, and becoming. Keeping ontology, semantics, physics, and phenomenology apart prevented a victory in one domain from masquerading as victory everywhere. The result is a balance sheet. Presentism best honours becoming, relief, and the specialness of now, but pays in grounding past truths and in accommodating relativity. Eternalism best honours relativistic physics and the truth of past and future claims, but pays in explaining becoming and the lived asymmetry between past and future. Growing-block views redistribute the costs rather than eliminating them.\n\nThis conclusion should not be mistaken for indifference. The theories differ profoundly in what they say exists, and the choice between them shapes interpretations of memory, regret, deliberation, and hope. The claim is narrower: no single argument settles the choice without a prior weighting of domains. A philosopher who treats physical compatibility as paramount will reasonably favour eternalism. A philosopher who treats becoming as a datum that physics must accommodate will reasonably favour presentism or an A-theory relative. Making that weighting explicit is intellectual progress, because it shows opponents exactly where they diverge and what would have to change to persuade them. The contribution of the review is that explicit cost accounting, offered as a framework for future debate rather than as a verdict imposed on it.\n\nThe balance sheet offered here has boundaries that should not be hidden. The review focuses on presentism, eternalism, and growing-block views, and treats moving-spotlight, shrinking-block, and fragmentalist positions only briefly. It also brackets quantum gravity, where the status of time itself is unsettled and where both presentism and eternalism may require reformulation. The treatment of relativity is interpretive rather than technical, because the question is what metaphysical conclusions follow from physical theory, not how to derive the theory. Finally, the experiential evidence is drawn from ordinary phenomenology and philosophical cases, not from experimental psychology, although that literature could refine the discussion of flow. Such boundaries invite extension of the cost accounting; they do not undo the comparison already made.\n\nThree extensions would show whether explicit cost accounting survives newer temporal ontologies. First, the cost framework could be applied to newer positions, including fragmentalism and non-fundamentalist views on which tense is real but not basic. Second, the relationship between temporal ontology and the arrow of time deserves closer integration, because thermodynamic, causal, and psychological asymmetries may share a common explanation that neither presentism nor eternalism currently supplies. Third, the ethics of temporal attitudes could be developed further: if relief, regret, and anticipation have different rational structures under each ontology, then philosophy of time has consequences for how people should relate to their pasts and futures. Those consequences are often asserted and rarely examined with care.\n\nTherefore the dispute between presentism and eternalism is not settled by a single argument, and pretending otherwise obscures more than it reveals. It is a choice between explanatory priorities, each with genuine virtues and genuine costs. Presentism protects becoming at the price of physical and semantic strain. Eternalism protects physical and semantic economy at the price of explaining away the passage that ordinary life seems to disclose. To see the trade-off clearly is already to understand time better, because it replaces the illusion of a knockout with a map of what each view must defend. On a subject where everyone lives inside the phenomenon being studied, that map is a substantial and durable form of progress.\n\nThe dispute also teaches a methodological lesson that extends beyond time. Metaphysical theories rarely fail because of a single contradiction. More often they succeed locally and strain globally, fitting one domain by transferring difficulty to another. Recognising that pattern protects against two opposite errors: dismissing a theory because it has a cost, and embracing a theory because it has a virtue. Every serious account of time has both. Maturity in the debate consists in stating one's weighting of physics, semantics, ontology, and experience openly enough that disagreement becomes informative. Two philosophers who know exactly why they differ have made more progress than two who exchange slogans about common sense and science."
+    }
+  ],
+  "slug": "presentism-eternalism-passage-time-becoming-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Argument map for presentism, eternalism, and temporal becoming",
+      "rows": [
+        [
+          "Account",
+          "What exists",
+          "Becoming",
+          "Main cost"
+        ],
+        [
+          "Presentism",
+          "Only present objects and events",
+          "Fundamental and objective",
+          "Grounding past truths, relativity"
+        ],
+        [
+          "Eternalism",
+          "Past, present, and future alike",
+          "Perspectival, not fundamental",
+          "Explaining relief and flow"
+        ],
+        [
+          "Growing block",
+          "Past and present, not future",
+          "Growth at the present edge",
+          "Knowing we are at the edge"
+        ],
+        [
+          "Shrinking block",
+          "Present and future, not past",
+          "Loss of the past",
+          "Grounding memory and history"
+        ],
+        [
+          "Moving spotlight",
+          "Whole block plus privileged present",
+          "Spotlight moves across block",
+          "What the spotlight adds"
+        ]
+      ],
+      "source": "Author synthesis of the theories compared in Theoretical Background"
+    },
+    {
+      "caption": "Table 2. Diagnostic cases and the domain each case tests",
+      "rows": [
+        [
+          "Case",
+          "Domain tested",
+          "Favours",
+          "Diagnostic question"
+        ],
+        [
+          "Relief that ordeal is over",
+          "Experience and semantics",
+          "Presentism",
+          "Why does pastness matter?"
+        ],
+        [
+          "Truths about dinosaurs",
+          "Semantics and ontology",
+          "Eternalism",
+          "What grounds past truths now?"
+        ],
+        [
+          "Relativity of simultaneity",
+          "Physics",
+          "Eternalism",
+          "Is there a universal present?"
+        ],
+        [
+          "Growing edge",
+          "Epistemology",
+          "Neither compromise",
+          "How do we know our location?"
+        ],
+        [
+          "Experience of flow",
+          "Experience",
+          "A-theory",
+          "Is passage perceived or constructed?"
+        ]
+      ],
+      "source": "Author controlled cases described in Approach"
+    }
+  ],
+  "title": "Presentism and eternalism: the passage of time, becoming, and what exists"
+}
