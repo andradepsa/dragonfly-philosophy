@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "fisherwomen-test-mangrove-planting-closed-season-returned-crabs",
-      "title": "Fisherwomen test whether mangrove planting or closed season returned crabs",
+      "slug": "village-council-restorative-justice-theft",
+      "title": "Village Council After Theft: Restoration Before Punishment",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:40:00Z",
-      "published_long": "25 December 2026, 23:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine fisherwomen who test whether mangrove planting or a closed season brought back the crabs. The method reviews theories of hypothesis, evidence and argument, then applies a declared coding protocol to a composite year of traps, tides and contested counts. The result shows that neither intervention alone explained the return: planting sheltered juveniles, closure protected breeders, and rainfall decided which effect appeared first. Women who kept counts by moon and mud corrected officials who counted only by calendar. The conclusion is that good argument begins by refusing single causes. Therefore coastal policy should fund local counting, state rival hypotheses and let evidence revise pride. The contribution is a practical protocol, rival predictions by creek and life stage, shared moon-and-mud counting and compensation tied to evidenced sacrifice. Fisherwomen, project staff and fisheries officers all revised their claims once predictions were stated in advance and counts were shared by creek, moon and life stage in public.",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine restorative councils in African communities and to defend a definite account to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against documented examples. Key terms include village, after, theft, before, each examined in the setting where it does practical work. Central concepts include sumak kawsay, brahman and pratitya-samutpada, each distinguished from neighbouring notions in Global and Non-Western Philosophy. The analysis reveals that restoration repairs relations punishment leaves broken. Data from interreligious dialogue and cases such as a monk debating emptiness in a courtyard indicates where inherited categories mislead assessment. The result is a framework balancing translation against untranslatability without surrendering either value entirely. Findings demonstrate that procedural fairness, stated reasons and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for interreligious dialogue and a research agenda for Global and Non-Western Philosophy. Accordingly, debates about ahimsa should be judged by reasons that survive objections, not by confidence. This study extends scholarship on restorative councils in African communities by connecting framework with institutional routine.",
       "keywords": [
-        "fisherwomen",
-        "mangrove planting",
-        "closed season",
-        "crabs",
-        "rival hypotheses"
+        "ahimsa",
+        "ijtihad",
+        "ubuntu",
+        "global and non-western philosophy",
+        "community"
       ],
-      "code": "52j0Llm4cYfn"
+      "code": "t6AIrset7JfZ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48580,
+  "batch_inbox_bytes": 44186,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-52j0Llm4cYfn"
+    "Dragonfly-t6AIrset7JfZ"
   ]
 }
