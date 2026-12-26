@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "dam-engineers-call-flooded-orchards-compensation-beekeepers-count-lost-hives",
-      "title": "Dam engineers call flooded orchards compensation while beekeepers count lost hives",
+      "slug": "blind-accordionist-moved-station-pitch-sighted-performers-keep-using",
+      "title": "Blind accordionist is moved from a station pitch that sighted performers keep using",
       "discipline": "Philosophy",
-      "bncc": "EM13CHS102",
+      "bncc": "EM13CHS502",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:25:00Z",
-      "published_long": "25 December 2026, 20:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine dam engineers who call flooded orchards compensation while beekeepers count lost hives, and to ask what the word compensation hides when a valley is redesigned. The method reviews theories of development, state simplification, recognition and environmental justice, then applies a declared coding protocol to a composite reservoir dispute involving orchards, hives, payments and public hearings. The result shows that compensation failed less as arithmetic than as vocabulary: money priced trees and boxes, while beekeepers counted forage routes, queen lines, pollination debts and seasons that cannot be bought back in one payment. Engineers were not villains and beekeepers were not pure; both used categories that made some losses visible and others administratively unreal. The conclusion is that a just settlement must begin by contesting the concepts before negotiating the sums. Therefore compensation should be audited as a language, with lost relations listed beside priced assets.",
+      "published_at": "2026-12-25T21:25:00Z",
+      "published_long": "25 December 2026, 21:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a blind accordionist who is moved from a station pitch that sighted performers keep using, and to ask when a neutral rule becomes unequal treatment. The method reviews theories of disability, recognition, equality and public space, then applies a declared coding protocol to a composite station dispute involving permits, complaints, acoustics and enforcement. The result shows that the rule invoked against the accordionist, obstruction, was enforced by sight: officials saw a blind man with a case and imagined blockage, while sighted performers with larger equipment were read as ambience. Equality failed not through a stated ban but through discretionary perception. The musician did not ask for pity or exemption from safety; he asked for the same measurement applied to everyone. The conclusion is that justice in public space requires auditable discretion. Therefore enforcement should record obstruction, duration and alternatives before moving any performer.",
       "keywords": [
-        "development",
-        "compensation",
-        "beekeepers",
-        "flooded orchards",
-        "conceptual critique"
+        "disability",
+        "blind accordionist",
+        "station pitch",
+        "equality",
+        "public space"
       ],
-      "code": "XiszeWFLp307"
-    },
-    {
-      "slug": "school-cooks-test-bean-soup-improved-attendance-new-bus-route",
-      "title": "School cooks test whether bean soup improved attendance or a new bus route did",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:55:00Z",
-      "published_long": "25 December 2026, 20:55 UTC (GMT)",
-      "abstract": "The objective of this review is to examine school cooks who test whether bean soup improved attendance or a new bus route did, and to ask how ordinary people should argue about causes when two good changes arrive together. The method reviews theories of causation, evidence and argument, then applies a declared coding protocol to a composite school term of menus, registers, bus timetables and staffroom disputes. The result shows that neither soup nor bus explained attendance alone: soup mattered most on rainy Mondays for children who walked, while the bus mattered most for distant pupils whose absence had been a transport problem disguised as apathy. Cooks, often treated as anecdotal witnesses, kept the finest-grained records and asked the sharpest counterfactual questions. The conclusion is that causal humility is a practical virtue, not academic decoration. Therefore schools should stagger changes, keep humble records and let the people closest to the evidence help design the test.",
-      "keywords": [
-        "causation",
-        "school meals",
-        "attendance",
-        "evidence",
-        "bean soup"
-      ],
-      "code": "PHL2PeW4oXXz"
+      "code": "TMStQjDq1Qm8"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91696,
+  "batch_inbox_bytes": 47262,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-XiszeWFLp307",
-    "Dragonfly-PHL2PeW4oXXz"
+    "Dragonfly-TMStQjDq1Qm8"
   ]
 }
