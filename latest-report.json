@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon",
-      "title": "A city counts trees planted but not shade where bus passengers wait at noon",
+      "slug": "a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year",
+      "title": "A contractor refuses a bribe and loses the largest tender of the year",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:21:00Z",
-      "published_long": "26 December 2026, 03:21 UTC (GMT)",
-      "abstract": "The objective of this review is to test a city that counts trees planted but not shade where bus passengers wait at noon against development as freedom. The method reviews capabilities, urban space, heat vulnerability and social infrastructure, then applies five coding categories to a declared composite city with ten thousand saplings and unshaded queues. The result shows that input totals hide distribution, burden, displacement and maintenance failure, while shade minutes at stops reveal whether canopy becomes capability. Evidence from avenue rows, locked garden shade, noon timing and rent effects indicates that planting for photographs can coexist with heat punishment. The conclusion argues that cities should report shade per passenger, survival, felling and tenure protection before celebrating totals. This contribution treats noon shade as a philosophical test of development. Count relief where people wait, plant hottest stops first, and water what was planted. An elderly passenger shifting two metres into building shadow audits the city more honestly than a brass plaque beside sapling rows.",
+      "published_at": "2026-12-26T03:25:00Z",
+      "published_long": "26 December 2026, 03:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine foundations of ethics when a contractor refuses a bribe and loses the largest tender of the year. The method reviews virtue, duty, consequences, justice, practice and corruption equilibrium, then applies five coding categories to a declared composite school roof tender. The result shows habit and duty explaining refusal, short term consequences punishing it through payroll pressure, and unjust tender design requiring heroism. Evidence from thin envelope, rival victory, worker cost and future roof leaks indicates that praise without reform becomes moral outsourcing. The conclusion argues that transparent scoring, safe reporting, prompt payment and visible honest winners should make integrity normal. This contribution defends refusal without romanticising sacrifice. Honesty should not bankrupt honest firms, and envelope renamed consultancy is still bribe. Apprentices, suppliers, pupils and taxpayers all inherit the lesson taught by one returned envelope and one untouched coffee at lunch. Monday payroll, supplier patience and school roof rain test decide whether refusal becomes reform seed or private sacrifice consumed by praise.",
       "keywords": [
-        "urban shade",
-        "bus passengers",
-        "capabilities",
-        "development metric",
-        "heat justice"
+        "bribe refusal",
+        "public tender",
+        "virtue ethics",
+        "corruption equilibrium",
+        "procurement justice"
       ],
-      "code": "CKNR8up5lwwg"
-    },
-    {
-      "slug": "a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest",
-      "title": "A school garden trial separates watering shade and luck in the tomato harvest",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:23:00Z",
-      "published_long": "26 December 2026, 03:23 UTC (GMT)",
-      "abstract": "The objective of this review is to show how a school garden trial separates watering, shade and luck in the tomato harvest. The method reviews experimental logic, falsification, paradigms, causal capacities and severe testing, then applies five coding categories to a declared composite trial of twelve replicated beds. The result shows watering helping mainly in sun, shade protecting fruit from damage, and luck explaining one neglected bed that rain rescued. Evidence from predictions, notebook records, several harvest measures and a prior sharing rule indicates that red fruit alone proves little. The conclusion argues that causal humility can be learned with crates, records and shared food. This contribution treats luck as a variable to design against rather than a joke after results. Ask what caused the harvest, what else could explain it, and what would change your mind. Notebook, rain gauge, labour roster and taste panel keep credit fair when crates tempt every group to claim the whole harvest.",
-      "keywords": [
-        "school garden",
-        "causal evidence",
-        "tomato harvest",
-        "falsifiability",
-        "luck"
-      ],
-      "code": "OffjVvHoPZoV"
+      "code": "HVom4laVNnb1"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94541,
+  "batch_inbox_bytes": 49200,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-CKNR8up5lwwg",
-    "Dragonfly-OffjVvHoPZoV"
+    "Dragonfly-HVom4laVNnb1"
   ]
 }
