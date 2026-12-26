@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "work-identity-unemployment-meaning-loss",
-      "title": "Losing Job, Losing Story: Unemployment Meaning",
+      "slug": "workplace-monitoring-productivity-trust-ethics",
+      "title": "Keystroke Oversight, Managerial Distrust: Remote Staff Ethics",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:30:00Z",
       "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this paper is to examine identity disruption after job loss and to defend a clear resolution to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include losing, story, each examined in the setting where it does practical work. Core concepts include legacy, mourning and flourishing, each distinguished from neighbouring notions in Death, Meaning and the Good Life. The analysis shows that unemployment wounds narrative before it wounds income. Data from education for older age and scenarios such as a marathon runner collapsing after a intimate best indicates where inherited categories mislead evaluation. The conclusion is a framework balancing acceptance against protest against death without surrendering either value entirely. Findings demonstrate that procedural fairness, stated justifications and avenues of appeal change effects materially. The conclusion contributes a concrete recommendation for hospice and palliative care and a research agenda for Death, Meaning and the Good Life. Accordingly, debates about mortality should be judged by arguments that survive objections, not by confidence. This study extends scholarship on identity disruption after job loss by connecting theory with institutional routine.",
+      "abstract": "The objective of this article is to examine employer monitoring of remote workers and to defend a clear account to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include keystroke, oversight, managerial, distrust, staff, each examined in the setting where it does practical work. Core concepts include deontology, consequentialism and consequentialism, each distinguished from neighbouring notions in Normative Ethics. The analysis reveals that monitoring that cannot be explained to workers cannot be justified to them. Record from charitable giving guidance and instances such as a friend keeping a promise that has become pointless indicates where inherited categories mislead assessment. The outcome is a framework balancing rules against case-by-case assessment without surrendering either principle entirely. Findings demonstrate that procedural impartiality, stated justifications and avenues of appeal change consequences materially. The conclusion contributes a concrete recommendation for triage protocols in hospitals and a research agenda for Normative Ethics. Consequently, debates about consequentialism should be judged by grounds that survive objections, not by confidence. This study extends scholarship on employer monitoring of remote workers by connecting theory with institutional routine.",
       "keywords": [
-        "mortality",
-        "legacy",
-        "narrative identity",
-        "death, meaning and the good life",
-        "finitude"
+        "consequentialism",
+        "non-maleficence",
+        "partiality",
+        "normative ethics",
+        "prohibition"
       ],
-      "code": "rrHO8DPIEunE"
+      "code": "Z8fY7jn12fYW"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42754,
+  "batch_inbox_bytes": 42871,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rrHO8DPIEunE"
+    "Dragonfly-Z8fY7jn12fYW"
   ]
 }
