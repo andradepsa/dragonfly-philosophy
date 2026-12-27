@@ -1,80 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy",
-      "title": "Nudging and libertarian paternalism: autonomy, manipulation and transparency in choice architecture",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:32:53Z",
-      "published_long": "27 December 2026, 00:32 UTC (GMT)",
-      "abstract": "The objective of this study is to assess when nudging within libertarian paternalism respects autonomy and when it becomes manipulation. The method is a structured philosophical analysis of choice architecture, defaults, framing and salience. It compares welfare, rational agency, transparency and contestability criteria across the cited literature. The results show that preserving formal options is not enough to protect autonomy. A nudge can leave every option open while still bypassing reflection or exploiting predictable error. Evidence also shows that transparent, easily reversible and publicly justified nudges differ morally from covert steering. Manipulation therefore depends on mechanism, purpose, disclosure and the cost of resistance. The conclusion is that libertarian paternalism needs a stronger autonomy test than freedom of choice alone. Choice architecture should be visible, avoidable without penalty and answerable to those it steers. Therefore, legitimate nudging supports people's own reflective goals rather than quietly replacing them. This contribution offers a novel framework for separating assistance from manipulation in public policy. It also gives designers practical conditions for transparency, reversibility, proportionality and democratic accountability.",
-      "keywords": [
-        "nudging",
-        "libertarian paternalism",
-        "autonomy",
-        "manipulation",
-        "choice architecture",
-        "transparency"
-      ],
-      "code": "jsHRXTlLrIfO"
-    },
-    {
-      "slug": "shared-agency-we-intentions-joint-commitment-planning-philosophy",
-      "title": "Shared agency, we-intentions and joint commitment in planning",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:07:00Z",
-      "published_long": "27 December 2026, 00:07 UTC (GMT)",
-      "abstract": "The objective of this article is to explain shared agency through we-intentions, joint commitment and planning together. The method compares eight cases, from carrying a piano and singing a duet to committees, mobs, markets and automated coordination. Each case is scored for common knowledge, interlocking intentions, mutual responsiveness, commitment and individual control. The results show that shared agency needs more than parallel goals, yet less than a group mind. Findings also show that joint commitment creates obligations that planning alone cannot explain, while planning explains flexibility that commitment alone misses. The conclusion defends a layered account: interlocking plans for coordination, joint commitment for obligation and institutions for scale. This contribution offers a novel test for shared agency, we-intentions and joint commitment. Eight contrasting cases separate coordination from obligation and institutional procedure, allowing each mechanism to be assessed where it works best and where it fails. Coordination, obligation and scale are treated as distinct strands rather than competing explanations of one simple phenomenon.",
-      "keywords": [
-        "shared agency",
-        "we-intentions",
-        "joint commitment",
-        "Bratman",
-        "collective intentionality",
-        "planning"
-      ],
-      "code": "xJYwSsu4sNXd"
-    },
-    {
-      "slug": "street-lighting-displacement-dark-adjacent-street-safety-ledger-audit-philosophy",
-      "title": "Safer Here, Darker There? Street Lighting, Displacement, and the Safety Ledger",
-      "discipline": "Philosophy",
-      "bncc": "EM13CHS103",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T03:07:11Z",
-      "published_long": "27 December 2026, 03:07 UTC (GMT)",
-      "abstract": "A city installs bright lamps on one feared street. Recorded incidents there soon fall by a large margin. Officials then declare that violence itself has fallen. Yet the two neighbouring streets remain dark and poorly watched. Their residents now report more fear, more detours, and more harm. The objective of this article is to audit that declaration. It asks whether safety was produced, displaced, or merely reclassified. The method separates the lit street from its surrounding ring. It also separates incident counts from exposure, recording, and lived burden. A declared composite teaching scenario supplies invented numbers for comparison. The analysis shows that a local fall can hide a nearby rise. It also shows that darkness is distributed like a public burden. Lighting policy therefore needs a displacement ledger before any celebration. The conclusion is that brighter streets deserve support only with wider accounting. A lamp that exports danger to poorer neighbours is not yet justice. Safety must be counted where people actually walk at night.",
-      "keywords": [
-        "street lighting",
-        "crime displacement",
-        "causal evidence",
-        "epistemic injustice",
-        "distributive justice",
-        "public safety"
-      ],
-      "code": "NezkucduHDBw"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139924,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-jsHRXTlLrIfO",
-    "Dragonfly-xJYwSsu4sNXd",
-    "Dragonfly-NezkucduHDBw"
-  ]
+  "code_check": []
 }
