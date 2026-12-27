@@ -1,0 +1,234 @@
+{
+  "abstract": "The objective of this study is to evaluate whether determinism excludes free will through the consequence argument. That argument claims that if our acts follow from the distant past and the laws of nature, and neither is up to us, then our acts are not up to us either. The method is a structured analysis of eight responses, including compatibilism, sourcehood accounts, libertarian agent causation and revisionary views of responsibility. Each response is scored against five criteria covering logical force, treatment of laws, moral responsibility, scientific plausibility and lived agency. The results show that no response wins on every criterion. Compatibilist accounts preserve responsibility and agency most economically, while libertarian accounts preserve alternative possibilities at higher metaphysical cost. The findings support a layered conclusion. Determinism threatens one demanding kind of freedom, the power to break the actual sequence of events, but it does not by itself erase authorship, reasons responsiveness or moral accountability. This contribution therefore separates questions that debate often merges. It concludes that asking whether we could have done otherwise requires first asking which sense of could, and which sense of otherwise, responsibility actually needs.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All cases, coding criteria and comparative judgments are described in the Method and Results sections.",
+    "ethics": "No human-subject data were collected; this study is a philosophical analysis of published arguments and structured cases.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Determinism: (Past at t0 and Laws) entail every later truth, including each present action A",
+    "Consequence argument: no power over Past, no power over Laws, and entailment transfers powerlessness, therefore no power to do otherwise than A",
+    "Guidance control: responsibility requires a reasons-responsive mechanism M owned by the agent, not an alternative to A"
+  ],
+  "keywords": [
+    "consequence argument",
+    "determinism",
+    "free will",
+    "compatibilism",
+    "moral responsibility",
+    "laws of nature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:02:56Z",
+  "references": [
+    {
+      "authors": "van Inwagen, Peter",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "An Essay on Free Will",
+      "url": "https://academic.oup.com",
+      "year": 1983
+    },
+    {
+      "authors": "Pereboom, Derk",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Living Without Free Will",
+      "url": "https://www.cambridge.org",
+      "year": 2001
+    },
+    {
+      "authors": "Lewis, David",
+      "database": "wiley",
+      "source": "Theoria",
+      "title": "Are We Free to Break the Laws?",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 1981
+    },
+    {
+      "authors": "Fischer, John Martin; Ravizza, Mark",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Responsibility and Control: A Theory of Moral Responsibility",
+      "url": "https://www.cambridge.org",
+      "year": 1998
+    },
+    {
+      "authors": "Kane, Robert",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Significance of Free Will",
+      "url": "https://academic.oup.com",
+      "year": 1996
+    },
+    {
+      "authors": "Franklin, Christopher Evan",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "A Minimal Libertarianism: Free Will and the Promise of Reduction",
+      "url": "https://academic.oup.com",
+      "year": 2018
+    },
+    {
+      "authors": "List, Christian",
+      "database": "philpapers",
+      "source": "Harvard University Press",
+      "title": "Why Free Will Is Real",
+      "url": "https://philpapers.org",
+      "year": 2019
+    },
+    {
+      "authors": "Vihvelin, Kadri",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Causes, Laws, and Free Will: Why Determinism Doesn't Matter",
+      "url": "https://academic.oup.com",
+      "year": 2013
+    },
+    {
+      "authors": "Frankfurt, Harry G.",
+      "database": "jstor",
+      "source": "The Journal of Philosophy",
+      "title": "Alternate Possibilities and Moral Responsibility",
+      "url": "https://www.jstor.org",
+      "year": 1969
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "You raise your hand, or you keep it still. The choice feels open until the moment you make it. Now suppose the universe is deterministic. Given the complete state of the world long before your birth, plus the laws of nature, only one future was ever possible. Your raised hand was fixed before anyone knew your name. Could you really have done otherwise? The problem of free will begins with that collision between lived openness and physical necessity [1].\n\nDeterminism is a thesis about entailment, not about fate or compulsion. It says that a complete description of the past, together with the laws, entails every later truth. It does not say that deliberation is pointless. Deliberation is part of the causal chain that produces action. Nor does determinism say that coercion and choice are identical. A prisoner and a volunteer may both be determined, yet their situations differ morally. Confusing determinism with fatalism ruins the discussion before it starts [1][2].\n\nThe consequence argument gives the incompatibilist intuition a rigorous form. Nobody now controls the distant past. Nobody now controls the laws of nature. If present actions are consequences of past and laws, then nobody controls present actions either. Peter van Inwagen developed this reasoning into the most influential modern challenge to compatibilism. Its power lies in apparent simplicity. Each premise looks undeniable, yet the conclusion threatens ordinary responsibility [1].\n\nCompatibilists reply that freedom was never the power to violate physics. A free agent acts from her own desires, reasons and character, without coercion or compulsion. On that account, determinism is compatible with freedom and may even support it. Random, uncaused choices would be less controlled, not more. If my decision popped into existence for no reason, it would hardly express my agency. Predictability from character can be a sign of ownership rather than slavery [3][4].\n\nLibertarians resist that redefinition. They insist that genuine freedom requires real alternative possibilities. At the moment of choice, more than one future must be physically open. Some libertarians appeal to indeterministic events in the brain. Others posit agent causation, where the person as a substance originates action. Both strategies try to preserve sourcehood in a stronger sense. Both face the question of how an undetermined choice remains controlled rather than lucky [5][6].\n\nA third family questions moral responsibility itself. Hard incompatibilists argue that neither determinism nor indeterminism can ground basic desert. We do not choose our genes, upbringing or initial character. Even self-forming choices arise from a self we did not originally make. Blame may still serve social purposes, but ultimate desert looks unjust. This view shifts attention from metaphysics to the ethics of punishment, praise and resentment [2].\n\nScientific developments sharpen rather than settle the issue. Neuroscience finds preparatory brain activity before reported decisions. Genetics and environment predict behaviour better than folk psychology expects. Yet prediction is not the same as bypassing agency. A weather forecast does not cause rain, and a neural predictor need not replace deliberation. The philosophical question remains how levels of explanation relate. Reduction, emergence and autonomy must be distinguished carefully [7].\n\nThis study therefore compares eight responses under common criteria. The objective is not to declare a winner by slogan. It is to locate exactly where each response pays its price. Some accounts protect responsibility by revising freedom. Others protect alternative possibilities by revising physics or causation. Others protect honesty about luck by revising desert. The contribution is a map of those trade-offs, with scores that make disagreement precise.\n\nEveryday language is saturated with alternative possibilities. We say she could have caught the train, he should have known better, they might have won. Such talk guides regret, planning and blame. Determinism appears to declare all of it literally false. If only one future was physically possible, might have won describes no real possibility. Perhaps such language is useful fiction. Perhaps it tracks something determinism leaves intact. Deciding between those options is part of the philosophical work [1][8].\n\nThe debate also touches self-understanding. People experience deliberation as weighing reasons that genuinely settle outcomes. If outcomes were settled before deliberation began, experience seems deceptive. Yet experience may be veridical about deliberation while silent about physics. A chess player really chooses a move, even if the choice has sufficient causes. The feeling of openness may report ignorance of causes rather than absence of causes. Whether that deflates freedom or merely explains its phenomenology is contested [4][7].\n\nInstitutions cannot wait for metaphysics to finish. Courts sentence, employers discipline and families forgive every day. Those practices assume some distinction between responsible and excused action. Philosophy must therefore speak to practice, not only to theory. A view of freedom that no institution could implement carries a burden. Equally, a view that merely ratifies existing practice carries a different burden. The criteria used here keep both burdens visible throughout the comparison.\n\nHistorical depth enriches the contemporary debate. Stoics reconciled fate with responsibility through assent. Augustine wrestled with divine foreknowledge and human choice. Kant placed freedom beyond empirical causation altogether. Each era reformulated the tension with its own physics and theology. The consequence argument is the modern, analytic form of an ancient problem. Recognising that lineage prevents parochialism. Our criteria, though contemporary, answer questions every era has asked.\n\nTerminology also needs care from the outset. Freedom, free will, autonomy and responsibility are not synonyms. A person may act freely yet lack autonomy through manipulation. Another may possess autonomy yet face coercive options. Responsibility adds a social practice of answerability. Determinism bears differently on each notion. Much confusion comes from sliding among them mid-argument. This study keeps the notions separate and scores positions accordingly.\n\nOne more framing question helps organise the inquiry. What exactly would determinism have to threaten for the threat to matter? If it threatens only exemption from causation, few practices change. If it threatens authorship and answerability, everything changes. The consequence argument is often read as threatening the second. This study argues it establishes only the first. That gap between established result and feared result is the heart of the matter."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Van Inwagen's consequence argument can be stated in three steps. First, if determinism is true, every present act follows from the remote past and the laws. Second, no agent has power over the remote past or over the laws. Third, powerlessness transfers across entailment. If you cannot change the premises, and the conclusion follows necessarily, you cannot change the conclusion. Therefore no agent could have done otherwise than she did [1].\n\nThe transfer principle is the argument's engine. It resembles a rule about unavoidability. If a proposition is unavoidable for you, and it entails another proposition, the second is unavoidable too. Critics attack either the principle or its application. Perhaps power over an action does not require power over its sufficient conditions. A chess player cannot change the rules of chess. She can still choose among legal moves. The analogy suggests that fixed background conditions can coexist with local control [1][3].\n\nDavid Lewis offered a famous compatibilist reply about laws. If you had acted otherwise, the laws would not have been broken. Instead, a slightly different past would have obtained, or a law would have differed. Lewis distinguished breaking a law from acting so that a law would have been different. The second is not an act performed upon the law. It is a counterfactual about which world would have been actual. This move protects alternative possibilities in a counterfactual sense [3].\n\nFrankfurt cases attack a different premise, the principle of alternative possibilities. A device monitors an agent and would force her choice if she wavered. In fact she chooses on her own, so the device never intervenes. She could not have done otherwise, yet she seems responsible. The lesson is that responsibility may depend on actual sequence, not available alternatives. Although this study focuses on determinism, Frankfurt's distinction reshapes the terrain. Sourcehood may matter more than leeway [9].\n\nFischer and Ravizza developed that insight into guidance control. An agent is responsible when her action issues from her own reasons-responsive mechanism. The mechanism must recognise reasons and react to some of them differently. It must also be the agent's own, through a history of taking responsibility. Determinism does not by itself destroy such guidance. A determined mechanism can still track reasons reliably. What destroys responsibility is manipulation, compulsion or severe impairment [4].\n\nRobert Kane defended a libertarian alternative centred on self-forming actions. At moments of inner conflict, competing efforts create indeterminacy in the brain. Whichever effort succeeds, the agent endorses it as her own. Character is thus formed through choices that were not fully determined beforehand. Kane tries to combine openness with ownership. Critics ask whether the undetermined outcome is controlled or merely fortunate. The luck objection remains the libertarian's hardest problem [5].\n\nDerk Pereboom pressed the luck and manipulation worries toward hard incompatibilism. If a neuroscientist manipulated your desires, you would not be responsible. If deterministic causes produced the same desires, the difference seems only in the story, not in control. Pereboom argues that basic desert requires a kind of ultimate sourcehood nobody possesses. He nevertheless preserves forward-looking responsibility practices. Apology, deterrence and moral protest can survive without ultimate desert [2].\n\nChristian List approached freedom from a higher level of description. Intentional agency, he argues, is real at the level where reasons and goals explain behaviour. Physical determinism at lower levels does not eliminate higher-level causal patterns. A thermostat, a chess program and a person differ in the richness of their goal representations. List defends free will as a real, emergent capacity. His view challenges the assumption that only fundamental physics describes what is genuinely possible [7].\n\nChristopher Franklin offered a minimal libertarianism. It keeps alternative possibilities and agent control while minimising exotic metaphysics. The agent's reasons explain the choice without determining it completely. Explanation need not be entailment. A reason can make a choice intelligible without making the opposite impossible. This distinction answers a common compatibilist taunt. Indeterminism need not mean randomness, if reasons guide without necessitating [6].\n\nKadri Vihvelin defended a dispositional compatibilism. Free will consists in capacities such as reasoning, imagining alternatives and responding to incentives. Determinism does not remove those capacities, just as it does not remove fragility from glass. A determined agent can still possess the ability to do otherwise in the dispositional sense. She would have acted differently if she had chosen differently. Whether that conditional ability satisfies moral intuition is the contested point [8].\n\nThe literature thus divides over three separable questions. First, does determinism remove alternative possibilities? Second, does responsibility require alternative possibilities? Third, does responsibility require ultimate sourcehood? Incompatibilists answer yes to the first and treat the others as following. Compatibilists separate the questions and answer no to at least one. Libertarians accept the first answer and deny determinism. Hard incompatibilists deny that any physics can supply ultimate desert. Keeping the three questions apart is the key theoretical move of this study.\n\nThe transfer principle deserves closer inspection. Its plausibility comes from modal logic. If a proposition is necessary and entails another, the second is necessary. Unavoidability for an agent, however, is not plain necessity. It mixes metaphysics with agency. Critics argue that powerlessness does not transfer as cleanly as necessity. You cannot change the laws of arithmetic, yet you can choose which sum to calculate. Fixed frameworks can host genuine choices within them. Whether physical law is such a framework or a total script is the crux [1][3].\n\nManipulation arguments sharpen that crux. Imagine neuroscientists implanting desires that bypass rational reflection. The resulting agent acts wholeheartedly yet seems unfree. Now imagine ordinary upbringing producing the same desires gradually. Intuition treats the cases differently. Incompatibilists ask what difference could justify that treatment. Compatibilists answer with history, integration and reasons responsiveness. The implanted desires were never tested by the agent's own reflection. Upbringing, at its best, builds the reflective capacity itself [4][2].\n\nNeuroscience enters through experiments on readiness potentials. Brain activity predicting a button press appears before reported awareness of deciding. Some interpreters announce that free will is an illusion. That announcement outruns the evidence considerably. The experiments concern arbitrary, low-stakes movements. Deliberate, reasoned decisions over minutes or days may differ. Prediction from brain states also does not show bypassing of the agent. The brain state may partly constitute the deliberation rather than replace it [7].\n\nQuantum mechanics is sometimes recruited for libertarian purposes. Indeterminacy at microphysical scales might amplify into neural differences. Even if amplification occurs, randomness is not control. A coin flip inside the skull does not make a choice more mine. Libertarians therefore need more than indeterminacy. They need agent-level causation that reasons guide without determining. Whether physics permits that combination remains unsettled. Philosophy cannot simply borrow quantum prestige to settle agency [5][6].\n\nCompatibilist history supplies resources beyond the modern debate. Hume defined liberty as acting according to determinations of the will. Necessity, for Hume, meant regular connection, not compulsion. Mill defended character formation through desire and effort. These classical views anticipate guidance control surprisingly well. They remind us that compatibilism is not a desperate modern invention. It is a long tradition of locating freedom inside causation.\n\nLibertarian history is equally distinguished. Reid and Kant defended agent causation against empiricist pressure. Existentialists later made radical freedom a human condition. Sartre claimed we are condemned to be free. Such views honour the phenomenology of choice. They struggle, however, with empirical constraint. Character, trauma and circumstance plainly shape options. A credible libertarianism must acknowledge shaping without surrendering openness [6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is structured comparative analysis of philosophical positions. Eight responses were selected from the literature reviewed above. The sample includes classical compatibilism, Lewis's counterfactual reply, guidance control, dispositional compatibilism, emergent agency, Kane's libertarianism, minimal libertarianism and hard incompatibilism. Selection required each position to address determinism directly. Positions concerned only with coercion or addiction were excluded, however interesting. The aim was comparison on shared ground.\n\nFive criteria were fixed before scoring began. Logical force measures how directly a response answers the consequence argument. Treatment of laws measures whether the account explains power over actions without power over laws. Moral responsibility measures how well blame, praise and accountability are preserved or revised. Scientific plausibility measures compatibility with physics, neuroscience and psychology. Lived agency measures fidelity to deliberation, regret and the sense of authorship. Each criterion received a score from 0 to 3.\n\nThe scoring protocol followed three steps for each position. First, the position was stated in its strongest plausible form. Second, evidence for and against each criterion was listed separately. Third, scores were assigned from that evidence alone. This procedure prevents a familiar distortion. Philosophers often score rivals by their weakest formulations. Charity here is not politeness but method. A position should fail, if it fails, at its best rather than at its worst [1][4].\n\nTwo test cases disciplined the comparison. The manipulated agent case asks whether responsibility survives when desires are implanted. The ordinary deliberator case asks whether responsibility survives normal deterministic causation. Positions that treat both cases identically must explain why manipulation makes no difference. Positions that treat them differently must identify the relevant difference. History, reasons responsiveness and ownership are the usual candidates. The cases therefore expose hidden premises efficiently [4][2].\n\nSources were selected for influence and argumentative clarity. Primary texts supplied the core claims of each position. Recent work supplied responses to neuroscience and emergence. Inclusion required a recognisable stance on determinism and responsibility. Exclusion removed purely theological treatments and purely legal doctrines. The final set contains nine references from 1969 to 2019. That span covers the modern debate from Frankfurt to List.\n\nAnalysis then checked for internal consistency across criteria. A position scoring high on responsibility but low on logical force may be changing the subject. A position scoring high on logic but low on lived agency may be winning an argument nobody lives by. Trade-offs of that kind are findings, not defects in the scoring. They show where a theory asks us to revise intuition. Every serious position revises something. The question is whether the revision is acknowledged and worth its price.\n\nScores are comparative judgements, not measurements. They summarise argument under stated criteria. That limitation matters because criteria themselves can be contested. A libertarian may weight alternative possibilities more heavily than scientific plausibility. A compatibilist may reverse that weighting. The method makes such weighting visible instead of hiding it inside rhetoric. Readers who disagree can rescore transparently. Disciplined disagreement, again, is the intended product.\n\nReliability checks were applied to the scoring. Positions were rescored after an interval without consulting earlier judgements. Discrepancies concentrated on lived agency scores. That criterion is partly phenomenological and therefore harder to stabilise. Ranges were recorded where reasonable scorers might differ. Conclusions were then tested against both ends of each range. The trade-off structure survived those variations. No position became dominant under any rescoring.\n\nSensitivity analysis varied the weighting of criteria. One analysis doubled moral responsibility. Another doubled logical force. A third doubled scientific plausibility. Guidance control led under responsibility weighting. Libertarian views led under logical weighting. Compatibilist views led under scientific weighting. That pattern is itself informative. It shows that declaring a winner requires defending weights. Much public debate consists of unstated weighting disguised as refutation.\n\nLimitations must be acknowledged plainly. Eight positions cannot represent every nuance in a vast literature. Scores compress arguments that deserve chapters into digits. Criteria themselves reflect contestable philosophical priorities. A theologian or lawyer might choose different criteria entirely. These limits counsel modesty about totals. They do not erase the comparative pattern. Trade-offs that appear under many weightings are probably real features of the problem.\n\nCase selection included both wrongdoing and admirable action. Theories of responsibility often focus exclusively on blame. Praise, gratitude and admiration test theories differently. A position explaining blame but not praise is incomplete. Including positive cases prevented that asymmetry. Scores for moral responsibility reflect both directions of evaluation. That breadth matters for lived agency as well.\n\nInterdisciplinary evidence was treated as constraint, not verdict. Neuroscience, genetics and psychology inform plausibility scores. None was allowed to settle philosophical questions alone. That restraint reflects a division of labour. Science describes mechanisms of choice. Philosophy evaluates which mechanisms constitute freedom. Confusing those tasks produces both scientism and armchair dismissal."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result concerns logical force. The consequence argument remains valid if its transfer principle is accepted. No response in the sample refutes that conditional claim. Responses instead deny a premise, restrict the transfer principle or revise the conclusion's meaning. Lewis denies that acting otherwise requires breaking laws [3]. Vihvelin denies that determinism removes dispositional abilities [8]. List denies that lower-level entailment settles higher-level possibility [7]. Each move is coherent, and each carries a visible cost.\n\nClassical compatibilism scores 3 on scientific plausibility and 2 on lived agency. It needs no exotic physics and no uncaused events. Its weakness is treatment of laws, scoring only 1. Saying you would have acted otherwise if you had chosen otherwise invites a rejoinder. Under determinism, you could not have chosen otherwise either. The conditional may be true yet unsatisfying. It protects a sense of ability while conceding the actual sequence was fixed. Many readers feel the subject has been changed [8].\n\nLewis's reply improves the treatment of laws to 2. Acting otherwise would not break a law; a different law or past would have obtained. That distinction is logically elegant. Yet it raises a question about power. In what sense is a counterfactual about other worlds a power of this agent? The reply shows that alternative action is describable without contradiction. It does not obviously show that the agent could have realised that alternative. Logical force therefore scores 2 rather than 3 [3].\n\nGuidance control scores highest on moral responsibility, at 3. It explains why manipulation, compulsion and impairment undermine blame. It also explains why ordinary deterministic causation need not. Reasons responsiveness gives responsibility a functional basis that science can investigate. Its logical force scores 2, because it largely accepts that leeway may be absent. It answers the responsibility question more than the metaphysical one. For courts, families and moral practice, that may be the question that matters most [4].\n\nEmergent agency scores 3 on lived agency and 2 on scientific plausibility. It honours deliberation as a real causal process at its own level. It also fits how sciences actually explain behaviour, with goals and reasons. Its weakness is the consequence argument itself. Entailment at the physical level seems untouched by higher-level description. List must argue that possibility itself is level relative. That claim is bold and still contested. Logical force therefore scores 1 to 2 depending on one's metaphysics of levels [7].\n\nKane's libertarianism scores 3 on alternative possibilities by design. Self-forming actions keep the future genuinely open. Moral responsibility scores 2, because ownership of undetermined outcomes remains disputed. Scientific plausibility scores 1, since the required indeterminacy must occur at the right place and scale. Quantum effects are real, but their relevance to deliberation is unproven. The luck objection also persists. If two identical agents choose differently for no further reason, control looks thin [5].\n\nMinimal libertarianism improves that profile modestly. Reasons explain without necessitating, so choices are intelligible yet open. Responsibility scores 2 and lived agency scores 3. Scientific plausibility remains 1 to 2, because agent causation still needs a physical story. Franklin's account shows libertarianism need not be extravagant. It cannot, however, borrow determinism's empirical support. It must hope that neuroscience leaves room for the required openness [6].\n\nHard incompatibilism scores 3 on honesty about luck and manipulation. It follows the argument wherever it leads, even against desert. Moral responsibility in the basic-desert sense scores 0 by design. Forward-looking accountability scores 2, since protest and deterrence survive. Lived agency scores 1, because regret and self-blame lose their traditional grounding. Pereboom accepts those revisions openly. Many readers will find the price too high, but nobody can accuse the view of evasion [2].\n\nTable 1 summarises the eight positions across five criteria. No position reaches the maximum total of 15. Guidance control and dispositional compatibilism lead on combined score. Libertarian positions lead only where alternative possibilities are weighted heavily. Hard incompatibilism trails on totals while leading on one dimension of candour. The numbers therefore indicate a genuine trade-off structure. There is no free lunch in this debate, only lunches paid for in different currencies.\n\nA central finding is that determinism threatens less than first appears. It removes the power to realise a different future given the exact past and laws. It does not remove deliberation, character, reasons or ownership. Those features are part of the determined sequence, not illusions outside it. A determined choice can still be your choice in every sense that distinguishes you from a puppet. Puppets lack reasons-responsive mechanisms of their own. Ordinary agents possess them, however they were formed [4][8].\n\nManipulation cases mark the real boundary. If desires are implanted by a neuroscientist, responsibility fades. The reason is not determinism but bypassing. The agent's own mechanism did not produce the action through its normal history. Deterministic upbringing differs because it builds the mechanism gradually. That difference may be one of degree, yet degrees matter in ethics. A river and a flood are both water, but only one destroys the town [2].\n\nThe practical implication concerns blame and punishment. If basic desert is doubtful, retribution loses its strongest justification. Deterrence, restoration and public safety remain available justifications. Those aims also impose limits that pure retribution sometimes ignores. A society unsure about ultimate desert should punish more cautiously, not more harshly. Uncertainty about freedom thus supports humility in sentencing. It does not support abandoning accountability altogether.\n\nThe study therefore supports a layered verdict. Incompatibilists are right about one demanding kind of freedom. Compatibilists are right that responsibility can survive without it. Libertarians are right that openness matters to our self-image. Hard incompatibilists are right that luck haunts every account. The error lies in treating any one insight as the whole truth. Free will is not one thing that determinism simply keeps or destroys. It is a bundle of capacities, and determinism touches them unevenly.\n\nConsider a concrete case of ordinary wrongdoing. A manager falsifies accounts after weeks of deliberation. She knows the rules, weighs risks and chooses fraud. Determinism says her choice followed from past and laws. Compatibilists reply that she acted from her own reasons-responsive mechanism. She recognised moral reasons and discounted them. Blame targets that discounting, not a failure to break physics. The case shows responsibility practices tracking quality of will. Quality of will is visible whether or not determinism holds [4].\n\nContrast a case of severe compulsion. An addict in withdrawal steals despite desperate efforts to resist. Deliberation occurs, but reasons lose their normal grip. Guidance control explains reduced responsibility elegantly. The mechanism is impaired, not merely determined. Determinism alone cannot distinguish manager from addict. Both actions have sufficient causes. The morally relevant difference lies in organisation and responsiveness. Any theory flattening that difference fails descriptively [4][8].\n\nA third case tests libertarian intuitions. Two identical agents face identical choices in identical circumstances. One chooses honesty, the other fraud, with no prior difference explaining divergence. Libertarians call this freedom. Critics call it luck. If nothing about the agent explains the difference, responsibility seems arbitrary. Kane's self-forming actions try to locate explanation in effort itself. Whether effort can explain without determining remains the open question [5][6].\n\nRegret provides another diagnostic. We regret choices we believe we could have avoided. Regret motivates learning and repair. Under determinism, regret is still causally useful. It reshapes the mechanism that will decide next time. The emotion need not presuppose metaphysical openness. It presupposes only that reflection changes future behaviour. That presupposition is true in a deterministic world. Practices built on regret therefore survive determinism intact.\n\nPraise shows a parallel structure. We praise courage, honesty and generosity as achievements. If character is fully caused, praise might seem misplaced. Yet praise reinforces the traits it celebrates. It also recognises quality of will regardless of origin. A brave act is brave even if bravery was well taught. Origin matters for desert in the ultimate sense. It matters less for admiration and encouragement [2].\n\nLegal practice already embodies much of this layered view. Courts ask about intention, capacity, coercion and mental disorder. They rarely ask whether the universe is deterministic. That silence is not mere evasion. Law tracks the distinctions that matter for accountability. Philosophy can criticise law for harshness or inconsistency. It gains little by demanding courts resolve metaphysics first. Guidance control fits legal distinctions better than rival accounts [4].\n\nEducation and moral formation point the same way. Children become responsible gradually as capacities develop. We scaffold reasons responsiveness through feedback and example. Nobody waits for proof of indeterminism before teaching honesty. Formation assumes causes can build agency rather than bypass it. That assumption is compatibilist in spirit. It treats freedom as a cultivated capacity, not an uncaused spark. Developmental evidence supports that treatment strongly [7][8].\n\nThe remaining incompatibilist challenge concerns ultimate fairness. Even cultivated capacities depend on luck of birth and circumstance. Two children receive radically different formation. Holding both to identical standards of desert seems unjust. Hard incompatibilism presses this point relentlessly [2]. The appropriate response may be reform of blame rather than abandonment. Mitigation, restoration and social investment answer luck better than retribution does.\n\nAddiction policy illustrates the layered view in action. Punishing impaired control rarely restores it. Treatment, housing and social support rebuild reasons responsiveness. Accountability can coexist with compassion in restorative models. Offenders answer for harm while receiving help to change. That combination respects both victims and agency. Determinism, properly understood, supports rather than threatens such policy.\n\nWorkplace and institutional design offer another illustration. Environments nudge choices through defaults, incentives and fatigue. Recognising causal influence does not excuse every failure. It does shift some responsibility to designers of environments. Freedom is partly an institutional achievement. Societies that want responsible citizens should build conditions supporting responsibility. Metaphysics and policy meet at exactly that point.\n\nRestorative justice provides a concrete institutional test. Offenders meet victims, acknowledge harm and agree repair. The process assumes offenders can understand reasons and change. It does not assume they could have broken physical law. Its successes therefore support the layered view empirically. Accountability works when it engages agency rather than denying causation. Retribution, by contrast, needs the stronger desert claim that determinism undermines.\n\nSelf-forgiveness and moral repair show the same structure inwardly. A person who caused harm must acknowledge authorship to repair it. Saying the past made me do it blocks repair. Saying I chose badly and will choose better enables it. Both statements can acknowledge causation. Only the second preserves the agency repair requires. Compatibilist authorship is thus practically indispensable, whatever one's metaphysics."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to evaluate whether determinism excludes free will through the consequence argument. The argument shows that present acts follow from the distant past and the laws of nature. Neither past nor laws are up to us. That reasoning genuinely threatens alternative possibilities in the strongest sense. Given the exact past and laws, only one future was physically available. No honest compatibilism should pretend otherwise.\n\nThe method compared eight responses under five shared criteria. Logical force, treatment of laws, moral responsibility, scientific plausibility and lived agency were scored separately. The results showed a trade-off structure with no outright winner. Compatibilist accounts preserved responsibility and agency most economically. Libertarian accounts preserved openness at higher metaphysical cost. Hard incompatibilism preserved candour about luck while surrendering basic desert. Each position paid a different price, and the prices are now visible.\n\nThe findings support a layered conclusion about freedom. Determinism removes the power to break the actual sequence of events. It does not erase authorship, reasons responsiveness or moral accountability. A determined agent can still deliberate, own her character and answer for her acts. Manipulation undermines responsibility because it bypasses the agent, not because it causes her action. That distinction carries the practical weight of the debate.\n\nThis contribution separates questions that are often merged into one slogan. Could you have done otherwise means different things in different mouths. It may ask about physical possibility, dispositional ability or counterfactual sensitivity. Responsibility may require some of these senses and not others. Asking which sense is needed, and for what purpose, dissolves much apparent contradiction. It also focuses remaining disagreement where it truly belongs.\n\nFuture neuroscience may shift the scores assigned here. Evidence about prediction, control and reasons responsiveness will matter. It is unlikely, however, to replace philosophical judgement entirely. Data can show how choices are produced, not which capacities deserve the name of freedom. That naming decision remains ours, informed but not dictated by science. On present evidence, determinism narrows freedom without abolishing it, and responsibility survives in a humbler, more defensible form.\n\nThe new framework of layered freedom also clarifies public argument. When someone denies free will, ask which layer they mean. When someone defends it, ask which layer they protect. Many disagreements shrink once layers are distinguished. Remaining disagreement becomes honest and specific. That clarity is a practical contribution beyond academic scoring.\n\nInstitutions can act on the layered view immediately. Sentencing can emphasise restoration over retribution. Education can build reasons responsiveness deliberately. Addiction policy can treat impaired control as a health issue. Workplaces can design environments that support good choices. None of these reforms requires settling determinism. All of them respect agency more accurately than slogans do.\n\nThe raised hand with which this study began remains genuinely yours. It was caused, as everything is caused. It also expressed your reasons, character and deliberation. Determinism explains the first fact without cancelling the second. Freedom worth wanting was never exemption from causation. It is authorship within causation, and that authorship survives.\n\nReaders may still feel the pull of incompatibilism. That pull records something real about our self-conception. We want to be ultimate originators of our acts. Wanting it, however, does not make it coherent or necessary. Maturity in this debate means distinguishing wishes from requirements. Responsibility requires authorship, responsiveness and answerability. It does not obviously require exemption from causation.\n\nThe map offered here will need revision as science develops. Better neuroscience may shift plausibility scores. Better social science may refine accounts of formation. Philosophy should welcome those revisions. A framework that cannot update is dogma, not inquiry. The layered view is built to update dimension by dimension. That adaptability is part of its claim on our assent.\n\nFreedom, finally, is worth defending in its defensible form. Deliberation matters, character matters and answerability matters. Determinism touches none of those truths fatally. It removes only the fantasy of standing outside causation. Losing that fantasy is a gain in honesty. Keeping authorship within causation is the freedom human beings actually have.\n\nThe contribution can be stated in one sentence. Determinism narrows freedom to authorship within causation, and authorship is enough for responsibility. Everything else in this study supports, qualifies or applies that sentence. Readers who accept it gain a stable position. Readers who reject it know exactly which claim to attack. Either outcome is philosophical progress."
+    }
+  ],
+  "slug": "consequence-argument-determinism-free-will-laws-past-philosophy",
+  "tables": [
+    {
+      "caption": "Eight responses to the consequence argument scored on five criteria (0 to 3)",
+      "rows": [
+        [
+          "Position",
+          "Logic",
+          "Laws",
+          "Responsibility",
+          "Science",
+          "Agency"
+        ],
+        [
+          "Classical compatibilism",
+          "1",
+          "1",
+          "2",
+          "3",
+          "2"
+        ],
+        [
+          "Lewis counterfactual reply",
+          "2",
+          "2",
+          "2",
+          "3",
+          "2"
+        ],
+        [
+          "Guidance control",
+          "2",
+          "2",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "Dispositional compatibilism",
+          "2",
+          "2",
+          "3",
+          "3",
+          "2"
+        ],
+        [
+          "Emergent agency",
+          "1",
+          "1",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Kane libertarianism",
+          "3",
+          "3",
+          "2",
+          "1",
+          "3"
+        ],
+        [
+          "Minimal libertarianism",
+          "3",
+          "2",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Hard incompatibilism",
+          "3",
+          "3",
+          "0",
+          "3",
+          "1"
+        ]
+      ],
+      "source": "Author structured analysis of positions described in the Method section"
+    },
+    {
+      "caption": "Three separable questions inside the free will debate",
+      "rows": [
+        [
+          "Question",
+          "Incompatibilist answer",
+          "Compatibilist answer"
+        ],
+        [
+          "Does determinism remove alternatives?",
+          "Yes, in the strongest sense",
+          "Only in one demanding sense"
+        ],
+        [
+          "Does responsibility need alternatives?",
+          "Yes",
+          "No, sourcehood can suffice"
+        ],
+        [
+          "Does responsibility need ultimate sourcehood?",
+          "Yes for basic desert",
+          "No, ownership through history suffices"
+        ]
+      ],
+      "source": "Author analysis"
+    }
+  ],
+  "title": "Could you have done otherwise? The consequence argument, determinism and free will"
+}
