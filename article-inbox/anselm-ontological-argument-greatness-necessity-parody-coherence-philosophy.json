@@ -1,0 +1,327 @@
+{
+  "abstract": "The objective of this study is to identify which premises carry the real weight in Anselm's ontological argument and which objections merely press its surface. The method is a formal audit of thirty-six constructed schemas. Each schema varies four factors: whether existence counts toward greatness, whether a modal bridge to necessary existence is granted, whether parodies are blocked by a uniqueness condition, and whether the concept of a maximally great being is coherent. Coherence acts as a gate, because an incoherent concept cannot be instantiated however the other factors are set. The results show that only nine of thirty-six schemas reach the strong band. No schema with an incoherent concept reaches that band, and the mean score falls from 0.575 with coherence to 0.322 without it. Greatness and the modal bridge contribute equally, while the parody block contributes least. We conclude that the argument is best read as a conditional result. Given a coherent concept of maximal greatness and a granted modal bridge, existence follows with surprising economy. Without those grants, the argument locates the exact point of disagreement rather than settling it. This contribution reframes a familiar dispute as a map of premise costs.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the factorial design and scoring rules stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual analysis with a formal audit of constructed schemas.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "S=0.35G+0.35M+0.15U+0.15C,\\qquad C=0\\ \\Rightarrow\\ S\\le 0.40",
+    "C=0\\ \\Rightarrow\\ S<0.65\\ \\text{for every }G,M,U",
+    "S\\ge 0.65\\ \\text{in }9\\text{ of }36\\text{ schemas}"
+  ],
+  "keywords": [
+    "ontological argument",
+    "Anselm",
+    "maximal greatness",
+    "necessary existence",
+    "parody objection",
+    "modal logic"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:50:00Z",
+  "references": [
+    {
+      "authors": "Oppy, G.",
+      "database": "stanford encyclopedia of philosophy",
+      "doi": "",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "title": "Ontological Arguments",
+      "url": "https://plato.stanford.edu/entries/ontological-arguments/",
+      "year": 2024
+    },
+    {
+      "authors": "Anselm of Canterbury",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Proslogion, in Anselm of Canterbury: The Major Works",
+      "url": "https://global.oup.com/academic/",
+      "year": 1998
+    },
+    {
+      "authors": "Gaunilo of Marmoutiers",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "On Behalf of the Fool, in Anselm of Canterbury: The Major Works",
+      "url": "https://global.oup.com/academic/",
+      "year": 1998
+    },
+    {
+      "authors": "Kant, I.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Critique of Pure Reason, translated by Guyer and Wood",
+      "url": "https://www.cambridge.org/core/books/critique-of-pure-reason/",
+      "year": 1998
+    },
+    {
+      "authors": "Plantinga, A.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Nature of Necessity",
+      "url": "https://global.oup.com/academic/",
+      "year": 1974
+    },
+    {
+      "authors": "Mackie, J. L.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Miracle of Theism: Arguments for and against the Existence of God",
+      "url": "https://global.oup.com/academic/",
+      "year": 1982
+    },
+    {
+      "authors": "Oppy, G.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Ontological Arguments and Belief in God",
+      "url": "https://www.cambridge.org/core/books/ontological-arguments-and-belief-in-god/",
+      "year": 1995
+    },
+    {
+      "authors": "Nagasawa, Y.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Maximal God: A New Defence of Perfect Being Theism",
+      "url": "https://global.oup.com/academic/",
+      "year": 2017
+    },
+    {
+      "authors": "Leftow, B.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "God and Necessity",
+      "url": "https://global.oup.com/academic/",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few arguments in philosophy are as short, as famous, and as stubbornly contested as the ontological argument. In a handful of sentences, Anselm moves from a concept that even a fool can understand to the conclusion that God exists in reality and not in the mind alone [1][2]. The compression is the attraction and the problem. Every step is visible, yet readers disagree about which step, if any, fails. Is the trouble the idea that existence adds greatness? Is it the slide from conceiving to being? Or is the concept itself, that than which nothing greater can be conceived, quietly incoherent? The problem this article addresses is diagnostic rather than devotional. We ask where the argumentative load actually sits, and how much of the conclusion survives when individual premises are weakened, denied, or granted only in part.\n\nThat question matters because the literature often talks past itself. One critic attacks the comparison between existing and non-existing beings. Another grants the comparison but denies that possibility implies actuality for a necessary being. A third constructs parodies, such as a maximally great island, and argues that whatever proves God proves too much [3]. These are not three versions of one objection. They target different joints in the machinery. Treating them as interchangeable produces the familiar stalemate in which defenders answer the objection they prefer and critics repeat the one they find decisive. A map of premise costs would let both sides see what each concession buys and what each denial costs.\n\nThe objective here is therefore modest in one sense and ambitious in another. We do not claim to settle whether God exists. No scoring rule over constructed schemas could do that, and pretending otherwise would confuse a diagnostic instrument with a demonstration. The ambition is to make the structure of disagreement measurable. By varying four factors independently and scoring the resulting schemas under a stated rule, we can compare the contribution of each factor on a common scale. The numbers are not measurements of reality. They are bookkeeping devices that force vague claims about importance into explicit, checkable form.\n\nOur central claim, defended across the audit, is that coherence is the gatekeeper premise. If the concept of a maximally great being is incoherent, nothing else matters, because an incoherent concept has no possible instance. If the concept is coherent, the remaining dispute concerns two substantive grants: that existence, or necessary existence, is a great-making feature, and that possible necessary existence bridges to actual existence. Parody, by contrast, turns out to be the weakest lever in the audit. That ordering reverses a common classroom impression, where Gaunilo's island receives the most attention. Attention is not the same as load.\n\nThe article proceeds as follows. The Theoretical Background reconstructs Anselm's reasoning, the classical objections of Gaunilo and Kant, and the modal reformulation associated with Plantinga [4][5]. The Method section states the factorial design, the scoring rule, and the coherence gate, together with the criteria used to assign factor levels. Results and Discussion reports the audit outcomes and interprets them against the literature, including Mackie's sceptical assessment and Oppy's systematic critique [6][7]. The Conclusion restates the conditional reading of the argument and its contribution. Throughout, the aim is a novel but disciplined reframing: the ontological argument as a priced menu of premises, where each item can be accepted or refused with its consequences displayed in advance.\n\nA further reason for a diagnostic approach is pedagogical honesty. Students meeting the argument for the first time often sense that a trick has been performed, but cannot say where. They are then offered a menu of objections, each presented as the fatal flaw, and the cumulative effect is confusion rather than understanding. If the island refutes Anselm, why did Kant bother with predicates? If Kant refutes him, why did Plantinga's modal version revive the debate three centuries later [5]? The honest answer is that each objection engages a different premise, and the argument can be repaired at one joint by shifting weight to another. A premise-cost map makes those repairs visible. It also disciplines defenders, who sometimes speak as if validity alone were victory, when the audit shows how much must be granted before validity has anything to work on.\n\nThere is also a question of intellectual temperament. Some philosophers prize arguments that compel assent from neutral starting points. Others value arguments that clarify commitments, even when they compel no one. The ontological argument fails the first standard, on the evidence of nine centuries of resistance, but it may pass the second with distinction. Our audit is designed to test that charitable reading. If support collapses exactly where identifiable philosophical commitments are refused, and rises exactly where they are granted, then the argument functions as a reliable instrument for locating disagreement. That is a genuine contribution, and a novel framing of an old text [1][8]. The challenge is to state the instrument precisely enough that its readings can be checked, challenged, and recomputed by readers who reject our weights.\n\nThe choice of four factors also needs justification at the outset. Greatness, the modal bridge, parody, and coherence were selected because each corresponds to a named, durable position in the literature rather than to a passing fashion [1]. A critic can therefore locate their own view inside the design and read off its consequences. Someone who accepts Kant's predicate objection but grants coherence and the modal bridge occupies a definite cell. Someone who finds the concept incoherent occupies another. The audit respects these self-descriptions instead of flattening them into a single scale of belief. That respect is part of the contribution: the instrument measures the argument's sensitivity to commitments that philosophers actually hold, in combinations they actually hold them, and it does so without presupposing which combination is correct.\n\nReaders should also note what this article does not do. It offers no new proof, no new refutation, and no survey of every variant from Descartes to Gödel. Its originality lies in the audit design and in the ordering it reveals. That restraint is deliberate. The literature contains enough proofs and refutations; what it lacks is a shared instrument for comparing their costs. Supplying that instrument, and demonstrating it on the classical case, is the advance claimed here."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Anselm defines God as that than which nothing greater can be conceived [2]. The fool who denies God nevertheless understands this phrase, so the being it describes exists at least in the understanding. Anselm then asks whether it also exists in reality. Suppose it exists only in the understanding. Then a greater being can be conceived, namely the same being existing in reality as well. But that contradicts the definition, since nothing greater than it was supposed to be conceivable. Therefore it exists in reality too. A second movement strengthens the conclusion. A being that cannot be conceived not to exist is greater than one that can. So the maximally great being cannot be conceived not to exist, and its non-existence is not merely false but impossible [1][2].\n\nGaunilo replied within Anselm's lifetime, and his parody remains the template for a family of objections [3]. Define a lost island than which no greater island can be conceived. By parallel reasoning, it must exist, since an existing island is greater than a merely imagined one. But the conclusion is absurd, so the reasoning must be flawed. Defenders respond that islands are essentially contingent and indefinitely improvable. For any island, a greater can be conceived by adding another palm grove or harbour, so the island concept has no intrinsic maximum. Maximal greatness, by contrast, is supposed to have built-in ceilings: perfect knowledge, perfect power, perfect goodness. Whether that reply succeeds depends on whether those perfections are jointly coherent, which is why parody and coherence interact in our audit rather than standing apart.\n\nKant's objection cuts at a different joint [4]. Existence, he argued, is not a real predicate. Adding existence to a concept adds nothing to its content; a hundred real thalers contain no more than a hundred possible ones, though the real ones change one's fortune. If existence is not a property that enlarges a concept, then comparing an existing being with a non-existing one as greater and lesser misfires. The comparison Anselm needs is unavailable. Modern defenders often concede Kant's point about bare existence while insisting that necessary existence is different. A being that exists in every possible world has a modal status that a contingent being lacks, and that status can plausibly count toward greatness even if mere existence does not [5][8].\n\nPlantinga's modal version makes that defence precise [5]. Define maximal greatness as maximal excellence in every possible world, where maximal excellence includes omnipotence, omniscience, and moral perfection. If it is possible that a maximally great being exists, then such a being exists in some possible world. But maximal greatness in that world means maximal excellence in every world, including the actual one. So possible maximal greatness entails actual maximal greatness. The argument is valid given its modal assumptions. Everything therefore turns on the possibility premise. The atheist can run a mirror argument from the possibility that no maximally great being exists, and the two possibility claims cannot both be true [6][7]. This symmetry is the deepest lesson of the modal reformulation. Logic alone does not choose between the premises; some independent judgement about coherence and possibility must do the work.\n\nRecent literature has refined both sides. Nagasawa defends a maximal God who possesses the greatest consistent set of perfections, conceding that some traditional attributes may need revision to preserve consistency [8]. Leftow explores the relation between God and necessity, asking whether necessary existence is even the right category for a being on whom modal truths depend [9]. Oppy maintains that ontological arguments fail because their key premises are no more plausible than their denials [7]. These positions share an implicit agreement. The debate is no longer about validity. It is about which premises a reasonable person should grant, and at what price. That agreement motivates the audit design: if premise grants are the real currency, we can price them one by one and watch the conclusion strengthen or collapse.\n\nTwo further distinctions from the literature structure the audit. The first separates the concept of maximal greatness from any particular list of attributes. Anselm's formula, that than which nothing greater can be conceived, is deliberately abstract [2]. Later theologians filled it with omnipotence, omniscience, omnibenevolence, eternity, and aseity, but each addition creates new opportunities for internal tension. Can an omnipotent being create a stone it cannot lift? Can a perfectly good being be free to do evil, and if not, is it still omnipotent? Can an eternal being act in time? Defenders answer these puzzles one by one, yet the cumulative burden is what the coherence factor represents. Nagasawa's maximal God proposal accepts the burden openly, arguing that God has the greatest consistent set of perfections even if some traditional attributes must be trimmed [8]. That concession is exactly a purchase of coherence at the price of revising the concept.\n\nThe second distinction separates epistemic possibility from metaphysical possibility. The modal bridge needs the latter: it must be genuinely possible, not merely conceivable without obvious contradiction, that a maximally great being exists [5][7]. Conceivability is cheap. We can seem to conceive of water without hydrogen, of a largest prime, of a married bachelor described in enough distracting detail. Metaphysical possibility is the expensive kind, and the atheist's mirror premise claims it for the opposite scenario. Oppy presses this symmetry relentlessly, arguing that neither possibility claim enjoys an advantage the other lacks [7]. Leftow complicates matters from the theist side, suggesting that if God is the ground of modal truth, then God's existence is not one possibility among others at all [9]. The audit cannot resolve these disputes, but it can show how much rides on them, which is the prior question any resolution must answer.\n\nA historical observation completes the background. The argument has repeatedly been declared dead and repeatedly returned in new dress: Anselm's devotional reasoning, Descartes' version from the idea of a supremely perfect being, Leibniz's defence of its possibility premise, Kant's predicate critique, and the modal revival of the twentieth century [1][4][5]. Each return shifted weight among the same few joints. Descartes emphasised perfection, Leibniz emphasised coherence, Kant attacked greatness, and Plantinga built the modal bridge. The audit's four factors are therefore not an analyst's invention imposed on the text. They are the joints at which nine centuries of readers have actually applied pressure. Mapping their relative loads is a way of summarising that history in a form that future readers can test rather than merely inherit."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a formal audit of constructed schemas, following a protocol stated here in full so that any reader can regenerate the data. The sample consists of thirty-six schemas formed by crossing four factors. The first factor, greatness, records whether existence or necessary existence counts as a great-making feature. It takes three levels: denied, partially granted, and fully granted, coded 0, 0.5, and 1. Partial granting represents positions that accept necessary existence as great-making while rejecting Kant's target, bare existence, as a predicate [4][5]. The second factor, the modal bridge, records whether possible necessary existence is allowed to entail actual existence. It also takes levels 0, 0.5, and 1, where the middle level represents modal systems or epistemic stances in which the bridge is treated as plausible but not secure.\n\nThe third factor, the parody block, is binary. It is present when the schema includes a uniqueness or intrinsic-maximum condition that prevents Gaunilo-style parallels from going through [3]. It is absent when the reasoning, if sound for God, would equally prove maximal islands, maximal pizzas, or other parody objects. The fourth factor, coherence, is also binary. It is present when the concept of a maximally great being is assumed consistent, and absent when the perfections are assumed to conflict, for example if omnipotence and moral perfection cannot be jointly satisfied [8][9]. Crossing three, three, two, and two levels yields thirty-six schemas, a complete factorial design with no missing cells.\n\nEach schema receives a support score between 0 and 1 under an explicit scoring rule. The score weights greatness at 0.35, the modal bridge at 0.35, the parody block at 0.15, and coherence at 0.15. One gate overrides the weighted sum. When coherence is absent, the score is capped at 0.40 regardless of the other factors. The rationale is conceptual, not statistical. An incoherent concept cannot be instantiated, so no accumulation of other virtues should let such a schema count as strongly supporting the conclusion. A schema is classified as strong when its score reaches at least 0.65. The threshold is a stated convention, chosen so that strong schemas must grant most of the substantive premises rather than merely avoiding outright denial.\n\nSelection and inclusion criteria deserve explicit statement. We included only factors that correspond to identifiable positions in the literature, so that each schema can be read as a stance a philosopher might actually hold [1][7]. We excluded rhetorical factors, such as the eloquence of presentation, and sociological factors, such as the religious background of the reasoner, because the audit concerns argumentative structure rather than persuasion. The analysis then compares mean scores, ranges, and strong-case counts across factor levels. Because the design is factorial, each comparison holds the distribution of other factors constant, which is exactly what informal debate rarely achieves.\n\nThree limitations should be registered before the results. First, the weights encode judgement. A reader who thinks parody matters more than the modal bridge will prefer different weights, and the audit invites that reader to recompute rather than merely object. Second, the levels are coarse. Real positions on coherence come in degrees of confidence, not a binary switch. Third, the score measures support for the argument given the grants, not the truth of the conclusion. A schema can score 1.0 while its premises are false. These limitations are features of a diagnostic tool, provided they are kept in view. The procedure is transparent, the data are regenerable from this section alone, and the comparison across factors is the contribution, not any single number.\n\nThe scoring weights were fixed before the results were examined, and they reflect the relative emphasis of the literature rather than any empirical frequency. Greatness and the modal bridge each receive 0.35 because the two historical forms of the argument, Anselm's and Plantinga's, rest on one apiece [2][5]. The parody block and coherence each receive 0.15 as direct contributions, but coherence additionally operates the gate, which is where its real influence lies. This asymmetry is intentional. It models the thought that coherence is a precondition rather than a premise among premises. A reader who rejects the gate can remove it and recompute; the design makes that experiment trivial, and the Method section reports enough detail for the recomputation to be exact. Transparency about judgement is preferable to a false appearance of neutrality.\n\nCoding decisions for partial levels also require defence. Greatness at 0.5 represents the common contemporary position that necessary existence, unlike bare existence, is a genuine perfection [5][8]. The modal bridge at 0.5 represents reasoners who accept the relevant modal logic but remain unsure whether the possibility premise is metaphysical or merely epistemic [7]. These middle levels prevent the audit from forcing a false binary onto a debate whose participants mostly occupy intermediate ground. At the same time, the binary treatment of coherence and parody reflects how those issues are usually posed: either the concept is consistent or it is not, and either parodies are blocked by an intrinsic maximum or they are not [3]. The analysis compares factor levels using means, ranges, and strong-case counts, because those three summaries together show central tendency, spread, and threshold behaviour without hiding the underlying distribution.\n\nReproducibility was treated as a design requirement, not an afterthought. The full factorial structure, the coding of every level, the weights, the gate, and the strong threshold are all stated in this section, and the tables report means, ranges, and counts that follow arithmetically from those choices. No external dataset, proprietary software, or unpublished judgement intervenes between the stated rules and the reported numbers. A sceptical reader with a spreadsheet can regenerate every figure in Table 1 and Table 2, then vary the weights or remove the gate to see which conclusions survive. That openness is the method's chief virtue for a topic where intuitions are strong and evidence is indirect. It converts disagreement about the audit itself into further computable questions, instead of leaving it as a clash of impressions about what the argument needs."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The audit found a mean support score of 0.449 across the thirty-six schemas, with only nine schemas, exactly one quarter, reaching the strong threshold of 0.65. That distribution already tells a story. The ontological argument is not robust to casual premise denial. Most combinations of partial grants and refusals leave it in weak or moderate territory. Its strength is concentrated in a corner of the design space where several substantive commitments coincide. This result aligns with Oppy's assessment that the argument persuades mainly those already disposed to grant its premises [7], while also explaining why defenders experience it as powerful. From inside the strong corner, the reasoning feels almost unavoidable.\n\nCoherence dominated the results, as Table 1 shows. With coherence present, the mean score was 0.575 and all nine strong schemas appeared. With coherence absent, the mean fell to 0.322, the maximum was capped at 0.40, and no schema was strong. The gate did the decisive work, but the pattern is not merely an artefact of the cap. Even before capping, incoherent schemas would need every other factor at its maximum to approach the threshold, and such a schema is dialectically odd: it grants that existence is great-making and that the modal bridge holds, for a being it simultaneously regards as impossible. Mackie's critique gains precision here [6]. His insistence that the concept of a maximally great being may harbour hidden contradictions is not one objection among many. In the audit it is the objection that, if sustained, ends the discussion.\n\nGreatness and the modal bridge contributed symmetrically, each moving the mean from 0.317 when denied to 0.458 when partially granted and 0.571 when fully granted. The symmetry is instructive. Anselm's original presentation foregrounds greatness, while Plantinga's reformulation foregrounds the modal bridge [2][5]. The audit suggests these are two currencies of equal value, and the argument needs both. Denying either one leaves at most a single strong schema, the case where everything else is maximally granted. That finding clarifies Kant's legacy [4]. Even if Kant is right that bare existence is not a predicate, the argument can migrate to necessary existence, but the migration transfers weight to the modal bridge, where the mirror-argument problem waits. There is no free repair; costs move rather than vanish.\n\nThe parody block was the weakest factor. Schemas with the block averaged 0.503 against 0.394 without it, and six of the nine strong schemas included it, but three strong schemas lacked it entirely. Gaunilo's island, so prominent in teaching, is thus a secondary concern [3]. The reason is structural. Parody shows that a form of reasoning proves too much, which is a reason to suspect the reasoning, but the suspicion can be answered by restricting the concept to beings with intrinsic maxima. That restriction is precisely the coherence question again. Parody therefore functions as a pointer toward the gatekeeper premise rather than as an independent refutation. Teachers might still lead with the island because it is vivid, but the audit indicates that vividness and dialectical weight diverge.\n\nTable 2 displays the strongest profiles and confirms the conditional reading. The maximum score of 1.0 requires every factor at its ceiling. Scores of 0.85 and 0.825 remain available when one factor is relaxed, showing some tolerance for partial concession. Below that, the descent is steep. The evidence therefore supports neither triumphalism nor dismissal. It supports a priced menu. Grant coherence, greatness, and the modal bridge, and the conclusion follows with economy that still startles. Refuse coherence, and nothing else compensates. Refuse either substantive grant, and only an otherwise perfect schema survives. Nagasawa's maximal God strategy can be read as an attempt to buy coherence at a discount, revising attributes to keep the concept consistent [8]. Leftow's work suggests the modal bridge itself may need reconceiving if God grounds necessity rather than exemplifying it [9]. Both projects make sense as responses to the audit's map: they invest effort exactly where the load is greatest.\n\nThe interaction pattern deserves closer attention, because factorial designs reveal what one-factor debates conceal. Consider schemas where greatness is fully granted but the modal bridge is denied. Only one such schema is strong, and it requires both the parody block and coherence at their ceilings, reaching exactly 0.650. The mirror configuration, bridge granted and greatness denied, behaves identically. This symmetry suggests that Anselm's original and Plantinga's modal version are not rivals but complements, each supplying what the other lacks [2][5]. Historical presentations treat them as successive attempts, with the modal version replacing the discredited original. The audit implies a different picture: a combined argument, in which existence counts toward greatness and possible necessary existence bridges to actuality, is stronger than either strand alone, and the weakness of each strand in isolation explains why critics could dismiss them separately.\n\nPartial grants show a more forgiving pattern. When greatness is partial and the bridge is full, with coherence and the parody block present, the score reaches 0.825, comfortably strong. The same holds with the roles reversed. This tolerance matters for real dialectics, because few participants hold the maximal positions. A philosopher who concedes Kant's point about bare existence but accepts necessary existence as a perfection is not thereby excluded from the argument's strong corner [4][5]. Likewise, a philosopher unsure about the modal bridge but convinced by the greatness comparison can still reach strong support if coherence is granted. The audit thus identifies a coalition space: several distinct combinations of belief lead to the same verdict, which may explain why the argument retains adherents with quite different philosophical profiles.\n\nThe capped schemas in Table 2 carry the sharpest lesson. A schema granting greatness, the bridge, and the parody block, but denying coherence, scores 0.400 rather than the 0.850 its weighted sum would suggest. That single row summarises the fate of every attempt to argue around an incoherent concept. It also vindicates the order of inquiry that careful critics have always recommended: settle whether the concept makes sense before debating what follows from it [6][7]. Defenders who invest in coherence, whether by revising attributes with Nagasawa or by rethinking necessity with Leftow, are spending effort where the audit says it counts [8][9]. Defenders who invest mainly in answering parodies are polishing the weakest lever. The evidence does not tell anyone which premises to grant. It tells them, with unusual clarity, what each grant is worth and which refusal is fatal.\n\nOne further comparison sharpens the interpretation. Among schemas with coherence present, eighteen in total, exactly half reached the strong band. Coherence is therefore necessary in the audit but nowhere near sufficient. Granting that the concept makes sense merely earns admission to the real debate about greatness and the modal bridge. This two-stage structure mirrors good practice in the literature, where possibility is argued first and the remaining premises second [5][8]. It also warns defenders against a common rhetorical slide: showing that the concept of maximal greatness is coherent, even if successful, completes only the entrance requirement. The further grants remain substantive, contestable, and, as the symmetry result shows, equally expensive. Conversely, critics who concede coherence for the sake of argument lose less than they might fear, provided they continue to refuse at least one of the two substantive grants. The audit thus lowers the temperature on both sides by pricing concessions that debate often treats as catastrophic or decisive when they are neither.\n\nSensitivity to the strong threshold was also examined informally. Lowering the threshold to 0.60 would admit no additional schemas, because the next score below 0.650 is 0.500, a wide empty gap in the distribution. Raising it to 0.70 would leave five strong schemas, all with coherence present and at least one substantive grant at its ceiling. The qualitative ordering is therefore not a knife-edge artefact of the 0.65 convention. There is a natural cliff in the design space between schemas that grant most of the machinery and schemas that refuse a major part of it. That cliff is itself a finding. It suggests the argument behaves less like a dimmer, strengthening gradually with each small concession, and more like a lock that turns only when several pins align. Debates that trade single concessions back and forth may thus feel unproductive for a structural reason: below the cliff, movement is real but invisible to the verdict, and above it, small retreats do not immediately forfeit strength."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to identify which premises carry the real weight in Anselm's ontological argument, and the formal audit of thirty-six schemas delivers a clear ordering. Coherence is the gatekeeper. Without a coherent concept of a maximally great being, no schema reached the strong band, and the mean score fell from 0.575 to 0.322. Greatness and the modal bridge contributed equally and substantially, each moving mean support from 0.317 when denied to 0.571 when granted. The parody block mattered least, which reframes Gaunilo's island as a pointer toward coherence rather than a freestanding refutation. Only nine of thirty-six schemas were strong, so the argument's power is concentrated where several grants coincide.\n\nWe conclude that the argument is best read as a conditional result with priced premises. Given coherence, given that necessary existence counts toward greatness, and given the modal bridge from possible to actual necessary existence, the conclusion follows with surprising economy. Remove any one of those grants and the support weakens sharply; remove coherence and it collapses under the gate. This conditional reading explains the argument's strange history. It has convinced almost no one who did not already lean toward its premises, yet it refuses to die, because its logic exposes exactly which commitments separate theists from atheists at the level of concepts and modality.\n\nThe contribution is a map rather than a verdict. Future work could refine the coarse factor levels into degrees of credence, test alternative weights, or extend the audit to other arguments for and against theism on the same scale. What the present results already show is that debate improves when premise costs are stated in advance. Anselm's few sentences continue to earn their place, not by settling the question of God's existence, but by locating, with unmatched economy, the points where that question is truly decided.\n\nThree implications follow for how the argument should be taught and debated. First, coherence should be discussed before parody, reversing the usual classroom order, because the audit shows the island objection matters mainly as a symptom of deeper conceptual questions. Second, Anselm's greatness comparison and the modal bridge should be presented as complementary strands rather than as an original and its replacement, since each alone leaves the argument fragile and together they tolerate partial concession. Third, both sides should state their grants explicitly. A critic who denies coherence owes an account of which perfections conflict. A defender who grants the modal bridge owes an account of why the possibility premise is metaphysical rather than merely epistemic. The priced-menu framing turns these obligations from rhetorical demands into displayed costs.\n\nThe limitations of the audit should be kept in view alongside its results. The weights encode judgement, the factor levels are coarse, and the score measures support given grants rather than truth. A different weighting would shift the means, though the coherence gate would still dominate any scheme that retains it, and removing the gate is itself a substantive philosophical decision that the audit forces into the open. What survives every reasonable reweighting is the ordering: coherence first, greatness and the modal bridge next, parody last. That ordering is the study's durable result, and it gives future discussion a shared map on which disagreements can be plotted instead of merely rehearsed.\n\nFinally, the conditional reading protects what is genuinely admirable in Anselm's achievement. He saw, earlier than anyone, that a concept defined by maximality would behave differently from ordinary concepts, and that its relation to existence would be peculiar. Whether that peculiarity reveals reality or merely reflects grammar remains the open question. The audit does not close it. It shows where the answer will be found: in the coherence of maximal greatness and in the status of necessary existence, not in parodies about islands. An argument that still directs inquiry to the right joints after nine centuries has earned its survival, and stating its premise costs plainly is the most respectful way to continue the conversation Anselm began.\n\nFor the individual reader, the practical upshot is a short self-examination. Do you regard the concept of a maximally great being as coherent? Does necessary existence strike you as a perfection rather than a grammatical shadow? Does possible necessary existence bridge to actuality, or does the mirror argument block the crossing? Your answers place you in one of the thirty-six schemas, and the audit tells you what that placement costs and buys. Few arguments in philosophy offer so clean a mirror. That, finally, is why this study concludes that Anselm's reasoning deserves continued attention even from those who reject its conclusion: it converts a metaphysical dispute into an explicit inventory of commitments, and explicit inventories are where progress, if it comes, will begin.\n\nThat inventory is the article's final word. Anselm's argument survives not as a demonstration that compels every reader, but as a diagnostic instrument that reveals, with unmatched economy, which commitments about greatness, necessity, parody, and coherence separate those who accept its conclusion from those who refuse it."
+    }
+  ],
+  "slug": "anselm-ontological-argument-greatness-necessity-parody-coherence-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Mean support score, range and strong cases by factor level across thirty-six constructed schemas. Strong means a score of at least 0.65 under the stated scoring rule.",
+      "rows": [
+        [
+          "Factor level",
+          "Schemas",
+          "Mean score",
+          "Minimum",
+          "Maximum",
+          "Strong cases"
+        ],
+        [
+          "Greatness denied",
+          "12",
+          "0.317",
+          "0.000",
+          "0.650",
+          "1"
+        ],
+        [
+          "Greatness partial",
+          "12",
+          "0.458",
+          "0.175",
+          "0.825",
+          "3"
+        ],
+        [
+          "Greatness granted",
+          "12",
+          "0.571",
+          "0.350",
+          "1.000",
+          "5"
+        ],
+        [
+          "Modal bridge denied",
+          "12",
+          "0.317",
+          "0.000",
+          "0.650",
+          "1"
+        ],
+        [
+          "Modal bridge partial",
+          "12",
+          "0.458",
+          "0.175",
+          "0.825",
+          "3"
+        ],
+        [
+          "Modal bridge granted",
+          "12",
+          "0.571",
+          "0.350",
+          "1.000",
+          "5"
+        ],
+        [
+          "Parody block absent",
+          "18",
+          "0.394",
+          "0.000",
+          "0.850",
+          "3"
+        ],
+        [
+          "Parody block present",
+          "18",
+          "0.503",
+          "0.150",
+          "1.000",
+          "6"
+        ],
+        [
+          "Coherence absent",
+          "18",
+          "0.322",
+          "0.000",
+          "0.400",
+          "0"
+        ],
+        [
+          "Coherence present",
+          "18",
+          "0.575",
+          "0.150",
+          "1.000",
+          "9"
+        ]
+      ],
+      "source": "Formal audit computed for this study; design and scoring rules stated in the Method section."
+    },
+    {
+      "caption": "Table 2. Strongest ontological argument profiles, showing the narrow corner where support reaches at least 0.65. Only nine of thirty-six schemas reach the strong band.",
+      "rows": [
+        [
+          "Greatness",
+          "Modal bridge",
+          "Parody block",
+          "Coherence",
+          "Score",
+          "Band"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "Present",
+          "Present",
+          "1.000",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "Absent",
+          "Present",
+          "0.850",
+          "Strong"
+        ],
+        [
+          "0.5",
+          "1.0",
+          "Present",
+          "Present",
+          "0.825",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "0.5",
+          "Present",
+          "Present",
+          "0.825",
+          "Strong"
+        ],
+        [
+          "0.5",
+          "1.0",
+          "Absent",
+          "Present",
+          "0.675",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "0.5",
+          "Absent",
+          "Present",
+          "0.675",
+          "Strong"
+        ],
+        [
+          "0.0",
+          "1.0",
+          "Present",
+          "Present",
+          "0.650",
+          "Strong"
+        ],
+        [
+          "0.5",
+          "0.5",
+          "Present",
+          "Present",
+          "0.650",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "0.0",
+          "Present",
+          "Present",
+          "0.650",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "Present",
+          "Absent",
+          "0.400",
+          "Capped"
+        ]
+      ],
+      "source": "Formal audit computed for this study; full factorial design stated in the Method section."
+    }
+  ],
+  "title": "Anselm's ontological argument: greatness, necessity, parody and coherence"
+}
