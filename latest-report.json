@@ -1,64 +1,109 @@
 {
   "approved": [
     {
-      "slug": "akrasia-weakness-will-judgment-intention-self-control-philosophy",
-      "title": "Akrasia and weakness of will: judgment, intention, and self-control",
+      "slug": "griefbots-digital-replicas-dead-consent-stewardship-philosophy",
+      "title": "Talking with the dead, by subscription: griefbots, consent, and the stewardship of digital replicas",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:06:00Z",
-      "published_long": "26 December 2026, 21:06 UTC (GMT)",
-      "abstract": "The objective of this research is to explain how a person can act against better judgment without reducing the failure to ignorance, compulsion, or a convenient change of mind. The method is conceptual analysis of akrasia across Aristotelian, Davidsonian, intention-based, and contemporary self-control accounts, tested against cases involving addiction, procrastination, moral temptation, skilled habit, and reasonable reconsideration. The results show that strict akrasia is coherent when judgment, intention, and motivation are distinguished, and that weakness of will is broader than acting against judgment because it also includes unreasonable revision of resolutions. Evidence from the case comparisons indicates that self-control depends on attention, environment design, identity, and precommitment as much as on momentary willpower. The conclusion is that akrasia should be treated as a failure of practical integration rather than a mysterious rebellion by a separate inner agent. This contribution offers a new framework for responsibility, education, addiction policy, and personal planning, where blame, support, and prevention must be calibrated to the actual mechanism of failure.",
+      "published_at": "2026-12-26T21:17:00Z",
+      "published_long": "26 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this article is to determine when an interactive digital replica of a dead person is morally permissible. The method is comparative conceptual analysis of digital-afterlife research, tested against cases involving consenting creators, grieving relatives, children, and commercial platforms. The analysis rejects two simple answers: that a replica is merely data, and that it is a continuation of the person. The results support a stewardship model. A replica is a memorial interface built from a person's traces, held under duties of consent, disclosure, fidelity, and exit. Prior informed consent by the deceased is the strongest licence, but it does not authorise deception, indefinite retention, or manipulative design. Where consent is absent, family stewardship can justify limited memorial use, not open-ended simulation. The conclusion is that griefbots are permissible only as clearly marked, revocable memorials, never as resurrected companions sold by subscription. The argument also gives designers and regulators a concrete brief for building memorial technologies that console without deceiving, trapping, or ventriloquising the dead.",
       "keywords": [
-        "akrasia",
-        "weakness of will",
-        "self-control",
-        "intention",
-        "practical judgment"
+        "griefbots",
+        "digital afterlife",
+        "posthumous consent",
+        "digital replicas",
+        "stewardship"
       ],
-      "code": "WBnp64dVmPFx"
+      "code": "pfrdSYCGeOK6"
     },
     {
-      "slug": "repugnant-conclusion-mere-addition-population-axiology-philosophy",
-      "title": "The repugnant conclusion: mere addition and population axiology",
+      "slug": "institutional-apology-public-commitment-remorse-reparation-philosophy",
+      "title": "Sorry, on behalf of the state: institutional apology as public commitment, not remorse",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:06:00Z",
-      "published_long": "26 December 2026, 21:06 UTC (GMT)",
-      "abstract": "The objective of this research is to determine whether the repugnant conclusion should be accepted, avoided by revising population axiology, or treated as evidence that moral comparison breaks down at vast scales. The method is conceptual analysis of mere addition, total and average views, critical-level theories, person-affecting restrictions, and variable-value accounts, tested against cases involving quality, number, inequality, rights, and environmental limits. The results show that each escape route protects one intuition by sacrificing another, and that the paradox is driven by transitivity across a chain of apparently harmless steps. Evidence from the case comparisons indicates that number can matter without making any barely worthwhile life desirable, provided that critical levels, distribution, and separateness of persons constrain aggregation. The conclusion is that a constrained pluralism is more defensible than either unrestricted totalism or refusal to compare populations. This contribution offers a new framework for population ethics in climate policy, reproductive choice, and long-term planning, where decisions affect both how many people exist and how well their lives go.",
+      "published_at": "2026-12-26T21:17:00Z",
+      "published_long": "26 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this article is to explain what makes an institutional apology succeed or fail when the speaker did not personally commit the wrong. The method is comparative conceptual analysis of apology theory, tested against cases involving states, universities, churches, and companies. The analysis distinguishes remorse, which belongs to persons, from public commitment, which institutions can genuinely undertake. The results show that a credible institutional apology must name the wrong specifically, accept responsibility without conditional wording, address those harmed as entitled to an answer, and bind the institution to non-repetition and repair. Apologies that demand forgiveness, announce closure, or substitute emotion for follow-through fail even when they sound sincere. The conclusion is that institutional apology should be judged as a promise-like act whose value is settled over time, not as a performance of feeling on a single day. This standard protects victims from cheap words while leaving institutions a demanding but usable path to acknowledgment.",
       "keywords": [
-        "repugnant conclusion",
-        "population ethics",
-        "mere addition",
-        "total utilitarianism",
-        "critical level"
+        "institutional apology",
+        "political apology",
+        "reparation",
+        "public commitment",
+        "acknowledgment"
       ],
-      "code": "UyLhYAZ5z7Rk"
+      "code": "AV6p4MgJACAl"
+    },
+    {
+      "slug": "nostalgia-restorative-reflective-memory-home-identity-philosophy",
+      "title": "Homesick for a place that never was: nostalgia between restoration and reflection",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:17:00Z",
+      "published_long": "26 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this article is to explain when nostalgia is a resource for identity and when it becomes a political and personal trap. The method is comparative conceptual analysis of philosophical and psychological research, tested against cases of migration, generational change, consumer revival, and nationalist politics. The analysis adopts the distinction between restorative nostalgia, which tries to rebuild an imagined home, and reflective nostalgia, which dwells on longing itself. The results show that reflective nostalgia supports continuity, meaning, and social connection, while restorative nostalgia edits the past, resents the present, and licenses exclusion. The decisive question is not whether the remembered past is accurate in every detail, but whether longing is used to learn from loss or to deny it. The conclusion is that nostalgia should be practised reflectively: honoured as evidence of attachment, audited as a claim about history, and refused as a programme for restoring a home that never existed.",
+      "keywords": [
+        "nostalgia",
+        "memory",
+        "home",
+        "identity",
+        "collective memory"
+      ],
+      "code": "uMrHgTVXmiXG"
     }
   ],
   "rejected": [
     {
-      "file": "preface-paradox-fallibility-conjunction-belief-consistency-philosophy.json",
+      "file": "filial-piety-care-rota-siblings-respite-mother-voice-audit-philosophy.json",
       "reasons": [
-        "theme already published or too similar to published 'lottery-paradox-belief-thresholds' title 'The Lottery Paradox and Thresholds for Rational Belief' (title word overlap 60%/38%, must be under 40%; shared words: ['belief', 'paradox', 'rational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'robot-care-elderly-dignity-touch' title 'Robots Elder Care: Dignity, Touch Scarce Hands' (title word overlap 43%/21%, must be under 40%; shared words: ['care', 'elder', 'hands']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: preface-paradox-fallibility-conjunction-belief-consistency-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'lottery-paradox-belief-thresholds' title 'The Lottery Paradox and Thresholds for Rational Belief' (title word overlap 60%/38%, must be under 40%; shared words: ['belief', 'paradox', 'rational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filial-piety-care-rota-siblings-respite-mother-voice-audit-philosophy | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'robot-care-elderly-dignity-touch' title 'Robots Elder Care: Dignity, Touch Scarce Hands' (title word overlap 43%/21%, must be under 40%; shared words: ['care', 'elder', 'hands']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "han-secularism-under-algorithmic-governance.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'simondon-metaphor-in-public-deliberation' title 'Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice' (title word overlap 50%/31%, must be under 40%; shared words: ['history', 'meaning', 'practice', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: han-secularism-under-algorithmic-governance | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'simondon-metaphor-in-public-deliberation' title 'Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice' (title word overlap 50%/31%, must be under 40%; shared words: ['history', 'meaning', 'practice', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "spinoza-scepticism-in-digital-environments.json",
+      "reasons": [
+        "reference [8] year 1872 out of range: use a 4-digit year 1900-2100 as a number",
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: spinoza-scepticism-in-digital-environments | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. reference [8] year 1872 out of range: use a 4-digit year 1900-2100 as a number\n2. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n3. theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "trolley-problem-double-effect-intention-means-side-effect-philosophy.json",
+      "reasons": [
+        "theme already published or too similar to published 'philippa-foot-trolley-problem-and-natural-goodness' title 'Philippa Foot, the trolley problem, double effect and natural goodness' (title word overlap 50%/29%, must be under 40%; shared words: ['double', 'effect', 'problem', 'trolley']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: trolley-problem-double-effect-intention-means-side-effect-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'philippa-foot-trolley-problem-and-natural-goodness' title 'Philippa Foot, the trolley problem, double effect and natural goodness' (title word overlap 50%/29%, must be under 40%; shared words: ['double', 'effect', 'problem', 'trolley']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 134151,
+  "batch_inbox_bytes": 312234,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WBnp64dVmPFx",
-    "Dragonfly-UyLhYAZ5z7Rk"
+    "Dragonfly-pfrdSYCGeOK6",
+    "Dragonfly-AV6p4MgJACAl",
+    "Dragonfly-uMrHgTVXmiXG"
   ]
 }
