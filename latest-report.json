@@ -1,28 +1,80 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "hooks-dialectics-through-religious-life.json",
-      "reasons": [
-        "theme already published or too similar to published 'simondon-metaphor-in-public-deliberation' title 'Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice' (title word overlap 50%/31%, must be under 40%; shared words: ['history', 'meaning', 'practice', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy",
+      "title": "Nudging and libertarian paternalism: autonomy, manipulation and transparency in choice architecture",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:32:53Z",
+      "published_long": "27 December 2026, 00:32 UTC (GMT)",
+      "abstract": "The objective of this study is to assess when nudging within libertarian paternalism respects autonomy and when it becomes manipulation. The method is a structured philosophical analysis of choice architecture, defaults, framing and salience. It compares welfare, rational agency, transparency and contestability criteria across the cited literature. The results show that preserving formal options is not enough to protect autonomy. A nudge can leave every option open while still bypassing reflection or exploiting predictable error. Evidence also shows that transparent, easily reversible and publicly justified nudges differ morally from covert steering. Manipulation therefore depends on mechanism, purpose, disclosure and the cost of resistance. The conclusion is that libertarian paternalism needs a stronger autonomy test than freedom of choice alone. Choice architecture should be visible, avoidable without penalty and answerable to those it steers. Therefore, legitimate nudging supports people's own reflective goals rather than quietly replacing them. This contribution offers a novel framework for separating assistance from manipulation in public policy. It also gives designers practical conditions for transparency, reversibility, proportionality and democratic accountability.",
+      "keywords": [
+        "nudging",
+        "libertarian paternalism",
+        "autonomy",
+        "manipulation",
+        "choice architecture",
+        "transparency"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hooks-dialectics-through-religious-life | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'simondon-metaphor-in-public-deliberation' title 'Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice' (title word overlap 50%/31%, must be under 40%; shared words: ['history', 'meaning', 'practice', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "jsHRXTlLrIfO"
     },
     {
-      "file": "simondon-pragmatism-within-legal-orders.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "repeated series theme: title starts with 'simondon on' like 2 already published in this discipline ['simondon-individuation-metastability-technical-objects', 'simondon-metaphor-in-public-deliberation']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      "slug": "shared-agency-we-intentions-joint-commitment-planning-philosophy",
+      "title": "Shared agency, we-intentions and joint commitment in planning",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:07:00Z",
+      "published_long": "27 December 2026, 00:07 UTC (GMT)",
+      "abstract": "The objective of this article is to explain shared agency through we-intentions, joint commitment and planning together. The method compares eight cases, from carrying a piano and singing a duet to committees, mobs, markets and automated coordination. Each case is scored for common knowledge, interlocking intentions, mutual responsiveness, commitment and individual control. The results show that shared agency needs more than parallel goals, yet less than a group mind. Findings also show that joint commitment creates obligations that planning alone cannot explain, while planning explains flexibility that commitment alone misses. The conclusion defends a layered account: interlocking plans for coordination, joint commitment for obligation and institutions for scale. This contribution offers a novel test for shared agency, we-intentions and joint commitment. Eight contrasting cases separate coordination from obligation and institutional procedure, allowing each mechanism to be assessed where it works best and where it fails. Coordination, obligation and scale are treated as distinct strands rather than competing explanations of one simple phenomenon.",
+      "keywords": [
+        "shared agency",
+        "we-intentions",
+        "joint commitment",
+        "Bratman",
+        "collective intentionality",
+        "planning"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: simondon-pragmatism-within-legal-orders | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'simondon on' like 2 already published in this discipline ['simondon-individuation-metastability-technical-objects', 'simondon-metaphor-in-public-deliberation']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "code": "xJYwSsu4sNXd"
+    },
+    {
+      "slug": "street-lighting-displacement-dark-adjacent-street-safety-ledger-audit-philosophy",
+      "title": "Safer Here, Darker There? Street Lighting, Displacement, and the Safety Ledger",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T03:07:11Z",
+      "published_long": "27 December 2026, 03:07 UTC (GMT)",
+      "abstract": "A city installs bright lamps on one feared street. Recorded incidents there soon fall by a large margin. Officials then declare that violence itself has fallen. Yet the two neighbouring streets remain dark and poorly watched. Their residents now report more fear, more detours, and more harm. The objective of this article is to audit that declaration. It asks whether safety was produced, displaced, or merely reclassified. The method separates the lit street from its surrounding ring. It also separates incident counts from exposure, recording, and lived burden. A declared composite teaching scenario supplies invented numbers for comparison. The analysis shows that a local fall can hide a nearby rise. It also shows that darkness is distributed like a public burden. Lighting policy therefore needs a displacement ledger before any celebration. The conclusion is that brighter streets deserve support only with wider accounting. A lamp that exports danger to poorer neighbours is not yet justice. Safety must be counted where people actually walk at night.",
+      "keywords": [
+        "street lighting",
+        "crime displacement",
+        "causal evidence",
+        "epistemic injustice",
+        "distributive justice",
+        "public safety"
+      ],
+      "code": "NezkucduHDBw"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95147,
+  "batch_inbox_bytes": 139924,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-jsHRXTlLrIfO",
+    "Dragonfly-xJYwSsu4sNXd",
+    "Dragonfly-NezkucduHDBw"
+  ]
 }
