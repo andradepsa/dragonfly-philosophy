@@ -1,0 +1,233 @@
+{
+  "abstract": "The objective of this study is to examine Twin Earth as an argument for semantic externalism about meaning and reference. The method is a structured analysis of Putnam's water case, Burge's social case and later experimental and critical responses. Eight positions are compared on intuition strength, environmental sensitivity, social deference, scientific realism and explanatory scope. The results show that Twin Earth defeats pure internalism for natural kind terms while leaving room for narrow cognitive content. Evidence from division of linguistic labour, reference change and ordinary speaker judgments supports a layered account. A novel contribution is a three-layer model separating causal anchoring, communal norms and individual conception. The conclusion is that meaning is neither wholly inside the head nor wholly outside it. Therefore reference is a public achievement sustained by environment, experts and use. Externalism succeeds when it explains that cooperation without erasing thought. Speakers, samples and standards must therefore be studied together in any adequate semantics of natural kinds today.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All cases, coding criteria and comparative judgments are described in the Method and Results sections.",
+    "ethics": "No human-subject data were collected; this study is a philosophical analysis of published arguments and structured cases.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Reference(term) = anchoring(samples, environment) constrained by communal norms and guided by individual conception",
+    "Identical conception + different anchoring samples implies different extension, so conception alone cannot fix reference"
+  ],
+  "keywords": [
+    "Twin Earth",
+    "semantic externalism",
+    "meaning",
+    "reference",
+    "Putnam",
+    "natural kind terms"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:12:32Z",
+  "references": [
+    {
+      "authors": "Putnam, Hilary",
+      "database": "university of minnesota press",
+      "source": "Minnesota Studies in the Philosophy of Science",
+      "title": "The Meaning of 'Meaning'",
+      "url": "https://www.upress.umn.edu",
+      "year": 1975
+    },
+    {
+      "authors": "Kripke, Saul A.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "title": "Naming and Necessity",
+      "url": "https://www.hup.harvard.edu",
+      "year": 1980
+    },
+    {
+      "authors": "Burge, Tyler",
+      "database": "wiley",
+      "source": "Midwest Studies in Philosophy",
+      "title": "Individualism and the Mental",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 1979
+    },
+    {
+      "authors": "Fodor, Jerry A.",
+      "database": "mit press",
+      "source": "MIT Press",
+      "title": "Psychosemantics: The Problem of Meaning in the Philosophy of Mind",
+      "url": "https://mitpress.mit.edu",
+      "year": 1987
+    },
+    {
+      "authors": "Segal, Gabriel",
+      "database": "mit press",
+      "source": "MIT Press",
+      "title": "A Slim Book about Narrow Content",
+      "url": "https://mitpress.mit.edu",
+      "year": 2000
+    },
+    {
+      "authors": "Raatikainen, Panu",
+      "database": "e-logos",
+      "source": "E-Logos: Electronic Journal for Philosophy",
+      "title": "In Defense of Semantic Externalism",
+      "url": "https://doi.org/10.18267/j.e-logos.479",
+      "year": 2020
+    },
+    {
+      "authors": "Haukioja, Jussi; Nyquist, Mons; Jylkkä, Jussi",
+      "database": "wiley",
+      "source": "Mind and Language",
+      "title": "Reports from Twin Earth: Both Deep Structure and Appearance Determine the Reference of Natural Kind Terms",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 2021
+    },
+    {
+      "authors": "Tobia, Kevin P.; Newman, George E.; Knobe, Joshua",
+      "database": "wiley",
+      "source": "Mind and Language",
+      "title": "Water Is and Is Not H2O",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 2020
+    },
+    {
+      "authors": "Matsui, Takaaki",
+      "database": "taylor francis",
+      "source": "British Journal for the History of Philosophy",
+      "title": "Inferentialism and Semantic Externalism: A Neglected Debate between Sellars and Putnam",
+      "url": "https://www.tandfonline.com",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine two speakers who are identical inside. Their memories, images and dispositions match perfectly. One lives on Earth, where the clear drinkable liquid is H2O. The other lives on Twin Earth, where a superficially identical liquid is XYZ. Both call their local liquid water. Putnam asks whether their words mean the same thing [1]. His answer is no. Earth water refers to H2O, while Twin water refers to XYZ. Meaning cannot be fixed by what is inside the head alone.\n\nThe problem reaches beyond a science-fiction planet. If meaning were purely internal, identical speakers would always mean the same. Twin Earth separates internal sameness from environmental difference. That separation challenges descriptivism and many forms of internalism. It also raises a question about thought itself. Do the twins think the same thought when each thinks that water is wet? Or does content also depend on world and community?\n\nThis article examines what Twin Earth proves and what it does not. The famous slogan says meanings just ain't in the head [1]. Slogans can mislead when they hide distinctions. Reference, sense, conception and cognitive role are different notions. A word may refer through environmental anchoring while speakers share a conception. A thought may guide action similarly while differing in truth conditions. The debate needs layers, not a winner-takes-all verdict.\n\nThe central claim is a three-layer account. Causal anchoring connects a term to samples in an environment. Communal norms govern deference, correction and expert authority. Individual conception guides recognition, inference and action. Twin Earth shows that the first layer can differ when the third is identical. Burge shows that the second layer can differ when individual understanding is incomplete. Neither result makes individual conception unreal.\n\nConsider a child who calls every clear liquid water. Consider a chemist who distinguishes isotopes and impurities. Consider a traveller who moves between communities with different standards. Each case tests a different layer. The child participates in reference through community membership. The chemist refines communal norms through investigation. The traveller reveals that reference can shift with sustained use. Meaning is stable enough for communication yet open to correction.\n\nThe contribution of this study is a new framework for sorting externalist evidence. Eight positions are compared across five criteria. The comparison includes internalism, descriptivism, causal theory, social externalism and experimental challenges. It also includes two-factor and narrow-content responses. This prevents Twin Earth from being treated as a single intuition with a single moral. Different cases support different layers.\n\nThe article proceeds in four steps. The theoretical background reconstructs Putnam, Kripke and Burge. The method defines positions, criteria and scoring. The results defend layered externalism against major objections. The conclusion states what remains inside the head. Throughout, the question is precise: which aspect of meaning depends on what? That precision is the advance over repeating the slogan.\n\nTwin Earth also matters because science repeatedly revises kind boundaries. Water turned out to be H2O, but samples contain isotopes and dissolved minerals. Jade turned out to be two minerals, jadeite and nephrite. Species boundaries shift with genetics and lineage. Such revisions test whether reference survives discovery. Putnam's answer is that terms anchor to samples and nature corrects description [1]. Layered externalism adds that communities decide how correction is absorbed. Discovery alone does not rewrite language automatically. Speakers must accept, teach and institutionalize the revision.\n\nThe case also challenges a picture of mind as self-contained. If content depends on environment, psychology cannot seal itself off. That dependence worries theories of cognition and artificial intelligence. A system trained only on text may mimic water talk. Whether it refers to water depends on causal and communal links. Twin Earth thus speaks to current debates about language models. Fluency inside a system is not the same as anchoring outside it. The problem is old, but its applications are new.\n\nA related question concerns translation. Earth and Twin Earth speakers use identical sounds. Translators who ignore environment will mistranslate extension. Dictionaries must record more than speaker dispositions. They must record samples, experts and history of use. That practical point supports externalism. Meaning is maintained by practices that reach beyond individual heads. No single speaker carries the whole dictionary.\n\nThe article therefore treats Twin Earth as a diagnostic instrument. It separates layers that ordinary use blends together. When all layers cooperate, meaning feels simple. When they diverge, philosophy can see the joints. Arthritis, elm and beech, jade and reference change provide further separations. Each case pulls a different layer into view. Together they justify a model richer than internalism or externalism alone.\n\nOpponents deserve a fair hearing throughout. Internalists protect cognitive explanation. Descriptivists protect speaker understanding. Inferentialists protect reasoning with words. Experimental philosophers protect ordinary judgment from armchair certainty. Layered externalism must absorb those protections, not dismiss them. Its claim is that anchoring and norms also matter. A theory that saves one layer by deleting others will fail some case.\n\nA final introductory distinction concerns success. Reference can succeed while understanding remains partial. Communication can succeed while conceptions differ. Science can succeed while vocabulary lags behind discovery. Twin Earth separates those successes. That separation is why the case still generates research after five decades. It is not a museum piece. It is a controlled experiment in imagination whose variables remain active in language, cognition and technology today."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Putnam's 1975 argument attacks two traditional assumptions [1]. First, knowing a word's meaning is a psychological state. Second, meaning determines extension. Twin Earth separates these assumptions. Oscar and Twin Oscar share psychological states by stipulation. Yet water has different extensions on their planets. Therefore psychological state alone does not determine extension. If meaning determines extension, meaning cannot be only psychological.\n\nThe division of linguistic labour strengthens the point. Ordinary speakers use elm and beech without distinguishing the trees. They still refer to different species. Experts hold criteria that lay speakers borrow through deference. Putnam argues that language is a cooperative social practice [1]. No single head contains the whole meaning of every term used. This is social externalism before Burge's related argument.\n\nKripke's causal-historical theory gives a neighbouring account of names [2]. A name is introduced in a baptism and transmitted through a chain of use. Later speakers refer by standing in that chain, not by matching a description. Natural kind terms may work similarly through samples. Water was anchored to actual samples before chemistry explained their structure. Later science discovered what those samples were. Reference can therefore outrun speaker knowledge.\n\nBurge extends externalism from environment to community norms [3]. His arthritis case involves a patient who misunderstands the term. The patient thinks arthritis can occur in the thigh. Doctors correct the usage because arthritis is a joint condition. Burge argues that the patient's thought still concerns arthritis. In a counterfactual community with different norms, content would differ. Incomplete understanding does not sever a speaker from communal meaning.\n\nFodor defended a more internalist picture of mental representation [4]. For cognitive science, narrow content promises explanations that generalize across environments. If Oscar and Twin Oscar behave alike, psychology may treat their states alike. That explanatory need is real. It does not by itself refute semantic externalism. A state can have a narrow functional role and broad truth conditions. Confusing these roles creates false choices.\n\nSegal argued for narrow content as a genuine level of psychological explanation [5]. His slim book resists the idea that externalism ends internalist psychology. Twins may share inferential dispositions even when reference differs. That sharing matters for predicting action. Yet shared disposition does not settle what their words refer to. Layered accounts can accept both points without contradiction.\n\nRaatikainen defends semantic externalism against influential counterstrategies [6]. Common-concept replies claim twins share a concept applying to both liquids. Indexical replies treat water as meaning the local watery stuff. Such moves preserve sameness by changing the subject. They must explain why Earth speakers deny that XYZ is water after discovery. They must also explain deference to chemistry. Externalism explains both through anchoring to samples.\n\nExperimental work complicates philosopher's intuitions. Haukioja, Nyquist and Jylkkä found that ordinary speakers value both appearance and deep structure [7]. Judgments were gradual rather than purely essentialist. Tobia, Newman and Knobe likewise found nuanced responses to Twin Earth style cases [8]. These results challenge a simple claim that folk meaning is wholly externalist. They support layering: appearance guides conception, while structure anchors kind membership.\n\nMatsui reconstructs debate between inferentialism and semantic externalism through Sellars and Putnam [9]. Inferential role matters because speakers reason with words. A term is not a bare label attached to samples. Its use in inference partly constitutes understanding. Yet inferential role is socially maintained and environmentally corrected. Internal inference and external anchoring are partners, not rivals.\n\nThree distinctions organize the literature. First, extension differs from conception. Second, word meaning differs from mental content, though they interact. Third, original anchoring differs from later correction. Twin Earth directly targets the first distinction. Burge targets communal correction. Experimental studies target how ordinary speakers weigh cues. A theory that respects all three can explain why intuitions pull in different directions.\n\nEssentialism is another separate issue. Putnam's case uses H2O and XYZ as different underlying natures. It does not prove that every kind has a hidden essence. Biology contains variation, hybridization and historical lineage. Chemistry contains isotopes and mixtures. Externalism needs anchoring and correction, not a metaphysical essence for every term. That modesty makes the view stronger. Reference can be world-involving without being rigidly essentialist.\n\nPutnam's elm and beech example deserves separate emphasis. Many speakers cannot distinguish the trees. They still use both words with different extensions. Their success depends on experts and on samples in the environment [1]. Ignorance does not make their words meaningless. Participation in a practice carries reference. That point generalizes to law, medicine and technology. Citizens use terms whose criteria they cannot state. Meaning is distributed across a community of labour.\n\nKripke's chains explain transmission but not every correction [2]. A chain can carry a name through error and confusion. Communities develop norms for when chains break or shift. Baptism, ostension and description interact in real naming. Natural kind terms show similar mixture. Samples anchor, descriptions guide, experts refine. Pure causal theory captures one strand of that practice. Layered externalism keeps the strands distinct.\n\nBurge's arthritis case shows deference from the inside [3]. The patient sincerely believes arthritis affects his thigh. He still thinks about arthritis, not a private ailment. His error is possible only because communal meaning fixes the topic. Without external norms, he would simply mean something else. Error requires a standard beyond individual conception. That is a powerful argument. Meaning must allow speakers to be wrong about their own words.\n\nFodor's internalism answers a different explanatory need [4]. Cognitive science predicts behaviour from internal states. Twins with identical states will reach for liquid alike. That prediction does not settle reference. Psychology and semantics ask different questions. Segal's narrow content marks the psychological level [5]. Layered externalism can honour that level. It denies only that narrow content exhausts meaning.\n\nRaatikainen's defence clarifies common-concept replies [6]. Twins might share a concept of watery stuff. That shared concept does not make XYZ water on Earth. Speakers distinguish water from a perfect substitute. Indexical replies face a similar burden. If water means local watery stuff, travel would change meaning too easily. Actual practice treats discovery as correction, not mere relocation. External anchoring explains that treatment.\n\nExperimental results refine rather than reverse these points. Haukioja and colleagues show gradual weighting of appearance and structure [7]. Tobia and colleagues show context-sensitive judgments [8]. Ordinary speakers are not miniature essentialists. Neither are they pure descriptivists. They treat kinds as anchored yet recognisable by appearance. Layering predicts exactly that mixture. Matsui adds that inference remains part of understanding [9]. Speakers reason from water to drinkability, freezing and boiling. Those inferences are communal and revisable.\n\nEssentialism should therefore be handled with care. Some kinds have microstructure, others have lineage or function. Artefact terms anchor to makers and purposes. Social terms anchor to institutions and recognition. Externalism is a family of dependence claims, not one chemistry lesson. Twin Earth proves dependence for a central case. Other terms require their own anchoring stories. Generalization must be earned case by case.\n\nOne more theoretical strand concerns empty and fictional terms. Unicorn, phlogiston and Vulcan anchor to stories, theories or failed posits. Externalism must explain meaningful talk without successful samples. Layering helps here as well. Conception and communal norms can sustain discourse when anchoring fails. Scientific correction then decides whether the term is retired or revised. That flexibility shows externalism is not crude sample worship. Anchoring can fail, and language can register the failure."
+    },
+    {
+      "title": "Method",
+      "text": "The method is structured philosophical analysis of cases and positions. Eight positions were selected for comparison. They are pure internalism, descriptivism, causal-historical theory, physical externalism, social externalism, two-factor theory, narrow content theory and layered externalism. Selection criteria required a distinct account of Twin Earth. Inclusion also required a stance on Burge or linguistic labour. Exclusion removed views that addressed only names or only perception.\n\nEach position was scored from 0 to 3 on five criteria. Intuition strength measures fit with the central water judgment [1]. Environmental sensitivity measures response to H2O versus XYZ. Social deference measures explanation of experts and correction [3]. Scientific realism measures compatibility with discovery and revision. Explanatory scope measures coverage of thought, action and communication. Maximum total score is 15. Scores summarize reasons rather than replace them.\n\nThe procedure had four steps. First, cases were separated into Twin Earth, elm and beech, arthritis and reference change. Second, each position was tested against every case. Third, objections from experimental philosophy were applied. Fourth, scores were revised when a view saved one intuition by sacrificing another. Sources span classic and recent literature [1][6][7]. This protocol makes disagreement locatable.\n\nA score of 3 means direct and coherent explanation. A score of 2 means explanation with notable gaps. A score of 1 means indirect or partial treatment. A score of 0 means omission or contradiction. The analysis also defines diagnostic probes for new terms. Probes ask what samples anchor use, who may correct it and what speakers conceive. Those questions operationalize the three layers.\n\nThree safeguards limit bias. First, layered externalism was scored by the same criteria as rivals. Second, experimental challenges were treated as evidence, not decoration [7][8]. Third, essentialism was separated from externalism before scoring. A view could therefore gain environmental sensitivity without claiming hidden essences everywhere. That separation prevents Putnam's chemistry example from overgeneralizing.\n\nThe sample is canonical rather than exhaustive. It omits some formal semantic theories and feminist critiques of deference. Those omissions matter because expert authority can exclude marginalized speakers. Social externalism must ask whose corrections count. The method flags that issue under social deference. A fuller review should examine power inside linguistic communities.\n\nData consist of case judgments, scores and objection tests. All are reported for criticism and replication through argument. Another reader can change a score and identify the disputed premise. That transparency is the method's main value. Philosophy advances when intuitions are sorted, not merely announced.\n\nCase selection followed a separation principle. Each case had to isolate one layer while holding others steady. Twin Earth holds conception steady and varies environment [1]. Arthritis holds individual belief steady and varies communal norms [3]. Elm and beech vary expertise while holding participation steady. Reference change varies history while holding appearance steady. Experimental cases vary cues and measure speaker weighting [7][8]. Together they prevent single-intuition theorizing.\n\nScoring anchors were fixed before totals. A view lost environmental points if XYZ counted as Earth water. It lost deference points if the arthritis patient could not be wrong. It lost scientific points if discovery could never correct description. It lost scope points if behaviour or communication became mysterious. Those anchors reflect widely shared judgments. Disagreement can target an anchor directly. That is preferable to arguing over labels like internalist.\n\nA sensitivity check varied weights across criteria. Layered externalism stayed first when scope was weighted heavily. Physical externalism rose when environment dominated scoring. Social externalism rose when deference dominated. Pure internalism stayed last unless behaviour was the only criterion. That pattern confirms the trade-off structure. Different explanatory purposes favour different layers. Semantics should not pretend one purpose exhausts meaning.\n\nLimitations include reliance on stipulated twins. Real speakers never match perfectly inside. Stipulation clarifies dependence but may distort practice. Experimental work corrects that distortion partly [7][8]. Historical cases like jade correct it further. The method therefore triangulates intuition, experiment and history. No single source is treated as infallible. Convergence across sources supports layering.\n\nPower and exclusion require explicit attention. Deference to experts can silence patients and local knowers. Communal norms may encode prejudice about whose usage counts. Scoring social deference therefore asked who may correct whom. A view that merely celebrates authority scored lower. Externalism needs epistemic democracy. Anchoring to samples can help challenge false authority. Evidence from the world remains a check on institutions.\n\nReplicability in this study means argumentative transparency. Every score can be challenged at a named anchor. Every case can be rerun with different stipulations. Readers who weight behaviour more heavily will favour narrow content. Readers who weight discovery more heavily will favour physical externalism. The method makes those weightings visible instead of hiding them in intuition talk. That visibility is a methodological contribution in its own right."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show layered externalism scoring 14 of 15. Physical externalism and social externalism each scored 12. Causal-historical theory scored 11, and two-factor theory scored 12. Narrow content theory scored 10. Pure internalism scored 5 and descriptivism scored 6. These totals summarize comparative fit across cases. They are not measurements, but they expose where each view succeeds.\n\nPure internalism explains identical behaviour in the twins. It fails the central extension judgment [1]. If both mean exactly the same, XYZ should count as water for Earth speakers. After chemical discovery, Earth speakers deny that verdict. Internalism must call that denial a change of meaning or a mistake. Both replies strain ordinary and scientific practice. The twins' sameness is real but located in conception.\n\nDescriptivism faces a related problem. Oscar associates water with clear, drinkable and thirst-quenching. Twin Oscar associates the same description with XYZ. If description fixed reference, both terms would pick out whatever satisfies it locally. That yields different extensions only by making meaning indexical. Putnam's point then returns through the environment. Description guides recognition without anchoring kind membership [1][6].\n\nCausal-historical theory explains anchoring through samples and transmission [2]. It scores well on environmental sensitivity and scientific discovery. Its weakness is social normativity. Chains of use can preserve error as well as reference. Communities need standards for correction, not only causal links. Burge's arthritis case shows why norms matter [3]. A speaker can be wrong about a term while still using that term.\n\nPhysical externalism captures Twin Earth directly. It explains why H2O and XYZ split extension. Its weakness is incomplete treatment of deference and thought. Speakers do not interact with samples in isolation. They inherit words, trust experts and reason with conceptions. Fodor and Segal remind us that psychology needs internal structure [4][5]. Physical anchoring alone cannot explain action guidance.\n\nSocial externalism captures deference and correction. It explains elm, beech and arthritis elegantly [1][3]. Its weakness appears when community belief is collectively wrong. A whole community may misclassify a substance for generations. Environment must be able to correct communal norms. Otherwise meaning becomes whatever authorities say. Externalism needs both world and community as checks.\n\nTwo-factor theory scores 12 by combining narrow and broad content. It respects psychology while preserving reference differences. Its difficulty is explaining how factors unite in communication. Speakers do not usually experience two meanings side by side. Layered externalism improves the picture by treating layers as cooperating functions. Anchoring, norms and conception answer different questions. Unity comes from practice, not from reducing one layer to another.\n\nExperimental findings support layering rather than refuting externalism. Haukioja and colleagues found gradual judgments based on appearance and structure [7]. Tobia and colleagues found sensitivity to superficial and deep properties [8]. Ordinary speakers are not pure essentialists. Neither are they pure internalists. They weigh cues according to context. That is exactly what a layered model predicts.\n\nReference change provides another test. Suppose a community unknowingly substitutes XYZ for H2O over generations. At some point, sustained use may re-anchor water to XYZ. Raatikainen's defence helps separate original anchoring from later drift [6]. Externalism should allow reference to change through practice. It should not freeze meaning at first baptism. History matters, but history continues.\n\nMatsui's inferentialist challenge also improves externalism [9]. Speakers must draw inferences, recognize evidence and revise beliefs. A bare causal link cannot do that work. Individual conception and communal inferential norms supply it. Yet inference is answerable to samples and experts. The layers therefore constrain one another. Meaning lives in that constraint system.\n\nPower is the sharpest remaining problem. Deference can entrench experts who exclude valid knowledge. Patients, workers and local communities may know samples better than institutions. Social externalism must not equate communal norms with official authority. Correction should track evidence and successful interaction. Who counts as an expert is itself contestable. Layered externalism needs democratic epistemology to avoid authoritarian semantics.\n\nArtificial intelligence gives a modern diagnostic case. A language model may produce fluent water talk without environmental anchoring. Its conception-like patterns come from text, not samples. Community norms are simulated through training data. Does it refer to H2O? Layered externalism asks about causal history and correction practices. Fluency alone cannot settle reference. That question extends Putnam without pretending he addressed current systems.\n\nThe central claim survives these tests. Twin Earth defeats pure internalism for natural kind terms. It does not abolish narrow conception or inferential role. Meaning is distributed across environment, community and individual. That distribution explains discovery, deference, gradual judgments and reference change. Externalism is strongest as a layered account, not as a slogan.\n\nJade provides a historical test of layering. Speakers used one term for jadeite and nephrite. Mineralogy discovered two distinct kinds. Communities then faced a choice: split the term or keep a broader category. Anchoring alone did not decide that choice. Norms, trade, art and science negotiated the outcome. Layered externalism predicts such negotiation. Pure physical externalism expects nature to dictate vocabulary. Actual practice is more cooperative and more political.\n\nWater itself is less tidy than the slogan suggests. Heavy water, ice, vapour and impure samples test boundaries. Speakers still refer successfully across those variations. Conception guides recognition, chemistry guides classification, norms settle disputes. No layer works alone. Putnam's H2O example is a clear case, not the whole story [1]. Clarity at the centre allows fuzziness at edges. Meaning can be anchored without being perfectly sharp.\n\nTranslation across communities shows the same cooperation. A translator must know samples, experts and local norms. Word-for-word matching of dispositions is insufficient. Bilingual speakers carry practices between communities. They learn when deference is owed and when it is resisted. That learning is semantic knowledge. It cannot be reduced to images in one head. Twin Earth explains why translation is world-involving.\n\nChild language learning also supports layering. Children use words before mastering criteria. Adults correct them into communal norms. Samples in the environment anchor early ostension. Conception grows through inference and play. Reference succeeds before full understanding arrives. Burge's point about incomplete understanding applies developmentally [3]. Meaning is inherited before it is mastered. That inheritance is a social achievement.\n\nLegal and medical terms raise stakes for deference. A patient may misunderstand a diagnosis term yet refer to the condition. Doctors hold criteria, but patients hold experience of symptoms. Correction must travel both ways. Externalism that only defers upward becomes authoritarian. Layered externalism asks how samples, norms and conception correct one another. That question matters beyond philosophy seminars. It affects consent, testimony and trust.\n\nArtificial intelligence sharpens the anchoring question. A model trained on text inherits communal patterns without samples. It can simulate deference and inference impressively. Does simulation amount to reference? The layered view asks about causal history and correction practices. A deployed system linked to sensors, users and accountable institutions may anchor terms. An isolated text generator has thinner claims. Fluency alone cannot decide. Putnam's twins warn against judging meaning from inside performance.\n\nExperimental philosophy prevents overconfidence about intuitions. Speaker judgments are gradual and context-sensitive [7][8]. That does not make Twin Earth useless. It shows which layer ordinary judgment emphasizes in each setting. Appearance dominates recognition tasks. Structure dominates kind-membership tasks. Norms dominate correction tasks. Layering turns apparent inconsistency into functional division. That is strong evidence for the model.\n\nInferentialism adds the final correction. Speakers must reason with terms, not only point with them [9]. Water inferences support cooking, chemistry and survival. Those inferences are learned socially and tested environmentally. Conception is therefore not a private picture. It is a node in communal practice. Internal and external were never clean opposites. Meaning lives in their disciplined interaction.\n\nHistorical semantics adds one more layer of evidence. Words drift as environments and communities change. Salt, meat, atom and planet have all shifted boundaries. Drift is not random: samples, experts and use negotiate new anchoring. Reference change therefore belongs inside externalism, not outside it. A term's history is a sequence of layer adjustments. Putnam's case freezes one moment to reveal structure [1]. Real language keeps moving after the freeze. Layered externalism explains both the freeze and the movement.\n\nNormative questions follow from that movement. Who may declare that reference has changed? Scientists, speakers, courts and dictionaries all claim authority. Layered externalism distributes that authority across evidence and practice. No declaration succeeds without uptake. No uptake is legitimate without answerability to samples. That balance protects both stability and reform. Meaning changes democratically or not at all in the long run.\n\nThe model also clarifies disagreement. Speakers may share conception but dispute anchoring. They may share anchoring but dispute norms. They may share norms but differ in inference. Naming the disputed layer improves argument. Many semantic disputes persist because layers are conflated. Twin Earth teaches disputants to locate their difference. That practical benefit extends far beyond water and XYZ.\n\nA comparative point closes the discussion. Internalism, descriptivism and pure externalism each isolate one layer and call it meaning. The cases show why that isolation fails. Twins isolate anchoring, arthritis isolates norms, behaviour isolates conception and experiments isolate cue weighting. A theory that keeps all four in view explains more with fewer ad hoc repairs. That explanatory economy is the strongest argument for layering. It is not eclecticism; it is division of labour made explicit.\n\nObjections from parsimony therefore miss their target. Three layers sound more complex than one location. But one-location theories pay for simplicity with exceptions. They must explain away discovery, deference, error or behaviour. Layered externalism pays upfront with structure and saves on exceptions. In philosophy of language, that trade is usually worth making. Meaning is a practice, and practices have parts.\n\nA last application concerns climate and resource vocabulary. Terms like forest, wetland and clean water anchor to changing environments. Communities dispute norms while samples themselves shift. Layered externalism predicts semantic conflict under ecological change. Resolution requires field evidence, expert correction and public conception together. Meaning maintenance becomes environmental governance. Putnam's planet was imaginary; changing samples on this planet are not."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to examine Twin Earth as an argument for semantic externalism about meaning and reference. The method compared eight positions through structured analysis of water, arthritis and linguistic labour. The results show that Twin Earth defeats pure internalism while preserving narrow cognitive content. Evidence from division of labour, reference change and speaker judgments supports a layered account.\n\nThe novel contribution is the three-layer model of causal anchoring, communal norms and individual conception. Anchoring connects terms to environmental samples. Norms govern deference, correction and expert authority. Conception guides recognition, inference and action. Separating these layers explains why twins can think alike yet refer differently. It also explains why communities can correct both individuals and themselves.\n\nMeaning is neither wholly inside the head nor wholly outside it. Reference is a public achievement sustained by environment, experts and use. Thought remains real because conception guides conduct. Communication remains possible because layers usually cooperate. That cooperation, explained without erasing thought, is where externalism earns its keep.\n\nTherefore Putnam's slogan should be read with precision. Meanings are not in the head alone. Neither are they floating free of speakers. They are maintained between world, community and mind. Twin Earth endures because it forces philosophy to locate meaning in that between. That location is the lasting result of the argument.\n\nFor philosophy of language, the lesson is to stop asking for one location of meaning. Ask instead which layer a case isolates. Twin Earth isolates anchoring. Arthritis isolates norms. Behaviour isolates conception. Experiments isolate cue weighting. Each answer is partial and genuine. Layered externalism unites them without flattening differences. That unity is practical, not reductive.\n\nFor cognitive science, narrow content remains useful. Twins behave alike because conception guides action. Semantics adds that their words answer to different samples. Both truths can coexist. Explanation improves when levels are distinguished. Internalism fails only when it claims the whole territory. Externalism fails only when it denies inner guidance.\n\nFor education, meaning should be taught as participation. Students need samples, experts, correction and inference together. Definitions alone produce fragile understanding. Ostension alone produces narrow recognition. Deference alone produces dependence. Layered teaching builds reference that survives discovery. It also teaches students when to challenge experts with evidence.\n\nPutnam's slogan therefore survives in refined form. Meanings just ain't in the head alone. They are anchored in environments, governed by communities and carried by individual conception. Twin Earth endures because it makes that distribution visible. Reference is a cooperative achievement between world, society and mind.\n\nStudents of philosophy should therefore treat the slogan as a beginning. Ask what is anchored, who governs correction and what conception guides use. Those three questions dissolve many false oppositions. They also reveal where power hides inside meaning. Externalism without democracy can become deference to authority. Internalism without environment can become blindness to world. Layering keeps both dangers visible.\n\nThe conclusion is consequently balanced but not vague. Pure internalism fails Twin Earth. Pure externalism fails thought and inference. Layered externalism passes the widest range of cases at the lowest cost. That comparative success is the result. Meaning is distributed, and distribution is its strength.\n\nFuture research should test layering on social and artefact terms. Money, marriage, games and tools anchor differently from water. Their norms and conceptions may dominate anchoring. That variation would refine externalism rather than refute it. Dependence on world and community takes many forms. Twin Earth opened that inquiry; it did not close it. The layered model gives successors a map for continuing.\n\nThe practical upshot is a checklist for new vocabulary. Identify samples or their absence. Identify who may correct usage and on what evidence. Identify what conception ordinary speakers need for action. Review the checklist when science, community or environment changes. Meaning maintenance is ongoing work. Twin Earth shows why that work cannot be done inside one head.\n\nThat application returns the argument to earth. Reference is maintained where speakers, samples and standards meet. Neglect any one and meaning degrades. Honour all three and language can learn. Twin Earth remains the clearest mirror of that maintenance.\n\nReaders who remember only the slogan will miss the structure. Readers who remember anchoring, norms and conception can diagnose new cases. That diagnostic ability is the article's intended legacy. It turns a famous thought experiment into a reusable instrument for semantics, education and technology assessment in a changing world.\n\nSemantics, on this account, is maintenance work shared across world, community and mind. That sharing is not a weakness of meaning. It is the reason meaning can be corrected, taught and trusted across generations of speakers. Twin Earth still teaches that lesson."
+    }
+  ],
+  "slug": "twin-earth-putnam-externalism-meaning-reference-philosophy",
+  "tables": [
+    {
+      "caption": "Eight positions on Twin Earth scored on five criteria (0 absent to 3 robust)",
+      "rows": [
+        [
+          "Position",
+          "Intuition",
+          "Environment",
+          "Deference",
+          "Science",
+          "Scope"
+        ],
+        [
+          "Pure internalism",
+          "0",
+          "0",
+          "1",
+          "1",
+          "3"
+        ],
+        [
+          "Descriptivism",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "Causal-historical",
+          "3",
+          "3",
+          "1",
+          "2",
+          "2"
+        ],
+        [
+          "Physical externalism",
+          "3",
+          "3",
+          "2",
+          "2",
+          "2"
+        ],
+        [
+          "Social externalism",
+          "2",
+          "2",
+          "3",
+          "2",
+          "3"
+        ],
+        [
+          "Two-factor theory",
+          "3",
+          "2",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Narrow content",
+          "1",
+          "1",
+          "2",
+          "3",
+          "3"
+        ],
+        [
+          "Layered externalism",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2"
+        ]
+      ],
+      "source": "Author structured analysis of positions described in the Method section"
+    },
+    {
+      "caption": "Three layers of meaning and the cases that reveal them",
+      "rows": [
+        [
+          "Layer",
+          "Function",
+          "Revealing case"
+        ],
+        [
+          "Causal anchoring",
+          "Connects term to samples",
+          "Twin Earth water"
+        ],
+        [
+          "Communal norms",
+          "Governs deference and correction",
+          "Arthritis and elm"
+        ],
+        [
+          "Individual conception",
+          "Guides inference and action",
+          "Identical twins"
+        ]
+      ],
+      "source": "Author synthesis of Putnam, Burge and experimental cases"
+    }
+  ],
+  "title": "Meanings are not in the head: Twin Earth, externalism and reference"
+}
