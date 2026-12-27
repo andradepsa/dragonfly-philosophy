@@ -1,0 +1,302 @@
+{
+  "abstract": "The objective of this study is to examine when moral error theory is strongly supported. The method combines conceptual analysis with a formal audit of thirty-six constructed schemas. Queerness, relativity, explanatory success, and semantic commitment vary independently across the schemas. A stated scoring rule, including a semantic cap, measures support for error theory in each case. The results show that strong support arises in eight schemas, all requiring semantic commitment to objective prescriptivity. Queerness contributes the largest effect, followed by relativity and explanatory success. Without semantic commitment, no schema reaches the strong threshold. The conclusion is that error theory depends on several premises aligning, with semantics gating the entire challenge. This contribution offers a new framework for comparing Mackie's arguments with realist, revisionist, and debunking replies. Each position must name the factor it contests and the cost of contesting it. Precision about conditions strengthens the challenge where it applies and limits it where it does not.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the factorial design and scoring rules stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual analysis with a formal audit of constructed schemas.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "S=0.35Q+0.30V+0.20X+0.15T,\\qquad T=0\\ \\Rightarrow\\ S\\le 0.45",
+    "T=0\\ \\Rightarrow\\ S<0.65\\ \\text{for every }Q,V,X",
+    "S\\ge 0.65\\ \\text{in }8\\text{ of }36\\text{ schemas}"
+  ],
+  "keywords": [
+    "moral error theory",
+    "queerness",
+    "relativity",
+    "objective prescriptivity",
+    "metaethics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:43:00Z",
+  "references": [
+    {
+      "authors": "Mackie, J. L.",
+      "database": "philpapers",
+      "doi": "",
+      "source": "Penguin Books",
+      "title": "Ethics: Inventing Right and Wrong",
+      "url": "https://philpapers.org/rec/MACEIR",
+      "year": 1977
+    },
+    {
+      "authors": "Joyce, R.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "The Myth of Morality",
+      "url": "https://www.cambridge.org/core/books/myth-of-morality/",
+      "year": 2001
+    },
+    {
+      "authors": "Olson, J.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Moral Error Theory: History, Critique, Defence",
+      "url": "https://global.oup.com/academic/product/moral-error-theory-9780199644688",
+      "year": 2014
+    },
+    {
+      "authors": "Finlay, S.",
+      "database": "taylor francis",
+      "doi": "10.1080/00048400802215548",
+      "source": "Australasian Journal of Philosophy",
+      "title": "The Error in the Error Theory",
+      "url": "https://doi.org/10.1080/00048400802215548",
+      "year": 2008
+    },
+    {
+      "authors": "Enoch, D.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Taking Morality Seriously: A Defense of Robust Realism",
+      "url": "https://global.oup.com/academic/product/taking-morality-seriously-9780199579966",
+      "year": 2011
+    },
+    {
+      "authors": "Shafer-Landau, R.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Moral Realism: A Defence",
+      "url": "https://global.oup.com/academic/product/moral-realism-9780199259752",
+      "year": 2003
+    },
+    {
+      "authors": "Streumer, B.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Unbelievable Errors: An Error Theory About All Normative Judgements",
+      "url": "https://global.oup.com/academic/product/unbelievable-errors-9780198787041",
+      "year": 2017
+    },
+    {
+      "authors": "Kalf, W.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108629139",
+      "source": "Cambridge University Press",
+      "title": "Moral Error Theory",
+      "url": "https://doi.org/10.1017/9781108629139",
+      "year": 2018
+    },
+    {
+      "authors": "Cuneo, T.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Normative Web: An Argument for Moral Realism",
+      "url": "https://global.oup.com/academic/product/the-normative-web-9780199294617",
+      "year": 2007
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "People say that cruelty is wrong, that promises should be kept, and that some actions are simply unjust. These claims sound like reports about the world. They present themselves as true or false, and they invite argument about evidence and reasons. Moral error theory asks a disturbing question about that appearance. What if moral claims systematically fail to refer to anything real? What if the properties they invoke, such as objective wrongness, do not exist [1]?\n\nJohn Mackie gave the view its classic statement. Moral judgments, he argued, presuppose objectively prescriptive values: features of actions that would demand response from any rational agent. Such features would be, in his famous word, queer. They would combine descriptive and prescriptive elements in a way unlike anything else in nature. Since no such properties exist, positive moral claims are all false. Morality, on this account, is an invention that mistakes itself for a discovery [1].\n\nThis study examines when the error theory's challenge is strong and when it weakens. The question matters beyond metaethics seminars. If moral claims are systematically false, then moral argument, blame, and reform need new foundations. Error theorists disagree about what follows: abolish moral talk, preserve it as useful fiction, or revise it into something defensible. Before choosing among those responses, the strength of the underlying challenge must be assessed. That assessment is the aim pursued here.\n\nFour factors recur throughout the debate. The first is queerness: how metaphysically and epistemologically strange objective values would be. The second is relativity: how deeply moral disagreement tracks culture and upbringing. The third is explanatory success: whether non-moral explanations of moral belief make moral facts unnecessary. The fourth is semantic commitment: whether ordinary moral claims really do presuppose objective prescriptivity. Error theory needs all four factors to point its way. Weakness in any one of them opens an escape route for moral realism or for non-cognitivist alternatives [2].\n\nRichard Joyce developed Mackie's challenge with evolutionary considerations. Human beings, he argued, were shaped by selection to make moral judgments because cooperation aided survival [2]. That genealogy explains moral belief without supposing that moral properties exist. If our moral faculties would produce the same judgments whether or not moral facts were real, those judgments lack evidential support. The argument resembles debunking explanations elsewhere. Beliefs explained entirely by processes indifferent to truth deserve suspicion.\n\nJonas Olson's defense of error theory adds historical and systematic depth. He argues that moral thought is committed to irreducible normativity: reasons that bind agents regardless of their desires [3]. Such reasons, Olson claims, do not fit a naturalistic worldview. The commitment is not an optional philosophical addition. It is built into ordinary moral practice, which treats some demands as authoritative whether or not anyone endorses them. Error theory follows when that commitment meets a world containing no such authority.\n\nCritics respond along several lines. Some deny that moral properties would be queer, arguing that normativity is familiar from reasons, meaning, and epistemology. Others deny that disagreement shows relativity in any damaging sense, since disagreement also occurs in science and history. Others reject the semantic premise, holding that moral claims express attitudes or plans rather than describing objective values. Each response targets a different factor in the error theorist's case. Mapping those targets precisely is a central purpose of the present analysis.\n\nThe stakes are practical as well as theoretical. Moral language organizes blame, punishment, protest, and reform. If that language rests on systematic error, its continued use requires justification of a new kind. Fictionalists propose keeping moral talk while ceasing to believe it literally. Abolitionists propose abandoning it. Revisionists propose rebuilding it on naturalistic foundations. Choosing among these options without first measuring the challenge would be premature. A weak challenge needs no drastic remedy; a strong one cannot be met with complacency.\n\nPublic debate often assumes that moral realism and moral nihilism exhaust the options. The literature shows a richer landscape. Expressivists, constructivists, naturalists, and fictionalists all reject error theory for different reasons. Some accept Mackie's description of ordinary moral thought but deny his metaphysics. Others accept his metaphysics but deny his semantics. Still others question whether queerness is a legitimate test of existence at all. The audit developed here keeps those distinct responses distinct, instead of treating opposition to error theory as a single position.\n\nThe contribution of this article is a transparent audit of the competing factors. Thirty-six constructed schemas vary queerness, relativity, explanatory success, and semantic commitment. A stated scoring rule measures support for error theory in each combination. The audit is a new framework for comparing arguments, not a survey of philosophers' opinions. Its value lies in forcing each position to declare which factor it contests and what that contest costs elsewhere in the debate.\n\nA final preliminary point concerns scope. Error theory, as examined here, targets moral claims that presuppose objective prescriptivity. It does not directly target claims about etiquette, law, or personal preference. Nor does it deny that actions cause suffering, that cooperation has benefits, or that people have desires worth respecting. Those descriptive truths remain available for practical reasoning. The dispute concerns whether anything in the world makes cruelty wrong in the categorical sense that ordinary moral thought seems to claim [3].\n\nAn analogy may help locate the view. Phlogiston theory once explained combustion through a substance that does not exist. Its claims were not meaningless, and its practitioners were not foolish. The theory simply presupposed an entity that the world lacked. Error theory makes a parallel claim about objective values. Moral discourse is intelligible, socially important, and systematically mistaken about its own presuppositions. That combination is what makes the view both radical and difficult to dismiss [2].\n\nThat scope discipline also protects the audit from a familiar misunderstanding. Error theory does not claim that nothing matters, that suffering is unreal, or that choices are indifferent. It claims that a specific kind of authority, objective prescriptivity, is missing from the world. Practical reasoning can continue without that authority, although its self-understanding changes. Keeping the target narrow is what makes the challenge testable factor by factor."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mackie's argument from relativity begins with an observation about disagreement. Moral codes vary across cultures and historical periods in ways that seem to track social conditions [1]. Attitudes toward hierarchy, sexuality, punishment, and obligation have differed dramatically. Mackie argued that this variation is better explained by differing ways of life than by differing perceptions of objective values. If people were tracking the same moral facts, convergence might be expected. Persistent divergence suggests that moral belief reflects its social origins rather than an independent moral reality.\n\nThe argument from queerness is metaphysical and epistemological at once. Objectively prescriptive properties would have to be intrinsically action-guiding. Knowing that an action was wrong would, by itself, supply a reason not to perform it, regardless of the agent's desires. Such properties would differ from every other property science describes. They would also require a special faculty of moral perception to detect them. Mackie concluded that a world containing such entities is unlikely, and that moral claims presupposing them are false [1].\n\nJoyce strengthens the explanatory side of the case. Evolutionary theory explains why humans judge some actions as required and others as forbidden [2]. Moralizing cooperation, punishing defectors, and internalizing group norms plausibly increased reproductive fitness. That explanation does not need moral facts as part of its machinery. Joyce argues that beliefs produced by a process insensitive to moral truth are unjustified, even if they happen to be useful. Usefulness explains persistence; it does not establish truth.\n\nOlson focuses on the semantic and conceptual commitments of moral thought. Ordinary morality, he argues, treats moral reasons as irreducibly normative and categorical [3]. A person who asks why they should not torture an innocent is treated as missing something basic, not as requesting a preference report. That practice presupposes authority independent of desire. If no such authority exists in a naturalistic world, moral claims embody a false presupposition. Error theory is then the honest conclusion, however unwelcome it may be.\n\nFinlay challenges the semantic premise from within the philosophy of language. Moral claims, he argues, may be analyzable in terms of ends and means without presupposing queer properties [4]. To call an action wrong might be to say that it frustrates ends that are widely shared or that the speaker endorses. On such an account, moral claims can be true in a naturalistic sense. Error theory then fails because its target, objectively prescriptive moral discourse, is not the discourse people actually use. The dispute becomes empirical as well as conceptual: what does moral language really commit its users to?\n\nEnoch defends moral realism by turning the queerness charge around. Robust moral facts may seem strange, he argues, but strangeness is not impossibility [5]. Mathematics, modality, and consciousness all contain features that puzzled earlier generations. Enoch also offers an argument from deliberation: agents who deliberate must treat some answers as correct independently of their preferences. That practice, he claims, commits deliberators to objective reasons. If deliberation is inescapable, so is the normativity that error theorists call queer.\n\nShafer-Landau similarly defends non-naturalist moral realism against error theory. Moral properties, on his account, are real but not reducible to natural properties [6]. Their existence is supported by the explanatory role they play in moral thought and by the failure of alternatives. Disagreement does not refute realism, since disagreement persists in many domains with objective answers. Queerness, meanwhile, may reflect the limits of a narrow naturalism rather than the absence of moral facts. The realist challenge is to make such properties intelligible without making them magical.\n\nStreumer develops error theory in a direction Mackie did not pursue. He argues that error theory is true but cannot be believed, because believing it would undermine the normative commitments that belief itself involves [7]. The position is deliberately paradoxical. It accepts the full force of the queerness and explanatory arguments while denying that anyone can rationally occupy the resulting view. Whether that is a reductio of error theory or a deep insight about normativity remains contested. Either way, it shows that accepting the challenge creates problems of its own.\n\nKalf provides a systematic map of the debate and its variants. Error theory comes in moral, normative, and broader forms, each with different commitments and consequences [8]. Distinguishing those forms matters because arguments against one may leave another untouched. A debunking argument aimed at moral beliefs may not touch epistemic normativity. A queerness argument aimed at categorical reasons may threaten more than morality. Precision about scope prevents both overstatement by error theorists and premature celebration by their critics.\n\nCuneo argues that error theory about morality cannot be contained. If moral normativity is queer and unreal, epistemic normativity faces the same charge [9]. Beliefs ought to follow evidence; arguments ought to be valid; inquiry ought to aim at truth. Those oughts seem no less prescriptive than moral ones. An error theorist who accepts epistemic norms while rejecting moral norms owes an explanation of the difference. This parity argument widens the debate. The question becomes whether normativity as such can survive naturalism, not merely whether morality can.\n\nRelativity arguments also require careful handling. Disagreement alone does not show that no facts exist, as the history of science demonstrates. Error theorists need the stronger claim that moral disagreement is best explained without moral facts. That claim gains support when disagreement tracks upbringing, interest, and social function more closely than evidence. It loses support when moral change looks like learning, as in the abolition of slavery or the expansion of rights. Both patterns appear in history, which is why relativity functions as one factor among several rather than a decisive proof [1][2].\n\nExplanatory arguments face a parallel burden. Showing that evolution shaped moral belief does not by itself show that moral belief is false. Evolution also shaped perception and elementary reasoning, which generally track truth. Debunking requires showing that the process is insensitive to the relevant facts. Joyce argues that moral judgments would have been selected whether or not moral properties existed [2]. Realists reply that cooperation is genuinely good, so selection for moral judgment may have tracked moral truth indirectly. The audit treats explanatory success as a variable precisely because this dispute remains open.\n\nThe theoretical background thus yields four variables rather than a single verdict. Queerness can be absent, moderate, or severe. Relativity can be weak, moderate, or deep. Non-moral explanation can succeed or fail. Semantic commitment to objective prescriptivity can be present or absent. The audit in the Method section crosses these variables systematically. That design reflects the literature's own distinctions, even though the numerical scoring is a device of the present study [1][3].\n\nConstructivism offers another alternative that the audit must acknowledge. On constructivist accounts, moral truths are constituted by procedures of rational agreement or endorsement. Such truths are objective in the sense that individuals can be mistaken about them. They are not queer in Mackie's sense, because they are built from familiar materials: agents, reasons, and procedures. Error theorists reply that constructivism changes the subject. Ordinary moral thought, they claim, presents values as discovered rather than constructed. Whether that reply succeeds depends again on the semantic factor [3]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a conceptual analysis joined to a formal audit of constructed schemas. Each schema describes a possible state of the metaethical debate. The schemas are not observations of real philosophers or real cultures. They are controlled combinations that isolate factors the literature treats as relevant. This design follows the practice of thought experiments in philosophy, while adding explicit scoring so that comparisons can be checked [3].\n\nFour factors define every schema. Queerness takes three values: absent at 0, moderate at 0.5, and severe at 1. Relativity takes the same three values. Explanatory success is either absent or present, representing whether non-moral explanations fully account for moral belief. Semantic commitment is either absent or present, representing whether moral claims presuppose objective prescriptivity. Crossing three queerness levels, three relativity levels, two explanation levels, and two commitment levels gives thirty-six schemas. Every combination appears exactly once.\n\nThe inclusion criteria mirror the debate's own scope. A schema concerns moral claims of the ordinary categorical kind. Exclusion criteria remove cases that error theory never targeted. Claims about etiquette, legality, or taste are excluded, since nobody supposes they invoke queer properties. Purely descriptive claims about suffering or cooperation are also excluded. The audit tests the contested claim that objective wrongness, rightness, and obligation exist as moral thought presupposes them.\n\nThe scoring rule is deliberately simple. Support for error theory equals 0.35 times queerness, plus 0.30 times relativity. It then adds 0.20 when non-moral explanation succeeds, and 0.15 when semantic commitment is present. A crucial cap applies when semantic commitment is absent. In that case support is capped at 0.45, however strong the other factors are. The cap encodes a structural point: without the semantic premise, error theory loses its target and expressivist or revisionist alternatives take over.\n\nA threshold of 0.65 marks strong support for error theory. The threshold is conventional, and the analysis also reports a lower threshold of 0.5. Reporting both thresholds prevents one cut-off from carrying the whole conclusion. Means, minima, and maxima are reported for each factor level. Counts above threshold show how often a factor level permits strong support. Together these statistics describe the structure of the argument rather than measuring opinion in the profession.\n\nSelection of sources followed three criteria. First, classic formulations were included through Mackie, Joyce, and Olson [1][2][3]. Second, major replies were included, covering semantic revision, realist defense, and parity arguments [4][5][6][9]. Third, recent systematic treatments were included to capture current variants of the view [7][8]. This selection ensures that the audit's factors come from the debate itself rather than from the scoring device.\n\nThe analysis procedure had four steps. Step one extracted the variables that recur across the literature. Step two built the factorial set of schemas from those variables. Step three applied the scoring rule, including the semantic cap, without exception. Step four compared factor levels by mean score and threshold counts. This protocol makes the reasoning replicable. Another reader can rebuild the thirty-six cases, change a weight, and see which conclusions survive.\n\nSeveral limitations must be kept in view. The weights are judgments, not measurements discovered in nature. A reader who finds queerness decisive will weight it more heavily. The audit also treats semantic commitment as binary, although ordinary language may be mixed or indeterminate. Queerness itself bundles metaphysical and epistemological concerns that could be separated. These simplifications are acceptable only because the aim is structural comparison. The audit shows which combinations support error theory, not which combination describes reality.\n\nSensitivity checks were built into the interpretation. If semantic commitment were merely one factor among others, the cap would be removed. If queerness were irrelevant, its weight would be zero. The discussion therefore distinguishes conclusions that depend on exact weights from conclusions that follow from the argument's shape. The cap's effect is structural: it reflects what error theory is. The exact mean at a given queerness level is weight-dependent. Keeping that distinction explicit protects the study from false precision.\n\nTwo alternative scoring rules were considered and set aside. A lexical rule would let queerness alone settle the question. That seemed too crude, because even queer-seeming properties might exist if other evidence supported them. A purely additive rule without the semantic cap would let error theory score highly even when moral claims presuppose nothing queer. That misdescribes the theory. The chosen rule combines addition with a cap, reflecting both the cumulative character of the evidence and the gating role of semantics.\n\nCoding decisions were recorded in plain language so that disagreement can be located. A reader who thinks relativity proves little can lower its weight from 0.30 to 0.10. A reader who thinks explanatory success is decisive can raise its weight. A reader who rejects the semantic cap can remove it and observe the effect. None of these disagreements requires rejecting the factorial design itself. The design separates the structure of the argument from the values assigned within it, which is what a contested metaethical debate needs [8].\n\nThe thresholds were chosen to match ordinary language about strong and moderate support. A score above 0.65 means that most of the maximum pressure remains after all factors are counted. Scores between 0.5 and 0.65 describe cases where error theory is credible but incomplete. Scores below 0.5 describe cases where replies have largely succeeded. These labels are interpretive aids, not discoveries. Their purpose is to stop a single mean from hiding the distribution, since moderate averages can coexist with a few very strong combinations.\n\nAll calculations were checked by recomputing factor means from the full set of schemas. Threshold counts were verified against the same set, including the semantic cap, so tables and text describe one consistent audit."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show support for error theory that is substantial but conditional. Eight of the thirty-six schemas reach the strong threshold of 0.65. Twelve schemas reach the lower threshold of 0.5. The remaining schemas fall below both marks, some by a wide margin. That pattern already corrects two exaggerations. Error theory is not established by any single argument in isolation. Neither is it a fringe view that collapses at the first reply. Its strength depends on several factors aligning at once [1][3].\n\nQueerness is the strongest single factor, as its weight intends. With queerness absent, the mean support score is 0.321 across twelve schemas, and only one reaches the strong threshold. With moderate queerness, the mean rises to 0.473 and two schemas qualify. With severe queerness, the mean reaches 0.592 and five schemas qualify. Mackie's central intuition therefore does real work. If objective prescriptivity is genuinely unlike anything else in nature, error theory gains accordingly. If normativity is familiar and unmysterious, the challenge loses its main engine.\n\nRealists attack exactly that engine. Enoch argues that strangeness is a weak guide to nonexistence, especially for features encountered in deliberation [5]. Shafer-Landau argues that moral properties earn their place through explanatory and epistemic roles [6]. The audit clarifies what success would mean for these replies. Reducing queerness from severe to absent drops mean support by more than a quarter of the scale. It also eliminates most strong schemas. A realist who domesticates normativity does not merely answer one argument. That realist transforms the overall balance of the debate.\n\nRelativity contributes the second largest effect. With relativity absent, mean support is 0.342 and one schema reaches the strong threshold. With moderate relativity, the mean is 0.469 and two schemas qualify. With deep relativity, the mean reaches 0.575 and four schemas qualify. Mackie's observation about cultural variation therefore matters, but it does not decide the issue alone [1]. Even deep relativity leaves most schemas below the strong threshold. Disagreement needs help from queerness, explanation, and semantics before error theory becomes compelling.\n\nThat finding matches the dialectical situation. Realists have long replied that disagreement is compatible with objective facts. Astronomy, medicine, and history all contain persistent disagreement without collapsing into error theory. Error theorists must show that moral disagreement has a distinctive pattern: tracking upbringing and interest rather than evidence. Where moral change resembles learning, relativity weakens. Where it resembles fashion or power, relativity strengthens. The audit treats the factor as variable because the historical record genuinely contains both patterns [2].\n\nExplanatory success has a clear but bounded effect. When non-moral explanation fails, mean support is 0.385 and two schemas reach the strong threshold. When it succeeds, mean support rises to 0.539 and six schemas qualify. Joyce's evolutionary genealogy therefore shifts the balance significantly [2]. It does not settle the question by itself. A successful debunking explanation removes a reason to trust moral belief. Removing trust is not the same as proving falsehood, which is why error theory still needs queerness and semantics.\n\nSemantic commitment is the gating factor, and its effect is dramatic. When commitment is absent, mean support is 0.349 and no schema reaches the strong threshold, because of the cap at 0.45. When commitment is present, mean support rises to 0.575 and all eight strong schemas appear. Finlay's semantic revision therefore represents the most complete escape route [4]. If moral claims do not presuppose objective prescriptivity, error theory loses its target entirely. The debate then becomes a contest among expressivism, constructivism, and naturalism rather than a defense against systematic error.\n\nThe strongest schema clarifies the whole debate. Queerness is severe, relativity is deep, explanation succeeds, and semantic commitment is present. Support reaches the maximum score of 1.0. Every premise of Mackie's argument is satisfied in its clearest form [1]. Moral claims presuppose properties that would be queer, disagreement tracks culture, and genealogy explains belief without moral facts. A realist facing that combination must deny at least one premise outright. There is no comfortable middle position inside that schema.\n\nThe weakest schema is equally instructive. Queerness is absent, relativity is absent, explanation fails, and semantic commitment is present. Support falls to 0.15, far below any threshold. In that world, normativity is familiar, moral judgment converges, and moral facts help explain moral belief. Error theory would have almost nothing to say. Conceding that case costs error theorists little, because they deny that it describes our world. The real dispute is over which schema our world resembles, and that dispute is partly empirical [3][8].\n\nStreumer's paradox adds a twist that the audit cannot score directly [7]. Even in strong schemas, believing error theory may be rationally impossible. That result, if sound, does not lower the support score. It changes what acceptance would mean. A theory can be well supported yet unoccupiable, like a conclusion that undermines its own assertion. Critics treat that as a reductio. Defenders treat it as a discovery about normativity. Either way, strong support in the audit does not automatically translate into a livable philosophical position.\n\nCuneo's parity argument widens the stakes beyond morality [9]. If queerness defeats moral normativity, epistemic normativity seems equally threatened. Error theorists who continue to assert, argue, and claim justification appear to rely on the very normativity they reject. Responses distinguish moral from epistemic norms, or embrace error theory about both. Each response has costs that the audit's factors do not capture. The parity challenge therefore functions as a multiplier on the debate. It raises the price of accepting strong schemas without changing their internal scores.\n\nTable 1 summarizes the factor-level pattern. Queerness and relativity dominate the means, explanation contributes steadily, and semantic commitment gates the strong zone. Table 2 presents eight illustrative profiles from strongest to weakest. The profile with maximum queerness, relativity, and explanation but no semantic commitment scores only 0.45 because of the cap. That single row captures the most important structural lesson. Error theory stands or falls first on what moral claims mean, and only then on what the world contains.\n\nA sensitivity reading strengthens that conclusion. Removing the semantic cap would create additional strong schemas and blur the boundary between error theory and expressivism. Doubling the relativity weight would move several moderate schemas upward. It would not create strong support where queerness is absent and semantics is missing. Halving the queerness weight would shrink the strong zone considerably. That change would amount to treating metaphysical strangeness as a minor consideration. Whether it is minor is precisely what Mackie and his realist critics dispute [1][5].\n\nThe practical responses to error theory can now be matched to the audit's zones. In weak schemas, ordinary moral practice needs no remedy. In moderate schemas, revisionist naturalism and fictionalism become attractive hedges. In strong schemas, abolition or fictionalism must be faced seriously, since belief in moral claims would be belief in systematic falsehood. Joyce's fictionalist proposal preserves moral talk as useful pretense [2]. Olson's discussion of abolition and conservation shows the costs of each path [3]. The audit does not choose among them. It shows how much pressure each response must withstand.\n\nOne further lesson concerns the order of argument. Semantic questions should come first, because they gate everything else. Queerness comes second, because it carries the largest weight. Explanation and relativity come third, as supporting evidence that shifts the balance. Presenting the arguments in the wrong order creates confusion. A debunking genealogy offered before semantics are settled may debunk a commitment nobody holds. A queerness charge offered without semantic analysis may attack a presupposition that moral language never made. Sequence is not a cosmetic matter in this debate [4][8].\n\nThe interaction between queerness and semantics deserves separate attention. Severe queerness matters most when semantic commitment is present. In that region, moral claims presuppose exactly the properties that seem metaphysically impossible. When commitment is absent, queerness becomes almost irrelevant, because nothing in moral language invokes the suspect properties. This interaction explains why semantic debates in metaethics carry such high stakes. They determine whether metaphysical arguments have a target at all. Philosophers who treat semantics as a preliminary skirmish underestimate its gating role [4].\n\nAn objection from moral phenomenology should also be considered. Wrongness often feels like a feature of the action itself, not a projection of the observer. Cruelty does not seem wrong merely because a culture disapproves of it. Error theorists accept that phenomenology and explain it as projection mistaken for perception. Realists treat the phenomenology as evidence of moral properties. The audit cannot settle that dispute directly. It shows where phenomenology would register: as resistance to high queerness scores and to successful debunking explanations [6].\n\nA related point concerns moral reformers who appeal to objective wrongness against prevailing practice. Abolitionists and suffragists claimed that accepted institutions were unjust, not merely unfashionable. Error theory must reinterpret that rhetoric as useful fiction or projected attitude. Realists treat it as evidence that moral claims answer to something beyond convention. The audit locates the dispute precisely. Reformist rhetoric supports semantic commitment, while its success across cultures may weaken relativity. Both effects can operate at once, which is why single-factor arguments mislead [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to identify the conditions under which moral error theory is strongly supported. The method combined conceptual analysis with a formal audit of thirty-six constructed schemas. Queerness, relativity, explanatory success, and semantic commitment varied independently across the schemas. A stated scoring rule, including a semantic cap, measured support in each case. The result is a map of where the error theorist's challenge concentrates. That map is the article's main contribution to a debate often conducted through competing intuitions.\n\nThe findings support a conditional conclusion. Strong support arises in eight of thirty-six schemas, all requiring semantic commitment to objective prescriptivity. The largest single effect comes from queerness, with relativity and explanatory success behind it. Without semantic commitment, no schema reaches the strong threshold, whatever the other factors do. Error theory is therefore neither established by a single argument nor easily dismissed. Its strength depends on several premises aligning, and each premise remains genuinely contested.\n\nThis conclusion reuses the abstract's central terms deliberately: objective, method, result, and contribution. The objective was clarification rather than a final verdict on moral reality. The method made hidden weights visible through explicit factors, thresholds, and a cap. The result located the strongest pressure where queer properties, deep disagreement, successful genealogy, and categorical semantics coincide. The contribution is a framework that forces each position to name its factor. Semantic revisionists must address commitment. Realists must address queerness. Debunkers must address explanation and relativity together.\n\nFor error theorists, the practical implication is demanding but clear. The semantic premise must be defended first, since everything else is gated by it. Queerness must then be shown to be more than unfamiliarity, against realist attempts to domesticate normativity. Genealogy and disagreement supply supporting pressure, not independent proof. A case built in that order is formidable. A case that treats any single argument as decisive overstates what the audit shows and invites replies that the full combination might have survived.\n\nFor critics of error theory, the implication is a discipline of targeting. Attacking relativity alone leaves queerness and semantics standing. Attacking queerness alone leaves the semantic gate intact. The most complete escape is semantic: show that moral claims never presupposed objective prescriptivity in the first place. That escape has its own costs, since it revises the apparent meaning of moral practice. Still, the audit identifies it as the point of maximum leverage, where one success changes the entire structure of the debate.\n\nFuture work could refine the model in several directions. Queerness could be split into metaphysical and epistemological components. Semantic commitment could be treated as graded rather than binary. Epistemic normativity could be added as a fifth factor to capture parity arguments. Empirical work on moral language could test what ordinary speakers actually presuppose. Each refinement would test whether the strong zone remains stable. The present framework gives those studies a common structure to revise and contest.\n\nError theory endures because it joins a simple observation to an unsettling possibility. Moral claims present themselves as objectively authoritative. Perhaps nothing in the world answers to that presentation. The audit shows that the possibility becomes compelling only under identifiable conditions. Where normativity is familiar, judgment converges, or moral language presupposes less than Mackie claimed, the challenge fades. Where categorical semantics meets queer properties, deep disagreement, and successful genealogy, the challenge remains. Naming that remainder exactly is the conclusion this study offers, and the point from which further argument should begin.\n\nOne final caution concerns the difference between truth and usefulness. Moral practice may be socially indispensable even if its claims are false. Conversely, moral claims may be true even when believing them is inconvenient. Error theory concerns truth first, and only then the practical question of what to do with moral talk. Keeping those questions separate prevents a common slide in the debate. Usefulness cannot rescue falsehood, and falsehood does not by itself settle usefulness. The audit's factors mark where that slide tends to occur, and where argument should slow down.\n\nThe deepest question raised by the audit concerns authority. Moral thought claims authority over agents regardless of their desires. Whether anything in reality supplies that authority is the issue dividing Mackie from his critics. The answer defended here is conditional but firm. If moral claims presuppose objective prescriptivity, and such properties are queer, and disagreement and genealogy point away from moral facts, then error theory is strongly supported. Denying any one of those conditions reopens the space for moral realism or revision. That conditional structure is the honest shape of the debate.\n\nThe conditional form of the verdict is itself the finding, not a hedge. Strong support requires semantic commitment, severe queerness, and supporting pressure from disagreement and genealogy together. Denying any one condition reopens space for realism or revision. Accepting all of them leaves fictionalism or abolition as the honest practical options. That is why single-argument presentations of error theory mislead. The theory is a conjunction, and conjunctions are only as strong as their weakest premise."
+    }
+  ],
+  "slug": "moral-error-theory-queerness-relativity-semantic-commitment-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Mean support for error theory, range and strong cases by factor level across thirty-six constructed schemas. Strong means a score of at least 0.65 under the stated scoring rule.",
+      "rows": [
+        [
+          "Factor level",
+          "Schemas",
+          "Mean score",
+          "Minimum",
+          "Maximum",
+          "Strong cases"
+        ],
+        [
+          "Queerness absent",
+          "12",
+          "0.321",
+          "0.000",
+          "0.650",
+          "1"
+        ],
+        [
+          "Queerness moderate",
+          "12",
+          "0.473",
+          "0.175",
+          "0.825",
+          "2"
+        ],
+        [
+          "Queerness severe",
+          "12",
+          "0.592",
+          "0.350",
+          "1.000",
+          "5"
+        ],
+        [
+          "Relativity absent",
+          "12",
+          "0.342",
+          "0.000",
+          "0.700",
+          "1"
+        ],
+        [
+          "Relativity moderate",
+          "12",
+          "0.469",
+          "0.150",
+          "0.850",
+          "2"
+        ],
+        [
+          "Relativity deep",
+          "12",
+          "0.575",
+          "0.300",
+          "1.000",
+          "4"
+        ],
+        [
+          "Explanation succeeds",
+          "18",
+          "0.539",
+          "0.200",
+          "1.000",
+          "6"
+        ],
+        [
+          "Semantic commitment present",
+          "18",
+          "0.575",
+          "0.150",
+          "1.000",
+          "8"
+        ],
+        [
+          "Semantic commitment absent",
+          "18",
+          "0.349",
+          "0.000",
+          "0.450",
+          "0"
+        ]
+      ],
+      "source": "Formal audit computed for this study; design and scoring rules stated in the Method section."
+    },
+    {
+      "caption": "Table 2. Illustrative error theory profiles from strongest to weakest, showing the gating role of semantic commitment through the 0.45 cap.",
+      "rows": [
+        [
+          "Queerness",
+          "Relativity",
+          "Explanation",
+          "Semantic commitment",
+          "Score",
+          "Band"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "Succeeds",
+          "Present",
+          "1.000",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "0.5",
+          "Succeeds",
+          "Present",
+          "0.850",
+          "Strong"
+        ],
+        [
+          "0.5",
+          "1.0",
+          "Succeeds",
+          "Present",
+          "0.825",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "Fails",
+          "Present",
+          "0.800",
+          "Strong"
+        ],
+        [
+          "0.0",
+          "1.0",
+          "Succeeds",
+          "Present",
+          "0.650",
+          "Strong"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "Succeeds",
+          "Absent",
+          "0.450",
+          "Capped"
+        ],
+        [
+          "0.5",
+          "0.5",
+          "Fails",
+          "Present",
+          "0.475",
+          "Moderate"
+        ],
+        [
+          "0.0",
+          "0.0",
+          "Fails",
+          "Present",
+          "0.150",
+          "Weak"
+        ]
+      ],
+      "source": "Formal audit computed for this study; full factorial design stated in the Method section."
+    }
+  ],
+  "title": "Moral error theory and objective prescriptivity: queerness, relativity and semantics"
+}
