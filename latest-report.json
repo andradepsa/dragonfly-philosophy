@@ -1,28 +1,44 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy",
+      "title": "Luck egalitarianism beyond the binary: brute luck, option luck and graded responsibility",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:54:54Z",
+      "published_long": "27 December 2026, 00:54 UTC (GMT)",
+      "abstract": "Luck egalitarianism holds that distributive justice should neutralise inequalities arising from brute luck while allowing inequalities that trace to option luck, the outcomes of deliberate gambles. This article examines a problem with that familiar binary. Real choices differ in control, information, quality of alternatives and background fairness, so a two-box classification either excuses too much or blames too much. The objective is to test whether a graded account of responsibility can preserve the core luck egalitarian insight without its harshest results. The method combines conceptual analysis of the canonical literature with a coded comparison of twelve distributive cases. Each case is scored for control, foreseeability, acceptable alternatives and background disadvantage. The results show that only three of the twelve cases sit cleanly at the binary poles, while nine fall in a middle zone where partial compensation fits better than either full compensation or none. The findings also show that a sufficiency floor and relational constraints remove the abandonment objection without abandoning responsibility sensitivity. This article contributes a new framework of graded responsibility, with explicit criteria that policymakers and theorists can apply case by case. The conclusion is that brute luck and option luck should be treated as endpoints of a spectrum. Justice then compensates in proportion to what people could not reasonably control.",
+      "keywords": [
+        "luck egalitarianism",
+        "brute luck",
+        "option luck",
+        "distributive justice",
+        "responsibility",
+        "equality"
+      ],
+      "code": "czBTlneW0D6w"
+    }
+  ],
   "rejected": [
     {
-      "file": "anscombe-friendship-under-climate-change.json",
+      "file": "ugliness-aesthetic-value-deformity-disgust-defect-philosophy.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 50%/31%, must be under 40%; shared words: ['cases', 'concepts', 'consequences', 'under']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'korsmeyer-disgust-taste-food-aesthetic-value' title 'Korsmeyer on Disgust, Taste and the Aesthetic Value of Food' (title word overlap 50%/27%, must be under 40%; shared words: ['aesthetic', 'disgust', 'value']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: anscombe-friendship-under-climate-change | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 50%/31%, must be under 40%; shared words: ['cases', 'concepts', 'consequences', 'under']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "arendt-hospitality-through-embodied-experience.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arendt-hospitality-through-embodied-experience | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ugliness-aesthetic-value-deformity-disgust-defect-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'korsmeyer-disgust-taste-food-aesthetic-value' title 'Korsmeyer on Disgust, Taste and the Aesthetic Value of Food' (title word overlap 50%/27%, must be under 40%; shared words: ['aesthetic', 'disgust', 'value']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96343,
+  "batch_inbox_bytes": 90201,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-czBTlneW0D6w"
+  ]
 }
