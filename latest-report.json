@@ -1,12 +1,83 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "location-trail-purpose-creep-insurer-landlord-screening-audit-philosophy",
+      "title": "The Trail That Changed Jobs: Purpose Creep from Weather Warnings to Insurance and Landlord Screening",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS504",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T03:22:47Z",
+      "published_long": "27 December 2026, 03:22 UTC (GMT)",
+      "abstract": "A location trail collected for weather warnings can later price insurance or screen a tenant. The objective of this article is to determine when such reuse wrongs the person tracked. The method is a declared composite purpose audit with invented applications, broker, insurer, and landlord. Promised purposes are traced against downstream flows, consent comprehension, linkage risk, inference labels, and remedy pathways. In the model, 96 of 240 trails reach a broker, insurers score 58 accounts, and landlords score 41 accounts. The results show comprehension of downstream buyers reaching only 22.5 percent, while linkage reidentifies about 74 percent of sold trails. Sensitive inferences from worship, clinic, shelter, and night travel compound the purpose shift. The conclusion recommends a purpose firewall with separate opt-in, travelling purpose tags, sensitive place exclusion, inspection, appeal, and score expiry. The audit distinguishes aggregate statistics, advertising reuse, consequential screening, and sensitive inference, assigning graduated duties to each category rather than banning reuse outright. Duties follow the trail through resale, so buyers inherit the limitations attached at collection.",
+      "keywords": [
+        "purpose creep",
+        "location data",
+        "contextual integrity",
+        "consent",
+        "algorithmic screening",
+        "privacy"
+      ],
+      "code": "hB9t4k1cCQE3"
+    },
+    {
+      "slug": "meaningful-work-pointless-jobs-dignity-social-contribution-philosophy",
+      "title": "Meaningful work and pointless jobs: dignity, autonomy and social contribution",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:32:53Z",
+      "published_long": "27 December 2026, 00:32 UTC (GMT)",
+      "abstract": "The objective of this study is to explain what makes work meaningful and why pointless jobs damage dignity. The method is a structured philosophical analysis of autonomy, skill, recognition and social contribution. It compares subjective experience with objective value across the cited literature on meaningful work. The results show that pay and job security alone do not create meaning. Workers also need agency, competence, fair recognition and a believable contribution to others. Evidence also shows that pointless tasks can humiliate even when wages are adequate. Meaning therefore depends on purpose, control, relationships and social usefulness together. The conclusion is that meaningful work is a matter of justice, not only private satisfaction. Employers and public institutions should design jobs that respect dignity and enable contribution. Therefore, eliminating pointless work requires changing task design, management and social recognition. This contribution offers a novel framework linking meaningful work, dignity, autonomy and social contribution. It also gives practical criteria for auditing jobs and redesigning them without romanticising labour.",
+      "keywords": [
+        "meaningful work",
+        "pointless jobs",
+        "dignity",
+        "autonomy",
+        "social contribution",
+        "recognition"
+      ],
+      "code": "sZTUV4V0QlqZ"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "good-appearance-job-poster-coded-exclusion-paired-application-audit-philosophy.json",
+      "reasons": [
+        "theme already published or too similar to published 'good-appearance-job-advertisement-racial-code-philosophy-review' title 'Good Appearance Required: How a Job Advertisement Can Encode Racial Exclusion' (title word overlap 44%/27%, must be under 40%; shared words: ['appearance', 'exclusion', 'good', 'required']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "repeated series theme: title starts with 'good appearance' like 2 already published in this discipline ['good-appearance-job-advertisement-racial-code-philosophy-review', 'good-appearance-in-a-job-advert-quietly-screens-out-black-applicants']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: good-appearance-job-poster-coded-exclusion-paired-application-audit-philosophy | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'good-appearance-job-advertisement-racial-code-philosophy-review' title 'Good Appearance Required: How a Job Advertisement Can Encode Racial Exclusion' (title word overlap 44%/27%, must be under 40%; shared words: ['appearance', 'exclusion', 'good', 'required']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. repeated series theme: title starts with 'good appearance' like 2 already published in this discipline ['good-appearance-job-advertisement-racial-code-philosophy-review', 'good-appearance-in-a-job-advert-quietly-screens-out-black-applicants']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-consciousness-hermeneutics-rural-communities-history-and-development-339.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-consciousness-hermeneutics-rural-communities-history-and-development-339 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-determinism-hermeneutics-workplace-training-history-and-development-340.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-determinism-hermeneutics-workplace-training-history-and-development-340 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 241479,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-hB9t4k1cCQE3",
+    "Dragonfly-sZTUV4V0QlqZ"
+  ]
 }
