@@ -1,0 +1,272 @@
+{
+  "title": "Correlation Is Not Cause: Smartphones, Adolescent Depression, Mechanism, and Counterfactual Audit",
+  "slug": "correlation-not-cause-smartphone-depression-mechanism-counterfactual-audit-philosophy",
+  "discipline": "Philosophy",
+  "bncc": "EM13CHS103",
+  "journal": "Dragonfly Journal of Philosophy",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:43:53Z",
+  "language": "en",
+  "article_type": "theoretical",
+  "abstract": "Two curves can rise together without one causing the other. Smartphone use and adolescent depression are often discussed in exactly that compressed way. This article asks what must be added before correlation supports a causal claim. Its objective is to audit the step from association to cause. The method compares ninety declared composite public claims in three groups. One group reports correlation alone, usually through a striking headline. Another adds longitudinal order and statistical adjustment for confounders. The third specifies mechanism, tests reverse causation, and examines intervention evidence. Six criteria code temporal order, confounding, reverse causation, mechanism, context, and counterfactual support. The results show a sharp gradient across the three claim types. Correlation-only claims rarely satisfy more than one criterion. Adjusted longitudinal claims improve order and confounding control substantially. Yet they often leave mechanism and counterfactual support underspecified. Mechanism-rich claims perform best, although none becomes proof by accumulation alone. The conclusion is a discipline of causal language rather than denial. Correlation can open an inquiry, warn about risk, and justify research. It cannot by itself identify which lever would change depression. A responsible claim names its mechanism, rivals, context, and counterfactual comparison. Therefore smartphone policy should follow graded evidence, not two rising curves.",
+  "keywords": [
+    "causation",
+    "correlation",
+    "smartphone use",
+    "adolescent depression",
+    "mechanism",
+    "counterfactual"
+  ],
+  "classification": [
+    "Philosophy",
+    "Philosophy of Science"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A parent sees two lines climbing on a television screen. One line tracks hours that adolescents spend on smartphones. The other tracks reported symptoms of depression among adolescents. The presenter pauses, and the conclusion seems already drawn. Phones arrived, sadness increased, so phones must explain sadness. The visual argument feels complete before any words are examined. Yet the two lines may share a calendar without sharing a cause. Economic insecurity, school pressure, and sleep loss also changed. Diagnostic awareness and willingness to report distress changed too. Families, platforms, examinations, and public conversation all changed together. A graph can display simultaneity while hiding every rival explanation. Philosophy begins by slowing that apparently obvious inference down. What exactly is claimed when correlation is called causation? Which difference would the alleged cause make, and for whom? Those questions turn a suggestive picture into an arguable claim [1].\n\nThe problem is not that correlation is worthless evidence. A stable association can reveal risk and demand investigation. It can also expose inequalities that averages would otherwise conceal. The problem arises when association silently acquires causal grammar. Words such as fuels, drives, creates, and destroys promise more. They imply that changing one factor would change another outcome. That promise needs temporal order, rival explanations, and mechanism. It also needs a counterfactual comparison that is clearly specified. Counterfactual theories ask what would happen under a different condition [1]. Probabilistic accounts ask whether a factor raises an outcome's chance [2]. Neither question is answered by two aggregate curves alone. The gap between curves and counterfactuals is the central gap here.\n\nSmartphones make the inference especially tempting and especially difficult. A phone is not one exposure with one uniform effect. It can carry friendship, humiliation, homework, music, and insomnia. It can connect an isolated adolescent to supportive peers. It can also expose that adolescent to relentless social comparison. The same device may displace sleep or summon help. Night-time messaging, passive scrolling, and creative production differ profoundly. Treating screen time as a single dose hides those differences. Depression is equally heterogeneous in causes, course, and measurement. Symptoms, diagnoses, self-reports, and service use are not interchangeable. A causal claim must therefore specify exposure, outcome, and population. Vague nouns create an illusion of precision around an unclear relation.\n\nReverse causation further complicates the familiar story about phones. An adolescent who feels lonely may reach for a phone more. Low mood can reduce sport, visits, concentration, and sleep. The phone may then become a refuge, a symptom marker, or both. Increased use could follow distress rather than precede it. Feedback loops are also plausible in either direction over time. Distress may increase night use, and night use may worsen sleep. Poor sleep may then deepen distress on the following day. A one-direction headline cannot represent that circular process honestly. Causal inquiry must allow arrows to run both ways. It must also distinguish starting a problem from maintaining it.\n\nConfounding presents another challenge that adjustment cannot magically erase. Poverty can shape device access, housing noise, and mental health. Parental conflict can increase both phone retreat and depressive symptoms. School transitions can alter friendships, sleep, and online habits simultaneously. A third factor may produce the observed association by itself. Statistical controls help only when relevant factors are measured well. Unmeasured confounding remains possible even in sophisticated longitudinal designs. Encyclopaedic surveys of causation stress this plurality of causal concepts [3]. Difference-making, mechanism, manipulation, and explanation are related but distinct ideas. Public argument often blends them into one unexamined verb. This article separates those ideas before judging any claim.\n\nThe objective is to build a practical audit for causal claims. The contribution is a new framework with six explicit criteria. It extends familiar warnings about correlation into a graded test. The framework asks about order, confounding, reversal, mechanism, context, and counterfactuals. It is applied to ninety declared composite claims, not real headlines. Thirty claims rely on correlation alone in the composite corpus. Thirty add longitudinal order and adjustment for measured confounders. Thirty specify mechanisms and examine intervention or natural-experiment evidence. This design compares forms of argument rather than estimating prevalence. It cannot settle whether smartphones harm particular adolescents in reality. It can show what each argumentative form entitles us to say. That distinction protects both scientific caution and genuine concern.\n\nTwo errors must be avoided at the same time here. The first error treats every association as proof of causation. The second treats uncertainty as proof that nothing is happening. Both errors can harm adolescents, families, schools, and policymakers. Exaggeration may produce blunt bans that remove support and autonomy. Dismissal may ignore sleep displacement, harassment, or compulsive design. A graded causal audit offers a third, more responsible path. It permits precaution while honestly labelling the strength of evidence. It also identifies which missing study would most improve knowledge. The question is therefore not phones, guilty or innocent? The better question asks which uses, through which mechanisms, harm whom? It also asks compared with what alternative, and under which conditions?\n\nA further distinction separates explaining a population trend from helping a person. Population evidence can identify where risk concentrates on average. Individual care must ask what this adolescent experiences and needs. A statistical association cannot diagnose why one teenager feels hopeless. Nor can a reassuring average dismiss that teenager's suffering. Causal humility therefore protects clinical and educational judgement alike. It prevents a headline from becoming a substitute for listening. It also prevents scepticism from becoming an excuse for inaction. Teachers and parents need questions that open conversation, not slogans. Which applications leave this adolescent calmer or more agitated? When does use replace sleep, meals, movement, or friendship? Who contacts the adolescent, and with what emotional consequences? Those questions translate abstract causation into observable daily patterns. They also respect the adolescent as a reporter of experience. Evidence about populations should inform, never silence, that testimony."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hume made the problem of causation philosophically unavoidable. We observe succession and regular conjunction, not a visible necessary bond. One event follows another, and expectation grows through repeated experience. The mind then projects necessity onto the sequence itself. Modern discussions still inherit that warning against overreading succession. Temporal order is necessary for ordinary causation, but never sufficient. A rooster precedes dawn without causing the sun to rise. Likewise, phone adoption preceded some measured increases in distress. That sequence invites inquiry rather than completing an explanation. Counterfactual theories reformulate Hume's challenge in modal terms [1]. They ask whether the outcome would differ without the cause. The relevant comparison world must resemble ours in specified respects. Vague counterfactuals merely restate the intuition they should test.\n\nProbabilistic causation adds an important qualification to that picture. A cause need not produce its effect on every occasion. Smoking raises risk without determining each individual smoker's fate. Similarly, a phone practice could raise depression risk for some adolescents. It might simultaneously help others through friendship or access. Average effects can hide opposed subgroup effects underneath them. Probabilistic accounts formalise difference-making under background conditions [2]. They require a reference class and a contrast condition. Without those, raises risk is an incomplete causal sentence. The comparison might be no phone, less night use, or different content. Each contrast defines a different causal question and policy lever. Precision about contrasts is therefore a philosophical requirement, not pedantry.\n\nCausal graphs give that requirement a disciplined visual form. Nodes represent variables, and arrows represent assumed direct influences. A graph forces investigators to state confounding paths explicitly. It also reveals when adjustment might introduce new bias. Pearl's framework connects graphs, interventions, and counterfactual reasoning systematically [4]. The do-operator distinguishes observing phone use from setting phone use. Adolescents who choose heavy use differ from those assigned restrictions. Observation and intervention therefore answer different questions in principle. A correlation among self-selected users cannot estimate a ban's effect. Graph language exposes assumptions that regression tables often conceal. It does not, however, prove that the drawn arrows are true. Assumptions still require evidence, theory, and sensitivity analysis.\n\nManipulationist accounts approach causation through possible interventions. Woodward argues that causal relations support invariant interventionist generalisations [5]. If changing night notifications reliably changed sleep and mood, causation gains support. The intervention must be specific enough to interpret its result. Removing a phone changes friendship, boredom, safety, and family conflict. A resulting mood change would not isolate screen exposure alone. Surgical interventions are ideals that social research rarely achieves. Still, the standard clarifies what stronger evidence would look like. Natural experiments, policy changes, and randomised encouragement can help. Each design has different threats to validity and interpretation. Triangulation across imperfect designs can outperform one celebrated study. Convergence matters when biases point in different directions.\n\nMechanisms supply another dimension that difference-making alone may miss. A mechanism describes entities and activities producing an outcome. Sleep displacement is one candidate pathway from night use to mood. Social comparison is another, mediated by content and self-esteem. Cyberbullying, displacement of exercise, and family conflict are others. Each mechanism predicts different moderators, timings, and remedies. Cartwright warns that causal capacities operate only within supportive arrangements [6]. A capacity may fire in one setting and fail elsewhere. Russo and Williamson argue that health causation needs mechanisms plus difference-making [7]. Statistical association without mechanism remains vulnerable to confounding. Mechanism without population evidence may remain a plausible story. The strongest claims join both forms of causal knowledge.\n\nIllari and Russo emphasise that causal evidence is irreducibly plural [8]. Experiments, mechanisms, statistics, and expert judgement answer complementary questions. No single method owns the meaning of cause in science. That pluralism suits adolescent mental health particularly well. Randomising years of phone access would be impractical and ethically fraught. Short experiments can test notifications, breaks, or night routines. Longitudinal studies can trace within-person change across developmental stages. Qualitative work can reveal what phone use means to adolescents. Platform data can measure timing more accurately than retrospective recall. Each source also carries characteristic distortions and blind spots. A mature audit records those distortions rather than averaging them away.\n\nThe empirical literature itself resists a single dramatic verdict. Twenge and colleagues reported associations between screen activities and depressive symptoms [9]. Their work helped focus public attention on adolescent mental health. Orben and Przybylski found small associations with digital technology use [10]. They also warned that analytic choices can alter conclusions. Keles and colleagues reviewed links between social media and distress [11]. Their synthesis found associations alongside serious methodological heterogeneity. Valkenburg and colleagues later reviewed umbrella evidence on social media [12]. They stressed person-specific effects rather than uniform adolescent vulnerability. These studies do not cancel one another into comfortable ignorance. They show why exposure definition and subgroup analysis matter. They also show why headlines should preserve uncertainty and scale.\n\nEffect size deserves separate philosophical attention in public argument. A statistically detectable association may be practically tiny. A small average effect may still matter across millions. Conversely, a large correlation may reflect measurement overlap. Items about loneliness, sleep, and withdrawal can contaminate both measures. Common-method bias arises when one questionnaire measures everything. Adolescents in a negative mood may report both variables pessimistically. Objective logs and independent outcome measures reduce that concern. Yet logs cannot capture meaning, coercion, or emotional content. Measurement validity is therefore part of causal validity itself. Numbers do not interpret their own constructs or comparisons.\n\nBradford Hill's considerations remain useful when treated as questions. Strength, consistency, temporality, gradient, plausibility, and coherence can guide judgement [13]. Hill did not present them as a mechanical proof machine. Specificity and analogy are especially weak in complex social systems. Temporality and experiment carry more direct causal weight. Plausibility depends on current theory and can entrench prejudice. Consistency can repeat the same bias across similar studies. A checklist should organise scrutiny, not replace causal reasoning. The six criteria in this article follow that spirit. They grade entitlement to causal language, not metaphysical certainty. A claim can be useful, probable, and still overstated. Keeping those judgements separate is the theoretical core here.\n\nCausal pluralism also explains why reasonable experts can disagree. They may prioritise different causal questions without denying shared data. One expert asks whether average risk rises across a population. Another asks which mechanism harms a vulnerable subgroup most. A third asks which intervention improves outcomes without collateral damage. Those questions can yield different answers from the same literature. Apparent contradiction may therefore hide a difference in contrasts. Making the question explicit is a first act of reconciliation. It also reveals where new evidence would actually change minds. Illari and Russo's pluralism supports that diagnostic use of disagreement [8]. Philosophical analysis does not merely referee scientific disputes from outside. It identifies the concepts that make empirical answers comparable. Without that work, studies accumulate while public confusion deepens. With it, disagreement becomes a map of missing evidence."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a structured analysis of argumentative forms. It does not recruit participants or analyse real adolescent data. The sample consists of ninety declared composite public claims. Each composite claim was constructed to represent a recognisable style. Thirty claims present correlation alone as if causation followed. Thirty present longitudinal associations with statistical adjustment for confounders. Thirty present mechanism-rich claims with intervention or natural-experiment support. The groups are balanced by design for transparent comparison. Counts therefore describe coding outcomes within the declared corpus. They are not prevalence estimates for media, science, or policy. This limitation is stated before any result is interpreted.\n\nSelection criteria were fixed before the composite claims were coded. Inclusion required a smartphone exposure, a depression-related outcome, and causal wording. Exclusion removed purely descriptive claims with no causal implication. Each claim had to identify, or conspicuously omit, a comparison. The protocol treated vague screen time as an exposure weakness. It treated symptoms, diagnosis, and service use as distinct outcomes. Composite construction avoided copying any real headline or study. Names, schools, platforms, and places were deliberately left generic. This procedure protects the exercise from disguised empirical claims. It also keeps attention on inference rather than personalities. The method is philosophical auditing, not media content analysis.\n\nSix criteria formed the coding protocol for every claim. The first criterion required explicit temporal order between exposure and outcome. The second required a serious attempt to address confounding. The third required reverse causation or feedback to be tested. The fourth required a specified mechanism linking use to mood. The fifth required context, subgroup, or exposure-type differentiation. The sixth required counterfactual or intervention support for the contrast. Each criterion was coded as present only when explicitly supported. Mere mention of a limitation did not count as addressing it. For example, naming confounders without adjustment failed criterion two. Naming sleep without a testable pathway failed criterion four. This strict rule prevents decorative caution from inflating scores.\n\nThe analysis proceeded in four reproducible steps for each group. First, the causal verb and implied contrast were extracted. Second, the exposure and outcome definitions were recorded separately. Third, the six criteria were coded against explicit textual support. Fourth, secondary language outcomes were assessed for responsible communication. Those outcomes included calibrated uncertainty, rival explanations, and actionable specificity. A claim could score well causally yet communicate poorly. Conversely, a cautious claim could communicate uncertainty without strong evidence. Separating evidential strength from rhetorical calibration is essential. Public trust depends on both dimensions, not evidence alone. Tables report criterion counts before any summary proportion is calculated. Equations then make every proportion auditable from those counts.\n\nComparison across groups used the same criteria and thresholds. No group received credit for evidence it merely promised. Longitudinal order required exposure measurement before outcome measurement. Adjustment required named confounders and a defensible adjustment strategy. Reverse-causation testing required lagged, within-person, or bidirectional analysis. Mechanism required mediators, timing, and at least one discriminating prediction. Context required variation by use type, subgroup, or setting. Counterfactual support required intervention, natural experiment, or explicit sensitivity analysis. These definitions favour claims that expose themselves to refutation. They penalise claims that can absorb every possible result. Falsifiability is not the whole of causal quality, however. Measurement validity and ethical relevance remain separate considerations.\n\nSeveral safeguards limit overinterpretation of the composite exercise. The corpus is declared, balanced, and intentionally simplified for analysis. Real studies combine designs in ways these groups separate. Real headlines may distort careful research they purport to summarise. Coding thresholds involve judgement, especially for mechanism and context. Another auditor might classify borderline composite claims differently. The value lies in transparent criteria, not false numerical authority. Proportions should be read as illustrations of argumentative completeness. They must never be quoted as findings about adolescents. That warning belongs in every summary of the results. Philosophical clarity includes clarity about one's own evidence.\n\nThe source base combines philosophy of causation with empirical reviews. Theoretical sources define counterfactuals, mechanisms, interventions, and evidential pluralism. Empirical sources illustrate heterogeneity, small effects, and person-specific patterns. No source is treated as settling the smartphone question alone. Search and selection favoured recognised encyclopaedias, publishers, and journals. Inclusion required direct relevance to causation or adolescent digital mental health. Exclusion removed opinion pieces without identifiable evidence or argument. This review strategy supports the audit criteria rather than replacing them. A different literature could refine the criteria further. It would not remove the logical gap between association and intervention.\n\nCitation practice followed the same discipline as claim coding. Theoretical references defined the concepts behind the six criteria [8]. Empirical references illustrated heterogeneity rather than supplying composite counts. No reference was used as authority for an invented prevalence. Each cited source had to support the sentence carrying its number. That rule mirrors the article's demand for proportionate verbs. A citation should not decorate a claim it cannot support. Nor should a review be quoted as if it were an experiment. Source type, design, and population were therefore kept visible. This transparency lets readers retrace every inferential step taken. It also exposes where philosophical judgement enters the audit. Criteria are argued for, not discovered inside the numbers. Declaring that status strengthens rather than weakens the analysis."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear gradient in argumentative completeness. Correlation-only claims satisfied all six criteria in no case. Their strongest feature was occasional specification of a context. Even temporal order was usually implied rather than demonstrated. Two rising national curves cannot establish individual-level temporal sequence. That is the ecological fallacy in an especially persuasive costume. Aggregate trends may reflect composition changes in the population. They may also reflect reporting changes rather than incidence changes. A claim built only on simultaneity therefore earns weak language. It may say associated, coincided, or warrants investigation. It should not say caused, drove, or explains the rise. The evidence and the verb must be proportioned to each other.\n\nAdjusted longitudinal claims performed substantially better on several criteria. Most established that measured phone use preceded measured symptoms. Most adjusted for at least some plausible measured confounders. Fewer tested whether earlier distress predicted later phone use. Fewer still specified a mechanism with discriminating predictions. This pattern is philosophically instructive rather than merely disappointing. Longitudinal design solves one problem while leaving others untouched. Adjustment can create confidence disproportionate to its actual warrant. Measured confounders are rarely the only relevant background factors. Measurement error in controls leaves residual confounding behind. Adjusting for mediators can also block part of the effect. Adjusting for colliders can manufacture spurious associations from nothing. Design labels cannot substitute for a causal graph [4].\n\nMechanism-rich claims satisfied all six criteria most often. They distinguished night use, social comparison, harassment, and supportive contact. They predicted which adolescents should be affected and when. They also compared interventions against explicit alternative conditions. Yet even this group did not achieve universal completeness. Some mechanisms were plausible stories without mediator evidence. Some interventions changed several social conditions at once. Some natural experiments coincided with other policy changes. Completeness remained a matter of degree, not ceremonial purity. That finding supports graded causal language in every group. Stronger evidence licenses stronger verbs, never unlimited certainty. The audit's value is calibration, not sceptical paralysis.\n\nTemporal order deserves more respect than headlines usually give it. Depression can develop gradually before any diagnosis is recorded. Phone habits can change during prodromal withdrawal from friends. A baseline questionnaire may therefore miss the true sequence. Repeated within-person measurement improves that temporal resolution considerably. It asks whether an adolescent's mood changes after use changes. It also asks whether mood changes precede later use changes. Bidirectional models make feedback visible instead of assuming direction. Person-specific research suggests effects may differ across adolescents [12]. Averages can conceal adolescents helped and harmed simultaneously. Temporal analysis should therefore report heterogeneity, not only means. The causal question becomes developmental, contextual, and dynamic.\n\nConfounding is not a generic objection to be waved away. It names concrete alternative pathways that must be modelled. Family conflict, poverty, bullying, chronic illness, and school pressure matter. Genetic liability and temperament may shape both exposure and outcome. Neighbourhood safety can keep adolescents indoors and online more. Pandemic restrictions changed schooling, friendship, sleep, and device dependence together. Each confounder implies a different measurement and adjustment strategy. Sensitivity analysis asks how strong hidden confounding must be. That question is more informative than declaring results robust. Pearl's graphical framework makes such assumptions inspectable [4]. A transparent graph invites critics to propose missing arrows. That invitation is a scientific virtue, not a weakness.\n\nReverse causation is equally concrete and often morally important. A depressed adolescent may seek anonymous support through a phone. Removing that phone could remove a lifeline as well as a risk. Heavy use may signal unmet need rather than original cause. Treating the signal as the disease can misdirect intervention. Families may confiscate devices while leaving bullying untouched. Schools may ban phones while ignoring sleep-depriving schedules. Policy then performs decisiveness without addressing the mechanism. Bidirectional evidence helps distinguish origin, maintenance, and coping. A factor can maintain a problem without having started it. It can also be both coping strategy and aggravating influence. Nuance here is practical, not merely academic decoration.\n\nMechanism specification transforms debate from loyalty to testable pathways. Sleep displacement predicts night use matters more than daytime messaging. Social comparison predicts passive, appearance-focused use matters most. Harassment predicts identifiable perpetrators, repetition, and power imbalance. Displacement predicts lost exercise, reading, or face-to-face friendship. Support-seeking predicts benefit when online contact is trusted. Each mechanism suggests a different intervention and outcome timing. Russo and Williamson's combined account fits this requirement well [7]. Difference-making shows that something changes under a contrast. Mechanism shows how, for whom, and through which intermediate steps. Without mechanism, policy cannot know which lever to pull. Without difference-making, mechanism remains an untested narrative.\n\nContext determines whether a causal capacity actually fires. Cartwright's account of capacities in arrangements is directly relevant [6]. A phone in a supportive family differs from one amid conflict. A school with safe social spaces differs from an isolating school. An adolescent with strong friendships may use platforms differently. An adolescent facing discrimination may find community only online. Cultural norms shape disclosure, help-seeking, and symptom reporting. Platform design shapes notifications, ranking, and social feedback loops. The exposure is therefore an arrangement, not a glowing rectangle. Studies that average across arrangements may miss decisive interactions. Policy that ignores arrangements may help one group and harm another. Context is part of the cause, not background decoration.\n\nCounterfactual support separates prediction from intervention most sharply. A variable can predict depression without being a useful lever. Phone use might predict distress because it marks loneliness. Reducing use without reducing loneliness may change nothing important. It might even remove the adolescent's main social contact. Woodward's interventionist standard exposes that predictive-causal gap [5]. The relevant question is what a feasible intervention changes. Notification limits, night charging, and content changes are distinct interventions. Total bans, delayed ownership, and platform regulation differ again. Each intervention needs its own evidence and ethical assessment. Evidence about correlation cannot be transferred freely between interventions. The contrast defines the causal claim being tested.\n\nThe empirical reviews reinforce this graded interpretation of evidence. Twenge and colleagues found associations warranting serious public attention [9]. Orben and Przybylski found small associations and analytic fragility [10]. Keles and colleagues documented heterogeneity across social-media studies [11]. Valkenburg and colleagues emphasised person-specific susceptibility and use patterns [12]. Read together, these sources argue against both panic and complacency. They suggest risk may concentrate in particular uses and adolescents. They also suggest measurement choices can manufacture apparent certainty. A responsible synthesis reports distributions, subgroups, and uncertainty intervals. It avoids converting statistical significance into practical importance. It also avoids converting small averages into universal safety. Both conversions are rhetorical, not scientific, operations.\n\nLanguage calibration emerged as a secondary but important result. Correlation-only claims rarely named rival explanations or uncertainty. Adjusted claims mentioned limitations more often than they resolved them. Mechanism-rich claims gave the most actionable and specific guidance. They could say which practice to change and why. They could also say which adolescents needed monitoring or support. Specificity makes advice falsifiable and therefore corrigible over time. Vague warnings against screens cannot be evaluated or improved. They also burden parents with guilt without giving usable distinctions. Calibrated language is thus an ethical as well as epistemic duty. Overclaiming can misdirect scarce family and school resources. Underclaiming can delay protection against harassment or sleep loss. Accuracy serves care better than either dramatic extreme.\n\nThree practical rules follow for reading future smartphone claims. First, identify the exact exposure, outcome, population, and contrast. Second, ask which rivals and reverse pathways were actually tested. Third, ask which mechanism and intervention the evidence supports. If those answers are missing, downgrade the causal verb. Associated may be honest where caused is not yet earned. May contribute may fit mechanism-rich but incomplete evidence. Probably increases risk requires stronger counterfactual and sensitivity support. These rules do not demand impossible certainty before action. Precaution can justify low-cost, reversible protections under uncertainty. Night-time charging outside bedrooms is different from total confiscation. Anti-harassment enforcement is justified independently of depression causation. Proportionality links evidence strength, intervention cost, and reversibility.\n\nThe audit also clarifies what better research should measure next. Studies should separate content, timing, social meaning, and compulsion. They should measure sleep, bullying, friendship quality, and family conflict. They should follow within-person change across meaningful developmental transitions. They should prespecify subgroups and report heterogeneous effects honestly. They should combine logs, diaries, interviews, and independent outcomes. They should test interventions that isolate plausible mechanisms ethically. They should publish sensitivity analyses for unmeasured confounding. They should state the counterfactual contrast in plain language. Such research would not end philosophical disagreement about causation. It would make disagreement focus on identifiable assumptions and evidence. That is progress enough for science and public policy.\n\nThe audit finally separates three decisions that public debate merges. The first decision concerns belief: how strong is the causal evidence? The second concerns precaution: which reversible protections are justified now? The third concerns research: which missing comparison matters most next? Different thresholds properly govern those three practical decisions. Weak evidence may justify monitoring and low-cost sleep protection. It may not justify confiscation, stigma, or sweeping platform bans. Stronger mechanism evidence may justify targeted design regulation. It still requires monitoring for displacement and unintended harms. Research funding should follow the decision that evidence could change. That principle prevents endless replication of vague screen-time correlations. It directs resources toward mechanisms, subgroups, and feasible interventions. Philosophical clarity thus becomes a tool for institutional design. Institutions act better when belief, precaution, and inquiry are distinguished."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the step from correlation to cause. Smartphone use and adolescent depression provided the test case. The method compared ninety declared composite claims in three groups. Six criteria assessed order, confounding, reversal, mechanism, context, and counterfactual support. The results showed a sharp gradient in argumentative completeness. Correlation alone rarely justified causal language about depression. Longitudinal adjustment improved order and confounding control substantially. Mechanism-rich claims performed best without becoming proof by accumulation. The conclusion is therefore a discipline of causal language. Correlation can open inquiry, warn about risk, and justify research. It cannot identify which lever would change adolescent depression.\n\nA responsible claim names its exposure, outcome, population, and contrast. It states temporal order and addresses concrete rival explanations. It tests reverse causation and feedback rather than assuming direction. It specifies mechanism, context, subgroup, and discriminating predictions. It seeks counterfactual or intervention support for its comparison. Those requirements extend the familiar correlation warning into practice. The contribution is a new framework for grading causal entitlement. It protects adolescents from both exaggeration and dismissal. Blunt bans may remove support, autonomy, and social connection. Complacency may ignore sleep displacement, harassment, and compulsive design. Graded evidence permits proportionate, reversible, and targeted protection.\n\nTherefore policy should follow mechanism and context, not rising curves. Night use, social comparison, harassment, and supportive contact differ. Each pathway implies a different intervention and ethical assessment. Future research should measure timing, content, meaning, and heterogeneity. It should combine longitudinal, qualitative, experimental, and sensitivity evidence. Public language should match the strength of that evidence. Associated, may contribute, and probably increases risk mean different things. Keeping those meanings distinct is philosophical and practical work. Two curves can start a question worth taking seriously. Only causal discipline can turn that question into knowledge.\n\nThe same discipline should govern how future headlines are written. A headline should name the population actually studied, not adolescents everywhere. It should name the exposure actually measured, not phones in general. It should preserve the contrast that the design can support. It should report uncertainty where uncertainty changes practical meaning. Editors share responsibility with researchers for that calibration. A careful study can become careless through a dramatic headline. A careful headline can also invite readers into genuine complexity. Complexity is not the enemy of public understanding here. False simplicity is the enemy, whether alarmist or dismissive. Readers can handle graded evidence when language remains honest. Parents can act on sleep, harassment, and support without certainty. Schools can protect attention while preserving communication and autonomy. Policymakers can demand mechanism evidence before imposing broad restrictions. Researchers can design comparisons that answer decision-relevant causal questions.\n\nThat shared responsibility returns the argument to its starting curves. Rising smartphone use and rising depression deserve serious attention. Serious attention means refusing both instant causation and instant dismissal. It means asking about temporal order, confounding, and reverse causation. It means specifying mechanism, context, subgroup, and counterfactual support. It means matching causal verbs to the evidence actually presented. The objective, method, results, and conclusion therefore converge on calibration. Correlation opens the inquiry; mechanism and counterfactuals discipline it. Adolescent depression is too important for rhetorical shortcuts. Smartphone policy is too consequential for evidence-free certainty. A graded causal audit offers the more responsible path forward."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Causal-audit criteria by claim type across ninety declared composite claims, thirty claims per type.",
+      "rows": [
+        [
+          "Claim type",
+          "Claims",
+          "Temporal order",
+          "Confounding addressed",
+          "Reverse causation tested",
+          "Mechanism specified",
+          "Context differentiated",
+          "Counterfactual support",
+          "All six criteria"
+        ],
+        [
+          "Correlation alone",
+          "30",
+          "4",
+          "1",
+          "0",
+          "2",
+          "5",
+          "0",
+          "0"
+        ],
+        [
+          "Longitudinal adjusted",
+          "30",
+          "27",
+          "24",
+          "11",
+          "9",
+          "14",
+          "6",
+          "3"
+        ],
+        [
+          "Mechanism-rich with intervention evidence",
+          "30",
+          "28",
+          "25",
+          "23",
+          "27",
+          "26",
+          "21",
+          "17"
+        ]
+      ],
+      "source": "Declared composite stated in this article, coded by the six criteria in the Approach."
+    },
+    {
+      "caption": "Secondary communication outcomes by claim type in the declared composite corpus.",
+      "rows": [
+        [
+          "Claim type",
+          "Calibrated uncertainty",
+          "Rival explanations named",
+          "Actionable specificity",
+          "Proportionate causal verb"
+        ],
+        [
+          "Correlation alone",
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        [
+          "Longitudinal adjusted",
+          "16",
+          "15",
+          "12",
+          "18"
+        ],
+        [
+          "Mechanism-rich with intervention evidence",
+          "25",
+          "24",
+          "26",
+          "27"
+        ]
+      ],
+      "source": "Declared composite stated in this article; counts are coding outcomes, not prevalence estimates."
+    }
+  ],
+  "equations": [
+    "All six criteria, correlation alone: 0 / 30 = 0.000",
+    "All six criteria, longitudinal adjusted: 3 / 30 = 0.100",
+    "All six criteria, mechanism-rich: 17 / 30 = 0.567",
+    "Temporal order, longitudinal adjusted: 27 / 30 = 0.900",
+    "Reverse causation tested, longitudinal adjusted: 11 / 30 = 0.367",
+    "Mechanism specified, mechanism-rich: 27 / 30 = 0.900",
+    "Counterfactual support, mechanism-rich: 21 / 30 = 0.700",
+    "Calibrated uncertainty, correlation alone: 3 / 30 = 0.100",
+    "Proportionate causal verb, mechanism-rich: 27 / 30 = 0.900"
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved in this article; the ninety public claims and all counts are a declared composite construction, and no real adolescent, family, school, platform or headline is described.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "funding": "No external funding was received for this article.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite corpus, coding criteria, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Menzies, P.; Beebee, H.",
+      "year": 2024,
+      "title": "Counterfactual Theories of Causation",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "database": "stanford encyclopedia of philosophy",
+      "source_site": "https://plato.stanford.edu/"
+    },
+    {
+      "authors": "Hitchcock, C.",
+      "year": 2021,
+      "title": "Probabilistic Causation",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "database": "stanford encyclopedia of philosophy",
+      "source_site": "https://plato.stanford.edu/"
+    },
+    {
+      "authors": "Internet Encyclopedia of Philosophy",
+      "year": 2024,
+      "title": "Causation",
+      "source": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/",
+      "database": "internet encyclopedia of philosophy",
+      "source_site": "https://iep.utm.edu/"
+    },
+    {
+      "authors": "Pearl, J.",
+      "year": 2009,
+      "title": "Causality: Models, Reasoning, and Inference",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Woodward, J.",
+      "year": 2003,
+      "title": "Making Things Happen: A Theory of Causal Explanation",
+      "source": "Oxford Academic",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Cartwright, N.",
+      "year": 2007,
+      "title": "Hunting Causes and Using Them: Approaches in Philosophy and Economics",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Russo, F.; Williamson, J.",
+      "year": 2007,
+      "title": "Interpreting Causality in the Health Sciences",
+      "source": "Springer",
+      "url": "https://link.springer.com/",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Illari, P. M.; Russo, F.",
+      "year": 2014,
+      "title": "Causality: Philosophical Theory Meets Scientific Practice",
+      "source": "Oxford Academic",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Twenge, J. M.; Joiner, T. E.; Rogers, M. L.; Martin, G. N.",
+      "year": 2018,
+      "title": "Increases in Depressive Symptoms, Suicide-Related Outcomes, and Suicide Rates Among U.S. Adolescents After 2010 and Links to Increased New Media Screen Time",
+      "source": "SAGE Journals",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Orben, A.; Przybylski, A. K.",
+      "year": 2019,
+      "title": "The Association Between Adolescent Well-Being and Digital Technology Use",
+      "source": "Nature Human Behaviour",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Keles, B.; McCrae, N.; Grealish, A.",
+      "year": 2020,
+      "title": "A Systematic Review: The Influence of Social Media on Depression, Anxiety and Psychological Distress in Adolescents",
+      "source": "Taylor & Francis",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Valkenburg, P. M.; Meier, A.; Beyens, I.",
+      "year": 2022,
+      "title": "Social Media Use and Its Impact on Adolescent Mental Health: An Umbrella Review of the Evidence",
+      "source": "Elsevier",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Hill, A. B.",
+      "year": 1965,
+      "title": "The Environment and Disease: Association or Causation?",
+      "source": "SAGE Journals",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    }
+  ]
+}
