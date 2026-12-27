@@ -1,0 +1,312 @@
+{
+  "abstract": "The objective of this study is to explain how cooperation can be rational without assuming altruism, trust or moral heroism. The method combines conceptual analysis of the repeated prisoner's dilemma with a seeded tournament of nine strategies over 200 rounds, under implementation noise of 0, 1 and 5 percent. The results show that forgiving conditional strategies lead the field at every noise level, while unconditional cooperation collapses under exploitation and unconditional defection earns little against retaliators. Tit for two tats scores 2.648 points per round without noise and 2.287 at 5 percent noise. Grim trigger falls from 2.552 to 2.188 as accidental defections trigger permanent punishment. The conclusion is that durable cooperation is an institutional and dispositional achievement: begin cooperatively, answer defection, forgive isolated errors, and make future dealings matter. This contribution reframes reciprocity as error management rather than virtue alone. The analysis also distinguishes deterrence from revenge and relative victory from absolute success in a population of interacting strategies.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the computations, validated the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the protocol, payoffs, sample sizes and seed stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual analysis with a computational model of explicitly defined strategies.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "T=5>R=3>P=1>S=0,\\qquad 2R>T+S",
+    "\\frac{R}{1-\\delta}\\ge T+\\frac{\\delta P}{1-\\delta}\\iff \\delta\\ge\\frac{T-R}{T-P}=\\frac{1}{2}",
+    "\\bar{u}_s=\\frac{1}{N}\\sum_{matches}\\sum_{t=1}^{200} u_s(a_t,b_t)"
+  ],
+  "keywords": [
+    "prisoner's dilemma",
+    "conditional cooperation",
+    "reciprocity",
+    "forgiveness",
+    "noise",
+    "rationality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:01:33Z",
+  "references": [
+    {
+      "authors": "Axelrod, R.; Hamilton, W. D.",
+      "database": "science",
+      "doi": "10.1126/science.7466396",
+      "source": "Science",
+      "title": "The evolution of cooperation",
+      "url": "https://doi.org/10.1126/science.7466396",
+      "year": 1981
+    },
+    {
+      "authors": "Nowak, M. A.",
+      "database": "science",
+      "doi": "10.1126/science.1133755",
+      "source": "Science",
+      "title": "Five rules for the evolution of cooperation",
+      "url": "https://doi.org/10.1126/science.1133755",
+      "year": 2006
+    },
+    {
+      "authors": "Nowak, M.; Sigmund, K.",
+      "database": "nature",
+      "doi": "10.1038/364056a0",
+      "source": "Nature",
+      "title": "A strategy of win-stay, lose-shift that outperforms tit-for-tat in the Prisoner's Dilemma game",
+      "url": "https://doi.org/10.1038/364056a0",
+      "year": 1993
+    },
+    {
+      "authors": "Press, W. H.; Dyson, F. J.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.1206569109",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Iterated Prisoner's Dilemma contains strategies that dominate any evolutionary opponent",
+      "url": "https://doi.org/10.1073/pnas.1206569109",
+      "year": 2012
+    },
+    {
+      "authors": "Stewart, A. J.; Plotkin, J. B.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.1306246110",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "From extortion to generosity, evolution in the Iterated Prisoner's Dilemma",
+      "url": "https://doi.org/10.1073/pnas.1306246110",
+      "year": 2013
+    },
+    {
+      "authors": "Hilbe, C.; Martinez-Vaquero, L. A.; Chatterjee, K.; Nowak, M. A.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.1621239114",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Memory-n strategies of direct reciprocity",
+      "url": "https://doi.org/10.1073/pnas.1621239114",
+      "year": 2017
+    },
+    {
+      "authors": "Hilbe, C.; Simsa, S.; Chatterjee, K.; Nowak, M. A.",
+      "database": "nature",
+      "doi": "10.1038/s41586-018-0277-x",
+      "source": "Nature",
+      "title": "Evolution of cooperation in stochastic games",
+      "url": "https://doi.org/10.1038/s41586-018-0277-x",
+      "year": 2018
+    },
+    {
+      "authors": "Park, P. S.; Nowak, M. A.; Hilbe, C.",
+      "database": "nature communications",
+      "doi": "10.1038/s41467-022-28336-2",
+      "source": "Nature Communications",
+      "title": "Cooperation in alternating interactions with memory constraints",
+      "url": "https://doi.org/10.1038/s41467-022-28336-2",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two people can each gain by betraying the other. Yet both lose when both betray. That small structure, the prisoner's dilemma, has become a model for trade, arms control, climate policy and everyday trust. Its philosophical interest lies in a tension. Individual rationality appears to recommend defection, while collective rationality clearly favours mutual cooperation. Axelrod and Hamilton showed that repetition changes the calculation, because today's move can alter tomorrow's treatment [1]. Cooperation then need not rest on saintliness. It can be a conditional policy sustained by memory, retaliation and the expectation of meeting again [1][2].\n\nThe problem becomes harder once error enters the scene. Real agents misread signals, miss deadlines, suffer equipment failures and act on incomplete information. A partner may see defection where none was intended. If every apparent betrayal ends the relationship, one accident can destroy years of mutual gain. If no betrayal is ever punished, exploitation becomes profitable. The central question is therefore not simply whether to cooperate. It is how firmly, how quickly and how forgivingly a rational agent should respond when cooperation appears to break down.\n\nThis article argues that forgiveness is not a soft addition to reciprocity. Under noise, forgiveness is part of what makes reciprocity work. A strategy that retaliates forever protects itself against deliberate exploitation, but it also converts accidents into permanent hostility. A strategy that never retaliates invites exploitation. Between those extremes lie conditional rules that punish enough to deter abuse, yet leave a path back to cooperation. Their success supports a broader philosophical claim. Rational cooperation is less a fixed character trait than a well-designed pattern of response over time.\n\nThe argument proceeds in three steps. First, the theoretical background separates one-shot dominance from repeated interaction. It also explains why the shadow of the future, discounting and error correction matter. Second, a transparent tournament compares nine familiar strategies under three noise levels. The tournament is not presented as a census of human behaviour. It is a controlled model in which the consequences of different response rules can be inspected exactly. Third, the results are used to discuss trust, punishment, exploitation and institutional design.\n\nThree distinctions guide the discussion. Cooperation is an action, not a motive; a selfish agent may cooperate for prudential reasons. Trust is an expectation, not a guarantee; conditional strategies can cooperate while remaining ready to retaliate. Forgiveness, finally, is a decision rule for restoring cooperation after a breach. It does not require forgetting the breach, excusing it or denying that a sanction was deserved. These distinctions prevent a common equivocation. Evidence that conditional cooperation pays does not prove that agents are altruistic, just as evidence that defection pays once does not prove that defection is rational over a relationship.\n\nThe contribution is both conceptual and computational. Conceptually, the article treats noise as a first-order problem for theories of reciprocity, not as a technical footnote. Computationally, it reports exact strategy scores, cooperation rates and pairwise outcomes under a stated protocol. The aim is a new framework for judging cooperative norms: ask not only whether a norm rewards cooperation, but also how it behaves after misunderstanding. A norm that works only when nobody errs is fragile. A norm that survives error without surrendering to exploitation has a stronger claim to rationality.\n\nConsider a supplier who delivers late once after years of reliability. A buyer who cancels the contract immediately may deter future lateness, but also loses a valuable relationship and must search for a replacement. A buyer who ignores every delay invites drift, because the supplier learns that deadlines carry no cost. Most competent managers do neither. They ask what happened, impose a proportionate consequence and watch whether the failure repeats. That ordinary practice already contains the logic this article formalises. It treats a breach as evidence to be weighed, not as a verdict that settles everything at once.\n\nThe same structure appears wherever cooperation is valuable and monitoring is imperfect. Colleagues share credit, neighbours maintain common spaces, states observe treaties and research teams share data. In each case, apparent defection may be deliberate, accidental or merely perceived. A norm for such settings must solve two problems simultaneously. It must make deliberate exploitation unprofitable, and it must avoid destroying cooperation through false alarms. Theories that discuss only deterrence solve the first problem and ignore the second. Theories that discuss only trust solve neither reliably.\n\nPhilosophers have often framed the issue as a contest between egoism and altruism. That framing is too coarse for repeated interaction. A conditional cooperator may care only about personal payoff and still sustain mutual benefit for decades. An altruist who never retaliates may unintentionally subsidise exploitation and thereby reduce total welfare. Motive and outcome can therefore come apart in both directions. Judging cooperative norms requires attention to incentives, information and error, not only to the purity of the agents who follow them.\n\nThere is also a question about what punishment is for. Retaliation in the model is not revenge and carries no expressive meaning. It is a signal that defection changes future treatment, together with a cost that makes defection less attractive. Once that function is clear, proportionality becomes a design variable rather than a moral afterthought. Too little response fails to deter. Too much response, especially permanent response, wastes the relationship and magnifies accidents. The interesting philosophical territory lies between indulgence and vendetta."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "In the one-shot prisoner's dilemma, each player chooses cooperate or defect. The standard payoffs used here are temptation 5, reward 3, punishment 1 and sucker 0. If the other cooperates, defection yields 5 rather than 3. If the other defects, defection yields 1 rather than 0. Defection therefore dominates in a single encounter with no future consequences. Mutual defection is the Nash equilibrium, even though both players would prefer mutual cooperation. The paradox is not that players are stupid. Each follows a locally dominant rule, and the pair reaches a collectively inferior result.\n\nRepetition changes the object of choice. Players no longer choose only an isolated act; they choose a strategy, a rule mapping histories into actions. Axelrod and Hamilton's analysis showed how reciprocity can emerge and resist invasion when interactions are likely to continue [1]. Nowak later placed direct reciprocity among five general mechanisms for the evolution of cooperation, alongside kin selection, indirect reciprocity, network reciprocity and group selection [2]. Direct reciprocity is the mechanism examined here. It requires repeated encounters, some memory of past conduct and a future valuable enough to discipline present temptation.\n\nThe discount factor expresses that future value. Suppose mutual cooperation yields 3 each round, while a defection yields 5 once and then triggers mutual defection at 1 per round. Cooperation is worthwhile when the discounted stream from cooperation is at least the stream from defecting. With the present payoffs, the threshold discount factor is one half. Below that threshold, the future is too weak to deter a grab. Above it, even a purely self-interested player can rationally preserve the relationship. The philosophical lesson is conditional, not magical. Repetition helps only when tomorrow matters enough.\n\nTit for tat is the best-known conditional rule. It cooperates first and then copies the partner's previous move. Its virtues are clarity, niceness, retaliation and forgiveness after the partner returns to cooperation [1]. Yet tit for tat has a known weakness under noise. If one player accidentally defects, the other retaliates. The first player then copies that retaliation, and the pair can alternate or lock into mutual defection. Each response is locally intelligible, but the sequence punishes an accident long after its cause has passed. Error correction therefore requires more than copying.\n\nWin-stay, lose-shift offers a different logic. It repeats its previous move after a good outcome and switches after a poor one. Nowak and Sigmund showed that this rule can outperform tit for tat, especially when errors occur [3]. Against itself, an accidental defection can be repaired quickly, because the exploited player shifts while the accidental defector stays, restoring the roles needed for cooperation. The rule also exploits unconditional cooperators, however, since repeated defection keeps paying 5 and therefore counts as winning. Error correction and exploitation can thus travel together in the same strategy.\n\nGenerosity softens retaliation probabilistically. A generous tit-for-tat player sometimes cooperates after the partner defects. Tit for two tats requires two consecutive defections before retaliating. Both rules accept a small risk of being exploited in exchange for avoiding feuds caused by isolated mistakes. Later theory sharpened the design problem. Press and Dyson found zero-determinant strategies that can enforce linear relations between scores, including extortionate ones [4]. Stewart and Plotkin then showed that generosity can be evolutionarily favoured over extortion when strategies compete in populations [5]. Winning a pair is not the same as thriving in a community.\n\nMemory length also matters. Hilbe and colleagues argued that robust cooperative strategies should be mutually cooperative, able to correct errors and sufficiently retaliating [6]. Their memory-n analysis found a distinctive class of all-or-none strategies containing win-stay, lose-shift as a special case [6]. Hilbe, Simsa, Chatterjee and Nowak further showed that cooperation is easier when present conduct affects the future state of the interaction itself, as in stochastic games [7]. Institutions often create exactly that dependence. A shared resource, a reputation record or a continuing contract makes today's defection shrink tomorrow's opportunities.\n\nRecent work extends these ideas to alternating moves and memory constraints. Park, Nowak and Hilbe characterised cooperative equilibria when players take turns rather than move simultaneously [8]. That setting resembles conversation, care work and many negotiations, where reciprocity is sequential rather than synchronised. The general point survives the change of timing. Cooperation needs a response rule that is legible to the partner, costly enough to deter abuse and flexible enough to recover from error. No single slogan, neither always trust nor never forgive, satisfies all three demands.\n\nPhilosophically, the debate concerns the meaning of rationality under interdependence. A narrow account treats each choice as if the partner's future behaviour were fixed. A strategic account recognises that one's own policy helps determine that behaviour. Conditional cooperation is therefore not a compromise between rationality and morality. It is what rationality looks like when actions have reputational and relational consequences. The remaining question is empirical within the model: which conditional rules actually deliver that promise when noise, exploiters and unconditional cooperators are all present?\n\nA further complication is that strategies are evaluated in populations, not only in pairs. A rule that beats each opponent head to head may still do badly if it destroys the cooperative environment on which its own earnings depend. Conversely, a rule that never beats its partner may earn the highest total by eliciting cooperation from everyone it meets. Tit for tat illustrates the second pattern: it does not outscore its partner in the deterministic audit, yet it ranks near the top overall. The distinction between relative victory and absolute success is central to the ethics of reciprocity. A norm can be non-exploitative and still be highly advantageous.\n\nReputation extends the same logic beyond the pair. When third parties observe conduct, defection can cost future partners as well as the present one. That strengthens deterrence, but it also raises the stakes of false accusation. A public record that never expires is the social equivalent of grim trigger. It may deter deliberate abuse, yet it converts one disputed incident into permanent exclusion. Systems of credit, professional discipline and online ratings all face this trade-off. Their design choices about expiry, appeal and context are choices about how much noise a society is willing to tolerate before punishment becomes self-defeating.\n\nCommunication changes the game again. Apology can separate accident from intent, compensation can repair the loss, and explanation can prevent recurrence. None of those tools appears in the bare model, where only moves are observed. Their absence is instructive. Even without language, behavioural forgiveness has measurable value. With language, agents should be able to do better, because they can condition restoration on acknowledgment and repair rather than on the mere passage of rounds. The model therefore supplies a floor for forgiving design, not a ceiling.\n\nExit and partner choice provide another margin of adjustment. If cooperators can leave exploiters and assort with one another, unconditional cooperation becomes less vulnerable and retaliation less necessary. If exit is impossible, as in some families, workplaces and geopolitical neighbourhoods, response rules carry the whole burden. Institutional analysis should therefore ask which margins are available before prescribing a norm. Forgiveness matters most where relationships are valuable, repeated and hard to replace, and where errors are common enough that permanent punishment would eventually consume everyone."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a seeded computational tournament combined with conceptual analysis. Nine strategies were selected to span the main response logics discussed in the literature. Always cooperate and always defect provide unconditional baselines. Tit for tat copies the partner's previous move. Suspicious tit for tat begins with defection and then copies. Grim trigger cooperates until the first partner defection and then defects forever. Tit for two tats retaliates only after two consecutive partner defections. Win-stay, lose-shift repeats a move after scoring at least 3 and switches after scoring below 3. Generous tit for tat forgives a defection with probability one third. Random cooperates or defects with equal probability [1][3][6].\n\nEvery ordered pair of strategies, including self-play, played 200 rounds. Each pairing was repeated 20 times at each noise level, giving 1,620 matches and 324,000 rounds per noise level. Payoffs were temptation 5, reward 3, punishment 1 and sucker 0. Noise meant implementation error: after a strategy chose its intended move, that move was flipped with probability 0, 1 or 5 percent. Both players could err in the same round. The random seed was fixed at 20261226, with deterministic offsets by pairing, repetition and noise level, so the census can be regenerated exactly from this protocol.\n\nTwo outcome measures were recorded for each strategy. The first was mean payoff per round across all appearances, counting play as both first and second player. The second was the percentage of rounds in which the strategy actually cooperated after noise was applied. Mean payoff measures success in the tournament ecology. Cooperation rate measures how much cooperative conduct a rule sustains or elicits. The distinction matters because a strategy can score well by exploiting cooperators while contributing little cooperation itself. Always defect is the clearest example, although the results show that its exploitation is limited by retaliators.\n\nA separate deterministic pairwise check recorded exact 200-round scores among the seven non-random, non-generous strategies without noise. That check serves as an audit trail for the tournament averages. It reveals, for instance, how much a defector extracts from an unconditional cooperator and how quickly retaliation caps that gain. It also exposes the cost of suspicion. A strategy that opens with defection may protect itself, but it can provoke retaliation from partners who would otherwise have cooperated from the start.\n\nThe analysis criteria were fixed before interpretation. A strategy was judged robust if it ranked near the top at all three noise levels rather than only in the error-free case. Forgiveness was judged valuable if forgiving rules outperformed stricter retaliators as noise rose. Exploitation was assessed by comparing unconditional cooperation and defection across noise levels and by inspecting pairwise scores. These criteria follow the theoretical requirements of mutual cooperation, error correction and sufficient retaliation proposed by Hilbe and colleagues [6]. They also reflect the population perspective emphasised by Stewart and Plotkin [5].\n\nSeveral limitations are explicit. The tournament gives every strategy equal frequency, which no real population does. Payoffs are fixed, symmetric and known. Players cannot communicate, apologise, compensate, exit or choose partners. Noise is independent and memoryless, unlike real misunderstanding, which is often correlated with stress or ambiguity. The model therefore cannot prove how humans behave. Its purpose is narrower and stronger: to isolate what different response rules do when everything else is held constant. Philosophical conclusions are drawn only at that level, about the structure of conditional rationality and the design of forgiving norms.\n\nThe choice of 200 rounds deserves comment. Short matches reward opening exploitation because there is little future in which to punish it. Very long matches allow conditional strategies to recover their initial costs and reveal their steady behaviour. Two hundred rounds is long enough for retaliation, forgiveness and error correction to matter, while remaining computationally transparent. It also mirrors the theoretical point about discounting: when the horizon is long and known, the future disciplines the present. A known final round would create an endgame problem in strategic play, but these are fixed rules rather than backward-inducing agents, so no endgame defection was programmed.\n\nEqual frequency is a deliberate simplification with a known bias. It exposes every strategy to every other strategy, including rare types such as unconditional cooperators and random players. In an evolving population, successful rules would become more common and unsuccessful rules would disappear, changing the averages. The tournament should therefore be read as a comparative audit of response logics in a fixed ecology. It answers the question: if all these types are present, which rules cope best with noise and exploitation? It does not answer which rule would fixate under selection, although the literature on generosity and extortion bears on that further question [5].\n\nNoise was modelled as implementation error rather than misperception. The distinction matters in richer settings. Implementation error means a player intends cooperation but defects. Misperception means a player cooperates but is seen to defect. In the bare model both produce the same observed history, so the strategic consequences coincide. In human settings they differ, because apology and evidence can correct misperception more readily than they can undo a harmful act. The present results thus apply most directly to observed conduct, whatever its cause. They show why response rules should not treat every observed defection as proof of hostile intent.\n\nRepetition counts were chosen to stabilise the stochastic strategies. Generous tit for tat and random play introduce variance, as does noise itself. Twenty repetitions of each ordered pairing average over that variance while keeping the protocol easy to reproduce. No attempt was made to optimise strategy parameters, such as the generosity probability or the number of defections tolerated. Optimisation would answer a different question and would risk overfitting to this ecology. The aim was to compare recognisable rules at their standard settings and to trace how their ranking changes as error increases."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that forgiving conditional strategies lead at every noise level. Without noise, tit for two tats scores 2.648 points per round, tit for tat 2.639 and generous tit for tat 2.626. Grim trigger scores 2.552 and win-stay, lose-shift 2.527. Always cooperate reaches 2.494, random 2.223, suspicious tit for tat 2.087 and always defect only 2.043. The ranking already refutes a simple identification of rationality with defection. In this ecology, the unconditional defector finishes last, because most partners retaliate and mutual defection pays only 1 per round [1][2].\n\nNoise reshuffles the middle of the table but not its lesson. At 1 percent noise, tit for two tats scores 2.409, generous tit for tat 2.403 and win-stay, lose-shift 2.339, ahead of tit for tat at 2.312. At 5 percent noise, tit for two tats still leads with 2.287, followed by win-stay, lose-shift at 2.271, generous tit for tat at 2.264 and tit for tat at 2.252. The three most forgiving or error-correcting rules occupy the top places under heavy noise. That pattern supports the claim that forgiveness is functional, not merely merciful [3][6].\n\nGrim trigger shows the opposite trajectory. It begins respectably at 2.552 without noise, but falls to 2.183 at 1 percent noise and 2.188 at 5 percent. Its cooperation rate collapses from 66.9 percent to 22.9 percent and then 9.5 percent. The mechanism is transparent. A single flipped move, whether by grim trigger's partner or in the partner's perception of the exchange, ends cooperation for the remaining rounds. Permanent punishment is an excellent deterrent in a world without accidents. In a noisy world it manufactures the very hostility it was meant to prevent.\n\nTit for tat degrades more gracefully, but still visibly. Its score falls from 2.639 to 2.312 at 1 percent noise and 2.252 at 5 percent. Its cooperation rate drops from 77.9 percent to 59.6 and 54.6 percent. Copying is clear and fair, yet it transmits errors back and forth. Tit for two tats, by contrast, keeps cooperation at 86.1, 76.6 and 72.0 percent across the three noise levels. Waiting for a second defection filters isolated accidents while still answering a pattern. The difference between an incident and a pattern is therefore strategically decisive.\n\nWin-stay, lose-shift illustrates a more ambiguous virtue. Its cooperation rate falls from 81.5 percent without noise to 62.4 at 1 percent and 56.5 at 5 percent, yet its score remains high under noise. Part of that success is genuine error correction against conditional partners. Part is exploitation: in the deterministic pairwise check, win-stay, lose-shift scores 600 against tit for tat and grim trigger, but always defect scores 600 against it, because after being exploited it shifts into cooperation again. A rule can be admirable at repairing mutual cooperation and still be vulnerable to a determined exploiter [3].\n\nUnconditional cooperation is the mirror image. Without noise it scores 2.494, surprisingly close to the leaders, because many partners reciprocate its openness. Under 5 percent noise it falls to 2.020, the lowest score in the field, even while cooperating in 95.1 percent of rounds. Openness creates value for others but does not protect the cooperator. Always defect moves in the opposite direction, rising slightly from 2.043 to 2.167 as noise gives it accidental cooperation to exploit and disrupts retaliation. Noise thus subsidises defection and taxes innocence. Institutions that ignore that asymmetry will misread its effects as moral failure.\n\nThe pairwise audit clarifies where value is created and destroyed. Always defect extracts 1,000 points from always cooperate over 200 rounds, while the cooperator receives 0. Against tit for tat, however, always defect receives only 204, and tit for tat receives 199. Retaliation does not make the retaliator rich; it makes exploitation unprofitable. Tit for two tats receives 198 against always defect and concedes 208, a small insurance premium for its superior performance elsewhere. Suspicious tit for tat receives only 500 against tit for tat, because its opening defection starts a costly exchange. Distrust, like trust, has a price.\n\nThese findings speak to three philosophical debates. First, they weaken the claim that rational agents must defect whenever defection dominates in a single round. Once strategies rather than isolated acts are the unit of choice, conditional cooperation can be the rational policy [1][2]. Second, they complicate virtue ethics readings of reciprocity. The best rules are not the most trusting or the most punitive, but those that combine a cooperative opening, proportionate response and repair. Third, they inform institutional design. Audit systems, graduated sanctions and appeal procedures are social versions of tit for two tats: they distinguish error from pattern before imposing the full penalty.\n\nThe extortion literature adds a warning. Press and Dyson showed that a player can unilaterally enforce a favourable score relation [4]. If success meant only beating the partner, extortion would look rational. Stewart and Plotkin's population result points the other way: generous strategies can outcompete extortionate ones because they generate more total value with the partners they meet [5]. The tournament supports that distinction. Always defect wins its pair against always cooperate by 1,000 to 0, yet finishes last overall. A philosophy of cooperation should therefore evaluate rules by the ecology they create, not only by the duels they win.\n\nSeveral objections deserve answers. One is that the tournament ecology is artificial, with equal frequencies and fixed payoffs. That is true, and the method section states it plainly. But artificiality is also the point: holding the ecology fixed isolates the effect of the response rule. Another objection is that human forgiveness involves apology, compensation and narrative repair, none of which the model contains. The model shows only that even bare behavioural forgiveness, without any inner change, has strategic value. Richer human practices should be able to do at least as well, because they add information about intent.\n\nA third objection concerns partner choice. In many settings agents can leave exploiters and seek cooperators, which would raise the return to openness and lower the need for retaliation. Recent work on alternating interactions likewise shows that timing and memory constraints change which rules succeed [8]. Those extensions strengthen rather than weaken the central claim. Cooperation is sustained by a bundle of conditions: future value, memory, legible responses, error correction and, where possible, exit or reputation. Remove the bundle and defection returns. Maintain it and cooperation needs no saints.\n\nThe practical upshot is a design test for norms and institutions. Does the rule start cooperatively? Does it answer a first breach proportionately rather than catastrophically? Does it escalate when breaches form a pattern? Does it allow a clear route back after repair? Does it make the future valuable enough that preserving the relationship beats grabbing today? The tournament suggests that norms passing those tests outperform both naive trust and permanent punishment. That is evidence for a modest but consequential conclusion: forgiveness, properly structured, is a technology of rationality.\n\nThe cooperation rates add a second dimension to the scores. Generous tit for tat cooperates most among conditional rules without noise, at 88.7 percent, and still cooperates 72.9 percent of the time at 5 percent noise. Tit for two tats is close behind. Grim trigger, by contrast, ends up cooperating only 9.5 percent of the time under heavy noise, barely above the accidental cooperation of always defect. A norm that produces so little cooperation has failed at its stated purpose, even if its deterrent logic looked impeccable in advance. Evaluating rules by cooperation sustained, not only by points earned, exposes that failure clearly.\n\nRandom play provides a useful baseline for interpreting the noise results. It scores about 2.22 at every noise level, because noise merely reshuffles an already random policy. At 5 percent noise, several sophisticated strategies score only slightly above random, which shows how destructive heavy error is. Yet the forgiving rules remain above it, while unconditional cooperation falls below it. The ordering under noise is therefore informative even when absolute scores compress. Error does not make all rules equal. It rewards rules that filter accidents and punishes rules that either ignore defection or overreact to it.\n\nSuspicious tit for tat deserves separate attention because it embodies a common-sense precaution: defect first, then reciprocate. Without noise it scores only 2.087, far below tit for tat, because its opening defection provokes retaliation from conditional partners and forfeits mutual cooperation. Under noise its score rises to 2.228, since accidents blur the distinction between suspicious and trusting openings. The lesson is not that caution is foolish. It is that opening hostility is itself a move with consequences. A defensive posture can create the very evidence that seems to justify it, a pattern familiar from arms races and workplace distrust.\n\nThe results also clarify the difference between deterrence and revenge. Retaliation by tit for tat costs the retaliator something: against always defect it earns 199 rather than the 200 it would earn by defecting throughout, and far less than the 600 available from mutual cooperation. Its value lies in changing the partner's incentives and protecting future rounds. When retaliation continues after it can no longer teach or deter, as with grim trigger after an accident, it becomes pure loss. Proportionate response is therefore not leniency. It is retaliation kept to the amount that serves its function.\n\nFor institutional design, the analogy with graduated sanctions is direct. A first breach triggers a warning or a small penalty. Repeated breaches trigger escalating consequences. Compliance restores good standing. Such systems are sometimes criticised as bureaucratic, but the tournament suggests they encode a rational response to noisy monitoring. They also preserve legitimacy, because participants can see that accidents are distinguished from patterns. Legitimacy is not modelled here, yet it plausibly reinforces the behavioural mechanism: people cooperate more readily under rules they regard as fair and corrigible.\n\nFinally, the findings caution against moralising observed defection rates. When noise rises, cooperation falls even though no strategy changes its intentions. An observer who attributed the decline to growing selfishness would be wrong. The same caution applies to organisations and societies. Missed deliveries, late payments and broken agreements may reflect capacity, ambiguity or error rather than character. A wise response rule investigates before it condemns, punishes patterns rather than incidents and keeps a route back open. That is not softness. On the evidence of this model, it is how cooperation survives contact with reality."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Cooperation without saints is possible, but it is not automatic. The repeated prisoner's dilemma shows why. In a single encounter, defection dominates and mutual defection follows. Across a continuing relationship, conditional reciprocity changes the incentives. A cooperative opening invites mutual gain. Retaliation makes exploitation unprofitable. Forgiveness prevents accidents from becoming permanent feuds. The seeded tournament reported here found that forgiving conditional strategies, above all tit for two tats, led the field at 0, 1 and 5 percent noise. Grim trigger collapsed as noise rose, unconditional cooperation was exploited, and unconditional defection finished last without noise despite winning its easiest duel.\n\nThe philosophical contribution is to relocate forgiveness inside rationality rather than outside it. Forgiveness in this account is not forgetting, excusing or trusting blindly. It is a structured willingness to restore cooperation after an isolated breach, while still escalating against a pattern. That structure distinguishes error from intent and incident from character. It also explains why proportionate sanctions, appeal procedures and graduated responses are not bureaucratic softness. They are error-correction devices for social life, protecting valuable relationships from both exploitation and misunderstanding.\n\nThe conclusion has limits. The model fixes payoffs, frequencies and partner assignment, and it excludes communication, apology, compensation and exit. Human cooperation is richer and messier than any nine-strategy tournament. Yet the model isolates a mechanism that richer accounts must respect. Where the future matters, memory is available and responses are legible, conditional cooperation can be rational for self-interested agents. Where noise is present, the most rational rules are those that punish patterns rather than accidents.\n\nThat result reframes the original dilemma. The question is not whether rational agents cooperate or defect in the abstract. The question is which response rule they adopt, what ecology that rule creates and how it behaves when something goes wrong. Judged by that standard, the winning policy is neither innocence nor suspicion. It is disciplined openness: cooperate first, answer defection, forgive isolated errors and keep the future worth preserving. Cooperation then appears not as the opposite of self-interest, but as one of its most durable forms.\n\nThree practical tests follow from the analysis. First, examine the opening move: norms that begin with suspicion often manufacture conflict, while a cooperative opening invites reciprocity without surrendering protection. Second, examine the response to a first breach: if one accident ends the relationship, the norm is fragile wherever monitoring is imperfect. Third, examine the route back: if compliance after a breach cannot restore good standing, punishment has stopped teaching and started merely excluding. A cooperative order that passes those tests can be firm without being vindictive and forgiving without being naive.\n\nThe deeper point concerns how rationality should be understood among interdependent agents. Choosing a strategy is choosing a pattern of future responses, and that pattern shapes what others rationally do. Conditional cooperation exploits that fact for mutual gain. It does not ask agents to ignore their interests. It asks them to pursue those interests over the whole relationship, with memory, proportion and repair. On that understanding, forgiveness is not the opposite of accountability. It is accountability designed for a world in which even well-intentioned agents sometimes fail.\n\nOne more consideration concerns the ethics of retaliation itself. A conditional cooperator deliberately imposes a cost on a defector, and that cost can look like punishment in the moral sense. The model justifies it instrumentally: retaliation protects future cooperation and deters exploitation. But instrumental justification has limits. Retaliation should be proportionate, predictable and reversible, and it should stop when the partner returns to cooperation. Those constraints are not decorations on the strategy; they are what distinguish a cooperative norm from a feud. Tit for two tats embodies them better than grim trigger precisely because it waits, measures and leaves room for repair.\n\nThere is also a lesson about self-knowledge. Agents rarely know whether they are facing a defector, an accident or their own misreading. A forgiving rule is an admission of that uncertainty built into conduct. It treats the first breach as weak evidence and the repeated breach as strong evidence, updating response as the pattern clarifies. That Bayesian spirit, even without explicit probabilities, is a mark of practical wisdom. Certainty is expensive in noisy relationships, and rules that pretend to it, whether by trusting completely or punishing permanently, pay for the pretence.\n\nThe broader hope is institutional. Workplaces, platforms, treaties and communities can be designed so that conditional cooperation is easy and exploitation is unprofitable: clear expectations, visible conduct, graduated consequences and honoured routes back. Where those conditions hold, people need not choose between being good and being rational. The repeated prisoner's dilemma, properly understood, shows that the choice was never necessary. It shows instead how much depends on the rules within which rational agents meet, err and begin again."
+    }
+  ],
+  "slug": "repeated-prisoners-dilemma-conditional-cooperation-noise-forgiveness-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Mean payoff per round and cooperation rate by strategy at implementation noise of 0, 1 and 5 percent. Nine strategies, every ordered pairing including self-play, 200 rounds per match, 20 repetitions per pairing and noise level, payoffs temptation 5, reward 3, punishment 1, sucker 0.",
+      "rows": [
+        [
+          "Strategy",
+          "Score 0%",
+          "Coop. 0%",
+          "Score 1%",
+          "Coop. 1%",
+          "Score 5%",
+          "Coop. 5%"
+        ],
+        [
+          "Tit for two tats",
+          "2.648",
+          "86.1",
+          "2.409",
+          "76.6",
+          "2.287",
+          "72.0"
+        ],
+        [
+          "Tit for tat",
+          "2.639",
+          "77.9",
+          "2.312",
+          "59.6",
+          "2.252",
+          "54.6"
+        ],
+        [
+          "Generous tit for tat",
+          "2.626",
+          "88.7",
+          "2.403",
+          "80.7",
+          "2.264",
+          "72.9"
+        ],
+        [
+          "Grim trigger",
+          "2.552",
+          "66.9",
+          "2.183",
+          "22.9",
+          "2.188",
+          "9.5"
+        ],
+        [
+          "Win-stay, lose-shift",
+          "2.527",
+          "81.5",
+          "2.339",
+          "62.4",
+          "2.271",
+          "56.5"
+        ],
+        [
+          "Always cooperate",
+          "2.494",
+          "100.0",
+          "2.186",
+          "99.0",
+          "2.020",
+          "95.1"
+        ],
+        [
+          "Random",
+          "2.223",
+          "49.6",
+          "2.216",
+          "50.1",
+          "2.228",
+          "50.1"
+        ],
+        [
+          "Suspicious tit for tat",
+          "2.087",
+          "47.9",
+          "2.189",
+          "52.6",
+          "2.228",
+          "52.5"
+        ],
+        [
+          "Always defect",
+          "2.043",
+          "0.0",
+          "2.075",
+          "1.0",
+          "2.167",
+          "5.1"
+        ]
+      ],
+      "source": "Seeded tournament computed for this study (seed 20261226); protocol stated in the Method section."
+    },
+    {
+      "caption": "Table 2. Exact deterministic 200-round scores without noise: row strategy score against column strategy. Unconditional defection extracts 1000 from unconditional cooperation but only 204 from tit for tat, showing how retaliation caps exploitation.",
+      "rows": [
+        [
+          "Row vs column",
+          "Always C",
+          "Always D",
+          "Tit for tat",
+          "Suspicious TFT",
+          "Grim",
+          "Tit for two",
+          "Win-stay"
+        ],
+        [
+          "Always cooperate",
+          "600",
+          "0",
+          "600",
+          "597",
+          "600",
+          "600",
+          "600"
+        ],
+        [
+          "Always defect",
+          "1000",
+          "200",
+          "204",
+          "200",
+          "204",
+          "208",
+          "600"
+        ],
+        [
+          "Tit for tat",
+          "600",
+          "199",
+          "600",
+          "500",
+          "600",
+          "600",
+          "600"
+        ],
+        [
+          "Suspicious tit for tat",
+          "602",
+          "200",
+          "500",
+          "200",
+          "203",
+          "602",
+          "401"
+        ],
+        [
+          "Grim trigger",
+          "600",
+          "199",
+          "600",
+          "203",
+          "600",
+          "600",
+          "600"
+        ],
+        [
+          "Tit for two tats",
+          "600",
+          "198",
+          "600",
+          "597",
+          "600",
+          "600",
+          "600"
+        ],
+        [
+          "Win-stay, lose-shift",
+          "600",
+          "100",
+          "600",
+          "401",
+          "600",
+          "600",
+          "600"
+        ]
+      ],
+      "source": "Deterministic pairwise audit computed for this study; same payoffs as Table 1."
+    }
+  ],
+  "title": "Cooperation without saints: conditional reciprocity, noise and forgiveness in the repeated prisoner's dilemma"
+}
