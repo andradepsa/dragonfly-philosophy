@@ -1,75 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "hobbes-leviathan-authorization-representation-sovereignty-philosophy",
-      "title": "Authorisation without consent: representation and sovereignty in Hobbes",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:03:00Z",
-      "published_long": "27 December 2026, 00:03 UTC (GMT)",
-      "abstract": "The objective of this article is to ask what work authorisation can do in Hobbes once literal consent is abandoned. The method is close textual analysis of Leviathan joined to structured comparison of major interpretations and five hard cases. The results show that authorisation explains public personhood, grounds obedience and supplies a standard of representation. Taxation for common security fits that standard, conscription and censorship fit only under necessity, and capital punishment reveals an inalienable right. Predatory rule fails representation because it defeats the security for which sovereignty was created. The conclusion is therefore that authorisation is a standard of representation, not a blank cheque for power. This article contributes an original separation of consent, representation and obedience, and shows how Hobbes contains materials for criticising the absolutism he defended. Taxation, conscription, capital punishment, censorship and predatory rule are examined in turn, because each presses a different joint in the theory. The analysis also explains why constitutional institutions that judge representatives answer a difficulty Hobbes left unresolved, without denying his insight that private judgement about every command dissolves public authority.",
-      "keywords": [
-        "Hobbes",
-        "authorisation",
-        "representation",
-        "sovereignty",
-        "social contract",
-        "obedience"
-      ],
-      "code": "Os4QDJ2g81e9"
-    },
-    {
-      "slug": "toleration-disagreement-coexistence-public-reason-philosophy",
-      "title": "Toleration as principled restraint: disagreement, recognition and the limits of coexistence",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:54:00Z",
-      "published_long": "26 December 2026, 23:54 UTC (GMT)",
-      "abstract": "The objective of this study is to explain toleration as principled restraint joined to recognition, rather than as indifference, mere permission or unlimited acceptance. The problem is that toleration is praised as a civic virtue while its limits remain contested: a society that tolerates everything may fail to protect the conditions that make toleration possible. The method compares eight constructed cases, including minority worship, blasphemous art, a hateful rally, conscientious objection in healthcare, curriculum opt-outs, plural marriage, extremist ballot access and minority-language signage. Cases are scored for objection, power to interfere, restraint, quality of justification, reciprocity and risk of harm. The results show that genuine toleration requires all of the first five features in some degree. Indifference lacks objection, permission lacks recognition, and coerced coexistence lacks principled restraint. Limits are justified not by offence alone but by credible threats to equal citizenship, bodily security and the reciprocal terms of public life. The conclusion contributes a discriminating account for plural societies. Toleration is strongest when citizens and institutions can say what they oppose, why they nevertheless refrain from suppression, and where restraint would become complicity.",
-      "keywords": [
-        "toleration",
-        "disagreement",
-        "recognition",
-        "public reason",
-        "pluralism",
-        "equal citizenship"
-      ],
-      "code": "cJoFHkAdyvxW"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "dam-progress-flooded-cemetery-riverside-memory-veto-audit-philosophy.json",
-      "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'dam-progress-flooded-cemetery-riverside-community-philosophy-review' title 'Dam Progress and a Flooded Cemetery: Energy, Memory, and Justice for Riverside Communities' (title word overlap 56%/38%, must be under 40%; shared words: ['cemetery', 'dam', 'memory', 'progress', 'riverside']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dam-progress-flooded-cemetery-riverside-memory-veto-audit-philosophy | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'dam-progress-flooded-cemetery-riverside-community-philosophy-review' title 'Dam Progress and a Flooded Cemetery: Energy, Memory, and Justice for Riverside Communities' (title word overlap 56%/38%, must be under 40%; shared words: ['cemetery', 'dam', 'memory', 'progress', 'riverside']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "mill-harm-principle-offense-legal-moralism-philosophy.json",
-      "reasons": [
-        "theme already published or too similar to published 'mill-liberty-harm-principle-and-free-expression' title 'Mill, Liberty, and the Harm Principle: Free Expression Without Offence-Based Censorship' (title word overlap 50%/29%, must be under 40%; shared words: ['harm', 'mill', 'offence', 'principle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'mill-harm-principle-and-seatbelt-laws-for-competent-adults' title 'Mill harm principle and seatbelt laws for competent adults' (title word overlap 43%/25%, must be under 40%; shared words: ['harm', 'mill', 'principle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mill-harm-principle-offense-legal-moralism-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'mill-liberty-harm-principle-and-free-expression' title 'Mill, Liberty, and the Harm Principle: Free Expression Without Offence-Based Censorship' (title word overlap 50%/29%, must be under 40%; shared words: ['harm', 'mill', 'offence', 'principle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'mill-harm-principle-and-seatbelt-laws-for-competent-adults' title 'Mill harm principle and seatbelt laws for competent adults' (title word overlap 43%/25%, must be under 40%; shared words: ['harm', 'mill', 'principle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 168626,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Os4QDJ2g81e9",
-    "Dragonfly-cJoFHkAdyvxW"
-  ]
+  "code_check": []
 }
