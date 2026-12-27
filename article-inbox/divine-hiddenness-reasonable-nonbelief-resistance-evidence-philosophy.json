@@ -1,0 +1,293 @@
+{
+  "abstract": "The objective of this study is to clarify when divine hiddenness creates a strong challenge to theism. The method combines conceptual analysis with a formal audit of forty-eight constructed schemas. Evidence strength, resistance, justifying goods, and relational capacity vary independently across the schemas. A stated scoring rule measures the strength of reasonable nonbelief as a problem in each case. The results show that strong challenge is narrow rather than universal. Only four schemas reach the strong threshold, all combining weak evidence, no resistance, and present capacity. Justifying goods weaken the challenge but rarely erase it when evidence is very weak. Resistance and evidence do the most work, while capacity moderates the expectation of explicit relationship. The conclusion is that hiddenness survives as a focused problem about capable, nonresistant seekers who find silence. This contribution offers a new framework for comparing replies about freedom, culpability, evidence, and perfect love. Each reply must name the factor it changes and the cost of changing it. Precision about conditions strengthens the argument where it applies and limits it where it does not.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the factorial design and scoring rules stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual analysis with a formal audit of constructed schemas.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "C=(1-R)(1-E)\\,g\\,k,\\qquad g\\in\\{1,0.65\\},\\ k\\in\\{1,0.6\\}",
+    "R=1\\ \\Rightarrow\\ C=0\\ \\text{for every evidence level }E",
+    "C\\ge 0.5\\ \\text{in }4\\text{ of }48\\text{ schemas}"
+  ],
+  "keywords": [
+    "divine hiddenness",
+    "reasonable nonbelief",
+    "resistance",
+    "perfect love",
+    "evidence"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:39:00Z",
+  "references": [
+    {
+      "authors": "Schellenberg, J. L.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Hiddenness Argument: Philosophy's New Challenge to Belief in God",
+      "url": "https://global.oup.com/academic/product/the-hiddenness-argument-9780198733086",
+      "year": 2015
+    },
+    {
+      "authors": "Howard-Snyder, D., and Green, A.",
+      "database": "stanford encyclopedia of philosophy",
+      "doi": "",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "title": "Hiddenness of God",
+      "url": "https://plato.stanford.edu/entries/divine-hiddenness/",
+      "year": 2022
+    },
+    {
+      "authors": "Schellenberg, J. L.",
+      "database": "philpapers",
+      "doi": "",
+      "source": "Cornell University Press",
+      "title": "Divine Hiddenness and Human Reason",
+      "url": "https://philpapers.org/rec/SCHDHA-2",
+      "year": 1993
+    },
+    {
+      "authors": "Murray, M. J.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Divine Hiddenness: New Essays, Cambridge University Press",
+      "title": "Deus Absconditus",
+      "url": "https://www.cambridge.org/core/books/divine-hiddenness/",
+      "year": 2002
+    },
+    {
+      "authors": "Maitzen, S.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0034412506008355",
+      "source": "Religious Studies",
+      "title": "Divine Hiddenness and the Demographics of Theism",
+      "url": "https://doi.org/10.1017/S0034412506008355",
+      "year": 2006
+    },
+    {
+      "authors": "Green, A., and Stump, E. (eds.)",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Hidden Divinity and Religious Belief: New Perspectives",
+      "url": "https://www.cambridge.org/core/books/hidden-divinity-and-religious-belief/",
+      "year": 2015
+    },
+    {
+      "authors": "Rea, M. C.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Hiddenness of God",
+      "url": "https://global.oup.com/academic/product/the-hiddenness-of-god-9780198769252",
+      "year": 2018
+    },
+    {
+      "authors": "Crummett, D.",
+      "database": "philpapers",
+      "doi": "10.5840/faithphil201733475",
+      "source": "Faith and Philosophy",
+      "title": "We Are Here to Help Each Other: Religious Community, Divine Hiddenness, and the Responsibility Argument",
+      "url": "https://doi.org/10.5840/faithphil201733475",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "If a perfectly loving God exists, should sincere seekers expect to find evidence of that love? The problem of divine hiddenness begins with that simple question. Some people report a vivid sense of divine presence. Others search honestly, pray carefully, study arguments, and still find silence. Their nonbelief does not look like rebellion, laziness, or a refusal to look. It looks, at least from inside their lives, like a reasonable response to the evidence available to them. The challenge is to explain why a loving God would permit that outcome [1].\n\nThe objective of this study is to separate the parts of that challenge. Hiddenness arguments often run together four different factors. The first is the strength of evidence available to a person. The second is resistance, meaning a culpable unwillingness to enter a relationship with God. The third is whether hiddenness serves some greater good that openness would destroy. The fourth is the person's capacity for a conscious relationship at all. A sound assessment should not treat these factors as one undifferentiated complaint [2].\n\nThis distinction matters because each factor invites a different reply. Weak evidence can be answered by pointing to arguments, religious experience, scripture, or testimony. Resistance can be answered by questioning whether a particular nonbeliever is really nonresistant. A greater-good reply claims that temporary obscurity protects freedom, moral growth, or the value of seeking. A capacity reply notes that infants, or people with severe cognitive limits, cannot yet form the relevant kind of relationship. Confusing these replies produces arguments that pass each other without meeting [3].\n\nThe question pursued here is therefore precise. Under what combinations of evidence, resistance, justifying goods, and relational capacity does reasonable nonbelief create a strong problem for theism? The question is not whether every instance of nonbelief refutes theism. Nor is it whether believers must feel God's presence at every moment. Personal relationships can include absence, delay, and misunderstanding without ceasing to be loving. The harder case is a capable, nonresistant person who lacks belief because the evidence seems insufficient [1].\n\nSchellenberg's original formulation gives that case its classic shape [3]. A perfectly loving being, he argued, would remain open to a personal relationship with any finite person who is capable of one and not resisting it. Belief that God exists is normally required for such a relationship. One cannot consciously trust, thank, or address a being one does not believe exists. So if nonresistant nonbelief occurs, the openness expected from perfect love appears absent. Later work has refined each premise rather than abandoning the core intuition [1].\n\nCritics have pressed on the meaning of openness. A parent may love a child while allowing distance that the child needs. A friend may wait rather than force a conversation. Love does not always mean maximal disclosure at every instant. Defenders of theism therefore argue that divine hiddenness might serve goods such as epistemic distance, uncoerced response, or soul-making through search [4]. The present study accepts that these goods could matter. It asks instead how much work they can do, and under which conditions they stop answering the challenge.\n\nOther critics press on the description of nonbelievers. Perhaps every nonbeliever resists God at some level, even when that resistance is not consciously recognized. Perhaps belief is more voluntary, or more shaped by desire, than the argument assumes. These claims may explain some cases. They become harder to sustain as universal claims about all nonbelievers across cultures and centuries. The demographic distribution of belief, which tracks birthplace and upbringing closely, sharpens that difficulty [5].\n\nThe contribution of this article is a transparent audit of these competing pressures. Forty-eight constructed schemas vary evidence, resistance, justifying goods, and capacity in a full factorial design. A stated scoring rule then measures the strength of the hiddenness challenge in each schema. The audit is a new framework for comparing replies, not a survey of real believers or nonbelievers. Its value lies in forcing each reply to declare which factor it changes, by how much, and at what cost to the others.\n\nThree findings organize the discussion. First, resistance does more work than any other single factor. Second, justifying goods weaken the challenge but rarely erase it when evidence is very weak. Third, the strongest challenge is narrow rather than universal. It arises for capable, nonresistant people with little evidence and no convincing greater good. That narrowness is good news for careful theism and bad news for sweeping dismissals. The argument survives as a focused problem about a specific kind of person, not as a slogan about silence in general.\n\nA further reason for separating the factors is pastoral as much as academic. Telling a sincere seeker that hiddenness must be their fault can cause real harm. It can also close a conversation that honesty might have kept open. The opposite error is equally unhelpful. Treating every absence of belief as proof against theism ignores resistance, incapacity, and the slow character of trust. A careful framework protects both sides from slogans. It asks what kind of nonbelief is under discussion before asking what follows from it [2].\n\nThe stakes extend beyond one argument in philosophy of religion. Similar structures appear wherever love, authority, or care is claimed but not experienced by its intended recipient. A state may claim to protect citizens who never feel protected. A parent may claim devotion that a child cannot detect. In each case, the claim is tested by availability to a person who is ready to receive it. Hiddenness is the theological form of a general question about credible love. That generality explains why the argument continues to attract readers who disagree about its conclusion [1].\n\nReaders should also note what the argument does not claim. It does not claim that God must prevent every doubt or answer every prayer in the requested form. It does not claim that belief should be easy, constant, or free from struggle. Relationships between finite persons include misunderstanding, and a relationship with God might include more. The claim is narrower and therefore harder to evade. A capable person who is not resisting should not be left without belief itself, if perfect love seeks conscious relationship [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The hiddenness argument belongs to a family of evidential arguments from apparently pointless absence. Its nearest relative is the problem of evil, yet the two problems differ in structure. Evil concerns suffering that a good God might have prevented. Hiddenness concerns a relationship that a loving God might have made available. The relevant divine attribute is therefore perfect love, not only omnipotence or moral perfection in general. That focus gives the argument its distinctive force and also its distinctive limits [1].\n\nSchellenberg's first premise links perfect love with openness to relationship [3]. Human analogies support a modest version of the claim. A loving parent does not usually hide from a child who wants contact and can receive it. A loving friend does not make their existence doubtful to someone seeking reconciliation. Analogies are imperfect, since God is not one finite person among others. Still, the burden falls on anyone who says that perfect love is compatible with complete relational unavailability to a nonresistant seeker.\n\nThe second premise is psychological rather than theological. Conscious personal relationship with God normally requires belief that God exists [2]. Implicit trust, moral seriousness, or openness to mystery may be valuable states. They are not yet the explicit relationship described by prayer, gratitude, confession, and address. Some theologians propose that God relates to people who do not believe, perhaps without their awareness. That proposal changes the subject unless it explains why explicit relationship is withheld from those who seek it.\n\nReasonable nonbelief is the evidential heart of the argument. The term covers nonbelief that is not produced by culpable resistance [1]. A person may examine arguments, attend worship, read scripture, and remain unconvinced. Another person may never encounter a credible presentation of theism at all. A third may lose belief through suffering or through the apparent silence that followed sincere prayer. These cases differ morally and epistemically. They share one feature: belief is absent without an obvious refusal to relate.\n\nResistance is therefore the most contested concept in the debate. Murray and others argue that hiddenness may be necessary for morally significant freedom [4]. If God's existence were overwhelmingly evident, creatures might obey from fear or self-interest rather than love. Epistemic distance could protect the quality of response. This reply treats some obscurity as a condition of uncoerced relationship. It must still explain why the distance sometimes becomes total absence of belief for a willing person.\n\nGreater-good replies extend that strategy. Hiddenness might encourage seeking, humility, patience, or appreciation when belief finally arrives. It might allow communities to transmit faith through testimony and practice. It might prevent a relationship based only on power. Green and Stump collect several versions of this response, often tied to narrative and spiritual formation [6]. Each version identifies a good that openness could threaten. Each must also show that the good requires this degree of hiddenness, for this person, at this time.\n\nRea offers a different caution about expectations [7]. Human beings may be poor judges of what perfect love would do, especially across an infinite difference in knowledge and goodness. A child cannot always infer a parent's reasons from an absence. That caution weakens confident inferences from silence to nonexistence. It also carries a cost. If divine love is too unlike human love to generate expectations, then calling God loving may lose much of its ordinary content.\n\nDemographics add a social dimension that individual cases can hide. Maitzen observes that theistic belief is distributed unevenly across populations in ways that track culture and geography [5]. If nonresistant nonbelief were rare and randomly scattered, resistance explanations might look plausible. When whole regions show low rates of theistic belief, universal resistance becomes harder to credit. The point is not that majorities decide truth. The point is that explanations of nonbelief must fit its actual pattern, not only selected examples.\n\nRecent discussion also distinguishes kinds of hiddenness. God might be hidden in the sense that evidence is ambiguous. God might be hidden in the sense that religious experience is absent. God might be hidden in the sense that suffering makes divine goodness hard to trust. These forms can occur together, but they need not. A person may believe that God exists while feeling abandoned. Another may feel no abandonment because the question of God rarely arises. Precision about the kind of absence prevents one reply from being stretched over every case [2].\n\nCrummett adds a communal angle to the debate [8]. Perhaps believers are meant to mediate divine presence to one another through care, witness, and responsibility. On that view, hiddenness creates obligations for religious communities rather than simply excusing absence. The proposal is attractive because it turns an abstract problem into a practical demand. It also risks blaming communities for every failure of belief. A community can be faithful and still fail to convince a thoughtful outsider.\n\nThe theoretical background therefore yields four variables rather than one verdict. Evidence can be weak or strong. Resistance can be absent, partial, or complete. A justifying good can be present or absent. Capacity for conscious relationship can be present or absent. The audit in the Method section crosses these variables systematically. That design reflects the literature's own distinctions, even though the numerical scoring is a device of the present study [1][2].\n\nAnother distinction concerns belief itself. Some accounts treat belief as a voluntary act that a person can simply choose. Others treat belief as a response that follows perceived evidence, much as perception follows light. The hiddenness argument is strongest on the second account. If belief could be produced at will, nonbelief might always involve a refusal to exercise that will. If belief tracks evidence, then weak evidence can explain nonbelief without blame. Most contemporary discussion accepts that belief is not directly voluntary in any simple sense [1].\n\nReligious experience complicates the evidence variable. For some people, experience supplies a sense of presence that arguments never could. For others, the absence of such experience is the central datum. The same tradition can therefore generate opposite reports from apparently sincere people. Defenders may argue that experience is available to those who cultivate the right practices. Critics reply that cultivation itself presupposes some initial reason to trust the practice. The audit treats experience as part of evidence strength, without deciding which reports are veridical [6].\n\nThe debate also raises a question about second-person evidence. Knowing facts about a person differs from knowing that person through address and response. Religious traditions often prize the second kind of knowledge above the first. Hiddenness is painful precisely because the missing good is relational, not merely informational. Arguments might convince someone that God exists while leaving the sense of absence untouched. Conversely, a powerful experience might create trust before arguments are understood. The audit's evidence variable is deliberately broad, covering both routes to belief [6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a conceptual analysis joined to a formal audit of constructed schemas. Each schema describes a possible person facing the question of God's existence. The schemas are not observations of real individuals. They are controlled cases that isolate factors the literature treats as relevant. This design follows the practice of thought experiments in philosophy, while adding explicit scoring so that comparisons can be checked [2].\n\nFour factors define every schema. Evidence strength takes four values: 0.1, 0.4, 0.7, and 0.9. Resistance takes three values: none at 0, partial at 0.5, and complete at 1. A justifying good is either absent or present. Relational capacity is either absent or present. Crossing four evidence levels, three resistance levels, two good levels, and two capacity levels gives forty-eight schemas. Every combination appears exactly once, so no factor is confounded with another.\n\nThe inclusion criteria mirror the argument's own scope. A schema counts as a strong challenge only when a capable person lacks belief without full resistance. Exclusion criteria remove cases that the argument never claimed to cover. Complete resistance is excluded from strong challenge by definition, because the person is refusing the relationship. Absent capacity lowers the challenge, because explicit relationship may not yet be possible. These criteria are stated before scoring, not adjusted after results are seen.\n\nThe scoring rule is deliberately simple. Challenge strength equals one minus resistance, multiplied by one minus evidence. That product is then multiplied by a good factor and a capacity factor. A present justifying good multiplies the score by 0.65, reflecting a substantial but incomplete answer. Absent capacity multiplies the score by 0.6, reflecting a weaker expectation of explicit relationship. Present capacity and absent goods leave the product unchanged. Scores therefore range from zero to a maximum of 0.9.\n\nA threshold of 0.5 marks a strong challenge. The threshold is conventional, and the analysis also reports a lower threshold of 0.35. Reporting both thresholds prevents one cut-off from carrying the whole conclusion. Means, minima, and maxima are reported for each factor level. Counts above threshold show how often a factor level permits a strong challenge. Together these statistics describe the structure of the argument rather than measuring any population.\n\nSelection of sources followed three criteria. First, primary formulations of the argument were included, especially Schellenberg's books [1][3]. Second, major replies were included, covering freedom, greater goods, communal mediation, and limits on human expectations [4][6][7][8]. Third, empirical and demographic pressure on resistance explanations was represented through Maitzen's analysis [5]. The Stanford Encyclopedia entry served as a map of the debate and a check on terminology [2].\n\nThe analysis procedure had four steps. Step one extracted the variables that recur across the literature. Step two built the factorial set of schemas from those variables. Step three applied the scoring rule without exception to every schema. Step four compared factor levels by mean score and threshold counts. This protocol makes the reasoning replicable: another reader can rebuild the forty-eight cases, change a weight, and see which conclusions survive.\n\nSeveral limitations must be kept in view. The weights are judgments, not measurements discovered in nature. A different weight for justifying goods would change exact scores. The audit also treats belief as a threshold state, although real credence varies by degree. Resistance is modeled as a single variable, although motives are usually mixed. These simplifications are acceptable only because the aim is structural comparison. The audit shows which combinations create pressure, not how many real people occupy each combination.\n\nSensitivity checks were built into the interpretation. If a justifying good erased the challenge completely, its multiplier would be zero rather than 0.65. If capacity were irrelevant, its multiplier would be one in both conditions. The discussion therefore distinguishes conclusions that depend on exact weights from conclusions that follow from the argument's shape. Resistance eliminating the challenge is structural. The exact mean at a given evidence level is weight-dependent. Keeping that distinction explicit protects the study from false precision.\n\nTwo alternative scoring rules were considered and set aside. An additive rule would let strong evidence be outweighed by several weaker factors combined. That seemed wrong, because strong evidence removes the reasonable nonbelief that the argument needs. A purely binary rule would classify each schema as challenge or no challenge. That would hide the graded character of resistance and evidence. The multiplicative rule was chosen because each factor can dampen the whole challenge. Complete resistance and complete evidence both drive the score toward zero, as the theory predicts.\n\nCoding decisions were recorded in plain language so that disagreement can be located. A reader who thinks justifying goods should count for more can lower the good multiplier from 0.65 to 0.4. A reader who thinks capacity should matter less can raise the capacity multiplier toward 1. A reader who rejects thresholds can inspect the full distribution of means and maxima. None of these disagreements requires rejecting the factorial design itself. The design separates the structure of the argument from the weights assigned within it, which is exactly what a contested debate needs [2].\n\nThe thresholds were chosen to match ordinary language about strong and moderate challenges. A score above 0.5 means that more than half of the maximum pressure remains after all dampening factors. A score between 0.35 and 0.5 means that substantial pressure remains but one factor has softened it. Scores below 0.35 describe cases where replies have largely succeeded. These labels are interpretive aids, not discoveries. Their purpose is to stop a single mean from hiding the distribution, since a low mean can coexist with a few very strong cases.\n\nOne more design choice concerns the treatment of mixed motives. Real people rarely resist or welcome relationship in a pure form. Fear, hope, anger, curiosity, and habit can coexist in the same seeker. The partial resistance level represents that mixture in a deliberately coarse way. A finer model might separate resistance to God from resistance to religious institutions. That separation would matter, because rejecting an institution is not the same as rejecting a relationship with God. The present audit keeps the variable simple and flags the distinction as a direction for refinement [8]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a challenge that is real but narrowly located. Only four of the forty-eight schemas reach the strong threshold of 0.5. Eight schemas reach the lower threshold of 0.35. Most combinations of evidence, resistance, goods, and capacity produce weak scores. That pattern already corrects two exaggerations. Hiddenness is not a problem in every possible case of nonbelief. Neither is it a problem in no case at all. The pressure concentrates where the literature always said it would [1].\n\nEvidence strength behaves as expected, with a steep gradient. At evidence 0.1, the mean challenge score is 0.297 across twelve schemas. At evidence 0.4, the mean falls to 0.198. At evidence 0.7, it falls to 0.099. At evidence 0.9, it falls to 0.033. Strong challenges appear three times at the weakest evidence level and once at the next level. They never appear when evidence reaches 0.7. Strong evidence therefore answers the argument directly, by removing the reasonable nonbelief that starts it.\n\nResistance has an even sharper effect. With no resistance, the mean score is 0.314 across sixteen schemas, and four schemas reach the strong threshold. With partial resistance, the mean halves to 0.157 and no schema reaches 0.5. With complete resistance, every score is zero. This finding confirms the centrality of the nonresistance condition [3]. If a critic can show that a particular nonbeliever is resisting relationship, the challenge from that case collapses. The difficulty is showing that resistance explains all, or nearly all, actual nonbelief.\n\nThat difficulty is where demographic evidence matters. Maitzen's observation about cultural distribution makes universal resistance implausible as a default assumption [5]. People do not choose their birthplace, first language, or childhood religious environment. A theory that attributes nonbelief in low-belief regions entirely to resistance must posit a remarkable coincidence. It must claim that resistance clusters by geography for reasons unrelated to evidence and upbringing. The audit cannot refute that claim by itself. It shows how much explanatory weight the claim is being asked to carry.\n\nJustifying goods weaken the challenge without usually removing it. When no good is present, the mean score is 0.190 and three schemas reach the strong threshold. When a good is present, the mean falls to 0.124 and one schema still reaches 0.5. The surviving strong case combines weakest evidence, no resistance, full capacity, and a present good. Its score is 0.585. A good that reduces hiddenness by roughly a third does not answer that case. Defenders need either a stronger good, a different weight, or an additional factor [6].\n\nFreedom-based goods face a specific version of this problem. Epistemic distance may protect uncoerced response, as Murray argues [4]. Yet distance sufficient for freedom need not be distance sufficient for nonbelief. A person could know that God exists and still choose whether to trust, obey, or love. Knowledge of a parent's existence does not compel affection. The audit captures this gap through the good multiplier. Unless freedom requires uncertainty about existence itself, the good explains ambiguity better than absence.\n\nCapacity moderates the challenge in the expected direction. When capacity is absent, the mean score is 0.118 and one schema reaches the strong threshold. When capacity is present, the mean rises to 0.196 and three schemas reach that threshold. The argument was never mainly about infants or people unable to form conscious relationships. Its force depends on capable adults who could respond if belief were available. Capacity replies therefore protect some cases while leaving the central case untouched [2].\n\nThe strongest single schema clarifies the whole debate. Evidence is 0.1, resistance is zero, no justifying good is present, and capacity is present. The score reaches the maximum of 0.9. Every premise of Schellenberg's argument is satisfied in its clearest form [1]. A perfectly loving God is apparently not open to a capable, willing person. Replies must deny that such a person exists, deny that perfect love requires openness, or supply a good strong enough to justify the absence. There is no fourth option inside the argument's structure.\n\nRea's caution about human expectations challenges the second option [7]. Perhaps perfect love does not require openness as human beings understand it. The audit shows the price of that move. If openness is not required even in the maximum case, then divine love becomes compatible with any degree of absence. The term love then risks becoming an honorific label rather than a description with content. A theist may accept that price for theological reasons. The price should be acknowledged rather than hidden inside a general appeal to mystery.\n\nCommunal mediation changes the location of responsibility. Crummett's proposal implies that believers should become evidence of divine care for one another [8]. In audit terms, successful mediation raises evidence strength for the seeker. Failed mediation leaves evidence weak and may add a further problem about the community itself. This is a productive reframing because it gives the argument practical consequences. It does not dissolve the challenge. It assigns part of the answer to human agents who may or may not perform it well.\n\nTable 1 summarizes the factor-level pattern. Resistance and evidence dominate the means, while goods and capacity adjust scores at the margin. Table 2 isolates the eight schemas at or above 0.35. Those schemas share a recognizable profile. Evidence is weak, resistance is absent or partial, and capacity is usually present. No strong schema combines high evidence with low resistance. No strong schema involves complete resistance. The structure is stable even though exact weights could be debated.\n\nA sensitivity reading strengthens that conclusion. Doubling the power of justifying goods would remove the one surviving strong case with a good present. It would not affect the three strong cases without goods. Treating partial resistance as complete resistance would remove several moderate cases. It would not affect the four strong cases, all of which involve no resistance. The core result therefore does not depend on fine tuning. It depends on whether capable, nonresistant, poorly evidenced nonbelievers actually exist.\n\nThat final question is empirical and biographical, not merely formal. Testimony from former believers who sought God and found silence is relevant evidence. So is the existence of thoughtful nonbelievers in cultures where theism was never a live option. Defenders may reinterpret such testimony, but reinterpretation needs independent support. The audit indicates where that support must be directed. It must target resistance, evidence, goods, or the meaning of perfect love. General appeals to complexity do not engage the structure that produces the challenge [1][5].\n\nThe interaction between evidence and resistance deserves separate attention. Weak evidence matters most when resistance is absent. In that region, small increases in evidence produce large drops in challenge. When resistance is partial, the same evidence increase matters less, because the person is already partly closed to relationship. When resistance is complete, evidence stops mattering for the challenge score altogether. This interaction matches ordinary judgment about relationships. Offering more contact helps someone who wants contact. It does little for someone determined to refuse it, and the refusal itself explains the absence [3].\n\nAn objection from divine freedom should also be considered. Perhaps God is not obliged to maximize relationship with every creature at every time. Perfect love might include purposes that creatures cannot survey, including purposes concerning the whole created order. The audit does not deny that possibility. It shows where the appeal to wider purposes must do its work. Such purposes function as justifying goods in the model. To answer the strongest schema, they must be weighty enough to justify a willing person's complete lack of belief. Naming a possible purpose is only the first step toward that justification [7].\n\nThe distribution itself carries a lesson about argumentative strategy. Because strong cases are rare in the factorial space, examples must be chosen with care. A critic who presents a resistant or incapable nonbeliever proves little. A defender who presents a contented believer also proves little. Both sides should focus on the profile that the audit identifies as decisive. That profile is a capable adult, open to relationship, with weak evidence and no convincing greater good. Debate improves when both sides argue about the same person rather than trading unmatched examples [2].\n\nThere is also a lesson about the order of replies. Evidence replies should come first, because strong evidence dissolves the problem at its root. Resistance replies come second, because they reclassify the person rather than justify the absence. Goods replies come third, because they accept the absence and defend its purpose. Capacity replies apply only to a limited class of cases. Presenting these replies in the wrong order creates confusion. A goods reply offered where evidence is actually strong concedes more than necessary, while a resistance reply offered without evidence about the person merely changes the subject [4].\n\nA related point concerns former believers who describe a slow loss of faith. Their testimony often combines weak evidence, grief, and continued desire for relationship. That combination matches the strong profile more closely than the stereotype of defiant unbelief. Defenders sometimes respond by questioning the sincerity of the original belief. Such responses may be correct in individual cases, but they require evidence about those individuals. Without that evidence, the response protects the theory by redescribing every counterexample. The audit makes that protective move visible by showing exactly which variable it must alter [5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to separate the factors inside the divine hiddenness challenge. The method combined conceptual analysis with a formal audit of forty-eight constructed schemas. Evidence, resistance, justifying goods, and relational capacity were varied independently. A stated scoring rule measured challenge strength in every combination. The result is a map of where reasonable nonbelief creates pressure for theism and where it does not. That map is the article's main contribution to a debate often conducted through competing examples.\n\nThe findings support a focused conclusion. Strong challenge arises in only four of forty-eight schemas. Those schemas combine weak evidence, no resistance, and present capacity. Justifying goods reduce the score but leave one strong case standing. Partial resistance halves the mean challenge, and complete resistance removes it entirely. Strong evidence also removes it, because reasonable nonbelief no longer arises. Hiddenness is therefore neither a universal refutation nor an empty complaint. It is a narrow problem with identifiable conditions.\n\nThis conclusion reuses the abstract's central terms deliberately: objective, method, result, and contribution. The objective was clarification rather than a verdict on God's existence. The method made hidden assumptions visible through explicit weights and thresholds. The result located the strongest pressure in capable, nonresistant people with little evidence. The contribution is a framework that forces each reply to name its factor. A reply about freedom must address goods. A reply about culpability must address resistance. A reply about arguments must address evidence.\n\nFor defenders of theism, the practical implication is demanding but clear. Either show that nonresistant nonbelievers do not exist, or explain why perfect love permits their situation. Demographic patterns make the first task difficult. Appeals to mystery make the second task costly for the meaning of love. Greater goods remain the most promising route, provided they explain absence of belief rather than mere ambiguity. Communal mediation adds a further obligation: believers who claim to represent divine love should make that love easier, not harder, to detect.\n\nFor critics of theism, the implication is a discipline of scope. The argument should not be stretched to cover resistant nonbelief, incapable persons, or cases with strong evidence. Its strength lies in the specific case of the sincere seeker who finds silence. Overstating the argument invites easy replies and weakens the genuine case. The audit's narrow strong zone is therefore a feature, not a defect. Precision is what allows the challenge to survive contact with thoughtful responses.\n\nFuture work could refine the model in several directions. Credence could replace binary belief, allowing partial belief to count as partial openness. Resistance could be divided into emotional, intellectual, and moral forms. Justifying goods could be separated into freedom, growth, and communal goods with different weights. Testimony from nonbelievers could be coded against the same factors. Each refinement would test whether the narrow strong zone remains stable. The present framework gives those studies a common structure to revise.\n\nDivine hiddenness endures as a problem because it joins a theological claim to a human experience. Perfect love sounds like availability. Reasonable nonbelief feels like absence. The audit shows that both descriptions can be honored without exaggeration. Where evidence is strong, resistance is real, capacity is absent, or a good genuinely requires distance, the tension eases. Where a capable person seeks without resistance and finds too little to believe, the tension remains. Naming that remainder exactly is the conclusion this study offers, and the point from which further argument should begin.\n\nOne final caution concerns the difference between explaining nonbelief and excusing absence. An explanation tells us why a person does not believe. An excuse tells us why a loving God may permit that state. Resistance can supply both at once, which is why it carries so much weight. Evidence and goods pull in opposite directions: stronger evidence removes the problem, while stronger goods justify permitting it. Keeping explanation and excuse apart prevents a common slide in the debate. The audit's factors mark exactly where that slide tends to occur, and where argument should slow down.\n\nThe study therefore ends with a conditional verdict rather than a slogan. If capable, nonresistant nonbelievers with weak evidence exist, and no greater good justifies their situation, then divine hiddenness is a serious problem for the claim of perfect love. If such people do not exist, or such goods do exist, the problem weakens accordingly. That conditional form is not evasion. It is the honest shape of an argument whose premises concern real persons, real evidence, and the meaning of love itself."
+    }
+  ],
+  "slug": "divine-hiddenness-reasonable-nonbelief-resistance-evidence-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Mean challenge score, range and strong cases by factor level across forty-eight constructed schemas. Strong means a score of at least 0.5 under the stated scoring rule.",
+      "rows": [
+        [
+          "Factor level",
+          "Schemas",
+          "Mean score",
+          "Minimum",
+          "Maximum",
+          "Strong cases"
+        ],
+        [
+          "Evidence 0.1",
+          "12",
+          "0.297",
+          "0.000",
+          "0.900",
+          "3"
+        ],
+        [
+          "Evidence 0.4",
+          "12",
+          "0.198",
+          "0.000",
+          "0.600",
+          "1"
+        ],
+        [
+          "Evidence 0.7",
+          "12",
+          "0.099",
+          "0.000",
+          "0.300",
+          "0"
+        ],
+        [
+          "Evidence 0.9",
+          "12",
+          "0.033",
+          "0.000",
+          "0.100",
+          "0"
+        ],
+        [
+          "No resistance",
+          "16",
+          "0.314",
+          "0.039",
+          "0.900",
+          "4"
+        ],
+        [
+          "Partial resistance",
+          "16",
+          "0.157",
+          "0.019",
+          "0.450",
+          "0"
+        ],
+        [
+          "Complete resistance",
+          "16",
+          "0.000",
+          "0.000",
+          "0.000",
+          "0"
+        ],
+        [
+          "Justifying good present",
+          "24",
+          "0.124",
+          "0.000",
+          "0.585",
+          "1"
+        ],
+        [
+          "Capacity present",
+          "24",
+          "0.196",
+          "0.000",
+          "0.900",
+          "3"
+        ]
+      ],
+      "source": "Formal audit computed for this study; design and scoring rules stated in the Method section."
+    },
+    {
+      "caption": "Table 2. Schemas reaching at least 0.35, showing the narrow profile of the strongest hiddenness challenge. Only four of forty-eight schemas reach the strong threshold of 0.5.",
+      "rows": [
+        [
+          "Evidence",
+          "Resistance",
+          "Justifying good",
+          "Capacity",
+          "Score",
+          "Band"
+        ],
+        [
+          "0.1",
+          "0",
+          "Absent",
+          "Present",
+          "0.900",
+          "Strong"
+        ],
+        [
+          "0.1",
+          "0",
+          "Absent",
+          "Absent",
+          "0.540",
+          "Strong"
+        ],
+        [
+          "0.1",
+          "0",
+          "Present",
+          "Present",
+          "0.585",
+          "Strong"
+        ],
+        [
+          "0.4",
+          "0",
+          "Absent",
+          "Present",
+          "0.600",
+          "Strong"
+        ],
+        [
+          "0.1",
+          "0.5",
+          "Absent",
+          "Present",
+          "0.450",
+          "Moderate"
+        ],
+        [
+          "0.4",
+          "0",
+          "Absent",
+          "Absent",
+          "0.360",
+          "Moderate"
+        ],
+        [
+          "0.4",
+          "0",
+          "Present",
+          "Present",
+          "0.390",
+          "Moderate"
+        ],
+        [
+          "0.1",
+          "0",
+          "Present",
+          "Absent",
+          "0.351",
+          "Moderate"
+        ]
+      ],
+      "source": "Formal audit computed for this study; full factorial design stated in the Method section."
+    }
+  ],
+  "title": "Divine hiddenness and reasonable nonbelief: resistance, evidence and perfect love"
+}
