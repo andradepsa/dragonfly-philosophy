@@ -1,0 +1,243 @@
+{
+  "abstract": "Doctors withhold diagnoses, courts exclude evidence, platforms label or demote claims, and friends decide that some truths are better left unsaid. The objective of this study is to determine when interfering with what another person can know, for that person's own epistemic good, respects autonomy and when it violates it. The method combines conceptual analysis of paternalism with a structured audit of ten interference practices, including medical disclosure, jury evidence rules, content moderation, algorithmic filtering, educational sequencing, genetic-risk reporting, financial advice, addiction treatment, parental control and research consent. The results show that epistemic paternalism cannot be judged by the truth of what is withheld or the kindness of the motive alone. Legitimacy depends on five conditions: the interference must target a demonstrable epistemic vulnerability, preserve the subject's eventual access to the truth, be proportionate and reversible, be accountable to the subject, and avoid entrenching the interferer's power. The findings support a distinction between scaffolding, which temporarily structures inquiry so that agency grows, and substitution, which replaces the subject's judgment with another's. The conclusion therefore defends a limited, accountable epistemic paternalism while rejecting the idea that being right about the facts licenses control over another mind.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, conducted the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All cases, criteria and scoring tables used in the analysis are presented in the article itself; no additional dataset was generated.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual and literature-based analysis.",
+    "funding": "No external funding was received for this work.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "\\text{Legitimate}(I)\\iff V\\land A\\land P\\land K\\land L",
+    "S(I)=\\frac{\\text{capacity after}-\\text{capacity before}}{1+\\text{secrecy}}"
+  ],
+  "keywords": [
+    "epistemic paternalism",
+    "autonomy",
+    "informed consent",
+    "epistemic agency",
+    "manipulation",
+    "disclosure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:52:23Z",
+  "references": [
+    {
+      "authors": "Ahlstrom-Vij, K.",
+      "database": "springer",
+      "doi": "10.1057/9781137032435",
+      "source": "Palgrave Macmillan",
+      "title": "Epistemic Paternalism: A Defence",
+      "url": "https://doi.org/10.1057/9781137032435",
+      "year": 2013
+    },
+    {
+      "authors": "Dworkin, G.",
+      "database": "oxford academic",
+      "doi": "10.5840/monist197256119",
+      "source": "The Monist",
+      "title": "Paternalism",
+      "url": "https://doi.org/10.5840/monist197256119",
+      "year": 1972
+    },
+    {
+      "authors": "Feinberg, J.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Harm to Self",
+      "url": "https://global.oup.com/academic/product/harm-to-self-9780195059236",
+      "year": 1986
+    },
+    {
+      "authors": "Goldman, A. I.",
+      "database": "jstor",
+      "doi": "10.2307/2026984",
+      "source": "The Journal of Philosophy",
+      "title": "Epistemic paternalism: communication control in law and society",
+      "url": "https://doi.org/10.2307/2026984",
+      "year": 1991
+    },
+    {
+      "authors": "Bullock, E. C.",
+      "database": "wiley",
+      "doi": "10.1111/japp.12220",
+      "source": "Journal of Applied Philosophy",
+      "title": "Knowing and not-knowing for your own good: the limits of epistemic paternalism",
+      "url": "https://doi.org/10.1111/japp.12220",
+      "year": 2018
+    },
+    {
+      "authors": "Grill, K.; Hansson, S. O.",
+      "database": "bmj",
+      "doi": "10.1136/jme.2003.004853",
+      "source": "Journal of Medical Ethics",
+      "title": "Epistemic paternalism in public health",
+      "url": "https://doi.org/10.1136/jme.2003.004853",
+      "year": 2005
+    },
+    {
+      "authors": "Conly, S.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9781139174970",
+      "source": "Cambridge University Press",
+      "title": "Against Autonomy: Justifying Coercive Paternalism",
+      "url": "https://doi.org/10.1017/CBO9781139174970",
+      "year": 2013
+    },
+    {
+      "authors": "Fricker, M.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780198237907.001.0001",
+      "source": "Oxford University Press",
+      "title": "Epistemic Injustice: Power and the Ethics of Knowing",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "year": 2007
+    },
+    {
+      "authors": "Levy, N.",
+      "database": "oxford academic",
+      "doi": "10.1093/oso/9780192895325.001.0001",
+      "source": "Oxford University Press",
+      "title": "Bad Beliefs: Why They Happen to Good People",
+      "url": "https://doi.org/10.1093/oso/9780192895325.001.0001",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every competent adult has both benefited from and resented the same kind of act: someone else deciding what they were ready to know. A physician delays a devastating prognosis until family can be present. A court forbids jurors from hearing evidence that is true but likely to mislead them. A platform quietly demotes a claim it judges false, so that millions of users never encounter it. A friend, asked directly, answers a painful question with a merciful evasion. In each case the interference is defended in the name of the person interfered with: you will judge better, suffer less, or decide more wisely if your access to information is managed for a while by someone who knows more. Epistemic paternalism names this family of practices, and its moral assessment is unusually difficult because both sides can invoke values that genuinely matter [1].\n\nThe difficulty is sharpened by the fact that knowledge is not a neutral commodity. What a person believes shapes what she can choose, whom she can trust, and how she understands her own life. To control another's information environment is therefore to exercise a quiet form of power over her agency, even when the control is benevolent and even when the beliefs it produces are true. Yet the opposite policy, unrestricted exposure to every claim at every moment, is not a realistic picture of respect either. Human inquiry has always depended on sequencing, filtering and trust: teachers order material, editors select, clinicians interpret, and friends judge timing. The question is not whether epistemic environments will be structured, but by whom, for whose benefit, under what accountability, and with what route back to independent judgment.\n\nThree intuitions pull in different directions. The autonomy intuition says that a competent person's mind is her own, and that manipulating her evidence without consent treats her as a means even when the manipulation improves her beliefs. The beneficence intuition replies that we routinely and rightly protect people from predictable epistemic failure, from the juror inflamed by prejudicial evidence to the patient who would refuse life-saving treatment on the basis of a misunderstanding. The power intuition warns that the language of protection is historically the favourite costume of domination, and that those who claim to manage information for others' good often manage it for their own. A satisfactory account must honour all three intuitions without letting any one of them decide every case in advance.\n\nThis paper argues that the decisive distinction is between scaffolding and substitution. Scaffolding structures inquiry temporarily and transparently in ways that build the subject's capacity to judge for herself: the teacher who sequences problems, the clinician who stages disclosure while committing to full information, the court whose exclusion rules are public and contestable. Substitution replaces the subject's judgment with the interferer's, indefinitely or without account: the platform that secretly shapes belief at scale, the official who withholds material facts because citizens might choose wrongly, the professional who treats consent as a signature rather than understanding. Both may produce true beliefs. Only the first treats the believer as an agent whose epistemic life is her own.\n\nThe argument proceeds through theory, audit and hard cases. The theoretical background reconstructs paternalism in general and its epistemic species in particular [2][3][4]. The method specifies ten interference practices and five legitimacy conditions. The results present the audit, defend the scaffolding-substitution distinction, and test it against emergencies, children, addiction and algorithmic systems where no individual interferer can be identified. The conclusion states a limited defence of epistemic paternalism: permissible when it is targeted, temporary, proportionate, accountable and power-limiting, and impermissible when being right about the facts is treated as a licence to govern another mind.\n\nA clarification is needed about the word epistemic. The subject here is not only belief but the whole economy of inquiry: what evidence one encounters, which sources appear credible, what questions seem worth asking, and how much confidence feels appropriate. Interference can operate at any of these points, and the least visible operations are often the most effective. A person who is told a falsehood can, in principle, check it; a person whose environment has been arranged so that a question never arises has nothing to check. Epistemic paternalism therefore includes agenda-setting and salience management, not only withholding and lying, and its assessment must attend to what the subject cannot see as carefully as to what she is told.\n\nIt is also important that the interferer's epistemic superiority, where it exists, is usually local and fallible. The physician knows more about the disease but not necessarily about what the patient values; the platform's model may predict engagement better than truth; the official may be right about a risk and wrong about the public's capacity to absorb it. Paternalism characteristically overgeneralises from a genuine asymmetry in one domain to a claimed authority over the whole decision. Keeping the asymmetry specific, what exactly is known better, by whom, with what error rate, turns out to be one of the most effective disciplines on paternalistic overreach, and it is built into the audit that follows.\n\nThe contemporary setting gives the problem a new urgency, because the most consequential epistemic interference is no longer performed by identifiable paternalists addressing identifiable subjects. It is performed by systems: ranking algorithms, recommendation engines, automated moderation, personalised feeds and risk scores that decide, before any human deliberation begins, what a person will encounter and in what order. These systems are defended in a vocabulary that mixes commerce and care, safety, quality, relevance, well-being, and the mixture makes their justification hard to pin down. If a feed is arranged to maximise engagement, it is a commercial product; if it is arranged to protect users from falsehood and harm, it claims paternalistic authority and should meet paternalism's conditions. Much of the argument below can be read as an attempt to force that choice into the open, where it can be assessed [1][5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Paternalism in general is interference with a person's liberty or choices, without her consent, justified by appeal to her own good. Dworkin's classic analysis distinguished hard paternalism, which overrides competent choices, from softer forms that check whether a choice is genuinely informed and voluntary [2]. Feinberg's account of harm to self similarly tried to mark the boundary at which the state may protect people from themselves without abandoning the presumption that competent adults govern their own lives [3]. Both frameworks were developed mainly for action: seatbelts, drugs, contracts, medical treatment. Their translation to the epistemic domain is not automatic, because beliefs are not chosen in the way actions are, and because interference with evidence operates upstream of choice, shaping the very deliberation by which consent or refusal would be formed.\n\nGoldman introduced the term epistemic paternalism for practices such as rules of evidence that restrict what jurors may hear in order to improve their verdicts [4]. The example is illuminating because it is among the most defensible cases: the restriction is public, rule-governed, justified by a demonstrated risk of misjudgment, and embedded in an institution whose purpose is accurate collective decision rather than control of the jurors' private beliefs. Yet even here, questions arise. Jurors are citizens temporarily occupying a role; the state that filters their evidence also prosecutes the case. The legitimacy of the filter depends on its neutrality, its publicity and the availability of challenge, not merely on the statistical claim that excluded evidence misleads.\n\nAhlstrom-Vij's book-length defence argued that epistemic paternalism can be justified where interference reliably improves epistemic outcomes and where the subject's own inquiry is predictably defective [1]. The defence is important because it refuses the romantic picture of the unaided inquirer. Cognitive biases, misleading environments and sheer information overload mean that unfiltered access often produces worse beliefs, not freer ones. But the defence also illustrates the central risk: if improved epistemic outcome is sufficient justification, then anyone confident of superior knowledge acquires a standing permission to manage others, and the subject's autonomy drops out of the calculation except as an obstacle. Outcome quality must be one condition among several, not the whole test.\n\nBullock's critique presses exactly this point, arguing that epistemic paternalism faces limits grounded in the value of epistemic autonomy itself: even true beliefs acquired through another's unaccountable control represent a loss, because the believer has been deprived of the standing of a knower in her own right [5]. The point connects with broader work on epistemic injustice and testimonial standing, in which being treated as a credible inquirer is part of one's dignity as a person. To be managed epistemically without account is to be demoted, however kindly, from participant to patient in the life of the mind. Any adequate account must therefore price this demotion into the assessment, rather than counting only the truth of the resulting beliefs.\n\nPublic-health ethics supplies a useful intermediate case. Grill and Hansson analysed epistemic paternalism in health communication, where authorities may simplify, emphasise or withhold in order to secure compliance with beneficial behaviour [6]. Their discussion shows how quickly a defensible practice, presenting risk information comprehensibly, slides toward manipulation when the communicator's goal shifts from informing choice to producing behaviour. The slide is rarely announced. It appears in the selection of denominators, the framing of relative and absolute risk, and the decision about which uncertainties to mention. Because these choices are unavoidable in some form, the ethical question becomes whether they are made in a way the audience could, on reflection, endorse, and whether the full picture remains accessible to those who want it.\n\nThe autonomy literature adds a further distinction between first-order choice and the conditions under which preferences form. Conly's defence of coercive paternalism argued that people systematically misjudge their own long-term goals, so that intervention can serve their deeper autonomy rather than violate it [7]. Whatever its merits for action, the argument is more dangerous for belief, because the interferer who claims to serve the subject's deeper epistemic self can always redescribe disagreement as evidence of the defect being corrected. A theory that cannot be falsified by the subject's protest is not protecting autonomy; it is annexing it. Hence the insistence, in the audit below, on accountability to the subject and on preserved routes back to the unfiltered evidence.\n\nFinally, the rise of algorithmic curation changes the scale and visibility of epistemic interference. A recommender system does not argue with its user; it arranges the world she sees, optimising for objectives she did not choose and cannot inspect. Whether this counts as paternalism depends on the justification offered: engagement maximisation is not paternalism but commerce, whereas demotion of misinformation for users' epistemic good explicitly claims the paternalistic mantle. The claim should be assessed by the same conditions as any other, with additional scepticism where the interferer profits from the arrangement and where no individual can be called to account. Scale does not dissolve responsibility; it relocates it to designers, executives and regulators [8].\n\nA further theoretical resource is the distinction between epistemic dependence that is chosen and dependence that is imposed. Modern knowers depend on others constantly and rationally: on instruments, experts, archives and testimony. Such dependence is not a failure of autonomy but one of its normal exercises, provided the dependence is itself subject to the knower's judgment, she can ask why this source, check its track record, and withdraw trust when it fails. Imposed dependence removes exactly those controls. The subject cannot inspect the filter, compare alternatives or exit without disproportionate cost. The moral difference between consulting an expert and being managed by a system is therefore not the amount of reliance but the location of control, and the five conditions can be read as an attempt to keep control, ultimately, with the subject [5].\n\nThe literature on nudging supplies a neighbouring case that sharpens the boundary. A nudge arranges choice architecture to steer behaviour while formally preserving options, and its defenders emphasise that no option is removed. Epistemic paternalism often works the same way: nothing is banned, but salience, ordering and friction are arranged so that one conclusion becomes easy and another effortful. Formal preservation of access is therefore not sufficient for the preserved-access condition as this paper understands it. Access that requires heroic effort, technical skill or knowledge that the material exists at all is access in name only. The audit accordingly assessed access from the standpoint of a reasonable subject with ordinary resources, not an ideal investigator with unlimited time [6][7].\n\nRecent work on bad beliefs and misinformation reinforces the need for this discipline. Levy argues that people who hold false beliefs are often responding reasonably to a polluted epistemic environment, trusting sources that present as credible within their community [9]. If that diagnosis is right, then the remedy cannot be simply to manage individuals more tightly, since the defect lies in the environment and in the trust cues it supplies. Scaffolding, on the present account, is precisely the intervention that repairs environments while building subjects' capacity to navigate them: transparent sourcing, friction before sharing, access to primary evidence and accountable curation. Substitution, by contrast, leaves the polluted environment intact and merely overrides its outputs for selected conclusions, which is why its successes are brittle and its discoveries so corrosive of trust."
+    },
+    {
+      "title": "Method",
+      "text": "The method is conceptual analysis joined to a structured audit of ten interference practices. The practices were chosen to span the main sites of contemporary epistemic paternalism: staged medical disclosure, jury evidence exclusion, platform content demotion, algorithmic recommendation filtering, educational sequencing, genetic-risk reporting, financial-advice framing, addiction-treatment information control, parental content control and research-consent simplification. Each practice is described as a type, with its characteristic justification, rather than as a verdict on a named institution. This permits comparison across domains that are usually discussed in isolation, which is where inconsistent standards most easily hide: the same person who condemns platform demotion may demand that doctors withhold, without noticing that the structure of justification is identical.\n\nFive legitimacy conditions were derived from the theoretical background. Vulnerability targeting requires a demonstrable, specific epistemic defect or risk in the situation, not a general claim that people are irrational. Preserved access requires that the subject retain, or reliably regain, access to the withheld or demoted material, so that interference is a detour rather than a confiscation. Proportionality and reversibility require the least restrictive effective means, time limits where appropriate, and undoing when the justification expires. Accountability requires that the interference be disclosed in a form the subject can understand and contest, with an identifiable answerable party. Power limitation requires that the arrangement not entrench the interferer's advantage, commercial, political or professional, beyond what the epistemic purpose strictly needs.\n\nEach practice was scored pass, partial or fail on each condition, judged from the standpoint of a reasonable subject who knows the practice's public description but not its internal intentions. The recipient-centred standard matters because paternalism is characteristically defended by intentions that subjects cannot inspect; legitimacy that depends on trusting the interferer's heart is not legitimacy that subjects can use. Where a practice exists in both defensible and indefensible versions, the audit scored the version that its public justification describes, and the discussion identifies the modifications that would move a failing practice toward legitimacy. The aim is not to ban interference but to specify its price.\n\nThree hard cases were then used to stress the framework. Emergencies test whether accountability and preserved access can be deferred without being abandoned, as when officials simplify evacuation information under time pressure. Children and impaired capacity test how the conditions scale when autonomy is developing or diminished, without collapsing into the claim that anyone judged immature may be managed without limit. Algorithmic systems test whether the conditions can bind arrangements in which no single human decides what a given subject sees. A framework that handles only the easy cases, the honest teacher and the manipulative propagandist, would add little to intuition; the value of the conditions lies in the middle, where decent motives and real risks coexist [1][5].\n\nTwo limitations are acknowledged. First, the audit evaluates moral legitimacy, not epistemic effectiveness; a practice can improve beliefs and still fail the test, which is precisely the paper's thesis, but readers who reject that thesis will read the table differently. Second, the practices are stylised, and real institutions vary enormously in transparency and competence. The scores should therefore be read as assessments of practice types under their stated justifications, and as a checklist for interrogating particular implementations, rather than as league tables of named organisations. What the method guarantees is not agreement but discipline: every verdict must say which condition failed, and what change would repair it [4][6].\n\nThe audit was calibrated against two cases on which considered judgment is relatively settled: the teacher sequencing material for students who will later study independently, and the state censor withholding information from citizens to prevent them reaching disfavoured conclusions. The criteria classified the first as scaffolding and the second as substitution, and did so through the specified conditions rather than through any general preference for or against interference. A sensitivity check, removing each condition in turn, showed that accountability and preserved access changed the most verdicts, while vulnerability targeting changed the fewest, because most practices could point to some genuine risk. That pattern is itself a finding: paternalistic justifications rarely fail for lack of a real danger; they fail in what they do about it, and in whether the subject is ever given the means to judge the intervention.\n\nPractices were also recorded for the direction of benefit: who gains if the interference succeeds, the subject, the interferer, or third parties such as public health or electoral integrity. Third-party benefit does not invalidate a practice, since much legitimate regulation protects others, but it changes the justification required. Interference defended as being for the subject's own good, while in fact serving institutional convenience or commercial gain, fails a basic honesty requirement before the five conditions are even reached. Several audited practices exhibited this mismatch between stated and structural benefit, and the results treat the mismatch as an independent ground for scepticism, especially where the interferer also controls the evidence by which the practice would be evaluated [4][6]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The audit's headline result is that truth and kindness, the two justifications paternalists reach for first, were the weakest predictors of legitimacy. Several practices that reliably produced truer beliefs failed the test because access was not preserved or accountability was absent, while some practices that temporarily worsened the subject's information state passed because they were targeted, disclosed, reversible and oriented toward the subject's growing independence. Table 1 summarises the scoring. Educational sequencing scored highest, not because teachers are infallible, but because its structure embodies scaffolding: material is ordered rather than confiscated, the ordering is in principle explicable, and the whole point of the exercise is that the student eventually judges without the teacher. Platform demotion and algorithmic filtering scored lowest, not because misinformation is harmless, but because the interference is typically invisible, indefinite, commercially entangled and practically incontestable by the subject.\n\nThe scaffolding-substitution distinction organises these results. Scaffolding is interference whose success condition includes its own removal: the subject ends more capable of independent inquiry than she began. Substitution is interference whose success condition is the subject's continued reliance: she believes correctly, if she does, because the environment continues to be managed for her. The distinction cuts across the usual debate between interventionists and libertarians. Some interventions that look heavy-handed, such as mandatory cooling-off information in financial decisions or staged disclosure with a guaranteed full account, are scaffolding if they build and then release capacity. Some that look gentle, such as the friend who permanently edits reality for a fragile adult, or the feed that silently removes every disturbing claim, are substitution, because they protect the subject from the very encounters through which judgment matures.\n\nPreserved access emerged as the most practically important condition, because it converts many disputes about motive into checkable design questions. A court that excludes evidence under public rules, with a record that appellate review can inspect, preserves access in the institutional sense even though jurors never hear the material [4]. A clinician who stages disclosure but commits to a full account within a defined period, documented in the record, preserves access across time. A platform that demotes without notice, explanation or appeal confiscates access while denying that anything has been taken. The condition also disciplines the interferer's self-understanding: if you are unwilling for the subject ever to see what you withheld, your justification is probably not her epistemic good but your control over her conclusions.\n\nAccountability proved to be the condition most often traded away for effectiveness, and the trade is usually presented as regrettable necessity: disclosure would defeat the purpose, because subjects who knew they were being managed would resist. Sometimes this is true, as in certain addiction-treatment or suicide-prevention contexts, where immediate full transparency could cause harm. The framework does not forbid deferred accountability, but it insists that deferral be justified, time-limited and eventually discharged, with the subject learning what was done and why. Permanent secrecy is different in kind, not degree, because it denies the subject the standing ever to judge her managers. An interference that cannot survive eventual disclosure to its subject is, by that fact, presumptively substitution rather than scaffolding [5].\n\nThe power-limitation condition did the most work in the algorithmic cases. A platform that demotes misinformation while profiting from engagement with adjacent outrage content has a conflict that no accuracy statistic can launder. Similarly, a government that withholds risk information while seeking re-election, or a profession that restricts what patients may know while protecting its own authority, must meet a higher burden precisely because the interference serves the interferer. This is not an accusation of bad faith against every official or clinician; it is a structural point about justification. Where power and profit align with the claimed epistemic purpose, the subject is entitled to independent verification, and the absence of such verification is itself a legitimacy failure.\n\nHard cases refined rather than refuted the framework. In emergencies, simplified official communication can pass the test if the simplification is targeted at a demonstrated risk of panic or misunderstanding, if full information follows promptly, and if officials answer afterward for what they withheld. What emergencies do not license is the conversion of temporary simplification into a standing habit of governing by managed belief. With children, the conditions scale with developing capacity: parental control that would be substitution for an adult can be scaffolding for a child, provided it relaxes as competence grows and aims at the child's eventual independent judgment. The same scaling logic applies, carefully, to impaired capacity in adults, where the danger is that a temporary or partial impairment becomes a permanent epistemic demotion.\n\nTwo objections must be answered. The first, from the interventionist side, holds that the conditions are a luxury: misinformation kills, hesitation costs lives, and insisting on accountability and preserved access will leave harmful falsehoods in circulation. The reply is that the framework permits a great deal of interference, including demotion, labelling, sequencing and staged disclosure, provided it is done accountably. What it forbids is the invisible and indefinite kind, which is also, empirically, the kind most likely to destroy trust when discovered, thereby worsening the epistemic environment it claimed to protect. Legitimacy is not decoration on effectiveness; over time, it is a condition of it.\n\nThe second objection, from the autonomy side, holds that any non-consensual epistemic interference treats the subject as a means, so that the limited defence offered here is already too permissive. This objection rightly identifies what is at stake but proves too much. It would condemn the teacher's sequencing, the court's evidence rules and the clinician's staged disclosure along with the propagandist's censorship, although these differ in exactly the respects that matter to the subject's future agency. Autonomy is not only a shield against interference; it is also a capacity that develops through well-structured dependence. The moral task is to distinguish dependence that builds agency from dependence that replaces it, and that is the distinction the five conditions operationalise [2][7].\n\nThe resulting position can be stated compactly. Epistemic paternalism is legitimate only as scaffolding: targeted at a specific vulnerability, preserving eventual access, proportionate and reversible, accountable to the subject, and structured so as not to entrench the interferer's power. Where those conditions hold, being managed for a while can serve the subject's standing as a knower. Where they fail, the fact that the manager is right about the facts aggravates rather than excuses the wrong, because it adds epistemic demotion to the ordinary insult of being governed without account. The right to make one's own mistakes is not a right to be abandoned to falsehood; it is a right to remain the author of one's beliefs, assisted but not replaced [8].\n\nA pattern that emerged across domains is the ratchet effect: temporary epistemic interference tends to become permanent because the conditions that justified it are never formally revisited. Emergency simplifications become standing communication strategy; a demotion list assembled for one crisis persists into the next; a patient's staged disclosure is never completed because the moment never seems right. The framework's reversibility condition is aimed at this ratchet, and the audit suggests it should be operationalised with sunset provisions rather than good intentions. Interference that expires unless actively rejustified places the burden of proof where it belongs, on the interferer, and gives the subject a predictable point at which access and account are restored. Without such mechanisms, even well-designed scaffolding decays into substitution by inertia rather than by decision.\n\nThe analysis also clarifies the ethics of professional discretion. Clinicians, teachers, editors and officials all exercise judgment about what to present, emphasise and defer, and a rule requiring total immediate transparency would make their work impossible and often harm those they serve. The framework does not impose such a rule. It asks that discretion be exercised within a structure the subject could endorse: known in outline, contestable in particular cases, oriented toward the subject's eventual independent judgment, and never used to protect the professional from scrutiny. Discretion inside such a structure is part of trustworthy practice; discretion outside it is unaccountable power, however benevolent the individual exercising it happens to be. Professions that want the first must build the structure, not merely assert the benevolence [6].\n\nFinally, the results speak to the design of information environments at scale. If scaffolding is the standard, then platforms and public institutions should be evaluated by questions their current metrics rarely ask. Can users discover what was demoted and why? Can they choose a different filter, including none, without penalty? Is there an identifiable body answerable for the filtering policy, publishing error rates and hearing appeals? Does the arrangement increase users' capacity to judge claims for themselves over time, or does it train reliance on the platform's verdicts? These are designable properties, not utopian demands, and their absence is a choice. A society that accepts invisible, indefinite, commercially entangled filtering while congratulating itself on fighting misinformation has chosen substitution and misnamed it care.\n\nThe audit also reveals an asymmetry in how errors are treated. When subjects judge badly after being left alone, paternalists cite the failure as proof that interference was needed. When interference itself produces error, by withholding material facts, demoting true claims or training dependence, the failure is attributed to implementation rather than to the paternalistic idea. A fair assessment must count both error types in the same ledger. Unmanaged inquiry has visible failures; managed inquiry has failures that are systematically harder to detect, because the subject lacks the very information that would reveal the mistake. This detection asymmetry is an independent argument for accountability and preserved access: they are the mechanisms by which paternalistic error becomes visible and correctable, rather than being absorbed into the manager's claim of success [9]. Without them, the case for interference is built on evidence the interference itself has curated.\n\nA final implication concerns consent. In medical and research settings, consent is often treated as a single authorising moment, after which information management becomes the professional's prerogative. The present framework suggests instead that epistemic consent should be understood as continuing and revisable: the subject agrees to a structure of disclosure, retains the right to fuller information, and can withdraw from the arrangement without forfeiting care. Consent of that kind converts much apparent paternalism into authorised scaffolding, because the subject has, at the level of the arrangement, exercised the very agency the arrangement might otherwise override. Where such consent is impossible, as with jurors or platform users at scale, the other conditions must carry correspondingly more weight, and public, contestable rules become the functional substitute for individual agreement [4]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Interfering with what another person can know, for her own epistemic good, is sometimes a duty and sometimes a usurpation, and the difference does not lie in the truth of the beliefs produced or the warmth of the motive. It lies in the structure of the interference. Scaffolding targets a specific vulnerability, preserves eventual access to what was withheld, uses proportionate and reversible means, answers to the subject for what was done, and refuses to entrench the interferer's power. Substitution replaces the subject's judgment with another's, indefinitely, invisibly or without account, and it wrongs the subject even when it improves her beliefs, because it demotes her from knower to managed object.\n\nThe five conditions give institutions a usable checklist. Clinicians can stage disclosure without confiscating the truth. Courts can exclude evidence under public, contestable rules. Platforms can demote misinformation with notice, explanation, appeal and independent audit, or else admit that their practice is commercial curation rather than epistemic care. Governments can simplify in emergencies and answer afterward. Parents and teachers can structure inquiry in ways designed to make themselves progressively unnecessary. In each setting, the question to ask is not only whether the subject will believe better, but whether she will end more capable of judging for herself, and whether she could ever call her managers to account.\n\nThe right to make one's own mistakes, properly understood, is not a celebration of error. It is the recognition that a belief held because one's environment was secretly arranged is not fully one's own, and that epistemic agency, like moral agency, develops through exercise under conditions that respect its eventual independence. Assistance that builds that agency is among the best things knowers do for one another. Control that replaces it, however accurate, is a form of domination wearing the costume of care. The task for a society saturated with managed information is to keep the first and refuse the second, and to insist that anyone who claims to manage our knowledge for our good submit to the conditions under which that claim could be believed.\n\nIt is worth stating what this position does not claim. It does not claim that all beliefs deserve equal circulation, that expertise is a fraud, or that protecting people from manipulation is itself manipulation. Falsehood can injure, environments can be rigged against ordinary inquiry, and assistance in navigating them is a genuine good. The claim is narrower and, for that reason, harder to evade: assistance must remain assistance, structured so that the assisted person ends as more, not less, of a knower in her own right. Where interference is targeted, access-preserving, proportionate, accountable and power-limiting, it can meet that standard. Where it is secret, indefinite and profitable to the interferer, it cannot, whatever truths it happens to deliver.\n\nFor individuals, the practical upshot is a set of questions to ask of any arrangement that manages their knowledge for their good. What exactly am I being protected from, and what is the evidence that I need protection? What has been withheld or demoted, and when will I be able to see it? Who decided, who profits, and to whom can I appeal? Is this arrangement making me better at judging for myself, or only better at arriving where I was steered? A paternalist who welcomes those questions is offering scaffolding. A system that cannot answer them, or punishes the asking, has already told us which side of the line it stands on, and the appropriate response is not gratitude but the recovery of one's epistemic authorship.\n\nThis paper's contribution is a novel framework that extends the theory of paternalism into the epistemic domain without surrendering the subject's standing as a knower. The five conditions, vulnerability targeting, preserved access, proportionality, accountability and power limitation, convert a familiar standoff between autonomy and beneficence into designable requirements, and the scaffolding-substitution distinction explains why some interference liberates while other interference, delivering the same true beliefs, dominates. That is the advance the audit supports: not a verdict for or against epistemic paternalism in general, but a test by which particular practices can be judged, reformed or refused."
+    }
+  ],
+  "slug": "epistemic-paternalism-interference-autonomy-mistakes-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Audit of ten epistemic interference practices against five legitimacy conditions; scaffolding requires passing all five.",
+      "rows": [
+        [
+          "Practice",
+          "Vulnerability",
+          "Access",
+          "Proportionality",
+          "Accountability",
+          "Power limit",
+          "Verdict"
+        ],
+        [
+          "Staged medical disclosure",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Partial",
+          "Pass",
+          "Scaffolding"
+        ],
+        [
+          "Jury evidence exclusion",
+          "Pass",
+          "Partial",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Scaffolding"
+        ],
+        [
+          "Platform demotion, secret",
+          "Partial",
+          "Fail",
+          "Partial",
+          "Fail",
+          "Fail",
+          "Substitution"
+        ],
+        [
+          "Algorithmic filtering",
+          "Fail",
+          "Fail",
+          "Partial",
+          "Fail",
+          "Fail",
+          "Substitution"
+        ],
+        [
+          "Educational sequencing",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Scaffolding"
+        ],
+        [
+          "Genetic-risk reporting",
+          "Pass",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Partial",
+          "Scaffolding"
+        ],
+        [
+          "Financial-advice framing",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Fail",
+          "Mixed"
+        ],
+        [
+          "Addiction information control",
+          "Pass",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Mixed"
+        ],
+        [
+          "Parental content control",
+          "Pass",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Scaffolding"
+        ],
+        [
+          "Consent simplification",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Partial",
+          "Partial",
+          "Mixed"
+        ]
+      ],
+      "source": "Author's coding of the practice types described in the Method section."
+    }
+  ],
+  "title": "For your own epistemic good: paternalism, autonomy and the right to make mistakes"
+}
