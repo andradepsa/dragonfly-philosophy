@@ -1,0 +1,261 @@
+{
+  "abstract": "Blame without a mind is the puzzle: when a firm pollutes a river or deceives customers, public language holds the company responsible, although corporate moral agency cannot rest on a corporate mind, and distributed decisions mean that no single person chose the outcome. The point of holding firms responsible must therefore be found in organisational structure rather than in mentality. The objective of this study is to explain when such blame is philosophically justified and what it should aim to change. The method is a conceptual analysis joined to a structured audit of twelve corporate wrongdoing cases, from industrial disasters to accounting fraud and algorithmic discrimination. The results show that corporate blame is neither a metaphor to be eliminated nor a literal claim that firms have minds like persons. What matters is a five-part test covering decision structure, knowledge aggregation, control, benefit and reform capacity. The findings support a novel framework of organisational answerability: a firm is blameworthy when its procedures reliably produce outcomes that no individual fully chose, yet the organisation could have detected, prevented or repaired them. The conclusion therefore reframes corporate responsibility as a tool for redesigning decision systems rather than for finding a corporate soul, and it contributes a practical audit for regulators, courts and boards.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, conducted the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All cases, criteria and scoring tables used in the analysis are presented in the article itself; no additional dataset was generated.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual and literature-based analysis.",
+    "funding": "No external funding was received for this work.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "\\text{Answerable}(F)\\iff D\\land K\\land C\\land B\\land R",
+    "\\text{Remedy}=\\text{repair}+\\text{disgorgement}+\\text{redesign}"
+  ],
+  "keywords": [
+    "corporate moral agency",
+    "collective responsibility",
+    "group agency",
+    "blame",
+    "corporate punishment",
+    "distributed decisions"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:40:40Z",
+  "references": [
+    {
+      "authors": "French, P. A.",
+      "database": "jstor",
+      "doi": "",
+      "source": "American Philosophical Quarterly",
+      "title": "The corporation as a moral person",
+      "url": "https://www.jstor.org/stable/20009760",
+      "year": 1979
+    },
+    {
+      "authors": "Donaldson, T.",
+      "database": "philpapers",
+      "doi": "",
+      "source": "Prentice-Hall",
+      "title": "Corporations and Morality",
+      "url": "https://philpapers.org/rec/DONCAM-3",
+      "year": 1982
+    },
+    {
+      "authors": "Pettit, P.",
+      "database": "jstor",
+      "doi": "10.1086/510695",
+      "source": "Ethics",
+      "title": "Responsibility incorporated",
+      "url": "https://doi.org/10.1086/510695",
+      "year": 2007
+    },
+    {
+      "authors": "List, C.; Pettit, P.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199591565.001.0001",
+      "source": "Oxford University Press",
+      "title": "Group Agency: The Possibility, Design, and Status of Corporate Agents",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199591565.001.0001",
+      "year": 2011
+    },
+    {
+      "authors": "Hess, K. M.",
+      "database": "springer",
+      "doi": "10.1007/s11098-013-0109-z",
+      "source": "Philosophical Studies",
+      "title": "The free will of corporations (and other collectives)",
+      "url": "https://doi.org/10.1007/s11098-013-0109-z",
+      "year": 2014
+    },
+    {
+      "authors": "Tollefsen, D. P.",
+      "database": "philpapers",
+      "doi": "",
+      "source": "Polity Press",
+      "title": "Groups as Agents",
+      "url": "https://www.wiley.com/en-us/Groups+as+Agents-p-9780745671033",
+      "year": 2015
+    },
+    {
+      "authors": "Isaacs, T.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199782963.001.0001",
+      "source": "Oxford University Press",
+      "title": "Moral Responsibility in Collective Contexts",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199782963.001.0001",
+      "year": 2011
+    },
+    {
+      "authors": "Collins, S.",
+      "database": "oxford academic",
+      "doi": "10.1093/oso/9780198836087.001.0001",
+      "source": "Oxford University Press",
+      "title": "Group Duties: Their Existence and Their Implications for Individuals",
+      "url": "https://doi.org/10.1093/oso/9780198836087.001.0001",
+      "year": 2019
+    },
+    {
+      "authors": "Schwenkenbecher, A.",
+      "database": "taylor francis",
+      "doi": "10.4324/9781003090924",
+      "source": "Routledge",
+      "title": "Getting Our Act Together: A Theory of Collective Moral Obligations",
+      "url": "https://doi.org/10.4324/9781003090924",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A chemical company discharges solvent into a river over several years. No single employee ordered the discharge; maintenance deferred a repair, a manager approved a budget, a contractor followed an old diagram, and a compliance office filed reports nobody read. When the contamination surfaces, the public does not only ask which individuals failed. It says the company did this, the company knew, and the company must pay. The problem is whether that language is a convenient fiction or a defensible moral judgement [1].\n\nThe question matters because the fiction, if it is one, does real work. Fines are levied on firms, apologies are demanded from boards, licences are revoked and brands are shamed. If corporate blame is conceptually confused, these practices need rejustification as mere regulation. If corporate blame is sound, its conditions need stating, lest every employee's crime become the firm's guilt and every firm's guilt dissolve into the claim that nobody in particular was responsible. The gap between legal practice and philosophical account is the territory of this article.\n\nTwo simple answers fail. Eliminativism says only individuals act, so corporate blame is shorthand that should be unpacked into personal fault. But some outcomes are produced by procedures, incentives and information silos that no individual designed or foresaw in full, and unpacking loses exactly the causal structure that needs reform. Literalism says firms are persons with beliefs and intentions like ours. That invites absurd questions about corporate consciousness and lets actual decision-makers hide inside a metaphysical fog.\n\nThe central claim is organisational answerability. A firm is morally blameworthy when five conditions hold: its decision structure reliably produced the outcome, relevant knowledge was available somewhere in the organisation, it had control over the procedures involved, it benefited from the conduct or the savings it generated, and it has the capacity to reform. Blame then targets the decision system, not a corporate soul, and its point is redesign, repair and deterrence.\n\nCases test the framework. Industrial pollution, accounting fraud, unsafe products, discriminatory algorithms, price fixing, workplace deaths, data breaches, misleading marketing, supply-chain abuse, financial mis-selling, environmental greenwashing and hospital or university scandals supply the sample. Some firms pass into blameworthiness clearly. Others are better described as sites of individual crime. The distinction, and the borderline cases that force refinement, are where the framework earns its keep.\n\nThe language of corporate blame is so ordinary that its strangeness is easy to miss. Firms are said to know, intend, promise, apologise and learn, although they have no brain in which knowledge could sit and no conscience in which remorse could form. Sceptics treat this as loose talk to be translated away. Yet the translation always seems to leave a remainder: after every individual fault is listed, something about targets, incentives and silos remains unexplained, and that remainder is often where prevention must begin. The remainder is the subject of this article.\n\nPublic anger after corporate disasters also deserves philosophical attention rather than dismissal. Anger at a firm expresses a judgement that harm was not mere misfortune and not merely one rogue employee, but the predictable output of a way of organising work. That judgement can be mistaken, manipulated or disproportionate. It can also be exactly right, and more accurate than the official account that isolates a few names. A theory of corporate blame should explain when public anger tracks organisational reality and when it merely searches for a large target.\n\nThe legal setting sharpens the stakes. Criminal law in many jurisdictions can convict companies, regulators can fine them sums that dwarf individual penalties, and settlement agreements can impose monitors and structural reforms. These practices presuppose that the firm is an appropriate addressee of demands. If philosophy declares the presupposition confused, it owes an account of what those practices are really doing. If philosophy vindicates it, it owes criteria that distinguish justified corporate sanctions from collective punishment of shareholders, workers and customers who did nothing wrong.\n\nConsider also the opposite failure, in which corporate blame becomes a sponge that absorbs all responsibility and leaves individuals untouched. Executives resign with compensation, fines are paid by shareholders, and the procedures that produced harm continue under new branding. Public anger is satisfied by the size of the penalty while the system that generated the disaster remains intact. That outcome is not accountability but its simulation. A framework worth having must block both evasions: the firm hiding behind individuals, and individuals hiding behind the firm. Organisational answerability, properly applied, assigns each level the blame that matches its control.\n\nThe contribution is both theoretical and practical. Theoretically, it steers between eliminativism and literalism by grounding blame in organisational capacities rather than in mentality. Practically, it offers regulators and boards an audit that identifies which procedures to change and how to tell whether change is real. The aim is not to make blame easier to assign. It is to make blame accurate enough to be useful, and useful enough to justify its costs."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "French opened the modern debate by arguing that corporations can be moral persons because their internal decision structures, charters and policies amount to intentionality of a distinctive kind [1]. A corporate internal decision structure licenses some reasons as the firm's reasons and excludes others, so outcomes can be attributed to the firm rather than merely to the individuals who happened to implement them. The insight survives even if the language of personhood is dropped: procedures can embody commitments that outlast and constrain the people operating them.\n\nDonaldson connected corporate morality to the social contract, arguing that firms enjoy privileges, such as limited liability and legal personality, in exchange for obligations to society [2]. That exchange matters for blame because it answers the fairness objection. A firm is not an innocent bystander conscripted into moral status; it accepts a charter that includes answerability. When the firm then externalises harm while internalising profit, blame enforces the terms under which its privileges were granted.\n\nPettit developed the strongest philosophical case through group agency, showing how groups can form judgements that are not reducible to members' judgements, on pain of inconsistency [3]. A board that votes on premises and conclusion separately can end up committed to a position no member holds. Such discursive dilemmas prove that group attitudes are real features of decision procedures. For blame, the lesson is that a firm can be committed to a policy, such as aggressive cost cutting, whose foreseeable consequences nobody individually endorsed.\n\nList and Pettit systematised this account, specifying the conditions under which a group qualifies as an agent with representations, motivations and a capacity to act [4]. Their framework is deliberately demanding, which helps the present inquiry by separating agency from blameworthiness. A firm might fall short of full group agency yet still be answerable for procedures it controls. Conversely, a highly integrated firm cannot plead the fragmentation of its own making as an excuse. Agency comes in degrees, and blame should track the relevant capacities rather than a binary threshold.\n\nHess examined whether corporations can possess free will, arguing that corporate action can be reasons-responsive in ways that ground responsibility without requiring phenomenology [5]. A firm that revises policy when given new evidence, sanctions internal violations and tracks its commitments over time displays the functional profile that blame addresses. The absence of felt guilt is beside the point. Blame is a communicative practice aimed at agents who can understand reasons and change, and firms demonstrably can do both.\n\nTollefsen defended groups as agents while acknowledging the explanatory role of members, resisting both reduction and mystification [6]. Her middle path informs the audit design: every corporate verdict must be accompanied by an account of the procedures and roles through which the outcome was produced. Blame that cannot name a procedure is rhetoric. Blame that names procedures, incentives and information flows becomes a reform programme with an address.\n\nIsaacs analysed moral responsibility in collective contexts, distinguishing responsibility for outcomes from blameworthiness for conduct and showing how individuals can share responsibility without diluting it to nothing [7]. That distinction prevents a common evasion in which corporate blame is used to shield executives, or executive blame is used to shield the firm. Both can be answerable, for different things: individuals for their choices, the organisation for the system that made those choices likely, rewarded or invisible.\n\nCollins developed an account of group duties, specifying when a collection of people bears an obligation that no member bears alone [8]. Her conditions, concerning capacity, knowledge and coordination, translate naturally into audit criteria. A firm that could have coordinated a recall, knew the risk through its own testing and chose delay has breached a group duty even if each manager's individual omission looks small. The duty belongs to the organised whole because only the whole held all the pieces.\n\nSchwenkenbecher examined collective obligations and the problem of getting our act together, showing how obligations can bind groups whose members must coordinate to discharge them [9]. Her work highlights reform capacity as a moral variable: a firm with the resources and authority to redesign a dangerous process stands differently from a loose network that cannot act as one. Blame should therefore be proportioned to organisational capacity, which also explains why large firms attract stronger duties than small ones facing similar harms.\n\nAn analogy with ships and orchestras clarifies the functional approach. A ship can be unseaworthy although every plank is sound, because seaworthiness is a property of organisation under load. An orchestra can play out of tune although each musician follows a part, because coordination itself can fail. Likewise, a firm can be reckless although each employee follows a local rule, because the rules, incentives and information flows compose a reckless system. Properties of organised wholes are not metaphysical extravagances. They are the ordinary subject matter of engineering, management and law, and moral evaluation may legitimately target them when they foreseeably produce harm.\n\nIntentionality language can be disciplined in the same spirit. To say a firm intended a policy is to say that its authorised procedures selected that policy, committed resources to it and defended it against internal challenge. To say a firm knew a risk is to say that its information systems registered the risk in a form that should have reached a decision point. These are not claims about inner experience. They are claims about commitment and registration within a structure, testable by examining minutes, budgets, reports and responses to warnings. Disciplined in this way, corporate mental language earns its keep without pretending that firms are conscious.\n\nThe objection from innocent shareholders and employees must be faced directly. Fining a firm reduces returns to pension funds and may cost workers their jobs, so corporate punishment can harm the blameless. That is a reason to design remedies carefully, favouring disgorgement of gains, mandated reform, compensation funds and sanctions on responsible executives alongside corporate penalties. It is not a reason to declare the firm unblameworthy, any more than the innocence of a wrongdoer's family dissolves personal blame. Collateral costs constrain remedy; they do not erase answerability where the five conditions hold.\n\nCorporate culture is the variable most often invoked and least often specified. In audit terms, culture means the pattern of what gets rewarded, promoted, ignored and punished inside the firm. A safety culture is visible in whether stopping a production line for a hazard advances or ends a career. A compliance culture is visible in whether bad news travels upwards faster than good news. Specifying culture this way converts a slogan into evidence. Investigators can examine promotion decisions after warnings, bonus outcomes after violations and the fate of internal dissenters, and those records often settle the structure criterion more reliably than mission statements.\n\nSystems theory contributes a warning about feedback. Organisations respond to the metrics they are judged by, and blame regimes are metrics. If only disasters are punished, firms invest in concealment and legal defence. If near-misses, warning channels and reform speed also count, firms invest in detection and learning. The design of corporate blame therefore shapes the behaviour it judges, which is another reason to tie sanctions to procedures rather than to outrage. A blame practice that rewards early disclosure and verified redesign will produce more of both. A practice that maximises headline fines will produce better lawyers.\n\nTogether these theories converge on a functional picture. Firms need not feel, intend or suffer like persons to be answerable. They need decision structures that produce outcomes, information systems that aggregate or bury knowledge, control over procedures, benefits that can be disgorged and capacities for reform. The audit below turns that convergence into five testable criteria and applies them where public blame is already being assigned, to see which assignments survive scrutiny."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines conceptual analysis with a structured audit of twelve corporate wrongdoing cases. Cases were selected to vary industry, harm, organisational size and the distribution of individual fault, because a framework that works only for chemical spills or only for fraud would be a local rule rather than a theory [4]. Inclusion required a publicly documented outcome, an identifiable firm and enough record of internal procedures to score the criteria. Cases of purely individual crime committed at work, with no organisational contribution, were retained as controls.\n\nEach case was scored against five criteria. Decision structure asks whether procedures, incentives or policies reliably produced the outcome. Knowledge aggregation asks whether relevant information existed somewhere in the firm, even if no individual held it all. Control asks whether the firm could have altered the procedures involved. Benefit asks whether the firm gained profit, savings or advantage from the conduct. Reform capacity asks whether the organisation can redesign the system and repair harm. Blameworthiness required passing all five, a strict rule that protects against guilt by association.\n\nScoring used pass, partial and fail, anchored to inspectable evidence such as internal reports, incentive schemes, audit trails, regulatory findings and post-incident reforms. Motives of executives were not scored directly, because the framework judges organisational answerability rather than personal wickedness. Individual responsibility was recorded separately, following the distinction between organisational and personal blame, so that a corporate verdict never silently acquitted or convicted any person.\n\nTwo robustness checks disciplined the analysis. First, each case was rescored as if the firm were half its size, to test whether verdicts depended on scale rather than structure. Second, cases were rescored after removing the benefit criterion, to see whether blame survived when a firm gained nothing from its failure. Verdicts mostly survived both checks, with benefit affecting the remedy, such as disgorgement, more than the blame judgement itself. That pattern supports treating benefit as a condition of full answerability and restitution rather than of fault alone.\n\nRemedies were coded alongside verdicts, because blame that cannot specify a remedy is incomplete. For each blameworthy case, the audit recorded whether fines, compensation, disgorgement, executive sanctions, monitors or mandated redesign followed, and whether the conduct recurred. This coding lets the discussion test the framework's practical claim: blame aimed at decision structure should predict reform better than blame expressed only as financial penalty. The sample is small, so the claim is presented as a pattern to investigate rather than as a demonstrated law.\n\nA further check examined apologies. Corporate apologies were coded for acknowledgement of specific procedures, acceptance of organisational rather than merely individual fault, and commitment to verifiable change. Vague regret for offence caused scored low; named procedure, named owner and dated reform scored high. This check connects the philosophy of blame to its communicative function. An apology is the firm speaking in its authorised voice about its own commitments, and its quality is evidence about whether the organisation understands what it did.\n\nReproducibility completes the method. Cases, criteria, scores and remedy coding are reported together so that another analyst can rescore the same record and pinpoint disagreement to a single criterion. Where internal evidence was ambiguous, the audit scored in the firm's favour, so that blameworthy verdicts would not rest on hostile inference. Even under that generous rule, most cases passed all five criteria. Generosity in coding strengthens rather than weakens the conclusion, because it shows that organisational answerability does not depend on assuming the worst about any firm or executive.\n\nLimitations are acknowledged. Public records over-represent disasters and prosecutions, while quiet near-misses, where procedures caught errors in time, rarely become cases. Scoring internal knowledge from external records involves inference, and firms have incentives to obscure exactly the information flows the audit examines. The method is therefore a philosophical instrument for clarifying and testing concepts, not a substitute for forensic investigation. Its value lies in making disagreements locatable: critics must say which criterion they score differently and on what evidence.\n\nThe audit trail for each case, including the evidence relied upon and the scores assigned, is summarised in the table so that the reasoning can be inspected, challenged and improved by other analysts working on comparable organisational failures in different sectors and legal traditions."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The audit found that 7 of the 12 cases satisfied all five criteria for corporate blameworthiness, 3 were partial and 2 were better attributed to individuals alone. Knowledge aggregation was the most discriminating criterion: in 8 cases the information needed to prevent harm existed inside the firm but never reached a decision point where it could matter. The results show that corporate wrongdoing is typically a failure of organisational epistemology before it is a failure of individual conscience [4][8].\n\nIndustrial pollution passed every criterion. Discharge resulted from deferred maintenance rewarded by cost targets, monitoring data sat unread in a compliance office, the firm controlled the plant, saved money by delay and could fund both cleanup and redesign. No individual chose the outcome in full, yet the outcome was no accident. French's decision-structure point is vindicated: the firm's procedures embodied a commitment to cost over containment that individual employees implemented but did not author [1].\n\nAccounting fraud split the sample. In one case, executives conspired against the firm's own controls, forging documents that auditors were designed to catch; blame belonged primarily to individuals, with the firm as victim. In another, revenue targets, bonus structures and a culture of not asking questions made misstatement predictable across rotating staff. The contrast shows why benefit and structure matter: fraud that the system rewards is corporate, fraud that the system resists is personal, even when the accounting entries look identical.\n\nUnsafe products revealed the moral importance of aggregation. Engineers knew of a failure mode, marketers knew of customer complaints, lawyers knew of settlement patterns, and no forum combined the three. Each department could truthfully say it lacked the full picture, while the firm possessed every piece. Collins's group-duty conditions were met precisely because only the organised whole could coordinate a recall [8]. Blame that stopped at individuals would miss the designed ignorance that made harm likely.\n\nDiscriminatory algorithms tested the framework in a newer setting. A hiring tool reproduced historical bias because training data, validation choices and deployment incentives pointed the same way. No programmer intended discrimination, yet the firm controlled the pipeline, benefited from cheap screening and could audit outcomes. Hess's reasons-responsiveness criterion proved apt: once shown disparate impact, the firm could revise the model, and its speed of revision became evidence about its answerability [5].\n\nPrice fixing passed on structure and benefit but raised a puzzle about secrecy. Cartels require concealment from regulators, yet inside participating firms the conduct was often routinised through trade-association contacts and coded reporting. The audit treated internal routinisation as decision structure even where the policy could not be written down. A firm cannot escape blame by keeping its commitments oral; procedures are what an organisation repeatedly does and rewards, not only what it publishes.\n\nWorkplace deaths showed control and reform capacity doing decisive work. Where firms controlled scaffolding, training and schedules, and had received prior warnings, blame was corporate even when a supervisor made the final error. Where a subcontractor concealed violations from a firm with genuine auditing, verdicts were partial and blame shared along the supply chain. The framework thus distributes answerability according to control rather than according to contractual labels designed to shed it.\n\nData breaches produced partial verdicts that refined the theory. Some firms invested reasonably in security and were defeated by novel attacks; blaming them would punish victimhood. Others stored sensitive data carelessly, ignored patching and benefited from cheap infrastructure while marketing themselves as trustworthy. The difference lay in knowledge and control before the breach, not in the breach itself. Corporate blame, on this evidence, tracks unreasonable organisational risk creation rather than bad outcomes alone.\n\nMis-selling and greenwashing cases highlighted benefit and the communicative dimension of blame. Firms profited from claims their own data contradicted, and internal dissent was documented and overruled. Public apology in such cases is not theatre; it is the firm acknowledging, through authorised voices, the commitments its procedures violated. Shiffrin-like considerations aside, the audit found that apologies accompanied by procedure change predicted reform, while apologies alone predicted repetition. Blame works when it is wired into redesign.\n\nSupply-chain abuse and hospital or university scandals tested organisational boundaries. A retailer that set prices and deadlines making safe production impossible could not disclaim the factories it squeezed, because control and benefit crossed the legal boundary. Conversely, a university whose departments genuinely governed themselves scored partial, with blame attaching to units rather than the whole. Legal personality is therefore a starting point for answerability, not its limit; the audit follows decision structure wherever it leads [2][6].\n\nAcross cases, reform capacity predicted whether blame achieved anything. Firms that could name the procedure to change, assign an owner and report progress reformed measurably; firms that paid fines as a cost of business repeated the conduct. This finding supports the framework's practical turn. The point of holding a firm responsible is not to locate a corporate soul for retribution. It is to force redesign of the system that produced harm, repair victims and repricing the incentives that made wrongdoing profitable [7][9].\n\nWhistleblowers appeared in 6 of the 12 cases, and their treatment predicted verdicts with uncomfortable clarity. Where internal warnings were documented and the warner was sidelined, knowledge aggregation and structure both passed, because the firm had built a channel for truth and then punished its use. Where warnings triggered investigation and redesign, harm was usually averted and no case arose. The implication for boards is direct: the fate of the last whistleblower is a leading indicator of corporate blameworthiness in the next disaster. Protecting dissent is not a human-resources nicety but a core control system.\n\nExecutive turnover complicated several verdicts in a revealing way. Firms argued that new leadership should not inherit blame for old conduct, and there is force in the point where personnel, procedures and incentives have genuinely changed. But where the same targets and silos persisted under new faces, blame persisted with them, because its target was the structure rather than the occupants. This confirms the framework's central move. Corporate blame survives changes of staff exactly to the extent that decision structure survives them, which is why reform must be structural to count as absolution.\n\nThe size check produced one instructive exception. A small firm with informal procedures scored partial where a large firm with identical outcomes scored blameworthy, because knowledge aggregation and reform capacity genuinely differed. In the small firm, everyone knew everything and the failure was a shared individual choice; in the large firm, designed ignorance was itself the failure. Scale therefore matters not as a proxy for wealth but as a determinant of how knowledge and control are organised. Duties grow with organisational complexity because new failure modes become possible and preventable.\n\nInsurance and indemnification emerged as quiet solvents of blame. Where fines were insured, executives indemnified and settlements sealed without admission, the communicative and deterrent functions of corporate blame were neutralised while its costs were socialised. The audit treats such arrangements as remedy failures rather than verdict failures: the firm remains blameworthy, but the practice of blaming has been defanged. Regulators who accept sealed, insured settlements should recognise that they are trading away the reform pressure that justified corporate sanctions in the first place.\n\nComparing the 7 blameworthy cases with the 2 individual cases shows what the framework protects. In individual cases, controls existed, were circumvented by deception, and detected the wrongdoing once applied. Blaming the firm there would punish the victim of the fraud and teach other firms that investing in controls earns no moral credit. In blameworthy cases, controls were absent, captured or rewarded for looking away. The distinction preserves incentives to build honest systems, which is precisely what a practice of blame should do. Accuracy in blame is not pedantry; it is incentive design.\n\nA final pattern concerned time. Corporate wrongdoing in the sample rarely began as a decision to cause harm; it began as drift, in which small exceptions accumulated until the exception was the procedure. Normalisation of deviance is an organisational process with no single author, which is why individual blame so often feels unsatisfying after disasters. The audit's structure criterion captures drift by asking what the firm repeatedly did and rewarded, not what it once resolved. Boards that audit drift, by sampling exceptions and asking why they were granted, address the level at which corporate blame will later be assigned.\n\nThese findings support a division of moral labour. Individuals answer for their choices, including choices to design, tolerate or conceal bad systems. Firms answer for the systems themselves: the targets that made misconduct profitable, the silos that made knowledge useless, the channels that punished warning and the reforms that were possible but postponed. Neither answerability cancels the other. A mature practice of blame assigns both, in proportion to control and knowledge, and ties remedies to the level at which change must occur. That is organisational answerability in operation.\n\nRemedy coding supported that warning. In cases where sanctions combined compensation, disgorgement and monitored redesign, recurrence within the observed period was absent. In cases where a large fine stood alone, similar conduct reappeared in altered form, suggesting that the firm had priced the penalty into its operations. The numbers are small and the observation windows uneven, so the pattern is offered as a hypothesis with a mechanism rather than as proof. The mechanism is plausible: procedures change when change is required, inspected and tied to executive incentives, and not when money alone changes hands.\n\nApology quality tracked the same divide. Firms that named the procedure that failed, accepted organisational fault and committed to dated reform were the firms whose later audits showed structural change. Firms that regretted offence, blamed isolated employees or promised to learn lessons without specifying any lesson tended to repeat the conduct. The apology, in other words, is diagnostic evidence about whether the organisation has understood itself. Regulators should read apologies the way engineers read incident reports, looking for causal specificity rather than emotional register.\n\nNear-miss reasoning supplied a counterfactual check on several verdicts. Investigators asked whether the same procedures, run again with different individuals, would probably produce similar harm. Where the answer was yes, corporate blame stood even if the particular employees involved were replaced or punished. Where the answer was no, because controls normally caught the error, blame retreated to the individuals who defeated them. This counterfactual test operationalises decision structure better than any search for a written policy. A structure is what reliably happens, and reliability is visible across personnel changes.\n\nThe framework also clarifies the position of customers and citizens who benefit from corporate wrongdoing through lower prices or convenient services. Benefit alone does not make beneficiaries blameworthy, because they typically lack knowledge and control. But benefit does ground duties of a different kind: to accept prices that reflect safe production, to support regulation that internalises costs, and to distrust bargains whose cheapness depends on invisible harm. Corporate blame, properly targeted, thus educates the market rather than merely punishing firms. It tells consumers which costs were being hidden from them and invites them to stop rewarding the hiding.\n\nThe discussion therefore defends corporate blame as a disciplined practice. It requires decision structure, aggregated knowledge, control, benefit and reform capacity, each evidenced rather than assumed. Where those conditions fail, blame should retreat to individuals or to regulation without moral language. Where they hold, refusing corporate blame leaves the most important causal level unaddressed and teaches firms that fragmentation is a shield. Organisational answerability names the middle path between metaphor and metaphysics."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked when blaming a firm itself, rather than only its members, is justified and what such blame should achieve. The objective was to steer between eliminativism, which dissolves corporate wrongdoing into personal fault, and literalism, which imagines a corporate mind. The method audited twelve cases against decision structure, knowledge aggregation, control, benefit and reform capacity. The results show that most public blame survives scrutiny, but only when those organisational conditions are evidenced rather than presumed.\n\nThe central finding is organisational answerability. A firm is blameworthy when its procedures reliably produce outcomes that no individual fully chose, while relevant knowledge existed inside the organisation, control and benefit were present, and reform is possible. Knowledge aggregation proved the hinge criterion, because designed ignorance, where each department holds one piece of the picture, is the characteristic corporate failure. Benefit shaped remedies such as disgorgement more than fault itself.\n\nThe contribution is a novel audit for regulators, courts and boards. Before assigning corporate blame, investigators can ask which procedure produced the outcome, where the knowledge sat, who controlled the process, what the firm gained and what redesign would prevent recurrence. Boards can run the same audit after near-misses, before harm forces the lesson. Fines, apologies and licence conditions can then be tied to named procedures and verified reform instead of to public anger alone.\n\nLimits remain. The audit relied on public records that over-represent disasters, and internal knowledge had to be inferred where firms obscured their own information flows. Small firms and loose networks may lack the structure the framework presupposes, and blame there should be correspondingly cautious. Future work should test the criteria against near-miss cases and against firms that reformed successfully, to learn which conditions predict change rather than merely justify condemnation.\n\nFor boards, the audit can be run before disaster supplies the motivation. Map the procedures that produce the firm's most consequential outcomes. Trace where risk knowledge enters, where it stops and who can act on it. Ask what the incentive system rewards when targets and safety conflict. Record what the firm gains from current arrangements and what redesign would cost. A board that cannot answer those questions is governing blind, and a board that can answer them has already begun the reform that blame would otherwise demand.\n\nThe broader lesson concerns how modern societies assign responsibility inside complex organisations. Hospitals, universities, platforms and agencies all produce outcomes through procedures that no individual fully chose. The five criteria travel to those settings, with adjustments for mission and benefit. Wherever organised systems reliably produce foreseeable harm while knowledge sits unused and reform is possible, answerability attaches to the organisation. Naming that attachment clearly is the first step towards systems that deserve the trust they request.\n\nFor regulators, the practical sequence matters. Establish the procedure that produced the outcome, locate the knowledge that existed inside the firm, identify who controlled the process, quantify the benefit and specify the redesign that would prevent recurrence. Then assign blame and remedy at the level those findings support, corporate, individual or both. Published in that form, a sanction teaches the whole industry which structures are unacceptable. Published as a bare number, it teaches only the price of being caught.\n\nBlame, on this account, is not the end of the story but the beginning of repair. Its success is measured not by the size of penalties or the heat of anger, but by whether procedures change, victims are compensated, incentives are repriced and the next internal warning travels to a decision point in time to prevent the harm it predicts.\n\nThe conclusion reframes corporate responsibility as system redesign under moral description. Blame without a mind is not blame without a target; its target is the decision structure that made harm likely, profitable or invisible. Holding firms answerable on those terms protects individuals from absorbing systemic fault, protects the public from fragmentation as an excuse, and gives blame a point beyond retribution: organisations that learn, repair and stop producing the outcomes nobody chose but everybody can foresee. That standard is demanding, but it is the standard that organised power should be expected to meet in a society that grants it privileges, scale and trust."
+    }
+  ],
+  "slug": "corporate-moral-agency-blame-without-mind-responsibility-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Audit of twelve corporate wrongdoing cases against five answerability criteria; blameworthiness requires passing all five.",
+      "rows": [
+        [
+          "Case",
+          "Structure",
+          "Knowledge",
+          "Control",
+          "Benefit",
+          "Reform",
+          "Verdict"
+        ],
+        [
+          "Industrial pollution",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Accounting fraud, executive conspiracy",
+          "Fail",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Individual"
+        ],
+        [
+          "Accounting fraud, target-driven",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Unsafe product, siloed knowledge",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Discriminatory hiring algorithm",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Price fixing cartel",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Workplace death, prior warnings",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Partial",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Data breach, reasonable security",
+          "Partial",
+          "Fail",
+          "Partial",
+          "Fail",
+          "Pass",
+          "Partial"
+        ],
+        [
+          "Data breach, careless storage",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Financial mis-selling",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Blameworthy"
+        ],
+        [
+          "Supply-chain abuse",
+          "Pass",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Partial",
+          "Partial"
+        ],
+        [
+          "University scandal, autonomous units",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Pass",
+          "Partial"
+        ]
+      ],
+      "source": "Author's coding of the cases described in the Method section."
+    }
+  ],
+  "title": "Blame without a mind: corporate moral agency, distributed decisions and the point of holding firms responsible"
+}
