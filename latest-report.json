@@ -1,28 +1,840 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "augustine-moral-luck-within-families.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
-        "repeated series theme: title starts with 'augustine on' like 2 already published in this discipline ['augustine-time-memory-confession-and-god', 'augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      "slug": "absurd-suicide-camus-revolt-meaning",
+      "title": "Camus, Self-Destruction Question: Defiance Answering Meaninglessness",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this paper is to examine whether life is worth living without given meaning and to defend a clear answer to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced cases. Key terms include camus, destruction, question, defiance, answering, meaninglessness, each examined in the setting where it does practical work. Principal concepts include bad faith, lifeworld and absurd, each distinguished from neighbouring notions in Existentialism and Phenomenology. The analysis shows that revolt keeps the absurd alive without surrendering to it. Data from migration and belonging administration and cases such as a waiter performing waiterhood too perfectly indicates where inherited categories mislead evaluation. The conclusion is a framework balancing self against other without surrendering either value entirely. Findings demonstrate that procedural fairness, stated reasons and avenues of appeal change consequences materially. The conclusion contributes a practical recommendation for migration and belonging policy and a research agenda for Existentialism and Phenomenology. Accordingly, debates about embodiment should be judged by justifications that survive objections, not by confidence. This study extends scholarship on whether life is worth living without given meaning by connecting theory with institutional routine.",
+      "keywords": [
+        "embodiment",
+        "being-towards-death",
+        "temporality",
+        "existentialism and phenomenology",
+        "hope"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: augustine-moral-luck-within-families | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'augustine on' like 2 already published in this discipline ['augustine-time-memory-confession-and-god', 'augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "code": "M6EyGTN4uVks",
+      "republished": true
     },
     {
-      "file": "maimonides-phenomenology-of-perception-in-housing-struggles.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+      "slug": "affirmative-action-admissions-merit-diversity-and-repair",
+      "title": "Affirmative action in admissions: merit, diversity and institutional repair",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine affirmative action in university admissions in selective universities allocating scarce places under histories of exclusion. It asks how fair opportunity can be protected without ignoring educational diversity or repair of institutional exclusion. The method is structured normative analysis, comparing contextual review of achievement with plausible alternatives and the status quo. Cases such as an applicant from an underfunded school with top local grades test the criteria under realistic pressure. The result is conditional rather than absolutist: affirmative action is defensible as contextual merit plus repair, not as permanent group entitlement. Evidence and argument show that diverse classrooms and professions depends heavily on periodic evidence review. Without that safeguard, perceived unfairness to individuals can fall on applicants from underrepresented groups while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. The discussion gives special weight to people who bear concentrated burdens. Implementation capacity, remedy routes and periodic review are treated as moral requirements. The framework is plural but ordered, with a protected floor and balancing above it. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "affirmative action in admissions",
+        "merit",
+        "diversity and institutional repair",
+        "affirmative action in university admissions",
+        "fair opportunity"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maimonides-phenomenology-of-perception-in-housing-struggles | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "znx2Q99LnT5H",
+      "republished": true
+    },
+    {
+      "slug": "ancestor-veneration-memory-kinship-obligation",
+      "title": "Ancestor Veneration: Memory, Kinship Continuing Obligation",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine honouring ancestors in family activity and to defend a plain answer to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against attested instances. Key terms include veneration, memory, kinship, continuing, obligation, each examined in the setting where it does practical work. Principal concepts include cosmological argument, ritual and religious experience, each distinguished from neighbouring notions in Philosophy of Religion. The analysis indicates that ancestors extend evaluative community across death. Findings from faith schools admissions and instances such as a chaplain sitting with parents after a stillbirth indicates where inherited categories mislead judgement. The result is a framework balancing sacred value against public neutrality without surrendering either value entirely. Findings demonstrate that procedural impartiality, stated grounds and avenues of appeal change results materially. The conclusion contributes a practical recommendation for faith schools admissions and a research agenda for Philosophy of Religion. Accordingly, debates about problem of evil should be judged by justifications that survive objections, not by confidence. This study extends scholarship on honouring ancestors in family conduct by connecting theory with institutional practice.",
+      "keywords": [
+        "problem of evil",
+        "design argument",
+        "secularism",
+        "philosophy of religion",
+        "prayer"
+      ],
+      "code": "Qfek5GhgOxKJ",
+      "republished": true
+    },
+    {
+      "slug": "beethoven-deafness-creativity-disability-art",
+      "title": "Composing Deafness: Creativity, Disability Inner Hearing",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Beethoven's subsequent work and hearing loss and to defend a plain account to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include composing, deafness, creativity, disability, each examined in the setting where it does practical work. Principal concepts include autonomy, utilitarian change and heteronomy, each distinguished from neighbouring notions in Kant and Nineteenth-Century Philosophy. The analysis indicates that inner hearing is trained imagination, not compensation magic. Record from feminist education governance and cases such as a revolutionary drafting rights in a seized hall indicates where inherited categories mislead appraisal. The conclusion is a framework balancing individual against development without surrendering either value entirely. Findings demonstrate that procedural impartiality, stated reasons and avenues of appeal change results materially. The conclusion contributes a practical recommendation for feminist education policy and a research agenda for Kant and Nineteenth-Century Philosophy. Hence, debates about ressentiment should be judged by grounds that survive objections, not by confidence. This study extends scholarship on Beethoven's late work and hearing loss by connecting theory with institutional routine.",
+      "keywords": [
+        "ressentiment",
+        "categorical imperative",
+        "ideology",
+        "kant and nineteenth-century philosophy",
+        "labour"
+      ],
+      "code": "zOJcjHLaNSn6",
+      "republished": true
+    },
+    {
+      "slug": "big-data-correlation-theory-free-science",
+      "title": "Big Data Theory: Correlation Age Abundance",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this paper is to examine claims that data abundance replaces framework and to defend a plain resolution to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against evidenced cases. Principal concepts include explanation, model and peer review, each distinguished from neighbouring notions in Philosophy of Science. The analysis demonstrates that correlation at scale still needs framework to know what to count. Data from communication of uncertainty to publics and cases such as a geologist reading strata in a road cutting indicates where inherited categories mislead judgement. The outcome is a framework balancing expert consensus against dissent without surrendering either worth entirely. Findings demonstrate that procedural impartiality, stated reasons and avenues of appeal change consequences materially. The conclusion contributes a institutional recommendation for science advice to governments and a research agenda for Philosophy of Science. Consequently, debates about underdetermination should be judged by grounds that survive objections, not by confidence. This study extends scholarship on claims that data abundance replaces theory by connecting account with institutional conduct.",
+      "keywords": [
+        "underdetermination",
+        "instrumentalism",
+        "values in science",
+        "philosophy of science",
+        "theory"
+      ],
+      "code": "GrdTqpsJeNRl",
+      "republished": true
+    },
+    {
+      "slug": "citizen-science-galaxy-classification-quality",
+      "title": "Galaxy Classification Volunteers: Public Participation, Astronomical Quality Control",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this essay is to examine common participation in astronomical classification and to defend a clear answer to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against evidenced cases. Key terms include galaxy, volunteers, quality, control, each examined in the setting where it does practical work. Core concepts include replication, peer review and instrumentalism, each distinguished from neighbouring notions in Philosophy of Science. The analysis shows that citizen classifiers outperform algorithms at noticing the unexpected. Data from funding priorities for basic research and scenarios such as a statistician choosing between two defensible analyses indicates where inherited categories mislead assessment. The outcome is a framework balancing realism against anti-realism without surrendering either worth entirely. Findings demonstrate that procedural justice, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for funding priorities for basic research and a research agenda for Philosophy of Science. Therefore, debates about peer review should be judged by grounds that survive objections, not by confidence. This study extends scholarship on public participation in astronomical classification by connecting account with institutional practice.",
+      "keywords": [
+        "peer review",
+        "underdetermination",
+        "falsifiability",
+        "philosophy of science",
+        "method"
+      ],
+      "code": "0EOzMFUUCNKB",
+      "republished": true
+    },
+    {
+      "slug": "clergy-abuse-institutional-accountability-repair",
+      "title": "Clergy Abuse Institutional Repair: Beyond Apology",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine accountability for abuse in religious institutions and to defend a definite resolution to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against attested examples. Key terms include clergy, beyond, apology, each examined in the setting where it does practical work. Central concepts include cosmological argument, sacred and faith, each distinguished from neighbouring notions in Philosophy of Religion. The analysis shows that repair requires surrendering the institutional self-protection that enabled abuse. Evidence from conscientious objection in medicine and instances such as a monk copying psalms during a siege indicates where inherited categories mislead assessment. The conclusion is a framework balancing divine influence against lived freedom without surrendering either worth entirely. Findings demonstrate that procedural equity, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a applied recommendation for interfaith dialogue programmes and a research agenda for Philosophy of Religion. Consequently, debates about design argument should be judged by grounds that survive objections, not by confidence. This study extends scholarship on accountability for abuse in religious agencies by connecting theory with institutional conduct.",
+      "keywords": [
+        "design argument",
+        "revelation",
+        "religious experience",
+        "philosophy of religion",
+        "belief"
+      ],
+      "code": "hTkH7P1FRvwa",
+      "republished": true
+    },
+    {
+      "slug": "climber-route-choice-clouds-responsibility",
+      "title": "Choosing Route Clouds Gather: Responsibility Guarantees",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine decisions under mountain uncertainty and to defend a clear answer to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against attested scenarios. Key terms include choosing, route, clouds, gather, each examined in the setting where it does practical work. Core concepts include transcendence, authenticity and intentionality, each distinguished from neighbouring notions in Existentialism and Phenomenology. The analysis indicates that responsibility begins where guarantees close. Evidence from design of memorial spaces and scenarios such as an exile hearing a mother tongue in a market indicates where inherited categories mislead evaluation. The finding is a framework balancing description against explanation without surrendering either good entirely. Findings demonstrate that procedural equity, stated justifications and avenues of appeal change effects materially. The conclusion contributes a practical recommendation for palliative care conversations and a research agenda for Existentialism and Phenomenology. Hence, debates about being-towards-death should be judged by grounds that survive objections, not by confidence. This study extends scholarship on determinations under mountain uncertainty by connecting theory with institutional practice.",
+      "keywords": [
+        "being-towards-death",
+        "embodiment",
+        "transcendence",
+        "existentialism and phenomenology",
+        "meaning"
+      ],
+      "code": "xhrlfwFlo6kz",
+      "republished": true
+    },
+    {
+      "slug": "colour-words-locke-ideas-language-learning",
+      "title": "Learning Colour Words: Locke Ideas Language",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine acquiring ideas through sensation and words and to defend a definite resolution to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against attested cases. Key terms include learning, locke, language, each examined in the setting where it does practical work. Principal concepts include primary qualities, tabula rasa and substance dualism, each distinguished from neighbouring notions in Early Modern Philosophy. The analysis indicates that colour vocabulary reveals where experience ends and convention begins. Record from foundations of liberal rights and examples such as a sailor imagining an island without laws indicates where inherited categories mislead judgement. The outcome is a framework balancing appearance against reality without surrendering either principle entirely. Findings demonstrate that procedural impartiality, stated arguments and avenues of appeal change results materially. The conclusion contributes a practical recommendation for foundations of liberal rights and a research agenda for Early Modern Philosophy. Consequently, debates about substance dualism should be judged by reasons that survive objections, not by confidence. This study extends scholarship on acquiring ideas through sensation and words by connecting account with institutional routine.",
+      "keywords": [
+        "substance dualism",
+        "state of nature",
+        "empiricism",
+        "early modern philosophy",
+        "substance"
+      ],
+      "code": "pMV4SiyKMnbN",
+      "republished": true
+    },
+    {
+      "slug": "contested-memorial-classroom-history-teaching",
+      "title": "Teaching Contested Memorials: History Class Monument",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine classroom debate over national memorials and to defend a plain answer to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against evidenced examples. Key terms include teaching, contested, monument, each examined in the setting where it does practical work. Principal concepts include curriculum, indoctrination and inclusion, each distinguished from neighbouring notions in Philosophy of Education. The analysis demonstrates that disputed history taught honestly builds citizens, not fragility. Evidence from teacher training standards and examples such as a rural school sharing one science teacher indicates where inherited categories mislead judgement. The outcome is a framework balancing regional values against universal knowledge without surrendering either good entirely. Findings demonstrate that procedural justice, stated grounds and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for curriculum change commissions and a research agenda for Philosophy of Education. Accordingly, debates about hidden curriculum should be judged by arguments that survive objections, not by confidence. This study extends scholarship on classroom debate over national memorials by connecting framework with institutional conduct.",
+      "keywords": [
+        "hidden curriculum",
+        "curriculum",
+        "indoctrination",
+        "philosophy of education",
+        "judgement"
+      ],
+      "code": "DdIEKjxs44bD",
+      "republished": true
+    },
+    {
+      "slug": "digital-identity-exclusion-access-credentials-and-state-power",
+      "title": "Digital identity systems: exclusion, credentials and the reach of state power",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine state digital identity systems in public services requiring digital credentials for access to rights and benefits. It asks how access to public services can be protected without ignoring privacy and data minimisation or inclusion of marginalised residents. The method is structured normative analysis, comparing offline and assisted alternatives with plausible alternatives and the status quo. Cases such as an elderly resident locked out of pension access test the criteria under realistic pressure. The result is conditional rather than absolutist: digital identity must widen access to rights without becoming a licence to exist. Evidence and argument show that reduced fraud and duplication depends heavily on no denial of essential services for digital failure. Without that safeguard, exclusion from benefits and healthcare can fall on residents without documents or connectivity while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. The analysis distinguishes justification, institutional design and evidence about outcomes. Hard cases are used to test whether principles survive scarcity, conflict and unequal power. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "digital identity systems",
+        "exclusion",
+        "state digital identity systems",
+        "access to public services",
+        "offline and assisted alternatives"
+      ],
+      "code": "flJDjhOAa0Ev",
+      "republished": true
+    },
+    {
+      "slug": "exile-mother-tongue-market-belonging",
+      "title": "Hearing Mother Tongue Exile: Language Belonging",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this essay is to examine exiles encountering their initial language abroad and to defend a clear account to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against evidenced scenarios. Key terms include hearing, belonging, each examined in the setting where it does practical work. Central concepts include lifeworld, temporality and otherness, each distinguished from neighbouring notions in Existentialism and Phenomenology. The analysis reveals that a mother tongue heard abroad restores and wounds at once. Data from ethics of attention in caregiving and examples such as a lover demanding to be loved freely indicates where inherited categories mislead judgement. The outcome is a framework balancing past against years ahead without surrendering either principle entirely. Findings demonstrate that procedural justice, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for existential psychotherapy and a research agenda for Existentialism and Phenomenology. Therefore, debates about authenticity should be judged by grounds that survive objections, not by confidence. This study extends scholarship on exiles encountering their primary language abroad by connecting model with institutional activity.",
+      "keywords": [
+        "authenticity",
+        "transcendence",
+        "being-towards-death",
+        "existentialism and phenomenology",
+        "death"
+      ],
+      "code": "aKE7pKvJY1i8",
+      "republished": true
+    },
+    {
+      "slug": "facial-recognition-policing-identification-error-and-chilling-effects",
+      "title": "Facial recognition in policing: identification error, bias and chilling effects",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS504",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine facial recognition by police in public spaces where cameras and databases identify people at scale. It asks how public safety can be protected without ignoring freedom from wrongful suspicion or privacy and anonymity in public. The method is structured normative analysis, comparing warrants for live identification with plausible alternatives and the status quo. Cases such as a protester identified from a crowd scan test the criteria under realistic pressure. The result is conditional rather than absolutist: facial recognition needs necessity, accuracy parity and contestability before police use. Evidence and argument show that faster identification of serious suspects depends heavily on independent bias audits. Without that safeguard, false arrests from mismatched faces can fall on people misidentified by systems while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. The discussion gives special weight to people who bear concentrated burdens. Implementation capacity, remedy routes and periodic review are treated as moral requirements. The framework is plural but ordered, with a protected floor and balancing above it. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "facial recognition in policing",
+        "identification error",
+        "bias and chilling effects",
+        "facial recognition by police",
+        "public safety"
+      ],
+      "code": "0rmNfAQROlvo",
+      "republished": true
+    },
+    {
+      "slug": "garden-design-wildness-artifice-nature",
+      "title": "Gardens That Look Wild: Artifice Service Nature",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this study is to examine designed landscapes imitating wilderness and to defend a explicit answer to a persistent problem. The technique combines conceptual analysis, comparison of rival accounts, and testing against attested instances. Key terms include gardens, look, service, nature, each examined in the setting where it does practical work. Main concepts include fiction, catharsis and sublime, each distinguished from neighbouring notions in Aesthetics. The analysis shows that the wild garden is artifice candid about its own concealment. Evidence from content warnings in exhibitions and examples such as a film whose villain audiences secretly admire indicates where inherited categories mislead appraisal. The conclusion is a framework balancing form against content without surrendering either value entirely. Findings demonstrate that procedural justice, stated arguments and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for content warnings in exhibitions and a research agenda for Aesthetics. Therefore, debates about camp should be judged by reasons that survive objections, not by confidence. This study extends scholarship on designed landscapes imitating wilderness by connecting account with institutional conduct.",
+      "keywords": [
+        "camp",
+        "expression",
+        "taste",
+        "aesthetics",
+        "imagination"
+      ],
+      "code": "ugKKY86GZsEB",
+      "republished": true
+    },
+    {
+      "slug": "gerrymandering-district-design-democratic-legitimacy",
+      "title": "Gerrymandering Legitimacy: Drawing Districts Choose Voters",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine manipulating electoral district boundaries and to defend a explicit resolution to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced cases. Key terms include gerrymandering, drawing, districts, choose, voters, each examined in the setting where it does practical work. Main concepts include sovereignty, legitimacy and social minimum, each distinguished from neighbouring notions in Political Philosophy. The analysis demonstrates that district design is legitimate only under rules losers could accept in advance. Record from platform regulation and cases such as a border officer turning back a family seeking asylum indicates where inherited categories mislead judgement. The conclusion is a framework balancing national membership against worldwide obligation without surrendering either good entirely. Findings demonstrate that procedural justice, stated grounds and avenues of appeal change consequences materially. The conclusion contributes a applied recommendation for platform regulation and a research agenda for Political Philosophy. Hence, debates about distributive share should be judged by reasons that survive objections, not by confidence. This study extends scholarship on manipulating electoral district boundaries by connecting theory with institutional practice.",
+      "keywords": [
+        "distributive share",
+        "recognition",
+        "social minimum",
+        "political philosophy",
+        "equality"
+      ],
+      "code": "kjUz1oCs7fRp",
+      "republished": true
+    },
+    {
+      "slug": "gerrymandering-independent-commissions-representation-and-fair-maps",
+      "title": "Gerrymandering and independent commissions: representation, competitiveness and fair maps",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS501",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine independent redistricting commissions in electoral systems where politicians draw their own district boundaries. It asks how equal weight of votes can be protected without ignoring competitive representation or protection of minority communities. The method is structured normative analysis, comparing ranked statutory criteria with plausible alternatives and the status quo. Cases such as a city split across districts to dilute its vote test the criteria under realistic pressure. The result is conditional rather than absolutist: fair maps require removing self-interest and stating trade-offs in public. Evidence and argument show that maps justified by public criteria depends heavily on conflict-of-interest rules for commissioners. Without that safeguard, uncompetitive safe seats can fall on voters in packed or cracked districts while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. The analysis distinguishes justification, institutional design and evidence about outcomes. Hard cases are used to test whether principles survive scarcity, conflict and unequal power. Objections concerning capture, cost and unintended incentives are answered through design rather than dismissal. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "gerrymandering and independent commissions",
+        "representation",
+        "competitiveness and fair maps",
+        "independent redistricting commissions",
+        "equal weight of votes"
+      ],
+      "code": "3HKZMcc9ZDXS",
+      "republished": true
+    },
+    {
+      "slug": "higher-order-evidence-epistemic-akrasia",
+      "title": "Higher-Order Evidence and the Puzzle of Epistemic Akrasia",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:21:00Z",
+      "published_long": "21 December 2026, 13:21 UTC (GMT)",
+      "abstract": "The objective of this article is to examine higher-order evidence through higher-order evidence, akrasia, and defeat. The problem is that evidence about one's own reasoning can undermine first-order evidence, which strains ordinary standards of correction. The method is a structured analysis comparing first-order evidence with evidence about evidence across contrasting cases. Cases include a pilot who learns that fatigue impairs her instrument reading and a juror told that a vivid exhibit biases deliberation. The analysis tests rival criteria against conciliation, steadfastness, and calibrated self-trust, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that rational agents should simply follow total evidence is answered by showing that levels of evidence interact through defeat, not simple addition. Findings also indicate that self-trust and conciliation must be weighed together in medicine, aviation, and judicial deliberation. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for higher-order evidence that practitioners can audit and revise. Its limits are explicit, since self-doubt can spiral into paralysis, and future work should test the framework in further domains.",
+      "keywords": [
+        "higher-order evidence",
+        "akrasia",
+        "defeat",
+        "self-trust",
+        "conciliation"
+      ],
+      "code": "AA57Lldh1kth",
+      "republished": true
+    },
+    {
+      "slug": "homework-abolition-evidence-family-time",
+      "title": "Homework Trial: Equity Evidence, Household Evenings",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine debates over homework in primary school and to defend a explicit account to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against evidenced scenarios. Key terms include trial, equity, household, evenings, each examined in the setting where it does practical work. Core concepts include critical thinking, tacit curriculum and critical thinking, each distinguished from neighbouring notions in Philosophy of Education. The analysis demonstrates that homework widens gaps where homes differ in resources. Findings from curriculum redesign commissions and scenarios such as a teacher deciding whether to grade effort or attainment indicates where inherited categories mislead judgement. The finding is a framework balancing childhood freedom against adult authority without surrendering either principle entirely. Findings demonstrate that procedural impartiality, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for curriculum redesign commissions and a research agenda for Philosophy of Education. Hence, debates about critical thinking should be judged by arguments that survive objections, not by confidence. This study extends scholarship on debates over homework in primary school by connecting account with institutional activity.",
+      "keywords": [
+        "critical thinking",
+        "autonomy in learning",
+        "play",
+        "philosophy of education",
+        "care"
+      ],
+      "code": "txi1yFdDRxFg",
+      "republished": true
+    },
+    {
+      "slug": "homework-equity-autonomy-family-life",
+      "title": "Homework, Equity and Autonomy: Practice, Family Time and Unequal Homes",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS402",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:19:00Z",
+      "published_long": "22 December 2026, 12:19 UTC (GMT)",
+      "abstract": "The objective of this article is to examine whether homework extends learning or transfers school burdens into unequal domestic conditions through homework, practice and autonomy. The approach combines conceptual analysis, comparison of deliberate practice with family autonomy, and close attention to cases such as reading aloud with a caregiver. The method tests each claim against counterexamples, institutional consequences and criteria including clear purpose and reasonable load. Results show that homework is justified only when purposeful, limited and supported without penalizing home circumstances, because family time and digital access cannot be assessed in isolation. The analysis also finds that sleep loss becomes likely when parental help is separated from fatigue. Evidence from the cases indicates that access to resources, feedback quality and public reasons improve judgment over time. The article contributes a framework linking homework equity autonomy family practice to practice, criticism and reform. Therefore whether homework extends learning or transfers school burdens into unequal domestic conditions should be evaluated by consequences, reasons and lived experience together. This conclusion matters for readers concerned with self-regulation, equity and the quality of shared institutions. It also explains why disagreement can remain reasonable while some arrangements are still better than others.",
+      "keywords": [
+        "homework",
+        "equity",
+        "autonomy",
+        "family",
+        "practice"
+      ],
+      "code": "ClVDQTQgV2OM",
+      "republished": true
+    },
+    {
+      "slug": "implicature-grice-conversation-cooperation",
+      "title": "Implicature and Conversation: Grice on Meaning More Than Is Said",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine implicature and conversational cooperation and to defend a precise reply to a persistent question. That problem asks how do hearers recover meanings that speakers not once literally state, and it counts wherever judgement must be given before certainty arrives. The method is a structured comparative analysis of classic arguments, new scholarship and carefully chosen test instances. Taken seriously, it distinguishes saying from implicating, reconstructs rival positions fairly and then tests each against shared scenarios. The central finding is that conversational implicature arises from cooperative maxims that hearers use to infer intended meaning, a point that matters for cooperative principle. Evidence from the cases demonstrates that this account explains both confident verdicts and the disagreements that surround them. The article also identifies where the proposal strains, at least on the account of maxim of quality defended here, which objections retain force and what further work would decide, a point that matters for common ground. In conclusion, the argument contributes a novel framework that extends existing debate and offers tutors an usable map, as reflection on maxim of quality confirms.",
+      "keywords": [
+        "implicature",
+        "Grice",
+        "conversation",
+        "cooperation",
+        "pragmatics"
+      ],
+      "code": "jDv9g5UGdfZa",
+      "republished": true
+    },
+    {
+      "slug": "indigenous-fire-management-ecological-knowledge",
+      "title": "Cultural Burning Regimes: Ancestral Practice, Landscape Renewal",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this essay is to examine traditional burning practices in land management and to defend a clear resolution to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced scenarios. Key terms include cultural, regimes, ancestral, landscape, renewal, each examined in the setting where it does practical work. Principal concepts include peer review, underdetermination and demarcation, each distinguished from neighbouring notions in Philosophy of Science. The analysis reveals that symbolic burning is experimental knowledge accumulated over millennia. Findings from communication of uncertainty to publics and examples such as a laboratory unable to replicate a famous priming effect indicates where inherited categories mislead assessment. The result is a framework balancing discovery against justification without surrendering either value entirely. Findings demonstrate that procedural impartiality, stated reasons and avenues of appeal change results materially. The conclusion contributes a institutional recommendation for replication standards in journals and a research agenda for Philosophy of Science. Therefore, debates about demarcation should be judged by justifications that survive objections, not by confidence. This study extends scholarship on traditional burning practices in land management by connecting account with institutional routine.",
+      "keywords": [
+        "demarcation",
+        "replication",
+        "falsifiability",
+        "philosophy of science",
+        "inference"
+      ],
+      "code": "TNe5Fzh51wPS",
+      "republished": true
+    },
+    {
+      "slug": "language-instruction-choice-minority-children",
+      "title": "Choosing Language Instruction: Minority Children Tongues",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this essay is to examine medium of instruction for minority pupils and to defend a definite answer to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced instances. Key terms include choosing, children, tongues, each examined in the setting where it does practical work. Principal concepts include inclusion, indoctrination and curriculum, each distinguished from neighbouring notions in Philosophy of Education. The analysis demonstrates that initial literacy in a mother tongue strengthens later languages. Findings from digital device policies and cases such as a child asking why the sky is blue during assembly indicates where inherited categories mislead appraisal. The finding is a framework balancing equality against excellence without surrendering either principle entirely. Findings demonstrate that procedural justice, stated reasons and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for digital device policies and a research agenda for Philosophy of Education. Therefore, debates about capability in education should be judged by reasons that survive objections, not by confidence. This study extends scholarship on medium of instruction for minority pupils by connecting account with institutional practice.",
+      "keywords": [
+        "capability in education",
+        "autonomy in learning",
+        "play",
+        "philosophy of education",
+        "judgement"
+      ],
+      "code": "iiqTYN5P8Xpr",
+      "republished": true
+    },
+    {
+      "slug": "lethal-autonomous-weapons-meaningful-human-control-and-accountability",
+      "title": "Lethal autonomous weapons: meaningful human control and accountability gaps",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS502",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine lethal autonomous weapons systems in armed conflict where algorithms select and engage targets. It asks how human responsibility for killing can be protected without ignoring protection of civilians or prevention of arms races. The method is structured normative analysis, comparing meaningful human control standards with plausible alternatives and the status quo. Cases such as a loitering munition misidentifying a civilian vehicle test the criteria under realistic pressure. The result is conditional rather than absolutist: killing decisions require a human who can understand, refuse and answer for them. Evidence and argument show that force protection for soldiers depends heavily on human authorisation for each lethal engagement. Without that safeguard, accountability gaps after unlawful strikes can fall on combatants and civilians while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. Hard cases are used to test whether principles survive scarcity, conflict and unequal power. Objections concerning capture, cost and unintended incentives are answered through design rather than dismissal. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "lethal autonomous weapons",
+        "lethal autonomous weapons systems",
+        "human responsibility for killing",
+        "meaningful human control standards",
+        "obligatoriness"
+      ],
+      "code": "DblXWDebAkY7",
+      "republished": true
+    },
+    {
+      "slug": "lying-to-protect-privacy-questions",
+      "title": "Lying Protect Privacy: When False Answer Guards True Right",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this paper is to examine deceptive answers to intrusive questions and to defend a definite account to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against documented examples. Key terms include protect, when, false, guards, true, each examined in the setting where it does practical work. Main concepts include beneficence, moral status and integrity, each distinguished from neighbouring notions in Normative Ethics. The analysis shows that a right to privacy may make misleading answers permissible without making lying good. Record from corporate accountability reporting and cases such as a friend keeping a promise that has become pointless indicates where inherited categories mislead evaluation. The outcome is a framework balancing character against isolated acts without surrendering either good entirely. Findings demonstrate that procedural fairness, stated justifications and avenues of appeal change consequences materially. The conclusion contributes a institutional recommendation for charitable giving guidance and a research agenda for Normative Ethics. Therefore, debates about deontology should be judged by reasons that survive objections, not by confidence. This study extends scholarship on deceptive answers to intrusive questions by connecting theory with institutional practice.",
+      "keywords": [
+        "deontology",
+        "integrity",
+        "moral demandingness",
+        "normative ethics",
+        "praise"
+      ],
+      "code": "bdvqctxb7NwK",
+      "republished": true
+    },
+    {
+      "slug": "mathematical-beauty-elegance-proof-choice",
+      "title": "Elegance Proof: Beauty Mathematical Criterion",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this study is to examine aesthetic judgement in mathematics and to defend a definite response to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against recorded cases. Key terms include beauty, mathematical, criterion, each examined in the setting where it does practical work. Central concepts include computability, category and set, each distinguished from neighbouring notions in Philosophy of Mathematics and Codified Systems. The analysis shows that elegance signals understanding, not merely decoration. Evidence from teaching infinity in schools and examples such as a cryptographer relying on prime factorisation hardness indicates where inherited categories mislead evaluation. The finding is a framework balancing finite minds against infinite structures without surrendering either worth entirely. Findings demonstrate that procedural equity, stated reasons and avenues of appeal change consequences materially. The conclusion contributes a practical recommendation for mathematics curriculum revision and a research agenda for Philosophy of Mathematics and Formal Systems. Accordingly, debates about proof should be judged by arguments that survive objections, not by confidence. This study extends scholarship on aesthetic assessment in mathematics by connecting account with institutional routine.",
+      "keywords": [
+        "proof",
+        "intuitionism",
+        "structuralism",
+        "philosophy of mathematics and formal systems",
+        "generality"
+      ],
+      "code": "0kWJdiMzsTT0",
+      "republished": true
+    },
+    {
+      "slug": "meme-remix-creativity-copyright-culture",
+      "title": "Meme Remixes: Creativity, Copying Folk Aesthetics",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "The objective of this study is to examine remixed internet memes as folk art and to defend a clear response to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against attested scenarios. Key terms include remixes, creativity, each examined in the setting where it does practical work. Principal concepts include aura, expression and fiction, each distinguished from neighbouring notions in Aesthetics. The analysis reveals that memes are folk aesthetics where copying is the creative act. Evidence from museum acquisition and deaccession and cases such as a forged painting hanging undetected for decades indicates where inherited categories mislead assessment. The result is a framework balancing moral judgement against aesthetic appraisal without surrendering either principle entirely. Findings demonstrate that procedural fairness, stated arguments and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for common funding for the arts and a research agenda for Aesthetics. Accordingly, debates about aura should be judged by justifications that survive objections, not by confidence. This study extends scholarship on remixed internet memes as folk art by connecting framework with institutional routine.",
+      "keywords": [
+        "aura",
+        "authenticity",
+        "taste",
+        "aesthetics",
+        "interpretation"
+      ],
+      "code": "CbNExXGrVXAg",
+      "republished": true
+    },
+    {
+      "slug": "nuclear-deterrence-threats-credibility-and-moral-limits",
+      "title": "Nuclear deterrence: conditional threats, credibility and moral limits",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS504",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine nuclear deterrence strategy in international security built on threats of catastrophic retaliation. It asks how prevention of great-power war can be protected without ignoring protection of civilians or credibility of commitments. The method is structured normative analysis, comparing minimum deterrence postures with plausible alternatives and the status quo. Cases such as a leader threatening cities to deter invasion test the criteria under realistic pressure. The result is conditional rather than absolutist: deterrence may explain restraint without morally licensing threats against civilians. Evidence and argument show that decades without direct great-power war depends heavily on de-alerting and launch safeguards. Without that safeguard, conditional intention to kill millions can fall on nuclear-armed states while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. The analysis distinguishes justification, institutional design and evidence about outcomes. Hard cases are used to test whether principles survive scarcity, conflict and unequal power. Objections concerning capture, cost and unintended incentives are answered through design rather than dismissal. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "nuclear deterrence",
+        "conditional threats",
+        "credibility and moral limits",
+        "nuclear deterrence strategy",
+        "prevention of great-power war"
+      ],
+      "code": "GkhZg9sASzoB",
+      "republished": true
+    },
+    {
+      "slug": "online-puppy-sales-breeder-traceability-welfare",
+      "title": "Online Puppy Sales: Traceability Against Puppy Farming and Impulse Buying",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS504",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T18:10:22Z",
+      "published_long": "22 December 2026, 18:10 UTC (GMT)",
+      "abstract": "The objective of this article is to examine online Puppy Sales: Traceability Against Puppy Farming and Impulse Buying and to judge online puppy sales through marketplaces by explicit ethical criteria. The approach combines a concrete case in classified sites and social media groups, theoretical analysis of autonomy and transparency, and comparison of four policy options against six criteria. The analysis shows that staged photographs hide intensive breeding conditions, while anonymous sellers vanish when puppies fall ill. Results indicate that burdens fall unevenly on puppies from intensive breeding, buyers deceived about origins and responsible breeders, so aggregate benefit cannot settle the question. The article argues that platforms that profit from puppy listings must verify who bred them, and this original contribution offers a new framework for comparable decisions. Therefore, legitimate practice requires verified breeder identity tied to microchip registration, transparent monitoring, appeal routes and continuing attention to animal welfare, honest selling and deliberate pet acquisition. Keywords puppy sales, animal welfare, online marketplaces, traceability, consumer protection mark the scope of the argument and its limits for policy, professional conduct and future empirical research in comparable institutional settings. The framework is designed for reuse wherever puppy sales and animal welfare intersect with institutional power and unequal vulnerability.",
+      "keywords": [
+        "puppy sales",
+        "animal welfare",
+        "online marketplaces",
+        "traceability",
+        "consumer protection"
+      ],
+      "code": "5tz5UWKx0YDo",
+      "republished": true
+    },
+    {
+      "slug": "queue-jumping-at-a-bakery-counter-and-the-fairness-of-first-come-rules",
+      "title": "Queue jumping at a bakery counter and the fairness of first come rules",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The purpose of this study is to examine queue fairness in a bakery counter queue through queue order, waiting time and the routine decisions of the bakery assistant. The review examines queue jumping bakery counter fairness first come rules as a connected problem rather than isolated facts. The aim is to separate mechanism from slogan by demonstrating how queue order embodies fairness as waiting time becomes a claim. The strategy joined a structured review of guidance with worked checks, denominators, thresholds and sensitivity tests for queue fairness. The method favoured sources that defined queue order clearly, reported samples honestly and stated limitations for a bakery counter queue. Results show that recording queue order before action stabilised queue fairness, while assuming first come always fair caused the most preventable loss. Observations show thresholds, lags and diminishing returns that hurried observation of queue fairness in a bakery counter queue usually overlooks. Evidence shows that distribution matters, because averages for queue fairness hid concentrated burden across people in a bakery counter queue. The conclusion is that a compact auditable checklist for queue fairness, reviewed each week by the bakery assistant, beats ambitious unsustained schemes. Therefore this study contributes a novel ordering of queue order and waiting time that teachers, practitioners and families can adjust.",
+      "keywords": [
+        "queue jumping",
+        "fairness",
+        "waiting",
+        "bakery"
+      ],
+      "code": "Gh1Vw4LChB1D",
+      "republished": true
+    },
+    {
+      "slug": "reliabilism-generality-problem",
+      "title": "The Generality Problem for Process Reliabilism",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS103",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:41:00Z",
+      "published_long": "21 December 2026, 13:41 UTC (GMT)",
+      "abstract": "The objective of this article is to examine generality problem through reliabilism, generality problem, and process types. The problem is that a belief-forming process can be typed narrowly or broadly, which strains ordinary standards of humility. The method is a structured analysis comparing token process with process type across contrasting cases. Cases include vision in daylight versus vision while tired and rushed and memory of breakfast versus memory under suggestion. The analysis tests rival criteria against type individuation and reference classes, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that reliability is undefined until types are fixed is answered by showing that relevant types can be fixed by cognitive architecture and environment. Findings also indicate that reliability and reference class must be weighed together in perception, memory, and machine learning audits. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for generality problem that practitioners can audit and revise. Its limits are explicit, since gerrymandered types can manufacture reliability, and future work should test the framework in further domains.",
+      "keywords": [
+        "reliabilism",
+        "generality problem",
+        "process types",
+        "reliability",
+        "reference class"
+      ],
+      "code": "FokuzjIUaX2c",
+      "republished": true
+    },
+    {
+      "slug": "researcher-abandons-elegant-theory-excavation-trace-philosophy-review",
+      "title": "The Empty Trench: Abandoning an Elegant Theory When Excavation Finds No Predicted Trace",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:00:00Z",
+      "published_long": "21 December 2026, 14:00 UTC (GMT)",
+      "abstract": "This review examines a researcher who abandons an elegant theory because excavation does not find the trace it predicted. Its objective is to explain when absence of evidence becomes evidence of absence, and when loyalty to a theory becomes self-deception. The method reviews falsification, paradigms, research programmes, archaeological inference, evidential reasoning, and historical science. Results show that a missing trace refutes only a conjunction of theory, auxiliary assumptions, preservation conditions, and search quality. Evidence also shows that abandoning a theory can be rational without being instant, because anomalies must be checked against formation processes and alternative explanations. The conclusion is that scientific courage consists in specifying risky predictions before digging, recording negative results honestly, and revising or surrendering claims when the ground refuses to cooperate. This original contribution proposes an excavation test for theory abandonment: prediction, preservation, search, auxiliaries, alternatives, and public correction must all be audited before elegance is allowed to survive.",
+      "keywords": [
+        "falsification",
+        "excavation",
+        "absence of evidence",
+        "research programmes",
+        "archaeological inference",
+        "theory abandonment"
+      ],
+      "code": "T4RWPUAiRNYm",
+      "republished": true
+    },
+    {
+      "slug": "social-darwinism-racial-hierarchy-post-abolition-brazil-philosophy-review",
+      "title": "Social Darwinism and Racial Hierarchy in Post-Abolition Brazil: Evolution Misread as Rank",
+      "discipline": "Philosophy",
+      "bncc": "EM13CHS102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:00:00Z",
+      "published_long": "21 December 2026, 13:00 UTC (GMT)",
+      "abstract": "This review examines social Darwinism and racial hierarchy in post-abolition Brazil, asking how evolution was misread as rank. The objective is to separate biological change over generations from social doctrines that treated inequality as nature. The method is a conceptual and historical review of Brazilian scientific racism, whitening policy, and philosophical criticism. Results show three linked moves: variation became hierarchy, competition became moral permission, and mixture became a national remedy imagined through European immigration. Evidence from medical, legal, and anthropological debates reveals how abolition in 1888 ended legal slavery without ending ranked ideas of citizenship. The conclusion is that evolution explains adaptation, not worth, and that post-abolition hierarchy survived because institutions translated prejudice into the language of science. This original contribution offers a diagnostic vocabulary for classrooms, distinguishing descent, fitness, progress, and justice whenever evolutionary words enter social argument today in schools, media, health policy, and debates about merit, crime, ancestry testing, and national belonging in contemporary democratic societies.",
+      "keywords": [
+        "social darwinism",
+        "racial hierarchy",
+        "post-abolition brazil",
+        "evolution",
+        "scientific racism",
+        "whitening"
+      ],
+      "code": "323qCXeBPgss",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "ambition-contentment-enoughness-good-life.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ambition-contentment-enoughness-good-life | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "animal-models-translation-human-disease.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 4 undefined on input line 97.\n\n[4] [5]\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref2' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citati; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: animal-models-translation-human-disease | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref2' on page 4 undefined on input line 97.\n\n[4] [5]\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref2' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citati; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "art-definition-institutions-readymades-danto.json",
+      "reasons": [
+        "page/JSON missing reference [5]: expected 'Jeffers, C. (1999). What Happens When We Ask, \"What Is Art?\". Art Education. htt'"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: art-definition-institutions-readymades-danto | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [5]: expected 'Jeffers, C. (1999). What Happens When We Ask, \"What Is Art?\". Art Education. htt'\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "calligrapher-breath-stroke-discipline-art.json",
+      "reasons": [
+        "theme already published or too similar to published 'zhu-xi-principle-qi-investigation-things-and-self-cultivation' title 'Zhu Xi on principle and qi: investigating things and Neo-Confucian self-cultivation' (title word overlap 40%/15%, must be under 40%; shared words: ['cultivation', 'self']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: calligrapher-breath-stroke-discipline-art | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'zhu-xi-principle-qi-investigation-things-and-self-cultivation' title 'Zhu Xi on principle and qi: investigating things and Neo-Confucian self-cultivation' (title word overlap 40%/15%, must be under 40%; shared words: ['cultivation', 'self']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "disagreement-peers-conciliation-steadfastness.json",
+      "reasons": [
+        "theme already published or too similar to published 'peer-disagreement-conciliationism-and-epistemic-humility' title 'Peer Disagreement, Conciliationism, and Epistemic Humility' (title word overlap 40%/18%, must be under 40%; shared words: ['disagreement', 'peer']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: disagreement-peers-conciliation-steadfastness | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'peer-disagreement-conciliationism-and-epistemic-humility' title 'Peer Disagreement, Conciliationism, and Epistemic Humility' (title word overlap 40%/18%, must be under 40%; shared words: ['disagreement', 'peer']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "hume-sympathy-moral-sentiment-spectator.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hume-sympathy-moral-sentiment-spectator | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "inheritance-taxation-family-continuity-and-opportunity-hoarding.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 97.\n\n\nLaTeX Warning: Citation `ref6' on page 5 undefined on input line 97.\n\n[5]\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: inheritance-taxation-family-continuity-and-opportunity-hoarding | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 97.\n\n\nLaTeX Warning: Citation `ref6' on page 5 undefined on input line 97.\n\n[5]\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "korsgaard-aesthetic-judgment-in-ecological-crisis.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: korsgaard-aesthetic-judgment-in-ecological-crisis | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "maori-whakapapa-genealogy-identity-land.json",
+      "reasons": [
+        "theme already published or too similar to published 'home-place-belonging-memory-and-identity' title 'Home, place and belonging: memory, identity and the practice of dwelling' (title word overlap 40%/20%, must be under 40%; shared words: ['belonging', 'identity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'code-switching-identity-multilingual-speech' title 'Alternating Tongues, Belonging Grammars: Multilingual Identity Performance' (title word overlap 40%/20%, must be under 40%; shared words: ['belonging', 'identity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maori-whakapapa-genealogy-identity-land | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'home-place-belonging-memory-and-identity' title 'Home, place and belonging: memory, identity and the practice of dwelling' (title word overlap 40%/20%, must be under 40%; shared words: ['belonging', 'identity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'code-switching-identity-multilingual-speech' title 'Alternating Tongues, Belonging Grammars: Multilingual Identity Performance' (title word overlap 40%/20%, must be under 40%; shared words: ['belonging', 'identity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mereology-organ-transplant-parts-wholes.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mereology-organ-transplant-parts-wholes | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "objects-properties-relations-identity-and-change.json",
+      "reasons": [
+        "theme already published or too similar to published 'time-change-persistence-identity-and-experience' title 'Time, Change, Persistence, Identity and Experience: An Integrated Map' (title word overlap 43%/25%, must be under 40%; shared words: ['change', 'identity', 'persistence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: objects-properties-relations-identity-and-change | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'time-change-persistence-identity-and-experience' title 'Time, Change, Persistence, Identity and Experience: An Integrated Map' (title word overlap 43%/25%, must be under 40%; shared words: ['change', 'identity', 'persistence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-empiricism-belief-university-classrooms-history-and-development-861.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "abstract too similar to published 'philosophy-empiricism-belief-public-lectures-language-and-representation-132' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'empiricism and' like 2 already published in this discipline ['philosophy-empiricism-truth-project-weeks-challenges-and-responses-105', 'philosophy-empiricism-belief-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-empiricism-belief-university-classrooms-history-and-development-861 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. abstract too similar to published 'philosophy-empiricism-belief-public-lectures-language-and-representation-132' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. repeated series theme: title starts with 'empiricism and' like 2 already published in this discipline ['philosophy-empiricism-truth-project-weeks-challenges-and-responses-105', 'philosophy-empiricism-belief-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-ontology-belief-university-classrooms-history-and-development-863.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-ontology-belief-university-classrooms-history-and-development-863 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-rationalism-belief-university-classrooms-history-and-development-862.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' title 'Rationalism and Knowledge in Tutoring Programmes: History And Development' (title word overlap 50%/33%, must be under 40%; shared words: ['development', 'history', 'rationalism']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'rationalism and' like 2 already published in this discipline ['philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52', 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-rationalism-belief-university-classrooms-history-and-development-862 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' title 'Rationalism and Knowledge in Tutoring Programmes: History And Development' (title word overlap 50%/33%, must be under 40%; shared words: ['development', 'history', 'rationalism']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. repeated series theme: title starts with 'rationalism and' like 2 already published in this discipline ['philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52', 'philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "question-begging-loaded-questions-interviews.json",
+      "reasons": [
+        "page/JSON missing reference [5]: expected 'Olender, J. (2015). Sense for non-sense. Review of \"Enactive Cognition at the Ed'"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: question-begging-loaded-questions-interviews | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [5]: expected 'Olender, J. (2015). Sense for non-sense. Review of \"Enactive Cognition at the Ed'\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "selective-statistics-criminal-majority-school-debate-philosophy-review.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: selective-statistics-criminal-majority-school-debate-philosophy-review | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94674,
+  "batch_inbox_bytes": 2090090,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-M6EyGTN4uVks",
+    "Dragonfly-znx2Q99LnT5H",
+    "Dragonfly-Qfek5GhgOxKJ",
+    "Dragonfly-zOJcjHLaNSn6",
+    "Dragonfly-GrdTqpsJeNRl",
+    "Dragonfly-0EOzMFUUCNKB",
+    "Dragonfly-hTkH7P1FRvwa",
+    "Dragonfly-xhrlfwFlo6kz",
+    "Dragonfly-pMV4SiyKMnbN",
+    "Dragonfly-DdIEKjxs44bD",
+    "Dragonfly-flJDjhOAa0Ev",
+    "Dragonfly-aKE7pKvJY1i8",
+    "Dragonfly-0rmNfAQROlvo",
+    "Dragonfly-ugKKY86GZsEB",
+    "Dragonfly-kjUz1oCs7fRp",
+    "Dragonfly-3HKZMcc9ZDXS",
+    "Dragonfly-AA57Lldh1kth",
+    "Dragonfly-txi1yFdDRxFg",
+    "Dragonfly-ClVDQTQgV2OM",
+    "Dragonfly-jDv9g5UGdfZa",
+    "Dragonfly-TNe5Fzh51wPS",
+    "Dragonfly-iiqTYN5P8Xpr",
+    "Dragonfly-DblXWDebAkY7",
+    "Dragonfly-bdvqctxb7NwK",
+    "Dragonfly-0kWJdiMzsTT0",
+    "Dragonfly-CbNExXGrVXAg",
+    "Dragonfly-GkhZg9sASzoB",
+    "Dragonfly-5tz5UWKx0YDo",
+    "Dragonfly-Gh1Vw4LChB1D",
+    "Dragonfly-FokuzjIUaX2c",
+    "Dragonfly-T4RWPUAiRNYm",
+    "Dragonfly-323qCXeBPgss"
+  ]
 }
