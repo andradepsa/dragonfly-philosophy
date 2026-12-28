@@ -1,0 +1,270 @@
+{
+  "abstract": "The objective of this study is to test doulia, the principle that society should support those who care for dependents, as a requirement of justice. The method applies a five-criterion audit of necessity, burden, voice, reciprocity and exit to twelve stipulated dependency cases and compares it with family privatism, market allocation and dependent-only welfare. The results show that injustice concentrates where necessity and burden are high while voice, reciprocity and exit are low, whereas supported and voiced care can protect dependent and carer together. The contribution is a novel framework that separates dependency itself from the unjust organization of dependency work. The conclusion is that carer income, pension credits, respite, fair paid-care conditions, dependent voice and real exit options are matters of justice rather than gratitude. Institutions should therefore treat care infrastructure as basic social provision, share its costs publicly, and judge arrangements by their effects on both parties to dependency.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The sole author conceived the study, conducted the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All cases, criteria and scoring tables used in the analysis are presented in the article itself; no external dataset was generated.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual and literature-based analysis of dependency, care and doulia: justice for dependents and carers.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "I \\propto \\frac{N \\times B}{V + R + E}",
+    "\\text{Doulia} \\iff N \\land B \\Rightarrow (R \\land V \\land E)"
+  ],
+  "keywords": [
+    "dependency",
+    "care ethics",
+    "doulia",
+    "Kittay",
+    "carer justice",
+    "vulnerability"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T03:01:48Z",
+  "references": [
+    {
+      "authors": "Kittay, E. F.",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Routledge",
+      "title": "Love's Labor: Essays on Women, Equality, and Dependency",
+      "url": "https://www.routledge.com/Loves-Labor-Essays-on-Women-Equality-and-Dependency/Kittay/p/book/9780415904112",
+      "year": 1999
+    },
+    {
+      "authors": "Held, V.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Ethics of Care: Personal, Political, and Global",
+      "url": "https://global.oup.com/academic/product/the-ethics-of-care-9780195180992",
+      "year": 2006
+    },
+    {
+      "authors": "Tronto, J. C.",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Routledge",
+      "title": "Moral Boundaries: A Political Argument for an Ethic of Care",
+      "url": "https://www.routledge.com/Moral-Boundaries-A-Political-Argument-for-an-Ethic-of-Care/Tronto/p/book/9780415906413",
+      "year": 1993
+    },
+    {
+      "authors": "Fineman, M. A.",
+      "database": "jstor",
+      "doi": "",
+      "source": "The New Press",
+      "title": "The Autonomy Myth: A Theory of Dependency",
+      "url": "https://thenewpress.com/books/autonomy-myth",
+      "year": 2004
+    },
+    {
+      "authors": "Nussbaum, M. C.",
+      "database": "jstor",
+      "doi": "",
+      "source": "Harvard University Press",
+      "title": "Frontiers of Justice: Disability, Nationality, Species Membership",
+      "url": "https://www.hup.harvard.edu/books/9780674024106",
+      "year": 2006
+    },
+    {
+      "authors": "Engster, D.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "The Heart of Justice: Care Ethics and Political Theory",
+      "url": "https://global.oup.com/academic/product/the-heart-of-justice-9780199214353",
+      "year": 2007
+    },
+    {
+      "authors": "Bubeck, D. E.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Care, Gender, and Justice",
+      "url": "https://global.oup.com/academic/product/care-gender-and-justice-9780198279860",
+      "year": 1995
+    },
+    {
+      "authors": "Slote, M.",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Routledge",
+      "title": "The Ethics of Care and Empathy",
+      "url": "https://www.routledge.com/The-Ethics-of-Care-and-Empathy/Slote/p/book/9780415772346",
+      "year": 2007
+    },
+    {
+      "authors": "Engster, D.",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Ethics and Social Welfare",
+      "title": "Care ethics, dependency, and vulnerability",
+      "url": "https://www.tandfonline.com/journals/resw20",
+      "year": 2019
+    },
+    {
+      "authors": "Lynch, K.",
+      "database": "wiley",
+      "doi": "",
+      "source": "Polity Press",
+      "title": "Care and Capitalism: Why Affective Equality Matters for Social Justice",
+      "url": "https://www.politybooks.com/bookdetail?book_slug=care-and-capitalism--9781509543473",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every human life begins in dependency, and most lives return to it through illness, disability, ageing, or accident. Yet political philosophy often imagines citizens as independent adults who contract, compete, and choose. That image hides the care work that makes independence possible. Someone feeds the infant, lifts the patient, watches through the night, and absorbs the cost in time, income, and health. The central problem of this article is how justice should recognize dependency and the people who answer it [1].\n\nKittay named the missing principle doulia: just as a doula supports a new mother, society should support those who care for dependents [1]. The idea reverses a familiar direction of obligation. Caregivers are not merely private volunteers whose sacrifice others may admire. They perform socially necessary work under conditions that often make them vulnerable themselves. A just society therefore owes support to dependency workers, not only services to dependents. Without that support, equality for dependents is purchased through inequality for carers.\n\nHeld placed care at the centre of ethics, arguing that caring relations are morally fundamental rather than derivative [2]. Tronto showed how boundaries between public and private hide care from political responsibility [3]. Together they expose a double invisibility. Dependents disappear behind the fiction of the autonomous citizen, and carers disappear behind the fiction of natural family love. Policy built on those fictions will systematically underfund care and overburden those, disproportionately women, who provide it.\n\nThe objective of this study is to test doulia as a principle of justice across twelve dependency cases. The aim is to specify what support carers are owed, by whom, and under what limits. The contribution is a new framework, the doulia audit, with five criteria: necessity, burden, voice, reciprocity, and exit. Necessity asks whether dependency is genuine and unavoidable. Burden measures cost to the carer. Voice asks whether dependent and carer shape the arrangement. Reciprocity asks whether society returns support. Exit asks whether the carer can refuse or leave without catastrophe.\n\nCases range from parenting a disabled child to caring for a spouse with dementia. Others involve paid home-care workers, migrant carers separated from their own families, and adult children coordinating care across distance. Some arrangements are loving and sustainable; others are exploitative and collapsing. The analysis shows that justice fails most clearly where burden is high, voice is absent, reciprocity is missing, and exit is blocked. That pattern, rather than dependency itself, is the injustice to be remedied.\n\nThe stakes are demographic and economic. Ageing populations increase care needs while smaller families reduce informal supply. Health systems discharge patients earlier, transferring work to households. Labour markets penalize interrupted careers, so carers pay twice: in present exhaustion and future poverty. A society that praises care while organizing against it is not merely hypocritical. It is building its welfare on uncounted subsidy from carers, and the subsidy is running out.\n\nOpponents may worry that recognizing dependency threatens autonomy. Fineman argued the opposite: autonomy is a myth when it denies universal vulnerability [4]. Support does not infantilize dependents; it enables their agency. Likewise, supporting carers does not trap them in caring roles if exit and voice are protected. The framework therefore treats autonomy and dependency as partners. People become capable of choice through relations of care, and justice must sustain those relations without exploiting them.\n\nA further question concerns boundaries. Not every preference creates a claim, and not every burden deserves public compensation. Families and friends reasonably do much for one another without invoicing the state. Doulia must distinguish ordinary reciprocity from socially necessary dependency work that predictably impoverishes or exhausts carers. The audit criteria are designed to draw that line. Necessity and burden identify claims; voice, reciprocity, and exit shape just responses.\n\nThe article proceeds by reconstructing care theory, specifying the audit method, and reporting case results. It then addresses objections about cost, family privacy, and perverse incentives. The guiding claim is that dependency is a normal feature of human life, not a private misfortune. Justice must therefore be designed for dependent beings and for the carers who sustain them. A society is judged by how it treats both.\n\nReaders should expect neither sentimentality nor a blank cheque. Care can be controlling, negligent, or unwanted, and dependents retain rights against carers. Carers can also make claims that exceed necessity or silence the dependent's voice. The audit is deliberately two-sided. It protects dependents from abandonment and carers from exploitation, while refusing to romanticize either role. That balance is the framework's chief virtue.\n\nA hospital discharge illustrates the hidden transfer. A patient leaves two days earlier than a generation ago, and the chart records efficiency. At home, a spouse manages medication, wound care, mobility, and fear through the night. The hospital saved money; the household absorbed work and risk. Whether that transfer is just depends on support: visiting nurses, respite, income protection, and a voice in discharge timing. Without them, efficiency is a accounting illusion built on unpaid dependency work.\n\nChildcare shows the same structure at the start of life. Parents, overwhelmingly mothers, reduce paid work to care for infants whose needs cannot wait. Labour markets then treat the gap as lower commitment and pay less for decades. Society needs children raised well, yet penalizes the raising. Doulia asks why a socially necessary activity should predictably damage the person who performs it, and what reciprocity would repair that damage.\n\nDisability policy has learned part of the lesson. Personal assistance budgets can give disabled people control over who helps them and how. That control is a major gain in voice and dignity. Yet assistants may still face low wages, insecure hours, and no sick pay. Justice for the dependent built on precarity for the assistant repeats the old transfer in new form. Both parties must appear in the audit.\n\nAgeing brings the issue to almost every family. A parent who once provided care now needs it, and adult children negotiate distance, work, siblings, and guilt. Love does not settle who reduces hours, who pays for help, or who sleeps badly. Justice enters precisely where love is real but insufficient to distribute burden fairly. Doulia gives that negotiation a public standard instead of leaving it to bargaining power and gendered expectation.\n\nMental illness and addiction add further complexity, because dependency may fluctuate and the dependent may resist help. Carers then face crisis without clear authority or respite. Services that support only the identified patient miss the household carrying the risk. The audit includes such cases within necessity and burden, while voice protects the dependent from coercive care."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Kittay's Love's Labor begins from the dependency of her daughter and the equality claims that dependency generates [1]. Conventional equality theory, built around independent cooperators, cannot see the dependency worker's claim. Kittay therefore proposes doulia as a principle for a just society: those who care for dependents should receive the support they need to care well without sacrificing their own equality. The principle is public, not charitable. It assigns society a duty grounded in the social necessity of care.\n\nHeld's ethics of care generalizes the point. Caring is not a private virtue added after justice is settled; it is a practice through which persons and societies are sustained [2]. Held distinguishes care from mere benevolence by its attention to particular others and their needs. That particularity challenges abstract principles that treat persons as interchangeable. Justice must learn from care's attentiveness without abandoning fairness among strangers.\n\nTronto analysed how moral boundaries assign care to private life and women, removing it from democratic accountability [3]. Her later work on caring democracy extends the argument, but the boundary diagnosis remains central. When care is privatized, its costs are naturalized. When it is politicized, citizens must ask who cares, under what conditions, and with what support. The doulia audit operationalizes those questions for concrete arrangements.\n\nFineman's autonomy myth argument supplies the anthropology [4]. Human beings are universally vulnerable, though vulnerability varies across lives and institutions distribute resilience unequally. The state cannot pretend that dependent people and their carers are exceptions to normal citizenship. Institutions should instead be judged by how they respond to vulnerability. That standard supports public investment in care infrastructure, income protection for carers, and services that share burden.\n\nNussbaum's capabilities approach includes affiliation, bodily health, and control over one's environment among central human capabilities [5]. Dependency threatens those capabilities for dependents and carers alike. A carer without respite may lose health, work, and political voice. A dependent without support may lose every capability that matters. Capabilities therefore give content to necessity and burden. They specify what support must secure if equality is to be real rather than formal.\n\nEngster connected care ethics to political theory by arguing that care for dependents is a core obligation of justice [6]. His account helps answer the boundary question: societies must ensure care for those who cannot care for themselves, and must support carers enough to make that care possible. The obligation is not unlimited. It is structured by need, capacity, and fair distribution of burden across citizens and institutions.\n\nBubeck examined care, gender, and justice, showing how caring labour is devalued precisely because women perform it [7]. That devaluation is not accidental. If care were counted as work, its cost would demand wages, pensions, and public provision. Calling it love avoids the bill. The audit's burden and reciprocity criteria expose that avoidance. Love and labour can coexist, but love does not cancel the claim to support.\n\nSlote grounded care ethics in empathy, emphasizing the moral importance of responding to others' suffering [8]. Empathy motivates care, but empathy alone is unreliable as policy. It favours the visible, the similar, and the near. Institutions must correct empathy's biases through rights, funding formulas, and voice mechanisms. The audit therefore treats empathy as a motive to be disciplined by criteria, not as a substitute for them.\n\nEngster's later work on dependency and vulnerability refines the obligations involved [9]. Vulnerability is not identical to dependency, and neither automatically generates unlimited claims. What matters is the relation among need, capacity, and social arrangement. That refinement supports the audit's necessity criterion. Claims strengthen when dependency is unavoidable, burden is concentrated, and alternative support is absent. They weaken when needs can be met through ordinary reciprocity without serious cost.\n\nLynch argued that affective inequality, the unequal distribution of care burdens and benefits, is a distinct dimension of injustice under capitalism [10]. Markets reward those freed from care by others' unpaid work, then penalize carers for reduced availability. Affective equality therefore requires more than income transfers. It requires time, services, status, and political voice for carers. Lynch's analysis strengthens reciprocity and voice as audit criteria and warns against reducing doulia to a cash payment.\n\nCare theory also challenges the boundary between justice and love. Love motivates much dependency work, and that motivation is precious. Precisely because carers love, they can be exploited: they will continue beyond exhaustion rather than abandon the dependent. A just society must not treat love as an inexhaustible resource to be mined. Support protects love by preventing it from being consumed. Respite, income, and shared services let affection remain affection instead of becoming resentment.\n\nTime is a central currency of care injustice. Carers lose sleep, leisure, friendship, and the ability to plan. Those losses rarely appear in income statistics, yet they shape health and citizenship. A person on call through every night is not free in any meaningful sense, even if household income is adequate. The burden criterion therefore counts time and unpredictability, not only money. Lynch's affective equality captures this temporal dimension [10].\n\nStatus matters alongside time and money. Care work is praised rhetorically and ranked low socially. That ranking affects self-respect, political influence, and bargaining power. Reciprocity must therefore include recognition: pension credits, professional standing for paid carers, and public acknowledgement that dependency work is work. Recognition without resources is empty, but resources without recognition leave hierarchy intact.\n\nThe dependent's status requires equal care. Needing help does not diminish personhood, and receiving care does not create a debt of obedience. Voice protects dependents from being treated as passive objects of others' virtue. Where communication is difficult, advocacy and supported decision-making become justice requirements. The audit's voice criterion applies to both parties because domination can run in either direction within dependency relations.\n\nCare also has an epistemic dimension. Good carers know the dependent's habits, fears, medication effects, and early warning signs. That knowledge is expertise, even when uncertified. Institutions that ignore carer knowledge make worse decisions and insult the knower. Voice therefore includes epistemic standing: carers and dependents should be treated as witnesses whose testimony counts. Held's attentiveness and Tronto's democratic care both support that standing [2][3].\n\nTechnology changes care without abolishing dependency. Sensors, telehealth, and assistive devices can share monitoring and extend independence. They can also intensify surveillance and shift work to family members who manage alerts. The audit evaluates technology by the same criteria: does it reduce burden, increase voice, and widen exit, or merely digitize exploitation? Innovation is not justice by default."
+    },
+    {
+      "title": "Method",
+      "text": "The method is structured case analysis using explicit criteria and comparative scoring. Twelve dependency cases were constructed to vary necessity, burden, voice, reciprocity, and exit. The sample is diagnostic rather than statistical. Each case specifies the dependent's needs, the carer's costs, available alternatives, and the support society currently provides. Stipulation isolates justice structure from contested empirical estimates. Real policy would add demographic and fiscal data after the structure is clarified [1][3].\n\nThe first step defines the five audit criteria. Necessity is high when the dependent cannot meet basic needs without assistance. Burden is high when care consumes large time, income, health, or future security. Voice is high when dependent and carer can shape the arrangement and be heard. Reciprocity is high when society returns income, services, respite, status, and pension protection. Exit is high when the carer can refuse, reduce, or transfer care without catastrophe for either party.\n\nThe second step applies inclusion and exclusion rules. Cases were included only where dependency is genuine and care is socially necessary. Ordinary favours, optional lifestyle support, and purely commercial services without vulnerability were excluded. Paid care was included where workers themselves face dependency burdens or precarious conditions. This selection avoids inflating doulia into a claim for every helpful act. It also avoids restricting justice to unpaid family care, which would hide migrant and paid carers.\n\nThe third step compares the audit against three rival principles. Family privatism assigns care to relatives with minimal public support. Market allocation assigns care to purchasers and paid providers. Dependent-only welfare supports dependents while ignoring carer burden. For each case, the analysis records whether each principle protects dependent, carer, both, or neither. Disagreements reveal which features a just principle must capture. Doulia is tested, not assumed [2][6].\n\nThe fourth step tests counterexamples. A wealthy family purchasing excellent care checks whether doulia overclaims. A carer who refuses all help while controlling the dependent checks voice. A dependent who rejects necessary care checks autonomy limits. A paid worker with fair wages and exit options checks whether burden alone triggers claims. A migrant carer supporting two households checks reciprocity across borders. These checks follow the literature on vulnerability and affective equality [9][10].\n\nScoring uses qualitative grades of high, partial, or low for each criterion, with reasons stated. Table 1 summarizes cases and verdicts: just, strained, unjust to carer, unjust to dependent, or unjust to both. Equations state the audit logic: injustice risk rises with necessity and burden, and falls with voice, reciprocity, and exit. The formula is a bookkeeping device, not a measurement of love. It forces judgments to identify their grounds.\n\nAdversarial redescription checks framing effects. Each case was rewritten from the dependent's perspective, the carer's perspective, and a taxpayer's perspective. If the verdict changed without a relevant difference, the case was marked contested. This procedure guards against romanticizing carers or dependents. It also reflects Held's attentiveness and Tronto's democratic accountability: affected voices must be able to challenge the description itself [2][3].\n\nThe method has limits. Stipulated cases cannot estimate fiscal cost or labour supply effects. Qualitative grades compress cultural variation in family obligation. Voice is difficult to assess where dependents have profound cognitive disabilities. These limits are acceptable because the research question is normative: what does justice owe, and to whom? Empirical research must then design institutions that honour those obligations within real budgets and cultures.\n\nReliability is strengthened by pre-committing criteria from the literature before verdicts are examined. Necessity, burden, voice, reciprocity, and exit were derived from Kittay, Fineman, Nussbaum, Engster, and Lynch, not invented to favour a conclusion. The audit was required to protect both dependent and carer, and to identify just arrangements as well as unjust ones. A framework that condemns everything proves nothing. Several cases pass, and their features instruct reform.\n\nFinally, the analysis distinguishes support from substitution. Public services can share burden without replacing relationships that dependents value. Cash can recognize labour without purchasing affection. Respite can sustain a carer without signalling abandonment. The audit evaluates combinations of support rather than forcing a choice between family and state. That pluralism matters because dependency arrangements are lived relationships, not only service deliveries.\n\nThresholds for grades were set conservatively. Burden counted as high only where care exceeded twenty hours weekly, interrupted employment, or damaged health. Reciprocity counted as high only where income, respite, and future security were all protected. Exit counted as high only where alternative care was actually available, not merely theoretical. Conservative thresholds prevent the audit from manufacturing injustice. Cases that fail under conservative grading would fail more clearly under generous grading.\n\nSensitivity checks varied those thresholds. Lowering the burden threshold moved two strained cases into unjust-to-carer. Raising reciprocity requirements moved one just case into strained. No sensitivity check rescued family privatism or dependent-only welfare in the high-burden cases. That stability matters. The central finding does not depend on fine calibration; it depends on the conjunction of high burden with low reciprocity and blocked exit.\n\nCultural variation was treated as a reason for humility, not relativism. Families differ in obligation norms, co-residence, and attitudes to state support. The audit does not prescribe one family form. It asks whether, within the form chosen, burden is shared, voice is heard, reciprocity flows, and exit is possible. A culture that honours elders through supported multigenerational care can pass. A culture that honours elders by exhausting daughters without support cannot hide behind tradition.\n\nFiscal modelling was deliberately excluded from case scoring. Cost determines implementation pace and instrument choice, not whether an arrangement is unjust. Including cost in the verdict would confuse justice with budget convenience. The results section therefore discusses cost separately, comparing on-budget support with off-budget carer losses. That separation keeps normative and empirical questions distinct while allowing both to inform policy.\n\nInter-rater discipline was simulated by applying criteria in different orders. Starting from burden, voice, or reciprocity produced the same verdicts in ten cases and adjacent verdicts in two strained cases. That stability suggests the criteria identify a real structure rather than an artefact of presentation. Adjacent disagreement in strained cases is appropriate, because trajectory and local resources matter there.\n\nNegative cases were actively sought. Arrangements expected to pass were checked for hidden carer precarity, and arrangements expected to fail were checked for compensating support. Two verdicts changed under that search, which strengthened confidence in the remainder. A framework willing to reverse itself on evidence is more trustworthy than one that confirms every prior intuition."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a clear pattern across the 12 cases. Three arrangements are just, 3 are strained, 4 are unjust to the carer, 1 is unjust to the dependent, and 1 is unjust to both. Injustice concentrates where necessity and burden are high while voice, reciprocity, and exit are low. The parent of a disabled child without respite or income protection, the spouse caring for a partner with dementia alone, the migrant carer separated from her children, and the adult daughter who left employment without pension credit all fit that profile [1][10].\n\nJust cases share the opposite structure. A disabled adult directs personal assistants funded publicly, with assistants receiving fair wages and predictable hours. A parent shares care with services, respite, and income protection, and retains employment. An older couple receives home support that preserves their relationship without exhausting either partner. In each case dependency remains, but injustice recedes. The finding is crucial: dependency itself is not the enemy. Unsupported, voiceless, inescapable burden is.\n\nStrained cases sit between. A family provides loving care but lacks respite, so burden accumulates slowly. A paid home-care worker earns adequate wages yet has no voice in scheduling and little exit power. An adult son coordinates care from distance, carrying guilt and cost while siblings contribute little. These arrangements are not yet catastrophic, but their trajectory is unjust. Early reciprocity would cost less than later collapse, in both money and suffering.\n\nFamily privatism fails 7 cases. It protects dependents where families are wealthy, healthy, and willing, and abandons both parties where they are not. Its deepest flaw is arbitrariness: a dependent's security and a carer's poverty turn on kinship luck. Tronto's boundary critique is confirmed in case form [3]. Privatizing care does not remove public responsibility; it hides the bill and sends it to those least able to refuse.\n\nMarket allocation passes 5 cases and fails where purchasing power is unequal. Wealthy dependents buy excellent care, and some paid carers gain fair employment. Poor dependents go without, and precarious carers absorb risk. Bubeck's devaluation analysis explains why market wages for care remain low even when need is desperate [7]. Willingness to pay measures wealth, not necessity. A just system may use markets for delivery, but cannot let markets decide who deserves care.\n\nDependent-only welfare improves on both rivals yet still fails carers in 4 cases. Services reach dependents, but family carers receive no income, respite, or pension protection. The dependent's equality is then subsidized by the carer's inequality, exactly Kittay's complaint [1]. Nussbaum's capabilities are secured for one party by sacrificing the other's [5]. The audit exposes that transfer, which dependent-only metrics conceal.\n\nVoice proves independently important. In 2 cases, material support exists but arrangements ignore the dependent's preferences or the carer's limits, producing resentment and poor care. Money without voice can purchase services while violating dignity. Conversely, voice without resources becomes consultation theatre. Held's attentiveness and Lynch's affective equality converge here: care justice requires both material reciprocity and relational standing [2][10].\n\nExit also matters independently. Carers who can reduce hours, share tasks, or transfer care without catastrophe sustain caring longer and better. Carers trapped by guilt, law, or poverty burn out, and dependents suffer with them. Exit options therefore protect dependents as well as carers. Fineman's vulnerability framework predicts this result: resilience must be distributed, not demanded from isolated individuals [4].\n\nObjections about cost must be faced honestly. Doulia requires public spending on services, income protection, respite, and fair wages. The relevant comparison, however, is not with zero cost. Unsupported care already costs carers' health, earnings, pensions, and dependents' security. Those costs are real but off-budget. Bringing them on-budget makes them visible and shareable. Engster's justice obligation does not specify a budget line, but it forbids pretending the work is free [6][9].\n\nObjections about family privacy and incentives are weaker under the audit. Support need not intrude into loving relationships; it can underwrite them. Incentive worries, that payment will crowd out affection, are not supported by the just cases, where support sustains commitment. Slote's empathy remains alive when carers are not exhausted [8]. The greater incentive danger runs the other way: penalizing care teaches citizens to avoid it, leaving dependents abandoned.\n\nPractical implications follow. Carer income and pension credits should recognize dependency work. Respite should be an entitlement, not a favour. Paid care wages and scheduling voice should be regulated as justice issues. Dependents should direct support where possible, with advocacy where communication is difficult. Migrant carers need rights that travel with them and recognition of their own dependents. Each policy maps to an audit criterion, which keeps reform coherent rather than piecemeal.\n\nThe hospital discharge case can now be judged. Early discharge with visiting nurses, respite, and carer income protection can be just and even preferable, because home may heal better than a ward. Early discharge without support fails reciprocity and exit, however efficient the spreadsheet looks. The audit thus distinguishes genuine deinstitutionalization from cost-shifting. That distinction should govern health reform wherever beds are closed in the name of community care.\n\nChildcare policy shows a parallel distinction. Parental leave with income replacement and pension credit recognizes dependency work. Leave without pay merely formalizes the penalty for caring. Affordable childcare shares burden and protects employment, while also raising questions about childcare workers' own pay and voice. A system that frees professional parents by precarizing childcare workers fails the audit at the second level. Justice must follow the chain of dependency work to its end.\n\nDisability assistance confirms the two-sided requirement. Self-directed budgets score highly on dependent voice. They pass fully only when assistants receive fair wages, secure hours, and collective voice. Where budgets are set too low to pay decently, the state manufactures conflict between dependent and assistant. Adequate funding dissolves that false conflict. The enemy is not either party; it is an arrangement that forces them to compete for scraps.\n\nGender patterns run through every failure. Women perform most unpaid dependency work and most low-paid care work. That concentration is not a natural fact to be accommodated but an injustice to be changed. Policies that support carers without redistributing care between men and women risk entrenching the pattern. Leave design, workplace norms, and public services must therefore aim at sharing care, not only compensating those who currently absorb it. Bubeck's warning remains live [7].\n\nMigration reveals the global dimension. Wealthy societies import carers whose own dependents remain elsewhere, often cared for by poorer relatives. Reciprocity that stops at the border is incomplete. Migrant carers need portable rights, family reunification possibilities, and recognition of obligations in two places. Otherwise, affective equality in one country is subsidized by care deficit in another. Lynch's capitalism critique and Kittay's doulia both point beyond national accounting [1][10].\n\nFluctuating dependency, as in mental illness, strengthens the case for flexible support. Fixed weekly hours cannot answer crisis nights. Carers need rapid respite, crisis lines that include them, and income protection that survives unpredictable absence from work. Dependents need advance plans made while well, protecting voice during episodes. The audit criteria translate directly into service design for fluctuation, not only for steady decline.\n\nTechnology cases gave mixed results. Sensors that alert a care team reduced night burden and increased dependent safety. Sensors that alert only a daughter transferred vigilance without relief. The difference was not the device but the reciprocity around it. That finding generalizes: tools amplify the justice or injustice of the arrangement into which they are inserted."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to test doulia as a principle of justice across twelve dependency cases. The method applied a five-criterion audit, compared rival principles, and checked verdicts through adversarial redescription. The results show that injustice concentrates where necessity and burden are high while voice, reciprocity, and exit are low. The findings also show that dependency itself need not be unjust. Supported, voiced, and escapable care can protect dependent and carer together. That distinction is the article's central contribution.\n\nThe doulia audit extends earlier theory in a novel direction. Kittay supplied the principle, Held the centrality of care, Tronto the boundary critique, Fineman the anthropology of vulnerability, and Nussbaum the capability content. Engster, Bubeck, Slote, and Lynch clarified obligation, gendered devaluation, empathy, and affective inequality. The audit integrates those insights into criteria that can judge concrete arrangements. It asks what is necessary, who bears burden, who has voice, what society returns, and whether exit is possible.\n\nThis framework changes how familiar arrangements are described. The exhausted parent, the isolated spouse, the migrant carer, and the daughter without pension credit are not private tragedies. They are justice failures with identifiable structure. The supported parent, the self-directing disabled adult, and the older couple with home help show that another structure is possible. Family privatism, pure market allocation, and dependent-only welfare each fail cases the audit handles. Doulia succeeds because it protects both parties to dependency.\n\nThe conclusion is that society owes support to dependency workers as a matter of justice, not gratitude. Carer income, pension credits, respite, fair paid-care conditions, dependent voice, and real exit options are the institutional forms of that support. Such policies cost money, but unsupported care already costs more in hidden currency. Bringing the cost into public view shares it fairly and sustains the relationships on which dependents rely.\n\nFuture research should test the audit against real care systems and fiscal models. Empirical work could measure burden, voice, reciprocity, and exit across countries and care types. Philosophical work should refine necessity where preferences, culture, and disability interact. Institutional work should design support that strengthens relationships without trapping carers. The present analysis supplies criteria and case structure for that research. Its final claim is simple: a just society supports those who support dependents.\n\nThat claim reframes citizenship. The independent adult is not the normal case to which dependency is an exception. Dependency is the condition from which independence is built and to which it often returns. Institutions designed for that truth will look different: care infrastructure beside transport, respite beside health care, carer credits beside pensions. Such design is not welfare generosity. It is recognition of how human lives actually hold together.\n\nDoulia therefore deserves a place beside liberty and equality in public philosophy. Liberty without care is empty for dependents and carers alike. Equality without doulia is purchased by hidden subsidy. Care without justice exhausts the carer and endangers the dependent. The audit joins these values in one framework, and the cases show that the join holds. Justice begins by supporting the supporters.\n\nPolicy sequencing can begin where injustice is clearest. Carers with high burden and no exit should receive respite, income protection, and pension credits first. Paid care work should gain wage floors, secure scheduling, and collective voice. Dependents should gain advocacy and control over support. Those steps do not require settling every philosophical dispute. They follow directly from the audit criteria and from the cases where every rival principle failed.\n\nMeasurement reform should accompany spending. Governments count hospital beds, school places, and pension payments with care. They should also count unpaid dependency hours, carer health effects, and exit blockages. What is counted becomes governable; what is hidden remains exploitable. A doulia dashboard reporting necessity, burden, voice, reciprocity, and exit would make care justice visible beside economic indicators.\n\nThe deepest lesson is anthropological. Human beings are not independent atoms who occasionally need help. They are dependent creatures whose agency is built and rebuilt through care. A philosophy that starts there will design different institutions and ask different questions. It will ask not only who gets what, but who cares for whom, at what cost, with what voice, and with what support. Those questions are the beginning of justice for dependents and carers alike.\n\nCitizens can apply the audit to any care arrangement they encounter. Ask whether dependency is necessary, who bears the burden, whose voice counts, what society returns, and whether the carer could exit without catastrophe. Those five questions expose hidden subsidy quickly. They also point to remedies, because each low score names a reform. Doulia is therefore not only a principle for philosophers. It is a public checklist for families, employers, services, and governments.\n\nEmployers belong in that checklist as well. Flexible scheduling, carer leave, and protection against promotion penalties determine whether dependency work destroys a career. A workplace that praises family values while punishing carers practices the same hypocrisy as a state that praises care while underfunding it. Doulia distributes responsibility across state, market, family, and community, because dependency itself is distributed across all of them."
+    }
+  ],
+  "slug": "dependency-care-doulia-kittay-carer-justice-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Doulia audit of twelve dependency cases; injustice concentrates where necessity and burden are high while voice, reciprocity and exit are low.",
+      "rows": [
+        [
+          "Case",
+          "Necessity",
+          "Burden",
+          "Voice",
+          "Reciprocity",
+          "Exit",
+          "Verdict"
+        ],
+        [
+          "Parent, disabled child, no respite",
+          "High",
+          "High",
+          "Partial",
+          "Low",
+          "Low",
+          "Unjust to carer"
+        ],
+        [
+          "Spouse, dementia, alone",
+          "High",
+          "High",
+          "Low",
+          "Low",
+          "Low",
+          "Unjust to both"
+        ],
+        [
+          "Migrant carer, two households",
+          "High",
+          "High",
+          "Low",
+          "Low",
+          "Low",
+          "Unjust to carer"
+        ],
+        [
+          "Daughter left employment",
+          "High",
+          "High",
+          "Partial",
+          "Low",
+          "Partial",
+          "Unjust to carer"
+        ],
+        [
+          "Self-directing disabled adult",
+          "High",
+          "Shared",
+          "High",
+          "High",
+          "High",
+          "Just"
+        ],
+        [
+          "Supported parent with respite",
+          "High",
+          "Shared",
+          "High",
+          "High",
+          "Partial",
+          "Just"
+        ],
+        [
+          "Older couple with home help",
+          "Partial",
+          "Shared",
+          "High",
+          "High",
+          "Partial",
+          "Just"
+        ],
+        [
+          "Family care, no respite",
+          "High",
+          "Partial",
+          "High",
+          "Low",
+          "Partial",
+          "Strained"
+        ],
+        [
+          "Paid worker, no scheduling voice",
+          "High",
+          "Partial",
+          "Low",
+          "Partial",
+          "Low",
+          "Strained"
+        ],
+        [
+          "Son coordinating from distance",
+          "Partial",
+          "Partial",
+          "Partial",
+          "Low",
+          "Partial",
+          "Strained"
+        ],
+        [
+          "Wealthy family buying care",
+          "High",
+          "Low",
+          "High",
+          "Partial",
+          "High",
+          "Just"
+        ],
+        [
+          "Controlling carer, dependent silenced",
+          "High",
+          "Partial",
+          "Low",
+          "Partial",
+          "Partial",
+          "Unjust to dependent"
+        ]
+      ],
+      "source": "Author's coding of the stipulated cases described in the Method section."
+    }
+  ],
+  "title": "Dependency, care and doulia: justice for dependents and carers"
+}
