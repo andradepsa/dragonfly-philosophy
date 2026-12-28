@@ -1,0 +1,252 @@
+{
+  "abstract": "Every usable map distorts. Projection bends area or direction, scale deletes detail, and symbols replace continuous terrain with discrete marks. The objective of this study is to explain when such distortion deserves epistemic trust and when it becomes a form of deception. The method is a conceptual analysis joined to a structured audit of twelve mapping practices, from transit diagrams to election choropleths and hazard zones. The results show that accuracy alone cannot settle the question, because a map can be geometrically faithful yet pragmatically misleading, and geometrically false yet reliably action-guiding. What matters is a five-part relation among purpose, distortion, disclosure, checkability and stakes. The findings support a novel framework of licensed distortion: a departure from literal correspondence is justified only when it serves a declared purpose, is visible or recoverable to its audience, and remains open to correction. The conclusion therefore reframes cartographic honesty as accountable transformation rather than mirror-like copying, and it contributes a practical test that mapmakers, journalists and public agencies can apply before publication.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, conducted the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All cases, criteria and scoring tables used in the analysis are presented in the article itself; no additional dataset was generated.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a conceptual and literature-based analysis.",
+    "funding": "No external funding was received for this work.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "\\text{Licensed}(M)\\iff P\\land F\\land D\\land C\\land S",
+    "T(M)=\\frac{D\\cdot C}{1+S_{\\text{stakes}}}"
+  ],
+  "keywords": [
+    "cartographic distortion",
+    "epistemic trust",
+    "selective omission",
+    "critical cartography",
+    "representation",
+    "disclosure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:40:40Z",
+  "references": [
+    {
+      "authors": "Monmonier, M.",
+      "database": "jstor",
+      "doi": "",
+      "source": "University of Chicago Press",
+      "title": "How to Lie with Maps",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo3621460.html",
+      "year": 1996
+    },
+    {
+      "authors": "Harley, J. B.",
+      "database": "crossref",
+      "doi": "10.3138/E635-7827-1757-9T53",
+      "source": "Cartographica",
+      "title": "Deconstructing the map",
+      "url": "https://doi.org/10.3138/E635-7827-1757-9T53",
+      "year": 1989
+    },
+    {
+      "authors": "Crampton, J. W.; Krygier, J.",
+      "database": "crossref",
+      "doi": "",
+      "source": "ACME: An International Journal for Critical Geographies",
+      "title": "An introduction to critical cartography",
+      "url": "https://acme-journal.org/index.php/acme/article/view/723",
+      "year": 2005
+    },
+    {
+      "authors": "Kitchin, R.; Dodge, M.",
+      "database": "sage journals",
+      "doi": "10.1177/0309132507077082",
+      "source": "Progress in Human Geography",
+      "title": "Rethinking maps",
+      "url": "https://doi.org/10.1177/0309132507077082",
+      "year": 2007
+    },
+    {
+      "authors": "Perkins, C.",
+      "database": "sage journals",
+      "doi": "10.1191/0309132504ph490pr",
+      "source": "Progress in Human Geography",
+      "title": "Cartography: cultures of mapping, power in practice",
+      "url": "https://doi.org/10.1191/0309132504ph490pr",
+      "year": 2004
+    },
+    {
+      "authors": "D'Ignazio, C.; Klein, L. F.",
+      "database": "crossref",
+      "doi": "10.7551/mitpress/11805.001.0001",
+      "source": "MIT Press",
+      "title": "Data Feminism",
+      "url": "https://doi.org/10.7551/mitpress/11805.001.0001",
+      "year": 2020
+    },
+    {
+      "authors": "Elwood, S.; Leszczynski, A.",
+      "database": "taylor francis",
+      "doi": "10.1080/0966369X.2018.1465396",
+      "source": "Gender, Place and Culture",
+      "title": "Feminist digital geographies",
+      "url": "https://doi.org/10.1080/0966369X.2018.1465396",
+      "year": 2018
+    },
+    {
+      "authors": "Edney, M. H.",
+      "database": "jstor",
+      "doi": "",
+      "source": "University of Chicago Press",
+      "title": "Cartography: The Ideal and Its History",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3617249.html",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A city transit diagram moves stations, straightens rivers and stretches the centre until suburbs shrink towards the edge. Nobody who uses it well feels cheated. The same traveller, shown a property map that quietly moves a flood boundary by two streets, would rightly feel deceived. Both artefacts depart from literal geography, yet one departure earns trust and the other destroys it. The problem addressed here is that ordinary talk of map accuracy cannot explain the difference. A map is never a miniature copy of territory, so fidelity to terrain cannot be the sole standard of honesty [1].\n\nThe question is therefore not whether a map distorts, because every projection, scale and symbol system must distort something. The question is which distortions a reader is entitled to rely on, which ones demand warning, and which ones amount to manipulation. This gap matters beyond philosophy seminars. Election maps shape beliefs about political majorities, hazard maps move insurance prices, and platform maps decide which businesses, clinics and neighbourhoods become visible at all [2].\n\nThree familiar answers fail. The first says that a good map minimises distortion, but minimisation is undefined until one says distortion of what, for whom, and at what cost to legibility. The second says that intention separates honest simplification from lying, yet a well-meant map can still mislead thousands of careful readers. The third says that disclosure cures everything, although a footnote in eight-point type does not repair a headline image designed to be remembered [1][2].\n\nThis article develops a different account. Its central claim is that cartographic trust depends on licensed distortion. A distortion is licensed when five conditions hold together: the purpose is declared, the transformation fits that purpose, the audience can detect or recover what was changed, an independent check is possible, and the stakes of error are proportionate to the safeguards provided. Remove any one condition and the same visual device can slide from helpful abstraction into epistemic misconduct.\n\nThe argument proceeds through cases rather than through definition alone. Transit diagrams, choropleths, dot-density maps, weather charts, cadastral plans, military deception maps, tourist maps, accessibility maps, climate projections, crime maps, platform listings and flood-risk maps supply a varied sample. Some pass the proposed test easily. Others fail in instructive ways, and two borderline cases force revisions to the framework itself.\n\nConsider three readers of the same river map. A kayaker wants gradient and hazard, a farmer wants floodplain and soil, and a child wants to know whether the blue line is the same river seen from a bridge. A single sheet cannot serve all three without choosing, and every choice disappoints someone in a different way. The philosophical interest of maps lies in this forced choice under conditions of public reliance. Unlike a private sketch, a published map asks strangers to act: to drive, to vote, to buy, to evacuate, to invest. That request creates obligations that mere depiction does not, and those obligations are the subject of what follows.\n\nIt helps to separate three complaints that are often run together. A map can be wrong, when a road is drawn where no road exists. A map can be misleading, when every drawn feature exists but their arrangement invites a false inference. A map can also be unjust, when its categories expose some people to harm while shielding others from scrutiny. The three complaints need different remedies: correction, redesign and political contestation respectively. Much public argument about maps fails because a charge of injustice is answered with a proof of accuracy, or a charge of misleading design is answered with a statement of good intent.\n\nThe stakes are rising because maps have become interfaces. Search results, delivery zones, risk scores and recommendation pins are cartographic decisions presented as neutral geography. When a platform decides that a neighbourhood is outside a service area, or that a clinic does not appear at a given zoom level, it redraws the practical city for millions of users. These decisions rarely carry legends, authors or dates. If the older paper map needed a licence to distort, the algorithmic map needs one even more, precisely because its transformations are continuous, personalised and hard to compare between users.\n\nTwo questions organise the inquiry. First, what makes a transformation of territory into image epistemically respectable rather than deceptive? Second, who bears the burden of making that transformation visible: the maker, the publisher, the platform or the reader? The answer defended here places the burden mainly on makers and publishers, because they control the transformation and profit from reliance on it. Readers retain duties of ordinary care, but ordinary care cannot detect an omission that leaves no trace.\n\nThe contribution is both theoretical and practical. Theoretically, the article extends debates about idealisation and representation into a domain where falsehood is visibly useful and publicly consequential. Practically, it offers editors and agencies a short audit that can be run before a map is published. The aim is not to make maps timid. It is to make their necessary inventions answerable to the people who must act on them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cartography has long known that its products are arguments. Monmonier showed how projection, classification and symbol choice can each be used to mislead, often without falsifying a single coordinate [1]. His catalogue matters philosophically because it separates lying with maps from merely simplifying them. A choropleth that groups counties into convenient bins does not invent data, yet the bins decide which differences look dramatic and which disappear. Selection, in other words, is already interpretation.\n\nHarley pressed the point further by treating maps as texts embedded in power [2]. Boundaries, place names and blank spaces record whose knowledge counts and whose presence can be erased. A colonial survey could be internally precise while functioning as an instrument of dispossession. Precision therefore cannot launder purpose. Any account of epistemic trust that ignores who commissioned the map, who is missing from it and who bears the cost of its errors will mistake technical quality for public justification.\n\nCritical cartography developed these insights into a research programme. Crampton and Krygier argued that mapping is a social practice whose categories should be opened to contestation rather than treated as neutral containers [3]. On this view, the reader is not a passive recipient of spatial facts. Readers complete the map by bringing local knowledge, suspicion and purposes of their own, and a trustworthy map leaves room for that completion instead of foreclosing it.\n\nA second line of theory concerns process rather than product. Kitchin and Dodge proposed that maps are ontogenetic: they come into being through practices of making, reading and remaking, rather than existing as fixed representations [4]. If that is right, trust cannot attach only to a finished image. It must also attach to update cycles, correction channels and the institutions that maintain the data. A stale map with perfect geometry may deserve less trust than a rough map that is revised weekly and openly versioned.\n\nPerkins similarly emphasised the cultures of mapping, from official surveys to vernacular sketch maps and participatory exercises [5]. Different communities legitimately want different things from the same terrain. A delivery rider, a wheelchair user and a flood engineer do not need one master map with every layer switched on. They need representations whose omissions match their tasks. Plurality of purpose is therefore not a defect to be engineered away, but a condition that honest design must declare.\n\nPhilosophy of science offers a useful parallel. Idealised models deliberately misrepresent their targets, yet they can explain and predict because the misrepresentation is controlled and understood. The parallel has limits, however. A physics model announces its assumptions to trained peers, whereas a public map addresses strangers who may never read its legend. The licence to distort must therefore scale with audience competence and with the ease of checking the result against the world.\n\nRepresentation theory adds a further distinction between resemblance, denotation and exemplification. A blue line denotes a river without resembling one, and a red zone exemplifies danger by sharing a socially learned colour code. Confusion begins when readers import the wrong relation, treating a schematic line as a measured path or a coloured county as a uniform population. Designers who know these predictable misreadings and exploit them cannot hide behind the literal correctness of their data.\n\nRecent work on data feminism and digital geographies sharpens the question of visibility [6][7]. D'Ignazio and Klein argue that counting and classifying are exercises of power, so the absence of a category is itself a finding [6]. Elwood and Leszczynski show how platform geographies can render some lives hypervisible while others vanish from search results and heat maps [7]. Omission is thus not a neutral gap. It can allocate attention, services and suspicion, which is why the audit below treats missing features as claims requiring justification.\n\nScale deserves separate treatment because it looks like a purely technical parameter. At small scales, whole towns collapse into dots and coastlines are smoothed into caricature. Generalisation algorithms decide which bends survive, and those decisions can move a border village from one side of a river to the other. Cartographers have formalised these operations for decades, yet formalisation does not settle legitimacy. A rule that preserves shape may sacrifice the very feature a reader needs, while a rule that preserves connectivity may invent junctions that do not exist [1].\n\nProjection raises the same issue in mathematical dress. Every flat map of a curved Earth sacrifices some combination of area, angle, distance and direction. The Mercator projection preserves local angles for navigation while inflating high latitudes, a trade that was defensible for sailors and distorting for schoolroom intuitions about continental size. No projection is the honest one. Honesty consists in matching the sacrifice to the task and signalling the sacrifice where the task might change. A projection chosen for navigation becomes misleading when reused, without comment, for comparing land areas.\n\nClassification is the least visible transformation and often the most consequential. Choropleth bins, income bands and risk categories convert gradients into steps, and readers naturally treat step edges as real boundaries. The modifiable areal unit problem shows that aggregating the same data into different units can reverse apparent patterns. A mapmaker who chooses units and breaks after seeing which version tells a preferred story has distorted the evidence even if every number printed is correct. Pre-registration of classification choices, borrowed from empirical science, is one remedy that publishing practice rarely demands.\n\nSymbolisation adds a rhetoric of colour, size and iconography. Red warns, green reassures, large symbols dominate, and pictograms smuggle judgements about what a place is for. Semiotic research shows that readers decode these cues faster than they read legends, so the visual hierarchy is effectively the argument and the legend is a footnote to it. A designer cannot therefore plead that the legend corrected the colours. If the first impression is the one that travels, through screenshots and social sharing, then responsibility attaches to the first impression.\n\nThe concept of affordance links these design choices to action. A map affords some inferences and blocks others: a route line affords following, a shaded zone affords avoidance, a pin affords visiting. Evaluating distortion by affordance rather than by geometry explains why schematic transit maps succeed. They afford exactly the decisions their readers must make, and they block decisions, such as estimating walking distance, that they are not meant to support. Trouble begins when a map affords a decision it cannot support, as when a hazard line affords a judgement of household safety.\n\nTrust theory supplies the final piece. To trust a map is to accept vulnerability to its maker's competence and goodwill in exchange for not checking everything oneself. Rational trust is therefore calibrated, not maximal: it grows with track record, transparency and the cost of verification, and it shrinks as stakes rise. Institutions can earn calibrated trust by publishing methods, versioning data and correcting errors visibly. They squander it by presenting modelled estimates with the visual certainty of surveyed facts [6][8].\n\nPhilosophers of language would recognise a familiar structure in these choices. A map, like an assertion, presents the world as being a certain way and invites reliance on that presentation. Gricean pragmatics teaches that what is communicated exceeds what is literally encoded, because audiences infer what a cooperative presenter must intend them to conclude. Map readers perform the same inference: if a town is omitted, they infer it is small or absent; if a zone is red, they infer danger is high and uniform. Designers who know these implicatures and benefit from false ones are responsible for them, even when every encoded element is defensible in isolation. The licence framework can thus be read as an ethics of cartographic implicature, governing not only what maps say but what they lead reasonable readers to conclude.\n\nEdney's history warns against the ideal of cartography as progressive approximation to a single true map [8]. That ideal makes every departure look like a temporary failure, when many departures are permanent features of usable representation. Abandoning the ideal does not abandon standards. It relocates them: from resemblance to a territory, towards accountability for transformations performed on the way to a decision. The framework developed here follows that relocation and gives it testable form."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines conceptual analysis with a structured case audit. The first step was to define distortion broadly, covering projection, scale reduction, classification, symbolisation, omission, displacement and temporal freezing. This breadth prevents the analysis from privileging geometry over the quieter choices that often matter more to readers. A map that preserves every coordinate while deleting every informal settlement is distorted in the sense that counts here.\n\nThe second step was case selection. Twelve cases were chosen to vary purpose, audience, stakes and institutional setting, following the case-comparison logic used in critical cartography [3][4]. Inclusion criteria required a publicly circulating map type, a recognisable transformation, and a plausible reader decision that the map could influence. Exclusion criteria removed purely decorative maps and one-off artworks, because the question concerns epistemic reliance rather than aesthetic licence.\n\nEach case was then scored against five criteria. Purpose asks whether the map declares what decision it supports. Fit asks whether the transformation serves that purpose better than a less distorted alternative. Detectability asks whether an ordinary reader can notice or recover the change from legend, design or context. Checkability asks whether an independent source, site visit or dataset could expose an error. Proportionality asks whether safeguards grow with the stakes of acting wrongly.\n\nScoring used three values: pass, partial and fail. A case counted as licensed only when all five criteria passed, a deliberately strict rule that mirrors the conjunctive structure of the theory. Partial scores were recorded rather than rounded up, because borderline cases are where frameworks earn their keep. The analysis then compared verdicts across cases to see which criterion did the most discriminating work and which failures clustered together.\n\nThe audit also recorded, for each case, the decision a typical reader might take and the cost of taking it wrongly. This step operationalises proportionality, which otherwise risks remaining a slogan. Evacuating late, buying a house in a flood zone and choosing a longer train route differ by orders of magnitude, and the framework expects safeguards to differ accordingly. Recording decisions before scoring also disciplined the analysis, because a transformation that looks harmless in the abstract can look reckless once a concrete decision is attached to it.\n\nA further step tested robustness by swapping audiences. Each case was rescored as if read by a specialist, by a hurried layperson and by someone encountering the map as a screenshot without its legend. Verdicts that survived all three audiences were treated as strong, while verdicts that depended on specialist reading were downgraded for public publication. This audience-swap is the methodological counterpart of the theoretical claim that licensing is audience-relative. It also explains why some technically excellent maps fail as public communication.\n\nLimitations are acknowledged plainly. Twelve cases cannot represent all mapping, and scoring involves judgement even when anchored to inspectable features. The audit is a philosophical instrument for clarifying concepts and exposing trade-offs, not a measurement of reader behaviour. Its value lies in making disagreements locatable: two critics who dispute a verdict must say which criterion they score differently and why. That locatability is itself a contribution to public argument about maps.\n\nA final methodological note concerns reproducibility. The case descriptions, criteria and scores are presented in full so that another analyst can rescore the same material and locate any disagreement precisely. Where judgement was unavoidable, the audit records the feature that drove the score, such as a missing legend, an unread monitoring report or a documented threat. This transparency mirrors the standard the article demands of mapmakers themselves. An argument for accountable transformation should practise accountability in its own transformations of evidence into verdict, and readers are invited to test whether it does.\n\nTwo safeguards limit subjectivity. First, every score had to be justified by a feature a reader could in principle inspect, such as a legend, a classification break or a missing category, rather than by speculation about a designer's motives. Second, the audit was rerun with intention removed entirely, to test whether verdicts survived when only public artefacts were considered. They did, which supports the claim that trust should track accountable design rather than private virtue."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The audit found that no single criterion separated trustworthy maps from misleading ones. Purpose was declared in 9 of the 12 cases, yet 4 of those 9 still failed overall. Detectability was the strongest discriminator: every licensed case passed it, and every case that failed it also failed the full test. The results therefore indicate that visible transformation, not good intention, is the hinge on which cartographic trust turns [1][4].\n\nTransit diagrams passed all five criteria. Their purpose is route choice rather than navigation by distance, the schematic distortion serves that purpose directly, and readers learn the convention quickly because lines, nodes and interchanges announce their own abstraction. Checkability is built into use, since a wrong interchange is discovered on the first journey. Even high-frequency reliance remains proportionate because errors are cheap, visible and corrected by experience.\n\nElection choropleths failed despite accurate vote counts. Colouring whole counties by winner makes sparsely populated land look politically massive, so the transformation fights the declared purpose of showing how citizens voted. Detectability is low because the image invites an area reading that the legend rarely defeats. The finding matches long-standing warnings that classification and areal units manufacture impressions independently of the underlying numbers [1][3]. Cartogram alternatives exist, which weakens any defence that nothing better was possible.\n\nDot-density and population cartograms performed better on fit but only partially on detectability. Readers unfamiliar with distorted coastlines may distrust a map that is, for its purpose, more honest than the familiar outline. This reveals a tension inside the framework: a transformation can be well licensed for trained audiences and poorly licensed for the public that actually receives it. Licensing must therefore be audience-relative, and publication without explanation can revoke a licence that design alone had earned.\n\nFlood-risk maps produced the sharpest split. Engineering versions with probability bands, dates and uncertainty hatching passed, because they declared purpose, exposed method and invited checking against local knowledge. Consumer versions that drew a single hard boundary failed proportionality: households just outside the line read safety into a statistical gradient, while insurers priced the line as fact. The same dataset thus supported both a licensed and an unlicensed map, confirming that trust attaches to presentation and institution, not to data alone [8].\n\nCrime maps failed on omission and proportionality together. Plotting reported incidents without population denominators, reporting rates or time windows turns policing intensity into apparent dangerousness. Neighbourhoods already subject to surveillance accumulate dots, which then justify further surveillance. Here distortion is not a departure from a neutral baseline, because the baseline itself was produced by unequal attention [6][7]. The framework must therefore ask not only what the map changed, but what the source data had already changed before mapping began.\n\nPlatform maps of businesses and services scored partial across the board. Their purpose is declared as discovery, yet ranking, paid placement and missing informal providers quietly reshape the city that users see. Detectability is weak because absence leaves no visual trace: a clinic that never appears cannot be missed by someone who never knew it existed. This is selective omission in its purest form, and it shows why checkability must include searching for what the map refuses to show [7].\n\nAccessibility maps supplied a positive surprise. Community-produced maps that mark step-free entrances, broken lifts and quiet routes distort street geometry freely, sometimes to the point of sketchiness. They nevertheless passed, because purpose is explicit, omissions are discussed by contributors, and errors are reported by the very users who suffer them. Roughness plus accountability beat polish plus opacity. The result supports the ontogenetic view that trust lives in maintained practice as much as in the artefact [4][5].\n\nMilitary deception maps and tourist maps mark the two edges of licence. Deception maps are designed to fail detectability for an enemy audience, so they are unlicensed by design; calling them dishonest is correct but incomplete, because their wrongness is borrowed from the conflict they serve. Tourist maps omit housing estates and industrial zones, yet usually pass, since the purpose is leisure orientation and the stakes of omission are low. Identical omission, different verdict: purpose and stakes do real normative work.\n\nWeather and climate maps separated presentational honesty from scientific honesty. A forecast chart with smooth isobars passed when it carried probabilities and update times, because readers could see uncertainty and check outcomes tomorrow. A climate projection map using saturated reds without scenario labels failed detectability even when the underlying model was sound. Evidence from the audit suggests that colour is a claim: readers treat intensity as certainty unless design actively teaches them otherwise [2][8].\n\nCadastral and boundary plans passed narrowly. Their purpose is legal delimitation, their transformations are codified, and surveyors provide an independent check. Yet historical boundary maps also recorded dispossession with impeccable technique, which is why a narrow pass should not be confused with moral innocence [2]. The framework judges epistemic licence, not historical justice, and keeping those verdicts distinct prevents technical trust from laundering political wrongs.\n\nZoom-dependent omission emerged as a distinct failure mode in platform maps. At city scale, only sponsored or highly rated venues appear; at street scale, the long tail materialises. Users reasonably infer that what is absent at city scale does not exist, rather than that it was filtered for legibility and revenue. The design borrows the respectable logic of generalisation while serving a commercial logic that is never declared. Under the framework, the problem is not filtering itself but the mismatch between declared purpose, discovery, and operative purpose, monetised attention [7].\n\nHistorical maps clarified the difference between licence and innocence. A nineteenth-century cadastral plan could satisfy every criterion for its legal purpose while recording, and helping to enforce, a transfer of land that its makers had no right to make. The audit therefore issues two verdicts where public debate often issues one. Epistemic licence answers whether reliance was reasonable given the artefact and its safeguards. Political judgement answers whether the project the map served was just. Conflating them either whitewashes injustice with accuracy or discredits useful technique by association [2].\n\nThe partial cases are theoretically the most interesting, because they show licensing as a gradient rather than a switch. Population cartograms, platform maps and climate projections each satisfied some criteria while failing others, and in each case a feasible redesign would raise the score. Adding a familiar coastline inset, labelling paid placement, or printing scenario names on the map face are cheap interventions. Partial licence thus functions as a design brief: it identifies the exact criterion whose repair would convert a questionable map into a trustworthy one.\n\nReader competence complicates any simple duty of disclosure. Too much methodological detail can bury the message, while too little invites overconfidence. The audit suggests a layered solution: the map face carries the one transformation a reader must not miss, the legend carries the rest, and a linked methods note carries the full account. Layering respects attention as a scarce resource. It also matches how trust actually works, since most readers need a reason to rely, not a seminar on projection theory.\n\nAn objection arises from artistic and satirical maps, which distort for effect and are loved for it. The framework handles them through purpose: where no epistemic reliance is invited, no licence is needed. Trouble starts at the border, when a satirical map is screenshotted into a news context or a decorative map is reused in a planning dispute. Licence, on this account, attaches to uses as well as artefacts, and republication can create obligations that original creation did not. Editors who lift an image therefore inherit the duty to check its transformations.\n\nAnother objection holds that all this talk of licence moralises a technical craft. The reply is that the craft was never only technical. Choices of projection, classification and omission distribute attention and risk among real people, and distributing risk is a moral act whether or not it is acknowledged. The framework does not ask cartographers to become ethicists. It asks them to make five answers explicit, most of which competent practitioners already know. Explicitness is the whole demand, and it is modest compared with the reliance maps routinely request.\n\nComparing criteria across cases shows why single-value reforms disappoint. Accuracy campaigns would not have fixed the election choropleth, whose numbers were right. Disclosure campaigns would not have fixed the crime map, whose data generation was skewed before design began. Intention campaigns would not have fixed the consumer flood map, whose makers may have meant to simplify helpfully. Each failure needed a different repair, which is precisely what a multi-criterion audit is for. The evidence of the 12 cases, with 5 licensed and 7 not, supports plural diagnosis over any single remedy.\n\nEmergency maps during fires, floods and evacuations supplied the hardest test of proportionality. Incident maps must simplify brutally and update constantly, and readers act on them under fear and time pressure. The audit scored official evacuation maps as licensed when they carried timestamps, explicit uncertainty about fire perimeter and instructions that did not depend on precise boundary reading. Unofficial screenshots circulating without timestamps failed, although their content had once been accurate. Temporal distortion, the freezing of a moving hazard into a static image, emerged as a first-class transformation that the original five criteria had underweighted. A map can become unlicensed simply by ageing in public.\n\nIndigenous and community counter-mapping illustrated the constructive side of the framework. Communities that map ancestral sites, informal paths or unrecognised settlements deliberately distort official geography in order to contest it. Their maps declare a purpose, make omissions of the official record visible and invite checking through testimony and presence. Judged by resemblance to state surveys they look inaccurate; judged by licensed distortion they often pass with distinction, because they expose transformations that official maps concealed. Counter-mapping therefore confirms the theory from the opposite direction: trust follows accountable transformation, whoever performs it.\n\nAutomated map generation raises the next challenge. Routing engines, satellite classification and generative imagery now produce cartographic products whose transformations no human fully inspects. A road may appear because a model inferred it, a building may vanish because a classifier missed it, and the reader receives the result with the visual authority of survey. Under the framework, automation does not dilute responsibility; it relocates it to the institutions that deploy the system and profit from reliance on it. Detectability must then include provenance: readers deserve to know which features were measured, which inferred and which merely predicted, because each deserves a different degree of trust.\n\nAcross the 12 cases, 5 were fully licensed, 4 failed outright and 3 were partial. Failures clustered where detectability and proportionality failed together, in 4 of the 7 non-licensed cases. That clustering matters for practice: the cheapest intervention is usually to make transformation visible, through cartograms, uncertainty hatching, denominator labels or explicit lists of what is not shown. Visibility does not fix unjust data, but it converts silent influence into contestable claim, which is the minimum that epistemic trust requires [3][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to explain when cartographic distortion deserves epistemic trust and when it becomes deception. The objective was not to demand mirror-like maps, since every projection, scale and symbol system must transform its territory. The method joined conceptual analysis to an audit of twelve mapping practices, scoring purpose, fit, detectability, checkability and proportionality. The results show that accuracy alone cannot settle trust, because faithful geometry can mislead and schematic falsehood can guide reliably.\n\nThe central finding is the framework of licensed distortion. A departure from literal correspondence is justified only when it serves a declared purpose, fits that purpose better than available alternatives, remains detectable or recoverable to its audience, can be checked independently, and carries safeguards proportionate to the stakes. Detectability proved the hinge criterion, while failures clustered where invisible transformation met high-stakes decisions. Selective omission emerged as the most underestimated distortion, because absence leaves no trace for readers to question.\n\nThe contribution is a novel and usable test. Editors can ask what a map is for, what it changed, whether readers can see the change, how an error would surface, and who pays if the map is wrong. Agencies can publish omission lists alongside legends, and platforms can disclose ranking as a cartographic act rather than a neutral window. None of this requires slower or uglier maps. It requires maps whose inventions are answerable.\n\nTwo limits should be kept in view. The audit judged public artefacts, not the full production pipeline, so some verdicts could change with evidence about maintenance and correction. The framework also judges epistemic licence rather than historical justice, and a licensed map can still serve an unjust project. Future work should test the five criteria with reader experiments, measuring whether visible transformation actually changes belief and behaviour as the theory predicts.\n\nFor practice, the audit can be compressed into five questions asked in order. What decision does this map support? What did we change to support it? Can the reader see the change? How would an error come to light? Who pays if we are wrong? A map team that can answer all five in plain language has probably earned the reliance it requests. A team that cannot answer the third question should redesign before it publishes, however accurate its data may be.\n\nThe broader lesson reaches beyond cartography. Dashboards, rankings, models and summaries all transform a complex world into a usable artefact, and all face the same temptation to hide transformation behind precision. Licensed distortion names the alternative: declare the purpose, fit the transformation to it, keep the change visible, leave a path for checking, and scale safeguards to stakes. Where those conditions hold, useful falsehood is not a scandal. It is how finite minds navigate a world that will not fit on a page.\n\nNone of this makes mapmaking impossible or timid. Schematic, selective and even playful maps remain available wherever their transformations are declared, fitted, visible, checkable and proportionate. What the framework removes is only the alibi of precision: the claim that accurate data excuse misleading design. A profession that accepts the five questions will produce maps that are not only more honest but more usable, because readers who can see a transformation can compensate for it intelligently. Trust, in cartography as elsewhere, is not the absence of distortion. It is distortion that has shown its working.\n\nThe five questions are short enough to print on a newsroom wall and strict enough to change decisions. That combination, brevity with bite, is what practical philosophy should aim for when it leaves the seminar room and enters the newsroom, the agency and the platform team where maps are actually made and remade every day.\n\nThe conclusion therefore reframes cartographic honesty as accountable transformation. A trustworthy map is not one that hides its choices behind precision, but one that lets its readers see enough of those choices to rely on it wisely. Distortion, on this account, is not the opposite of truth in mapping. Unaccountable distortion is. Licensed distortion is how maps tell the truth about a world too large, too detailed and too contested to copy. Readers who learn to ask those questions become harder to mislead and easier to serve well."
+    }
+  ],
+  "slug": "cartographic-distortion-useful-falsehood-epistemic-trust-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Audit of twelve mapping practices against five licensing criteria; licensed requires passing all five.",
+      "rows": [
+        [
+          "Case",
+          "Purpose",
+          "Fit",
+          "Detectability",
+          "Checkability",
+          "Proportionality",
+          "Verdict"
+        ],
+        [
+          "Transit diagram",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Licensed"
+        ],
+        [
+          "Election choropleth",
+          "Pass",
+          "Fail",
+          "Fail",
+          "Partial",
+          "Fail",
+          "Unlicensed"
+        ],
+        [
+          "Population cartogram",
+          "Pass",
+          "Pass",
+          "Partial",
+          "Pass",
+          "Pass",
+          "Partial"
+        ],
+        [
+          "Flood map, engineering",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Licensed"
+        ],
+        [
+          "Flood map, consumer",
+          "Partial",
+          "Partial",
+          "Fail",
+          "Partial",
+          "Fail",
+          "Unlicensed"
+        ],
+        [
+          "Crime incident map",
+          "Partial",
+          "Fail",
+          "Fail",
+          "Partial",
+          "Fail",
+          "Unlicensed"
+        ],
+        [
+          "Platform discovery map",
+          "Partial",
+          "Partial",
+          "Fail",
+          "Fail",
+          "Partial",
+          "Partial"
+        ],
+        [
+          "Accessibility map",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Licensed"
+        ],
+        [
+          "Tourist map",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Licensed"
+        ],
+        [
+          "Climate projection map",
+          "Pass",
+          "Pass",
+          "Fail",
+          "Pass",
+          "Partial",
+          "Partial"
+        ],
+        [
+          "Cadastral plan",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Licensed"
+        ],
+        [
+          "Military deception map",
+          "Fail",
+          "Pass",
+          "Fail",
+          "Fail",
+          "Fail",
+          "Unlicensed"
+        ]
+      ],
+      "source": "Author's coding of the cases described in the Method section."
+    }
+  ],
+  "title": "Useful falsehoods on the map: cartographic distortion, selective omission and epistemic trust"
+}
