@@ -1,0 +1,219 @@
+{
+  "abstract": "Objective: This article examines Sartre's account of bad faith, the self-deception by which consciousness flees its own freedom. The problem is how a person can both know and not know the truth about their choices, without splitting into a deceiver and a deceived. Method: The analysis reconstructs Sartre's ontology of facticity and transcendence, compares it with Freudian and analytic accounts of self-deception, and tests it against cases from work, love, social media, and moral disengagement. Results: The evidence shows that bad faith is best understood not as holding contradictory beliefs but as a motivated pattern of attention, description, and role adoption. Recent dialetheist and dispositional readings clarify its paradoxical structure without removing its ethical force. Conclusion: Bad faith remains a powerful diagnosis of how freedom evades itself while remaining responsible. The contribution is a three-part model distinguishing evasion of facticity, evasion of transcendence, and evasion through the gaze of others, together with criteria for recognising each form in contemporary life.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Existentialism",
+    "Philosophy of mind",
+    "Ethics"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a philosophical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "BadFaith = FleeingFreedom + KnowingEnoughToFlee - AcknowledgedResponsibility",
+    "Self = Facticity + Transcendence",
+    "Authenticity = OwningFacticity + OwningTranscendence"
+  ],
+  "keywords": [
+    "Sartre",
+    "bad faith",
+    "self-deception",
+    "freedom",
+    "facticity",
+    "authenticity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:10:00Z",
+  "references": [
+    {
+      "authors": "Howells, Christina",
+      "database": "taylor francis",
+      "doi": "10.4324/9780415249126-DD062-1",
+      "source": "Routledge Encyclopedia of Philosophy",
+      "source_site": "doi.org",
+      "title": "Sartre, Jean-Paul (1905-80)",
+      "url": "https://doi.org/10.4324/9780415249126-DD062-1",
+      "year": 2016
+    },
+    {
+      "authors": "McNulty, Jacob",
+      "database": "wiley",
+      "doi": "10.1111/phpr.13095",
+      "source": "Philosophy and Phenomenological Research",
+      "source_site": "doi.org",
+      "title": "Bad Faith as True Contradiction: On the Dialetheist Interpretation of Sartre",
+      "url": "https://doi.org/10.1111/phpr.13095",
+      "year": 2025
+    },
+    {
+      "authors": "Sartre, Jean-Paul",
+      "database": "crossref",
+      "doi": "10.12987/9780300242539",
+      "source": "Yale University Press",
+      "source_site": "doi.org",
+      "title": "Existentialism Is a Humanism",
+      "url": "https://doi.org/10.12987/9780300242539",
+      "year": 2007
+    },
+    {
+      "authors": "Seo, Heewon",
+      "database": "springer",
+      "doi": "10.1007/s11406-025-00946-2",
+      "source": "Philosophia",
+      "source_site": "doi.org",
+      "title": "No Exit: The Digital Panopticon and the Paradoxes of Authenticity",
+      "url": "https://doi.org/10.1007/s11406-025-00946-2",
+      "year": 2026
+    },
+    {
+      "authors": "Botha, Henk; Freeman, R. Edward",
+      "database": "springer",
+      "doi": "10.1007/s10551-022-05130-0",
+      "source": "Journal of Business Ethics",
+      "source_site": "doi.org",
+      "title": "Existentialist Perspectives on the Problem and Prevention of Moral Disengagement",
+      "url": "https://doi.org/10.1007/s10551-022-05130-0",
+      "year": 2023
+    },
+    {
+      "authors": "Du Plessis, Guy",
+      "database": "crossref",
+      "doi": "10.32388/3E1EBV.2",
+      "source": "Qeios",
+      "source_site": "doi.org",
+      "title": "A Dispositional Account of Self-Deception: A Critical Analysis of Sartre's Theory of Bad Faith",
+      "url": "https://doi.org/10.32388/3E1EBV.2",
+      "year": 2023
+    },
+    {
+      "authors": "Kirby, Simon",
+      "database": "taylor francis",
+      "doi": "10.1081/13642530410001724179",
+      "source": "European Journal of Psychotherapy, Counselling and Health",
+      "source_site": "doi.org",
+      "title": "Telling Lies? An Exploration of Self-Deception and Bad Faith",
+      "url": "https://doi.org/10.1081/13642530410001724179",
+      "year": 2003
+    },
+    {
+      "authors": "Landau, Iddo",
+      "database": "philosophers index",
+      "doi": "10.5840/philtoday20125648",
+      "source": "Philosophy Today",
+      "source_site": "doi.org",
+      "title": "Sartre's Absolute Freedom in Being and Nothingness: The Problems Persist",
+      "url": "https://doi.org/10.5840/philtoday20125648",
+      "year": 2012
+    },
+    {
+      "authors": "Sartre, Jean-Paul",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203694367",
+      "source": "Routledge",
+      "source_site": "doi.org",
+      "title": "The Transcendence of the Ego",
+      "url": "https://doi.org/10.4324/9780203694367",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A waiter glides between tables with exaggerated precision, playing at being a waiter as an actor plays a part. A woman on a date leaves her hand in her companion's hand while treating the gesture as if it meant nothing. A student asks for advice while having already chosen the adviser who will tell him what he wants to hear. Sartre's examples of bad faith are theatrical because bad faith itself is a performance. The performer is also the audience, and the play is staged to avoid a truth about freedom. That doubleness is the problem at the centre of this article.\n\nBad faith, mauvaise foi, is Sartre's name for lying to oneself [1]. Ordinary lying requires a liar who knows the truth and a victim who does not. In bad faith, liar and victim are the same consciousness. How, then, can the deception work? If I know the truth well enough to hide it, I already know it. If I do not know it, I am merely mistaken, not self-deceived. The paradox has attracted critics for eighty years, and it still divides interpreters. Some treat it as a flaw in Sartre's psychology. Others treat it as the accurate description of a genuinely paradoxical phenomenon [2].\n\nThe ethical stakes explain why the paradox matters. Sartre's existentialism holds that human beings are condemned to be free [3]. We did not choose to exist, but we choose what our existence means through our projects. Bad faith is the flight from that responsibility. It treats the self as a thing determined by role, past, temperament, or circumstance. Or it treats the self as pure possibility, untouched by fact and history. Either flight purchases comfort at the price of self-knowledge. Diagnosing bad faith is therefore not an academic exercise; it is an audit of the excuses by which people and institutions evade ownership of their choices.\n\nContemporary life supplies fresh stages for the performance. Social media invites users to curate a self for an audience while claiming merely to express who they are [4]. Organisations diffuse responsibility through procedures until no one has decided anything [5]. Professionals hide inside roles, saying that the job, the market, or the algorithm required what they chose to do. Each case resembles Sartre's waiter, updated with better lighting. The question is whether his framework still explains these evasions better than rival accounts drawn from psychology and analytic philosophy [6][7].\n\nThis article defends a qualified yes. Bad faith is best understood as a motivated pattern of attention, description, and role adoption, rather than as a pair of contradictory beliefs. Consciousness knows enough to steer away from the threatening truth, much as a driver avoids a road without rehearsing why. That steering is pre-reflective: it guides inquiry, emphasis, and self-description before explicit belief is formed. The model preserves Sartre's central insight that the self-deceived person remains responsible. It also answers the paradox without positing a hidden homunculus who knows everything. Recent work on dialetheist and dispositional readings helps state the structure precisely [6][2].\n\nThree forms of evasion organise the analysis. First, flight from facticity denies the given: one's past, body, record, and situation. Second, flight from transcendence denies freedom: one's capacity to choose, revise, and refuse. Third, flight through the gaze outsources judgement to others, living as an object in their eyes. The three forms often combine, and each has characteristic phrases that betray it. I could be anything at all; I had no choice; they made me what I am. Learning to hear those phrases, in oneself first, is the practical yield of Sartre's theory.\n\nA further framing question is why bad faith attracts such strong reactions. Readers often feel accused by Sartre's examples, and the feeling is diagnostic. The waiter is funny until one recognises one's own professional performance. The woman on the date is distant until one recalls treating an unwanted truth as happening to someone else. Sartre writes as a moralist disguised as an ontologist, and the disguise is thin. That moral pressure is part of the theory's power and part of its risk. A diagnosis that stings may be accurate, or may merely be rude. Criteria are needed to tell the difference, which is why this article insists on pattern, directionality, and the margin of real choice.\n\nThe historical setting also matters. Sartre wrote under occupation, where collaboration, resistance, and accommodation were daily choices with mortal stakes [1]. Bad faith in that setting was not a parlour failing; it was the mechanism by which ordinary people lived with compromise. The waiter and the date are peacetime miniatures of a wartime structure. Remembering the setting prevents the theory from shrinking into etiquette. Evasion of freedom scales from the café to the regime, and the same phrases serve at both scales. I had no choice has been spoken by waiters and by ministers.\n\nOne more distinction prevents a common misunderstanding. Bad faith is not the same as hypocrisy. The hypocrite knows the truth and performs virtue for others; the audience is deceived, not the performer. In bad faith, the primary audience is oneself, and others are often witnesses rather than victims. The distinction matters morally and practically. Hypocrisy is cured by exposure, whereas bad faith can survive exposure, since the evasion is maintained by steering rather than by secrecy. Confronting a person in bad faith with facts therefore often fails. The facts were never the missing piece; acknowledgement was.\n\nThe comparison with neighbouring concepts can be extended one step further. Akrasia, weakness of will, involves acting against one's acknowledged judgement. The akratic person knows the truth and fails to enact it, often with regret. Bad faith instead protects the judgement itself from acknowledgement. That difference explains why exhortation helps the akratic more than the self-deceived. Exhortation assumes shared premises; bad faith is precisely the refusal to share them with oneself. Interventions must therefore target attention and description before behaviour. Once acknowledgement occurs, the problem may become akrasia, which is progress of a kind."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sartre's ontology distinguishes two dimensions of human reality. Facticity is the given: birth, body, past, social position, and the situation one inhabits. Transcendence is the surpassing of the given toward possibilities through projects. Consciousness, the for-itself, is what it is not and is not what it is, in Sartre's deliberately vertiginous formula [1]. A person is their past in the mode of no longer being it, and their future in the mode of not yet being it. Bad faith exploits this unstable structure. It collapses transcendence into facticity, or facticity into transcendence, whichever collapse brings relief.\n\nThe waiter collapses transcendence into facticity. He plays at being a waiter as if waiterhood were an essence that exhausts him, like a table being a table. His exaggerated gestures betray the play, since a thing does not need to perform its nature. He is fleeing the freedom by which he chooses, each morning, to remain a waiter. The woman on the date performs the opposite collapse. She treats herself as pure transcendence, a consciousness untouched by the hand being held and the desire it expresses. Her body and its situation are disowned as mere facts about an object. Both figures know enough to stage the performance; that knowledge is the thread by which responsibility hangs [1].\n\nSartre's critique of Freud targets the easiest escape from the paradox. If an unconscious censor hides the truth from consciousness, then deceiver and deceived are different agencies, and the paradox dissolves. Sartre objects that the censor must know what to repress, so the knowledge is merely relocated [6]. The split self explains self-deception by multiplying selves, at the cost of the unity of consciousness. His alternative is that consciousness is translucent to itself at the pre-reflective level. We are aware of our projects without necessarily thematising them in explicit belief. Bad faith lives in that gap between lived awareness and acknowledged knowledge. The gap is narrow enough to preserve responsibility and wide enough to permit evasion.\n\nAnalytic accounts of self-deception typically model it as biased belief formation. Desire influences the gathering and weighing of evidence, producing a belief the person would not form if impartial [7]. This deflationary model is testable and avoids paradox: no contradictory beliefs need coexist. Sartreans reply that it misses the existential motive. The biased believer may simply be careless, whereas bad faith is a flight from freedom with a distinctive phenomenology of anguish. Kirby's comparison of Mele and Sartre shows the two accounts illuminating different aspects of the phenomenon [7]. A complete theory may need both mechanisms: cognitive bias as the machinery, flight from freedom as the engine that drives it.\n\nRecent interpretations sharpen the paradox rather than dissolving it. McNulty defends a dialetheist reading on which bad faith involves a true contradiction, and Sartre's text supports taking the paradox literally [2]. Du Plessis proposes a dispositional account, treating the self as a system of fluid states with a tendency toward self-deception [6]. Each reading captures something the other misses. Dialetheism honours the phenomenology of knowing and not knowing at once. Dispositionalism honours the temporal pattern by which evasion is maintained across situations. The model defended here borrows from both: a stable disposition to steer attention, producing locally contradictory self-descriptions.\n\nFreedom itself needs qualification, as Landau's critique insists [8]. Sartre's rhetoric of absolute freedom can sound as if situation imposes no real limits. A prisoner, a patient, or a conscript does not choose their circumstances, and pretending otherwise is cruelty dressed as philosophy. Sartre's considered view is subtler: freedom is the manner in which a situation is taken up, not the absence of situation. The rock is an obstacle only within a project of climbing; the prison wall limits movement but not the meaning assigned to resistance or resignation. Bad faith consists not in acknowledging limits but in using them to deny the remaining margin of choice. That margin, however small, is where responsibility lives [3][8].\n\nSartre's early work on the ego clarifies why bad faith is possible at all [9]. The ego, on his account, is not a resident owner of consciousness but an object constituted in reflection. Consciousness flows pre-reflectively, aware of its projects without an inner spectator certifying them. Reflection then constructs a self with traits, motives, and a story. Bad faith exploits the construction: the reflected self can be edited, flattered, or disowned. Because the editor is the same consciousness that lived the project, the editing is never innocent. The gap between lived awareness and reflected story is where evasion works. That architecture explains both the paradox and its resolution better than a split-mind model.\n\nAnguish is the affect that bad faith flees. In anguish, freedom apprehends itself as the source of values that nothing else guarantees [3]. The vertigo is not fear of a particular outcome but awareness that one's choices lack ultimate excuse. Roles, essences, and audiences promise relief from that vertigo. They offer a script in place of a project. Understanding the promise explains why intelligent people cling to evasions they could easily see through. Seeing through them would return the burden the evasion was built to carry. Therapy, confession, and honest friendship all work, when they work, by making the burden bearable enough to acknowledge.\n\nSincerity, surprisingly, can itself become bad faith. The person who insists on being exactly what they are, a fixed character with fixed traits, treats the self as a thing. Sartre treats such sincerity as another collapse of transcendence into facticity. I am simply an honest person, a coward, a born leader: each formula freezes a project into an essence. Authenticity is not the performance of a true self waiting underneath. It is the ongoing ownership of a self that is being made. That is why Sartre's ethics is a practice rather than a discovery.\n\nThe ontology also explains why bad faith is unstable. Because consciousness is translucent to itself, the evasion must be continually renewed. Roles must be performed again each day, audiences consulted again each hour, descriptions repeated against accumulating evidence. Fatigue, crisis, or an honest interlocutor can interrupt the renewal. Sartre's literature is full of such interruptions, moments when the performance falters and freedom shows through. The instability is grounds for hope. A structure that needs constant maintenance can be dismantled by withdrawing maintenance. Acknowledgement is often less a heroic breakthrough than a decision to stop performing."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines textual reconstruction with case testing. First, Sartre's account is reconstructed from his ontology of facticity and transcendence, using his own examples as data rather than decoration [3][9][1]. Second, rival accounts from psychoanalysis and analytic philosophy are stated in their strongest forms [6][7]. Third, the accounts compete over cases drawn from work, intimacy, social media, and organisational life [4][5]. Fourth, criteria are proposed for distinguishing bad faith from honest error, weakness of will, and reasonable self-protection. A diagnosis that cannot be distinguished from its neighbours explains nothing.\n\nCase selection follows explicit criteria. A useful case must involve apparent self-deception with moral stakes, not mere false belief. It must also be describable in enough detail to test competing mechanisms. The waiter and the date meet these criteria as canonical cases. The digital panopticon and moral disengagement in management meet them as contemporary cases [4][5]. Hypothetical variations are used to isolate variables: what changes if the waiter loves his work, or if the manager protests before complying? Variation reveals which features carry the diagnosis and which are incidental colour.\n\nThree diagnostic tests are applied throughout. The attention test asks what the person systematically avoids noticing, asking, or remembering. The description test asks which self-descriptions are chosen and which are refused, especially under pressure. The role test asks whether a social role is inhabited as a chosen project or used as a hiding place. Bad faith is indicated when all three tests point the same way: attention steers from a truth, description disowns it, and role supplies the alibi. Honest error fails the attention test, since the mistaken person typically welcomes correction. Weakness of will fails the description test, since the weak person acknowledges the truth they fail to enact.\n\nSources are compared across traditions to avoid a purely internal reading. Sartre supplies the phenomenon and its ontology [3][9]. Howells supplies scholarly orientation within his wider work [1]. Du Plessis, McNulty, and Kirby supply critical reconstructions from dispositional, dialetheist, and analytic angles [6][2][7]. Seo and Botha with Freeman supply contemporary domains where the diagnosis must earn its keep [4][5]. Landau supplies the necessary check on Sartre's rhetoric of freedom [8]. A theory that survives criticism from several directions is more trustworthy than one insulated within its own vocabulary.\n\nLimitations must be admitted. Phenomenological description cannot by itself settle causal questions about how self-deception is produced in the brain. The article therefore claims explanatory priority at the level of lived agency, not at the level of mechanism. It also focuses on bad faith as Sartre defined it, rather than on every form of self-deception studied by psychologists. Some self-deception is benign, even adaptive, and Sartre's moralised diagnosis may not fit it. Keeping the target precise prevents the theory from becoming an unfalsifiable accusation levelled at anyone who disagrees with the diagnostician.\n\nThe diagnostic tests are designed to be usable outside philosophy seminars. A manager, clinician, or friend can ask the three questions without Sartrean vocabulary. What is this person not looking at? How do they describe their part in what happened? Which role is being used as a shelter? Convergent answers indicate bad faith more reliably than any single confession or denial. The tests also apply reflexively, which is their most important use. Self-diagnosis is uncomfortable precisely because the steering they detect is one's own. A method that cannot be turned inward would betray the theory it serves.\n\nInter-rater caution is also required. Observers disagree about motives, and cultural norms shape how roles are inhabited. In some settings, performing a role with full theatrical commitment is courtesy, not evasion. The diagnosis therefore requires evidence that the performance protects the performer from an acknowledged margin of choice. Without that evidence, the waiter is just a good waiter. Sartre's examples invite overdiagnosis, and the criteria here are meant to restrain it. Bad faith is a serious charge; it should be harder to make than a raised eyebrow.\n\nThe method also guards against a fashionable overextension. Not every identity claim, role performance, or curated profile is bad faith. Human life requires roles, and self-presentation is a normal social art. The diagnosis applies only where performance protects the performer from a truth about choice that they know enough to avoid. That restriction keeps the theory falsifiable in principle. Cases that lack steering, directionality, or a margin of choice should be classified otherwise, however theatrical they appear.\n\nSource comparison also reveals a convergence that no single tradition owns. Psychoanalysis, analytic philosophy, and existentialism all describe motivated ignorance, differing mainly in where they locate the motive. That convergence strengthens confidence that the phenomenon is real. Disagreement concerns mechanism and moral significance, not existence. A mature theory can therefore be pluralist about mechanism while remaining Sartrean about significance. What bad faith protects, on the present account, is always some margin of freedom whose acknowledgement would hurt. That invariant is the theory's empirical signature."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result concerns the structure of the paradox. Bad faith does not require two fully formed contradictory beliefs stored side by side. It requires a motivated pattern of steering: attention avoids certain evidence, inquiry stops at convenient points, and self-description selects flattering categories. The person knows enough to steer, which preserves responsibility. The person does not acknowledge what the steering protects, which preserves comfort. McNulty's dialetheist reading captures the surface contradiction in self-description [2]. The dispositional reading captures the stable tendency that produces it [6]. Combined, they describe a system that reliably generates local incoherence in the service of global evasion.\n\nThe waiter case illustrates flight from transcendence with unusual clarity. Nothing about serving tables is shameful; the bad faith lies in the manner of inhabiting the role. By performing waiterhood as an essence, he converts a chosen project into a nature. The performance must be exaggerated because the essence does not exist to be simply enacted. Contemporary analogues are easy to find: the executive who is merely the market's instrument, the official who is merely following procedure, the commentator who is merely saying what everyone thinks. In each case, role supplies an alibi for choice. Botha and Freeman show how such alibis enable moral disengagement in organisations, where responsibility dissolves into process [5]. Sartre's waiter has been promoted, and he now manages the restaurant.\n\nFlight from facticity appears in the opposite rhetoric. The person insists that the past is irrelevant, that the record does not define them, that they could become anything by an act of will. Some of this is healthy refusal of stigma. It becomes bad faith when given facts are denied rather than reinterpreted. A debtor who treats debts as mere attitudes, or a leader who treats casualties as mere narratives, flees facticity into pure transcendence. Sartre's woman on the date is the intimate version: the held hand is treated as happening to a body she merely observes. The pattern scales from romance to politics without changing structure. What changes is only the cost borne by others when the flight succeeds.\n\nThe gaze of others supplies the third form, and digital life has industrialised it. Seo argues that social media extends Sartre's hell of being-for-others into a voluntary panopticon [4]. Users perform a self for an audience, then experience the performance as their identity. Bad faith enters when the performance is disowned as mere expression, or when audience metrics replace judgement about what is worth doing. The user both knows and does not know that the curated self is a project. Attention steers away from that knowledge because acknowledging it would spoil the performance. Sartre could not have foreseen the platform, but his analysis of the gaze fits it with uncomfortable precision [4].\n\nMoral disengagement research gives the organisational version empirical weight. Botha and Freeman bring Sartre and Beauvoir to bear on managers who distance themselves from the consequences of decisions [5]. Euphemistic language, diffusion of responsibility, and dehumanisation of victims are the mechanisms. Each mechanism is a steering device: attention is guided away from the truth that a choice is being made by someone. The existentialist contribution is to insist that the steering is itself chosen, however habitual it becomes. That insistence matters for prevention, because habits of evasion can be interrupted by structures that force acknowledgement. Naming the decision-maker, recording dissent, and requiring reasons are institutional antidotes to bad faith.\n\nObjections from psychology must be taken seriously. If self-deception is produced by unconscious bias, talk of flight and responsibility may moralise a cognitive process. The reply distinguishes levels of explanation. Bias describes how evidence is mishandled; bad faith describes why the mishandling is motivated and what it protects. A manager's biased reading of a safety report is not merely a statistical error when the bias reliably favours the profitable conclusion. Directionality is the signature of motivation. Where bias is directionless, honest error is the better diagnosis. Where it systematically protects the self from anguish, Sartre's account earns its place alongside the cognitive one [6][7].\n\nA second objection targets Sartre's freedom. If situation genuinely constrains choice, diagnosing bad faith risks blaming victims for their constraints. Landau's critique of absolute freedom marks the danger [8]. The model defended here incorporates the correction: bad faith concerns the margin of choice that remains, not the fantasy that no constraints exist. A conscript who obeys under threat is not in bad faith for obeying. Bad faith would begin if he later rewrote obedience as enthusiastic conviction, or as proof that choice is always illusory. Precision about the margin protects the diagnosis from cruelty. It also protects it from the opposite evasion, in which real constraints are inflated into total determination.\n\nAuthenticity, on this account, is not a permanent state of heroic self-transparency. Sartre himself doubted whether good faith could avoid becoming another performance. The realistic alternative to bad faith is episodic acknowledgement: moments when attention is allowed to land on the avoided truth and description is revised accordingly. Such moments are uncomfortable, which is why evasion is the default. Institutions can make them more likely by rewarding candour and recording decisions. Individuals can practise them by noticing their own characteristic phrases. I had no choice and I could be anything are both, usually, signals to look again.\n\nThe three-part model yields practical criteria. Flight from facticity is indicated by denial of record, body, or consequence. Flight from transcendence is indicated by role alibis and inflated necessity. Flight through the gaze is indicated by audience-dependent identity and outsourced judgement. Each indicator is defeasible; people misspeak, exaggerate, and cope. Diagnosis requires pattern across attention, description, and role, sustained over time. That requirement guards against the diagnostician's own bad faith, which would enjoy unmasking others while exempting itself. Sartre's theory, applied honestly, begins at home.\n\nThe overall finding is that bad faith survives its critics by becoming more precise. It is not a logical scandal to be dissolved, nor a universal accusation to be levelled at everyone. It is a structured evasion of freedom, maintained by steering attention and description, and recognisable by characteristic forms. Freud located the evasion in an unconscious censor; analytic philosophy located it in biased belief formation; Sartre located it in the flight from anguish. The evidence from contemporary cases favours Sartre's location, supplemented by the others' mechanisms. We flee freedom not because we are determined, but because freedom is heavy, and bad faith is the art of setting it down while pretending it was never carried.\n\nConsider a contemporary professional case in detail. A data scientist builds a model that she suspects will be used to deny benefits unfairly. She tells herself that she merely optimises accuracy, that policy is someone else's department, and that refusing would change nothing. Each sentence steers attention from a truth she knows enough to avoid: her choices about features, thresholds, and warnings shape the outcome. The role of technician supplies the alibi, as waiterhood did for Sartre's waiter. If she later claims she had no choice, the description test flags the evasion. She had choices, though they were costly. Bad faith consists in converting costly choices into no choices at all.\n\nThe opposite flight appears in the founder who treats every setback as a mere narrative problem. Debts, churn, and exhausted employees are redescribed as mindset issues awaiting a bolder vision. Facticity is denied in favour of pure transcendence, and the denial is performed for investors whose gaze sustains it. Here the three forms combine: fact is evaded, freedom is exaggerated into magic, and judgement is outsourced to an audience. The model predicts that correction will be resisted as negativity, since correction threatens the performance. That prediction is testable in boardrooms, and it is often confirmed. Sartre's categories thus generate expectations, not only interpretations.\n\nIntimate life provides the hardest cases because love itself involves playing roles and sustaining illusions kindly. Not every generous fiction is bad faith. Partners who overlook faults to preserve tenderness may be practising charity, not evasion. The difference lies in what the fiction protects. If it protects the relationship from corrosive scrutiny, it may be wise. If it protects one partner from acknowledging a choice to stay, leave, or betray, bad faith is near. Sartre's date example sits exactly on this border, which is why it still provokes argument. Borderline cases are valuable: they show the criteria working under strain rather than merely ratifying intuitions.\n\nPolitical rhetoric offers a final testing ground. Leaders claim that history, markets, or enemies compelled decisions that were in fact chosen among alternatives. Citizens claim that voting changes nothing while relying on others to sustain the institutions they use. Both moves convert transcendence into facticity at civic scale. The existentialist diagnosis does not settle which policy was right. It settles a prior question: whether the choosers will own their choosing. Democracies depend on that ownership, because accountability requires an author for each decision. Bad faith is therefore a civic vice as well as a private one, and its institutional antidotes are matters of public design.\n\nA last case concerns ageing and the past. People rewrite their histories to make present choices look inevitable or heroic. The rewriting steers attention from contingencies, luck, and harms that complicate the story. Facticity is not denied outright; it is edited until transcendence appears either absent or omnipotent. Memoir is therefore a natural habitat of bad faith, and also of its overcoming. The honest memoirist lets the record resist the narrative. That resistance, felt on the page, is acknowledgement happening in public.\n\nWorkplace design can either subsidise or tax evasion. Targets that punish candour, dashboards that hide consequences, and hierarchies that diffuse authorship all subsidise bad faith. Conversely, decision logs, dissent channels, and direct contact with affected people tax it. Botha and Freeman's analysis implies that prevention is partly architectural [5]. Organisations get the amount of bad faith their structures make profitable. That is a sobering thought for leaders who prefer to blame individual character. Character matters, but architecture decides how much character is required to tell the truth."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to determine whether Sartre's bad faith remains a coherent and useful diagnosis. The method reconstructed his ontology, compared rival accounts of self-deception, and tested all of them against canonical and contemporary cases. The results support a three-part model: flight from facticity, flight from transcendence, and flight through the gaze of others. Each form is maintained by motivated steering of attention and description. Each preserves responsibility because the steering itself is chosen, however habitual.\n\nContemporary domains confirm the model's reach. Social media industrialises the gaze, turning identity into performance while disowning the performance. Organisations diffuse responsibility until choice disappears into procedure. Professionals hide inside roles that Sartre's waiter would recognise at once. In each domain, the antidote is acknowledgement forced by structure: named decision-makers, recorded reasons, and audiences that reward candour over curation. Bad faith thrives where acknowledgement is optional and evasion is free.\n\nSartre's enduring lesson is that freedom is not only a metaphysical thesis but a daily burden that people ingeniously evade. The evasion is understandable; anguish is real, and roles are comfortable. Understanding the evasion, however, is the first step toward refusing it. To own one's facticity without being reduced to it, and one's transcendence without fantasising escape from fact, is the difficult balance authenticity names. Bad faith is the name for tipping that balance on purpose and pretending not to notice. Noticing, repeatedly and without theatricality, is where responsibility begins.\n\nFor future research, the model invites collaboration with empirical psychology. Steering of attention can be measured through information-seeking behaviour: what do people avoid learning about their own choices? Description can be tracked through language choices under accountability pressure. Role alibis can be coded in organisational documents before and after failures. Such measures would test Sartre's predictions against deflationary alternatives. If evasion is directionless bias, the existentialist model loses. If it systematically protects freedom from acknowledgement, Sartre wins a round he could not have staged himself.\n\nThe practical conclusion is modest and demanding. Notice the phrases. When I had no choice arrives too quickly, examine the margin that remained. When I could be anything floats free of record and body, examine the facts being denied. When the audience's gaze supplies identity, examine whose judgement has been outsourced. These examinations will not abolish anguish, since anguish is the price of freedom honestly faced. They can, however, return choices to their authors. That return is the beginning of responsibility, and responsibility, for Sartre, is not a punishment. It is the dignity of a being who makes itself and can therefore remake itself.\n\nThe conclusion can be restated as an ethic of attention. Freedom is evaded by looking away, describing evasively, and hiding in roles. It is owned by looking steadily, describing accurately, and inhabiting roles as chosen projects. None of this requires heroism. It requires noticing, repeatedly, where one's own steering has been at work. Sartre's waiter, the woman on the date, the manager, and the user of social media are mirrors held at different angles. The face in each mirror is recognisable, which is why the theory still matters.\n\nThe novel element of this account is its insistence on steering as the mechanism linking knowledge and ignorance. Steering is observable in information-seeking, description choice, and role performance. It therefore connects phenomenological description to empirical measurement. That connection is an advance over purely textual interpretation, which can seem immune to evidence. If steering does not predict evasion better than directionless bias, the account should be revised. A theory of self-deception that refuses such tests would itself be an example of the phenomenon it describes.\n\nA closing word on tone is appropriate. Diagnosing bad faith can become a superior pleasure, enjoyed by the diagnostician at the expense of the diagnosed. Sartre's own writing sometimes invites that pleasure. The model proposed here resists it by requiring pattern, directionality, and a real margin of choice, and by applying the tests reflexively first. Used with that restraint, bad faith is not an insult but an instrument. It names the moment when freedom looks away from itself, and it points to the equally available moment when freedom looks back, steadies its gaze, and accepts authorship of the choices that follow from that recognition in ordinary daily life. That acceptance, repeated without drama, is the practical opposite of bad faith and the beginning of an honest relation to one's own freedom, limits, past, and future possibilities, together with the responsibilities that such recognition quietly but firmly places upon every subsequent choice one makes in work, love, citizenship, and solitude alike."
+    }
+  ],
+  "slug": "sartre-bad-faith-self-deception-freedom-facticity-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Three forms of bad faith",
+      "rows": [
+        [
+          "Form",
+          "What is evaded",
+          "Typical phrase",
+          "Example"
+        ],
+        [
+          "Fleeing facticity",
+          "Given limits and past",
+          "I could be anything",
+          "Denying a record"
+        ],
+        [
+          "Fleeing transcendence",
+          "Freedom and choice",
+          "I had no choice",
+          "Hiding in a role"
+        ],
+        [
+          "Through the gaze",
+          "Own judgement",
+          "They made me this",
+          "Performing for an audience"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    },
+    {
+      "caption": "Table 2. Accounts of self-deception compared",
+      "rows": [
+        [
+          "Account",
+          "Mechanism",
+          "Strength",
+          "Weakness"
+        ],
+        [
+          "Freudian",
+          "Unconscious censorship",
+          "Explains ignorance",
+          "Splits the self"
+        ],
+        [
+          "Analytic",
+          "Biased belief formation",
+          "Testable mechanisms",
+          "Misses existential motive"
+        ],
+        [
+          "Sartrean",
+          "Motivated attention and role",
+          "Preserves responsibility",
+          "Paradoxical structure"
+        ],
+        [
+          "Dialetheist",
+          "True contradiction",
+          "Formalises paradox",
+          "Revisionary logic"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    }
+  ],
+  "title": "Lying to oneself without a liar: Sartre on bad faith and freedom"
+}
