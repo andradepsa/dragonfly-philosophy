@@ -1,66 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "calibrated-confidence-language-ipcc-consensus",
-      "title": "Calibrated Confidence Language in IPCC Consensus Statements",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:17:37Z",
-      "published_long": "23 December 2026, 14:17 UTC (GMT)",
-      "abstract": "The objective of this article is to examine calibrated confidence language in climate reports and to ask what do words like likely and very likely commit climate scientists to in consensus reports? The approach compares verbal probability expressions without calibration with formal Bayesian elicitation of expert judgment across contrasting cases, including a summary calling warming unequivocal and a policymaker reading likely as certain. The analysis separates likelihood from confidence, and consensus from certainty, before weighing either side. The central result is that calibrated likelihood language translates expert judgment into auditable probability ranges for policymakers. Evidence from the case comparison shows calibrated language and likelihood scale interacting with summary in ways simpler accounts miss. The article contributes a new framework linking IPCC, calibrated language, and uncertainty for researchers and practitioners. It also clarifies why expert judgment should not be confused with consensus reports when institutions must act under uncertainty. The conclusion is therefore practical as well as theoretical, since policymaker and author shape who bears the cost of error. Attention to uncertainty communication and confidence levels prevents the discussion from collapsing into slogans about journalist. The framework is tested against a lead author defending a confidence level, where range and point estimate come apart sharply.",
-      "keywords": [
-        "IPCC",
-        "calibrated language",
-        "uncertainty",
-        "consensus",
-        "climate communication"
-      ],
-      "code": "jxXN2EDWEgck"
-    },
-    {
-      "slug": "facial-recognition-template-deletion-graduation-vendor-copy-audit-philosophy",
-      "title": "The Face That Stayed After Graduation: Facial Recognition Templates, Vendor Copies, and the Audit of Deletion in a Public School",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T06:50:00Z",
-      "published_long": "29 December 2026, 06:50 UTC (GMT)",
-      "abstract": "A student graduates, returns the library books, and leaves through the school gate for the last time. Yet a facial recognition template made from that student's face may stay behind in a vendor cloud. The objective of this article is to determine when deletion after graduation counts as real forgetting rather than a disabled account. The method is a declared composite audit of 160 invented leaving students, scored against six deletion conditions covering the exit trigger, source image, primary template, vendor copies, backup expiry, and a verifiable receipt with a no-match retest. The results show that the primary template was deleted in 126 cases, while only 31 cases satisfied every condition. Vendor copies were confirmed deleted in 83 cases, and a bounded backup expiry appeared in only 64 cases. The conclusion is that a school has not forgotten a face when the gate stops opening. Forgetting requires a copy map, dated proof from every holder, a short backup horizon, and a receipt the former student can check without surrendering a new photograph.",
-      "keywords": [
-        "facial recognition deletion",
-        "biometric template",
-        "school surveillance",
-        "right to erasure",
-        "vendor copies",
-        "student privacy"
-      ],
-      "code": "Kx6mxyJpkIa0"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "philosophy-reason-phenomenology-university-classrooms-future-directions-1038.json",
-      "reasons": [
-        "theme already published or too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' title 'Reason and Virtue in University Classrooms: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['classrooms', 'directions', 'future', 'reason', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' (abstract similarity 0.67, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-reason-phenomenology-university-classrooms-future-directions-1038 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' title 'Reason and Virtue in University Classrooms: Future Directions' (title word overlap 83%/71%, must be under 40%; shared words: ['classrooms', 'directions', 'future', 'reason', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' (abstract similarity 0.67, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141354,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-jxXN2EDWEgck",
-    "Dragonfly-Kx6mxyJpkIa0"
-  ]
+  "code_check": []
 }
