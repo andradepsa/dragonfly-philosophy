@@ -1,29 +1,71 @@
 {
   "approved": [
     {
-      "slug": "electroconvulsive-therapy-memory-consent-capacity",
-      "title": "Electroconvulsive Therapy: Memory Loss, Capacity and Consent in Crisis",
+      "slug": "experiment-intervention-evidence-laboratory",
+      "title": "Experiment and Intervention: How Laboratories Manufacture Reliable Evidence",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T18:10:22Z",
-      "published_long": "22 December 2026, 18:10 UTC (GMT)",
-      "abstract": "The objective of this article is to examine electroconvulsive Therapy: Memory Loss, Capacity and Consent in Crisis and to judge electroconvulsive therapy for severe depression by explicit ethical criteria. The approach combines a concrete case in psychiatric hospitals, theoretical analysis of autonomy and justice in allocation, and comparison of four policy options against six criteria. The analysis shows that severe depression itself destroys the capacity consent requires, while autobiographical memory gaps can persist after mood recovers. Results indicate that burdens fall unevenly on patients with severe depression, families seeking rapid relief and clinicians managing suicide risk, so aggregate benefit cannot settle the question. The article argues that consent to memory risk must survive the crisis that makes treatment urgent, and this original contribution offers a new framework for comparable decisions. Therefore, legitimate practice requires binding advance statements with independent capacity review, transparent monitoring, appeal routes and continuing attention to autobiographical memory, relief from suffering and autonomy during incapacity. Keywords electroconvulsive therapy, memory loss, capacity, consent, severe depression mark the scope of the argument and its limits for policy, professional conduct and future empirical research in comparable institutional settings.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine experiment, as the discussion of artefact shows, intervention and evidence and to defend an exact answer to a persistent issue, whatever one's prior view of replication. That question asks why does intervening in nature teach more than passive observation, and it counts wherever judgement must be given before certainty arrives. The method is a structured comparative analysis of classic arguments, contemporary scholarship and carefully chosen test scenarios. It distinguishes observing nature from interrogating nature, reconstructs rival positions fairly and then tests each against shared scenarios, and the lesson extends beyond randomisation. The central finding is that experiments create controlled contrasts that reveal causal structure, while artefacts and extrapolation demand vigilance, as reflection on blinding confirms. Evidence from the examples makes visible that this account accounts for both confident verdicts and the disagreements that surround them. The article also identifies where the proposal strains, as the discussion of extrapolation shows, which objections retain force and what further work would decide. In conclusion, the argument contributes a novel framework that extends existing dispute and offers instructors an usable map.",
       "keywords": [
-        "electroconvulsive therapy",
-        "memory loss",
-        "capacity",
-        "consent",
-        "severe depression"
+        "experiment",
+        "intervention",
+        "evidence",
+        "laboratory",
+        "causation"
       ],
-      "code": "Qzqj32KhoxTS",
+      "code": "WD4WlHYbDaoH",
       "republished": true
     },
     {
-      "slug": "empty-space-vacuum-nothing-physics",
-      "title": "The Vacuum Is Not Nothing: Empty Space Physical Reality",
+      "slug": "extended-mind-cognition-tools-environment",
+      "title": "The Extended Mind: Cognition Beyond Skull, Skin and Screen",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the extended mind and distributed cognition and to defend a precise response to a persistent problem, at least where cognitive niche is concerned. By contrast, that issue asks where does the mind stop and the rest of the world start, and it weighs wherever judgement must be given before certainty arrives. The method is a structured comparative analysis of classic arguments, recent scholarship and carefully chosen test scenarios. It distinguishes using a tool from thinking with a tool, reconstructs rival positions fairly and then tests each against shared scenarios. The central finding is that cognitive processes can extend into tools and environments when integration, access and confidence meet demanding conditions, especially when embodied cognition is at stake. Evidence from the examples shows that this account clarifies both confident verdicts and the disagreements that surround them. In everyday life, the article also identifies where the proposal strains, which objections retain force and what further work would decide. In conclusion, the reasoning contributes a novel framework that extends existing debate and offers teachers an usable map.",
+      "keywords": [
+        "extended mind",
+        "distributed cognition",
+        "tools",
+        "embodiment",
+        "philosophy of mind"
+      ],
+      "code": "w1r5UzEwoFI5",
+      "republished": true
+    },
+    {
+      "slug": "falsification-popper-science-demarcation",
+      "title": "Falsification and Demarcation: Popper on What Makes Inquiry Scientific",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine falsification and the demarcation of science and to defend a specific resolution to a persistent puzzle. That issue asks what distinguishes science from pseudoscience and metaphysics, as the discussion of critical rationalism shows, and it signifies wherever judgement must be given before certainty arrives, especially when corroboration is at stake. The method is a structured comparative analysis of classic arguments, recent scholarship and carefully chosen test instances, and the lesson extends beyond corroboration. For present purposes, it distinguishes being false from being unfalsifiable, reconstructs rival positions fairly and then tests each against shared scenarios, whatever one's prior view of falsifiability. The central finding is that falsifiability, as the discussion of falsifiability shows, joined to honest testing practices, demarcates science better than verification or subject matter, at least where ad hoc rescue is concerned. Evidence from the examples shows that this account elucidates both confident verdicts and the disagreements that surround them, whatever one's prior view of corroboration. Properly understood, the article also identifies where the proposal strains, which objections retain force and what further work would decide. In conclusion, the case contributes a novel framework that extends existing debate and offers teachers an usable map.",
+      "keywords": [
+        "falsification",
+        "demarcation",
+        "Popper",
+        "pseudoscience",
+        "scientific method"
+      ],
+      "code": "mTSGS5Etub6r",
+      "republished": true
+    },
+    {
+      "slug": "farmer-seasons-ancestral-calendars-knowledge",
+      "title": "Ancestral Calendars: Farming Inherited Season Knowledge",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "theoretical",
@@ -31,64 +73,47 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:30:00Z",
       "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this study is to examine quantum vacuum as a physical state and to defend a clear response to a persistent problem. The procedure combines conceptual analysis, comparison of rival accounts, and testing against recorded cases. Key terms include empty, space, reality, each examined in the setting where it does practical work. Principal concepts include emergence, essence and essence, each distinguished from neighbouring notions in Metaphysics. The analysis indicates that physical nothingness turns out to be a busy something. Findings from heritage protection of rebuilt sites and instances such as a statue and the lump of clay occupying one place indicates where inherited categories mislead appraisal. The outcome is a framework balancing continuity against replacement without surrendering either worth entirely. Findings demonstrate that procedural fairness, stated reasons and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for personal data persistence after account deletion and a research agenda for Metaphysics. Consequently, debates about essence should be judged by reasons that survive objections, not by confidence. This study extends scholarship on quantum vacuum as a physical state by connecting framework with institutional activity.",
+      "abstract": "The objective of this article is to examine indigenous agricultural calendars and to defend a explicit answer to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against recorded cases. Key terms include farming, season, each examined in the setting where it does practical work. Central concepts include ubuntu, li and ijtihad, each distinguished from neighbouring notions in Global and Non-Western Philosophy. The analysis reveals that ancestral calendars encode centuries of local observation. Data from translation of classical texts and scenarios such as a village council restoring relations after theft indicates where inherited categories mislead evaluation. The result is a framework balancing tradition against change without surrendering either value entirely. Findings demonstrate that procedural fairness, stated justifications and avenues of appeal change results materially. The conclusion contributes a concrete recommendation for indigenous knowledge in conservation and a research agenda for Global and Non-Western Philosophy. Accordingly, debates about sunyata should be judged by grounds that survive objections, not by confidence. This study extends scholarship on indigenous agricultural calendars by connecting theory with institutional activity.",
       "keywords": [
-        "essence",
-        "composition",
-        "causation",
-        "metaphysics",
-        "plurality"
+        "sunyata",
+        "ren",
+        "li",
+        "global and non-western philosophy",
+        "ancestor"
       ],
-      "code": "P6rnAoNB56FE",
+      "code": "tesXWPqVkih9",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "effective-giving-local-loyalty-tension.json",
+      "file": "gig-worker-classification-employee-benefits.json",
       "reasons": [
-        "page/JSON missing reference [2]: expected 'ZION, D. (2004). HIV/AIDS Clinical Research, and the Claims of Beneficence, \\nJus'"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'gig-worker-classification-dependence-flexibility-and-social-protection' title 'Gig worker classification: dependence, flexibility and social protection' (title word overlap 57%/40%, must be under 40%; shared words: ['classification', 'gig', 'protection', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'platform-gig-work-classification-employment-rights' title 'Gig Work Classification: Employees, Contractors Platform Power' (title word overlap 43%/27%, must be under 40%; shared words: ['classification', 'gig', 'work']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: effective-giving-local-loyalty-tension | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [2]: expected 'ZION, D. (2004). HIV/AIDS Clinical Research, and the Claims of Beneficence, \\nJus'\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gig-worker-classification-employee-benefits | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'gig-worker-classification-dependence-flexibility-and-social-protection' title 'Gig worker classification: dependence, flexibility and social protection' (title word overlap 57%/40%, must be under 40%; shared words: ['classification', 'gig', 'protection', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'platform-gig-work-classification-employment-rights' title 'Gig Work Classification: Employees, Contractors Platform Power' (title word overlap 43%/27%, must be under 40%; shared words: ['classification', 'gig', 'work']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "generics-kind-predication-and-stereotype-formation.json",
+      "file": "glyphosate-precaution-farmer-consumer-risk.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: generics-kind-predication-and-stereotype-formation | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "george-siemens-connectivism-network-learning.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: george-siemens-connectivism-network-learning | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "gerrymandering-partisan-districting-representation.json",
-      "reasons": [
-        "theme already published or too similar to published 'gerrymandering-district-design-democratic-legitimacy' title 'Gerrymandering Legitimacy: Drawing Districts Choose Voters' (title word overlap 50%/30%, must be under 40%; shared words: ['drawing', 'gerrymandering', 'voters']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gerrymandering-partisan-districting-representation | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'gerrymandering-district-design-democratic-legitimacy' title 'Gerrymandering Legitimacy: Drawing Districts Choose Voters' (title word overlap 50%/30%, must be under 40%; shared words: ['drawing', 'gerrymandering', 'voters']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "taylor-philosophy-of-history-under-market-pressures.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: taylor-philosophy-of-history-under-market-pressures | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glyphosate-precaution-farmer-consumer-risk | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 323165,
+  "batch_inbox_bytes": 267868,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Qzqj32KhoxTS",
-    "Dragonfly-P6rnAoNB56FE"
+    "Dragonfly-WD4WlHYbDaoH",
+    "Dragonfly-w1r5UzEwoFI5",
+    "Dragonfly-mTSGS5Etub6r",
+    "Dragonfly-tesXWPqVkih9"
   ]
 }
