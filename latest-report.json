@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "moral-responsibility-historical-emissions-defunct-firms",
-      "title": "Moral Responsibility for Historical Emissions by Defunct Firms",
+      "slug": "moral-skepticism-error-theory-knowledge",
+      "title": "Moral Skepticism: Error Theory and the Possibility of Moral Knowledge",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,37 +10,63 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this article is to examine moral responsibility for historical emissions by defunct firms whose successors, assets, and profits persist. The method compares four liability settlements against six criteria, using climate ethics, carbon attribution science, and cases involving merged oil companies and state-owned predecessors. The result shows that corporate death does not dissolve responsibility where brands, reserves, infrastructure, and shareholder gains continue. Evidence from carbon majors research attributes large cumulative shares to a small number of producers since industrialisation. The conclusion therefore defends successor responsibility with apportionment: liability follows assets and knowledge, moderated by genuine discontinuity and early ignorance. This contribution separates blame for emissions from duties to fund repair. The analysis also distinguishes emissions before climate science was established from emissions after internal industry research confirmed warming risks. It examines mergers, spin-offs, and bankruptcy strategies that shed liabilities while retaining profitable assets. Loss and damage finance, adaptation funding, and orphan-well remediation are assessed as practical forms of repair. The article contributes criteria for apportioning responsibility among successors, states, consumers, and shareholders without letting complexity become an excuse for nobody paying.",
+      "abstract": "The objective of this article is to examine moral skepticism and to ask if moral claims systematically fail to refer to real properties, what becomes of moral knowledge and practice? The approach compares robust moral realism with error theory that abolishes moral thought across contrasting cases, including a reformer condemning slavery before abolition and a judge sentencing under a law she considers unjust. The analysis separates error theory from nihilism, and moral properties from moral practices, before weighing either side. The central result is that error theory's challenge is best met by separating the metaphysics of morals from the epistemology of moral improvement. Evidence from the cases shows that moral nihilism and queerness arguments overreaching do more damage than the familiar errors each side warns against. The article therefore contributes a novel framework, two-level assessment that audits metaphysical commitments and practical moral learning separately, as an original advance over one-sided rules. That framework protects moral progress without surrendering honest metaphysics, and it states its own failure conditions in advance. Readers concerned with moral skepticism, error theory, and Mackie will find the distinctions usable in parliamentary debates and beyond. Therefore moral skepticism and error theory should be judged by how it handles disagreement, correction, and unequal exposure to error.",
       "keywords": [
-        "historical emissions",
-        "climate responsibility",
-        "defunct firms",
-        "carbon majors",
-        "loss and damage",
-        "successor liability"
+        "moral skepticism",
+        "error theory",
+        "Mackie",
+        "moral knowledge",
+        "queerness"
       ],
-      "code": "jVGmtFmepWVU"
+      "code": "84Tdzak5DmKi"
+    },
+    {
+      "slug": "moritz-inner-purposiveness-autonomy-imperfection-art",
+      "title": "Moritz on Inner Purposiveness: Aesthetic Autonomy and the Imperfection of Art",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this article is to reconstruct Karl Philipp Moritz on inner purposiveness, aesthetic autonomy, and the imperfection of human art. The method compares his 1785 essay on that which is perfect in itself with the 1788 treatise on formative imitation of the beautiful. It also situates both texts beside Kant, Mendelssohn, Herder, Goethe, and later histories of the modern art system. The result shows a productive tension rather than a simple doctrine of art for art's sake. Moritz separates beauty from utility, instruction, and moral payment, yet he binds contemplation to unselfish love and striving. The beautiful work appears complete through relations among its parts, while its maker remains finite, transient, and unable to equal nature. This gap explains why autonomy in Moritz is demanding rather than escapist. The conclusion argues that his originality lies in joining formal self-sufficiency to an ethics of imperfection. That combination advances current accounts of autonomy, because it preserves the work's independence without denying human finitude, historical mediation, or the formative force of imitation. Moritz therefore remains indispensable for any history of aesthetic autonomy that refuses both utility and indifference.",
+      "keywords": [
+        "Karl Philipp Moritz",
+        "aesthetic autonomy",
+        "inner purposiveness",
+        "imitation",
+        "disinterestedness",
+        "Weimar classicism"
+      ],
+      "code": "FNNagOkHr5aV"
     }
   ],
   "rejected": [
     {
-      "file": "philosophy-virtue-determinism-university-classrooms-technology-and-mediation-980.json",
+      "file": "art-forgery-authenticity-aesthetic-value-achievement-deception-philosophy.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'philosophy-utilitarianism-freedom-distance-learning-technology-and-mediation-723' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' title 'Reason and Virtue in University Classrooms: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'university', 'virtue']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'artistic-forgery-authenticity-historical-contact' title 'Artistic Forgery and Authenticity: Why Historical Contact Changes Aesthetic Value' (title word overlap 50%/31%, must be under 40%; shared words: ['aesthetic', 'authenticity', 'forgery', 'value']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-virtue-determinism-university-classrooms-technology-and-mediation-980 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-utilitarianism-freedom-distance-learning-technology-and-mediation-723' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' title 'Reason and Virtue in University Classrooms: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'university', 'virtue']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: art-forgery-authenticity-aesthetic-value-achievement-deception-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'artistic-forgery-authenticity-historical-contact' title 'Artistic Forgery and Authenticity: Why Historical Contact Changes Aesthetic Value' (title word overlap 50%/31%, must be under 40%; shared words: ['aesthetic', 'authenticity', 'forgery', 'value']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "double-effect-intention-foresight-means-harm-trolley-philosophy.json",
+      "reasons": [
+        "theme already published or too similar to published 'philippa-foot-trolley-problem-and-natural-goodness' title 'Philippa Foot, the trolley problem, double effect and natural goodness' (title word overlap 50%/31%, must be under 40%; shared words: ['double', 'effect', 'problem', 'trolley']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: double-effect-intention-foresight-means-harm-trolley-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'philippa-foot-trolley-problem-and-natural-goodness' title 'Philippa Foot, the trolley problem, double effect and natural goodness' (title word overlap 50%/31%, must be under 40%; shared words: ['double', 'effect', 'problem', 'trolley']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99296,
+  "batch_inbox_bytes": 178625,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jVGmtFmepWVU"
+    "Dragonfly-84Tdzak5DmKi",
+    "Dragonfly-FNNagOkHr5aV"
   ]
 }
