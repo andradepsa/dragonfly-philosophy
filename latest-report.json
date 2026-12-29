@@ -1,93 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "fictional-characters-existence-readers-ontology",
-      "title": "Fictional Characters: Existence, Readers Authored Beings",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this paper is to examine ontological status of fictional persons and to defend a explicit account to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against attested scenarios. Key terms include existence, readers, authored, beings, each examined in the setting where it does practical work. Central concepts include modality, property and emergence, each distinguished from neighbouring notions in Metaphysics. The analysis indicates that fictional characters are created abstracta with actual customary effects. Data from criteria for death determination and cases such as a corporation that survives complete staff turnover indicates where inherited categories mislead appraisal. The finding is a framework balancing appearance against reality without surrendering either worth entirely. Findings demonstrate that procedural justice, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a practical recommendation for criteria for death determination and a research agenda for Metaphysics. Therefore, debates about persistence should be judged by arguments that survive objections, not by confidence. This study extends scholarship on ontological status of fictional persons by connecting model with institutional conduct.",
-      "keywords": [
-        "persistence",
-        "emergence",
-        "property",
-        "metaphysics"
-      ],
-      "code": "2MDpyNMfyd6f",
-      "republished": true
-    },
-    {
-      "slug": "gustav-fechner-experimental-aesthetics-measurement",
-      "title": "Gustav Fechner and Experimental Aesthetics: Measuring Pleasure in Form",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:17:19Z",
-      "published_long": "23 December 2026, 14:17 UTC (GMT)",
-      "abstract": "The objective of this article is to examine experimental measurement of aesthetic pleasure in the work of Gustav Fechner, centred on the Vorschule der Aesthetik. The method combines close reading, source criticism, and comparison with rival interpretations of Leipzig and psychophysics. The result shows that Fechner moves aesthetics from speculation to experiment, asking subjects to choose forms and counting pleasure as data. Evidence from a reader meeting experimental aesthetics in the Vorschule der Aesthetik for the first time and a critic treating psychophysics as a slogan rather than a discipline demonstrates how the position works under practical pressure rather than only in abstraction. The conclusion therefore defends a disciplined recovery of experimental measurement of aesthetic pleasure, separating psychophysics from pleasure with criteria readers can apply. This contribution offers a new framework for teaching and debating aesthetics, while marking where the surviving evidence remains uncertain or contested. It also explains why later receptions, including institutional reform invoking choice experiments, transformed the doctrine even when they claimed merely to preserve it faithfully. Keywords and cases are chosen to connect historical scholarship with present questions about form, Leipzig, and the institutions that sustain them.",
-      "keywords": [
-        "Gustav Fechner",
-        "experimental aesthetics",
-        "golden section",
-        "psychophysics",
-        "pleasure"
-      ],
-      "code": "ykITyLdJIfM7"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "foucault-and-the-panopticon-inside-a-school-camera-room-at-break-time.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 146.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 151.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 151.\n\n[8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 153.\n\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 155.\n\n\nLaTeX Warning: Citation ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: foucault-and-the-panopticon-inside-a-school-camera-room-at-break-time | discipline: Philosophy | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 144.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 146.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 151.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 151.\n\n[8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 153.\n\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 155.\n\n\nLaTeX Warning: Citation ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "free-will-determinism-compatibilism-agency.json",
-      "reasons": [
-        "theme already published or too similar to published 'dance-improvisation-choreography-freedom-form' title 'Improvised Dance: Freedom Inside Form' (title word overlap 40%/22%, must be under 40%; shared words: ['freedom', 'inside']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: free-will-determinism-compatibilism-agency | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'dance-improvisation-choreography-freedom-form' title 'Improvised Dance: Freedom Inside Form' (title word overlap 40%/22%, must be under 40%; shared words: ['freedom', 'inside']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "gregory-bateson-ecology-mind-feedback.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gregory-bateson-ecology-mind-feedback | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "gricean-implicature-cooperation-and-conversational-maxims.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'implicature-conversational-maxims-and-pragmatic-inference' title 'Implicature, Conversational Maxims, and Pragmatic Inference' (title word overlap 60%/43%, must be under 40%; shared words: ['conversational', 'implicature', 'maxims']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gricean-implicature-cooperation-and-conversational-maxims | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'implicature-conversational-maxims-and-pragmatic-inference' title 'Implicature, Conversational Maxims, and Pragmatic Inference' (title word overlap 60%/43%, must be under 40%; shared words: ['conversational', 'implicature', 'maxims']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "group-knowledge-joint-acceptance-and-distributed-cognition.json",
-      "reasons": [
-        "repeated series theme: title starts with 'group knowledge' like 2 already published in this discipline ['group-knowledge-collective-belief', 'group-knowledge-open-source-software-teams']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: group-knowledge-joint-acceptance-and-distributed-cognition | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'group knowledge' like 2 already published in this discipline ['group-knowledge-collective-belief', 'group-knowledge-open-source-software-teams']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 317615,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-2MDpyNMfyd6f",
-    "Dragonfly-ykITyLdJIfM7"
-  ]
+  "code_check": []
 }
