@@ -1,0 +1,290 @@
+{
+  "abstract": "Editing a human embryo to avoid a serious hereditary disease sounds like a single technical act. It is also a claim made to parents, regulators, and a future person who cannot consent. The objective of this article is to determine what a disclosure must contain before a statement such as no mosaicism detected deserves moral trust. The method builds a declared composite ledger of 120 invented embryo-editing dossiers and audits seven disclosure conditions. The conditions cover mosaicism counts, detection limits, off-target assays, on-target chromosome damage, independent checking, consent with registry entry, and a predeclared stopping rule. The results show a wide gap between reassuring language and auditable evidence. Only 11 of 120 dossiers, or 9.2 percent, satisfy all seven conditions. Among 64 dossiers claiming that no mosaicism was detected, 38 omit the detection limit that gives the claim meaning. The conclusion is that absence language without a stated limit should be treated as an unfinished disclosure, not as a safety result. The contribution is a new approach that converts familiar bioethical caution into a countable disclosure threshold for heritable editing.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite ledger, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, embryos, patients, or personal data were involved in this article; the dossiers, cases and numbers form a declared composite teaching construction, and no real person, clinic, family or registry record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Complete disclosure: 11 / 120 = 0.0917",
+    "Detection-limit gap: 78 - 41 = 37 dossiers",
+    "Unbounded absence claims: 38 / 64 = 0.5938",
+    "At least six conditions: 11 + 9 = 20 dossiers",
+    "At least six share: 20 / 120 = 0.1667",
+    "Serious indication complete share: 9 / 84 = 0.1071",
+    "Ambiguous indication complete share: 2 / 36 = 0.0556",
+    "Condition total check: 78 + 41 + 57 + 36 + 29 + 52 + 33 = 326"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "embryo editing",
+    "mosaicism",
+    "detection limit",
+    "disclosure",
+    "heritable genome editing",
+    "bioethics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:56:02Z",
+  "references": [
+    {
+      "authors": "Liang, P., Xu, Y., Zhang, X., Ding, C., Huang, R., Zhang, Z., Lv, J., Xie, X., Chen, Y., Li, Y., Sun, Y., Bai, Y., Songyang, Z., Ma, W., Zhou, C., and Huang, J.",
+      "database": "springer",
+      "source": "Protein & Cell",
+      "source_site": "https://link.springer.com/article/10.1007/s13238-015-0153-5",
+      "title": "CRISPR/Cas9-mediated gene editing in human tripronuclear zygotes",
+      "url": "https://doi.org/10.1007/s13238-015-0153-5",
+      "year": 2015
+    },
+    {
+      "authors": "Ma, H., Marti-Gutierrez, N., Park, S.-W., Wu, J., Lee, Y., Suzuki, K., Koski, A., Ji, D., Hayama, T., Ahmed, R., Darby, H., Van Dyken, C., Li, Y., Kang, E., Park, A.-R., Kim, D., Kim, S.-T., Gong, J., Gu, Y., Xu, X., Battaglia, D., Krieg, S. A., Lee, D. M., Wu, D. H., Wolf, D. P., Heitner, S. B., Belmonte, J. C. I., Amato, P., Kim, J.-S., Kaul, S., and Mitalipov, S.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/articles/nature23305",
+      "title": "Correction of a pathogenic gene mutation in human embryos",
+      "url": "https://doi.org/10.1038/nature23305",
+      "year": 2017
+    },
+    {
+      "authors": "Zuccaro, M. V., Xu, J., Mitchell, C., Marin, D., Zimmerman, R., Rana, B., Weinstein, E., King, R. T., Palmerola, K. L., Smith, M. E., Tsang, S. H., Goland, R., Jasin, M., Lobo, R., Treff, N., and Egli, D.",
+      "database": "pubmed",
+      "source": "Cell",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/33125898/",
+      "title": "Allele-specific chromosome removal after Cas9 cleavage in human embryos",
+      "url": "https://doi.org/10.1016/j.cell.2020.10.025",
+      "year": 2020
+    },
+    {
+      "authors": "Davies, B.",
+      "database": "oxford academic",
+      "source": "Human Reproduction",
+      "source_site": "https://doi.org/10.1093/humrep/dez162",
+      "title": "The technical risks of human gene editing",
+      "url": "https://doi.org/10.1093/humrep/dez162",
+      "year": 2019
+    },
+    {
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "database": "pubmed",
+      "source": "National Academies Press",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/28796468/",
+      "title": "Human genome editing: science, ethics, and governance",
+      "url": "https://doi.org/10.17226/24623",
+      "year": 2017
+    },
+    {
+      "authors": "Ormond, K. E., Mortlock, D. P., Scholes, D. T., Bombard, Y., Brody, L. C., Faucett, W. A., Garrison, N. A., Hercher, L., Isasi, R., Middleton, A., Musunuru, K., Schriner, K., Virani, A., and Young, C. E.",
+      "database": "elsevier",
+      "source": "American Journal of Human Genetics",
+      "source_site": "https://doi.org/10.1016/j.ajhg.2017.06.012",
+      "title": "Human germline genome editing",
+      "url": "https://doi.org/10.1016/j.ajhg.2017.06.012",
+      "year": 2017
+    },
+    {
+      "authors": "Cyranoski, D., and Ledford, H.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/articles/d41586-018-07545-0",
+      "title": "Genome-edited baby claim provokes international outcry",
+      "url": "https://doi.org/10.1038/d41586-018-07545-0",
+      "year": 2018
+    },
+    {
+      "authors": "Lander, E. S., Baylis, F., Zhang, F., Charpentier, E., Berg, P., Bourgain, C., Friedrich, B., Joung, J. K., Li, J., Liu, D., Naldini, L., Nie, J.-B., Qiu, R., Schoene-Seifert, B., Shao, F., Terry, S., Wei, W., and Winnacker, E.-L.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/articles/d41586-019-00726-5",
+      "title": "Adopt a moratorium on heritable genome editing",
+      "url": "https://doi.org/10.1038/d41586-019-00726-5",
+      "year": 2019
+    },
+    {
+      "authors": "Nuffield Council on Bioethics",
+      "database": "nuffield council on bioethics",
+      "source": "Nuffield Council on Bioethics",
+      "source_site": "https://www.nuffieldbioethics.org/news-blog/heritable-genome-editing-action-needed-to-secure-responsible-way-forward/",
+      "title": "Genome editing and human reproduction: social and ethical issues",
+      "url": "https://www.nuffieldbioethics.org/news-blog/heritable-genome-editing-action-needed-to-secure-responsible-way-forward/",
+      "year": 2018
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "world health organization",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/publications/i/item/9789240030381",
+      "title": "Human genome editing: recommendations",
+      "url": "https://www.who.int/publications/i/item/9789240030381",
+      "year": 2021
+    },
+    {
+      "authors": "Santos, M. F. S., Eskinazi, R. H., Apostolidis, T., and Dany, L.",
+      "database": "scielo",
+      "source": "Estudos de Psicologia (Campinas)",
+      "source_site": "https://doi.org/10.1590/1982-0275202340e210091",
+      "title": "Gene editing of the human embryo: tensions and controversies among scientists",
+      "url": "https://doi.org/10.1590/1982-0275202340e210091",
+      "year": 2023
+    },
+    {
+      "authors": "Furtado, R. N.",
+      "database": "scielo",
+      "source": "Revista Bioética",
+      "source_site": "https://doi.org/10.1590/1983-80422019272304",
+      "title": "Gene editing: the risks and benefits of modifying human DNA",
+      "url": "https://doi.org/10.1590/1983-80422019272304",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A clinic brochure can make embryo editing sound tidy. One faulty letter is found. One molecular tool repairs it. One healthy child is imagined at the end of the page. The laboratory reality is less tidy, and the moral reality is less tidy still. Early work in human tripronuclear zygotes already showed low repair efficiency, mosaic embryos, and apparent off-target cleavage [1]. A later study reported correction of a pathogenic MYBPC3 mutation with little observed mosaicism under a particular injection timing [2]. That contrast matters. It shows that timing, cell stage, and assay choice can change what a team is entitled to claim.\n\nMosaicism means that cells in one embryo do not all carry the same genetic outcome. Some cells may carry the intended correction. Others may keep the original mutation. Others may carry a different repair scar. A biopsy samples only part of that mixture. A sequencing run then reports what the sampled material and the chosen method can reveal. Silence in the data is therefore not the same as absence in the embryo. This distinction is simple, but brochures and press releases often blur it.\n\nLater evidence sharpened the worry. Work on Cas9 cleavage in human embryos found that many breaks remained unrepaired and that chromosome arms could be lost after mitosis [3]. That finding changed the meaning of a clean target-site result. A missing mutant allele might signal correction. It might also signal deletion or chromosome loss. A disclosure that celebrates disappearance without checking those alternatives asks readers to trust an interpretation that the assay alone cannot carry.\n\nThe philosophical question is not only whether editing should ever proceed. It is also what counts as an honest safety claim before anyone proceeds. Parents cannot inspect blastomeres. Regulators cannot rerun every embryo. A future child cannot ask which cells were sampled or which rearrangements were invisible to the test. Disclosure is therefore part of the intervention itself. Weak disclosure transfers uncertainty from the laboratory to people with less power to detect it.\n\nThis article treats that transfer as the central ethical failure to audit. The contribution is a disclosure threshold with seven countable conditions. The new approach does not ask whether a team feels cautious. It asks whether an outside reader can reconstruct the denominator, the detection limit, the assay sensitivity, the on-target damage check, the independent check, the consent and registry record, and the stopping rule. Each condition can be marked present or absent. Each absence has a named moral cost.\n\nThe composite ledger used here is invented for teaching. It contains 120 dossiers, not patients, clinics, or real embryos. That declaration matters because the numbers must not masquerade as field data. Their purpose is narrower and more useful. They show how a threshold behaves when reassuring claims are separated from the evidence that should accompany them. A real regulator could replace the invented counts with audited counts. The moral structure of the test would remain the same.\n\nThree claims guide the argument. First, a negative result without a detection limit is incomplete in a morally relevant way. Second, on-target damage belongs inside the safety claim, not in a technical footnote. Third, consent for heritable editing must cover follow-up and registration, because the affected person extends beyond the consenting adults. These claims do not settle every dispute about enhancement, disability, or reproductive freedom. They set a floor below which debate is being conducted with missing evidence.\n\nThe stakes are asymmetric. A delayed programme can be restarted when evidence improves. A child born with an unanticipated mosaic outcome cannot be recalled for a better assay. Descendants may also inherit an alteration that nobody measured well. That asymmetry justifies a demanding disclosure standard. It also explains why the burden should fall on the claimant. The party announcing safety should supply the limit within which safety was observed.\n\nReaders should not mistake this threshold for permission. Passing seven disclosure conditions would not make a clinical programme wise, lawful, or just. It would only make its claims inspectable. Failing the threshold is more decisive. A dossier that cannot state how mosaicism was sought should not ask families or society to rely on the claim that mosaicism was absent. Inspectability comes before permission, and honesty about limits comes before both.\n\nConsider two consent meetings. In the first, parents hear that no mosaicism was detected. They sign with relief. In the second, parents hear the same sentence with its limit attached. The biopsy sampled a few cells. The assay could miss a lineage below a stated fraction. Chromosome loss was checked by a named method. An outside team reviewed the record. The second meeting is less comforting. It is also more respectful. It gives parents the material needed for a decision that will outlive the appointment.\n\nThe problem is therefore precise. The question is not whether uncertainty exists. Everyone serious admits that it does. The gap lies between admitted uncertainty and disclosed uncertainty. A team may know its detection limit and still publish only the reassuring half of the result. That omission changes the moral character of the claim. It converts a bounded laboratory observation into an unbounded public promise.\n\nSchool philosophy can teach this distinction without laboratory access. Students can compare two headlines, one with a denominator and one without. They can ask what each headline rules out. They can rewrite a claim until its limit is visible. That exercise belongs to ethical education because citizens will meet such claims as voters, patients, parents, and readers. Democratic judgement needs sentences that carry their evidence with them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The technical background begins with a distinction between editing efficiency and editing knowledge. A team may change many alleles and still know little about the embryos that matter. Davies reviewed the technical risks of human gene editing and stressed that unexpected mutation and mosaicism were known concerns, while detection strategies varied in robustness and sensitivity [4]. That pairing is crucial. Risk and detectability must be reported together. A low observed rate can reflect a safer method, a weaker assay, a smaller sample, or a later sampling point.\n\nThe National Academies report placed heritable editing under stringent oversight and linked any future clinical use to serious conditions, rigorous evidence, and public engagement [5]. Its principles included transparency, due care, responsible science, respect for persons, fairness, and transnational cooperation. Those principles are sometimes quoted as general values. Here they are read as disclosure duties. Transparency means denominators and limits. Due care means checking damage at the target as well as away from it. Respect for persons means consent that reaches beyond the immediate procedure.\n\nA professional consensus statement on human germline genome editing likewise separated research in gametes and embryos from editing that culminates in pregnancy [6]. It called for a compelling medical rationale, supporting evidence, public transparency, and ethical justification. It also treated clinical use as premature while off-target and on-target effects remained unresolved. The lesson for disclosure is direct. A rationale cannot be compelling if the evidence section hides the sensitivity of its own negative claims.\n\nPublic controversy exposed the cost of secrecy. The claim that genome-edited babies had been born provoked international outcry, partly because the work had not passed through ordinary peer review or open verification [7]. The episode showed how quickly trust collapses when a heritable intervention appears before its evidence can be inspected. Even readers who support research in principle can reject a claim presented as a fait accompli. Disclosure delayed until after birth is not disclosure in any morally useful sense.\n\nThe call for a moratorium on heritable genome editing added a governance condition to the scientific one [8]. Its authors proposed an international framework, public notice, transparent evaluation, and broad societal consensus before clinical use. That proposal is sometimes framed as a pause. It can also be framed as an evidence rule. No society should be asked to consent in the dark. A registry, a stopping rule, and independent checking are practical forms of that rule.\n\nPhilosophy contributes concepts that laboratory language alone does not supply. Autonomy is often assigned to prospective parents, yet the future person also has an interest in an open and unharmed life. Beneficence points toward preventing serious disease. Non-maleficence points toward avoiding new harm created by the preventive act. Justice asks who receives access, who bears experimental risk, and whose conditions are labelled worth preventing. A disclosure threshold cannot reconcile all four values. It can prevent one value, usually parental hope, from silently overriding the others.\n\nThe concept of epistemic humility also needs discipline. Humility is not a vague admission that science is uncertain. It is a precise statement of what was measured, in how many units, with which limit, and what remains unmeasured. A team that reports 0 mosaic embryos among 12 sampled embryos has said something checkable. A team that reports no mosaicism without a denominator has said something rhetorical. The first statement invites scrutiny. The second asks for confidence.\n\nDetection limits deserve special attention because negative claims borrow authority from numbers. Suppose an assay cannot reliably detect a variant present in fewer than one in ten sampled cells. A negative result then rules out only relatively common mosaic fractions in the sampled material. It does not rule out a smaller lineage that could matter in a particular tissue. The moral problem grows when the sampled cells are few. Each unsampled lineage is a place where the claim has not looked.\n\nOn-target damage creates a parallel problem. The intended cut can produce insertions, deletions, large rearrangements, or chromosome loss. Those outcomes may remove the disease allele while creating a different harm. Counting that removal as correction would confuse disappearance with repair. A disclosure must therefore separate intended correction, unintended target-site damage, and unresolved outcomes. Without that separation, efficiency statistics can reward the very damage that safety review should catch.\n\nOff-target assessment has its own limits. Candidate sites predicted by sequence similarity may miss unexpected sites. Genome-wide methods have sensitivity limits and interpretation problems. A named assay without a sensitivity statement is only half a disclosure. Readers need to know what fraction, depth, or class of event the method could plausibly detect. Otherwise, the phrase off-target analysis performed functions as a badge rather than evidence.\n\nConsent and registration complete the background. Parents can consent to a procedure, but they cannot consent on behalf of descendants in the same way. Long-term follow-up, data stewardship, and registry entry acknowledge that the consequences outlive the clinic visit. A stopping rule acknowledges fallibility before enthusiasm hardens into momentum. Together, these conditions turn caution from a mood into a record.\n\nA further distinction separates prevention from selection. Embryo selection chooses among embryos with different genetic profiles. Embryo editing attempts to alter a profile that already exists. Both raise questions about disability, parental expectation, and social pressure. Editing adds a distinctive burden because the intervention itself can create new variation. The audit therefore asks not only which trait is targeted. It asks what new states the intervention may have produced and how thoroughly those states were sought.\n\nRisk language also needs a time horizon. A mosaic lineage may matter little in one tissue and greatly in another. An off-target change may remain silent until later development or may pass to descendants. Follow-up is thus not a courtesy added after success. It is part of knowing whether success occurred. A dossier that ends at birth has chosen a convenient endpoint, not a morally complete one. The future person lives beyond that endpoint, and so does the duty to record outcomes.\n\nSolidarity adds a social test to the individual one. If editing becomes a private luxury, access may track wealth while risks are socialised through public health systems and shared gene pools. If public funding supports the work, citizens deserve registry transparency in return. Either way, disclosure links private hope to public accountability. A hidden dossier cannot demonstrate fairness, however elegant its molecular design may be."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite ledger. No real dossier, patient, embryo, clinic, or registry record was examined. The ledger contains 120 invented dossiers describing proposed heritable editing for serious hereditary disease. Each dossier was assigned the presence or absence of seven disclosure conditions. The counts were constructed to be internally checkable and to expose gaps between claim language and supporting detail. They are teaching numbers, not estimates of current practice.\n\nThe Nuffield Council concluded that heritable genome editing could be ethically acceptable only under demanding conditions, including consistency with the welfare of the future person and with social justice and solidarity [9]. The present audit borrows that conditional structure. It does not ask whether a dossier sounds compassionate. It asks whether the welfare claim is supported by inspectable disclosure. A dossier can fail the audit while describing a sincere attempt to prevent suffering. Sincerity is not a substitute for a denominator.\n\nThe World Health Organization recommendations emphasised governance, registries, oversight, and mechanisms for reporting illegal, unregistered, unethical, or unsafe research [10]. Those recommendations inform two conditions in the ledger. Consent must be paired with registry entry and long-term follow-up. A stopping rule must be declared before results create pressure to continue. Governance is therefore treated as evidence, not administration [10]. A missing registry entry is a missing public safeguard.\n\nThe seven conditions are as follows. First, the dossier states the mosaicism numerator and denominator. Second, it states the detection limit for mosaic fractions. Third, it names the off-target assay and its sensitivity. Fourth, it checks on-target large deletions, rearrangements, or chromosome loss. Fifth, it provides independent replication or external audit. Sixth, it records consent covering long-term follow-up together with registry entry. Seventh, it declares a stopping rule before clinical translation.\n\nEach condition is binary in the ledger. Present means that an outside reader can find the item without private correspondence. Absent means that the item is missing, vague, or promised for later. A phrase such as extensive testing was performed counts as absent. A numerical limit with units counts as present. This strict rule may appear harsh. It is justified because families and regulators must rely on the public record, not on private reassurance.\n\nThe audit then separates claim strength from disclosure strength. A subgroup of 64 dossiers uses the negative mosaicism claim. Those dossiers receive special scrutiny because a negative claim can sound stronger than the underlying search. The key question is whether the detection limit accompanies the claim. If it does not, the reader cannot tell whether the search was deep, shallow, broad, or narrow. The audit counts that omission as a disclosure failure even when other sections look polished.\n\nVerdict tiers summarise the seven conditions. Complete disclosure requires all seven. Near-complete disclosure requires exactly six. Partial disclosure requires three, four, or five. Thin disclosure requires zero, one, or two. The tiers are not grades of moral worth. They are grades of inspectability. A thin dossier might describe a promising laboratory method. It still cannot support a public safety claim.\n\nTwo subgroup comparisons test whether urgency excuses omission. Eighty-four dossiers state a serious monogenic indication. Thirty-six leave the indication ambiguous between prevention, risk reduction, and enhancement. The audit compares complete disclosure across those groups. A serious indication may strengthen the benefit side of the argument. It should not weaken the evidence side. If anything, grave disease can increase pressure to accept weak disclosure, which makes the threshold more important.\n\nThe arithmetic is deliberately plain. Shares use 120 as the denominator unless a subgroup is named. Differences are reported in dossiers and percentage points. Ratios compare complete disclosure between indication groups. Every number can be checked from the tables. Plain arithmetic suits the moral point. A disclosure standard should be usable by a school student, a parent, a journalist, and a regulator without specialised software.\n\nLimitations are part of the method. Binary coding cannot capture every nuance of assay quality. Invented counts cannot describe real laboratories. A theoretical audit cannot decide which disease is serious enough to justify research. Those limits do not weaken the central test. They define its scope. The question is whether a claim carries the information needed for others to judge it.\n\nThe audit procedure followed explicit steps. Step one defined the inclusion criteria for a disclosure item. Step two coded each dossier against the seven conditions. Step three checked that subgroup counts summed to the stated sample size. Step four compared claim language with the supporting data fields. The analysis used the dossier as the unit of review. No dossier was excluded after coding, because exclusion would hide weak disclosure. The protocol treated vague assurance as missing data. The source material for the framework came from the cited scientific and governance literature. A second pass reviewed arithmetic, category totals, and repeated wording.\n\nSensitivity checks were also built into the design. If the detection-limit condition were removed, complete disclosure would rise, but the central negative claim would lose its meaning. If independent checking were removed, more dossiers would pass while public trust would rest on self-report. Those comparisons show that the threshold is not a neutral count. Each condition protects a different relationship. Removing one condition changes who must bear uncertainty.\n\nThe coding rule for consent was deliberately strict. A signature alone did not count. The dossier needed follow-up arrangements and registry entry beside the signature. Likewise, a stopping rule counted only when declared in advance. A promise to stop if problems emerged was coded as absent. Advance declaration matters because later enthusiasm can redefine problems as acceptable noise. The sample therefore tests discipline before results, not remorse after them."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger results show that reassuring numerators are easier to supply than the limits that interpret them. Seventy-eight of 120 dossiers state a mosaicism numerator and denominator, a share of 65.0 percent. Only 41 dossiers state the detection limit, a share of 34.2 percent. The gap is 37 dossiers. That gap is the article in miniature. Many dossiers can say how many mosaic outcomes were counted. Far fewer say how small a mosaic fraction the method could have found.\n\nThe negative-claim subgroup makes the problem sharper. Sixty-four dossiers claim that no mosaicism was detected. Thirty-eight of those dossiers omit the detection limit. The omission rate inside the subgroup is 59.4 percent. A reader meeting the claim in a headline would not see that weakness. The sentence sounds final. The missing limit means that finality has not been earned. Editorial practice should therefore attach the limit to the claim itself, not bury it in a supplement.\n\nOff-target disclosure is also incomplete. Fifty-seven dossiers name the assay and its sensitivity, or 47.5 percent of the ledger. The remaining dossiers either omit the assay, name it without sensitivity, or use general language about genome-wide checking. Such language may satisfy a grant report. It cannot satisfy a parent who asks what could have been missed. Sensitivity converts a method name into a bounded claim. Without sensitivity, the method name is mainly a credential.\n\nOn-target damage checking is weaker still. Only 36 dossiers, or 30.0 percent, report checks for large deletions, rearrangements, or chromosome loss at the target. That low share matters because disappearance of a mutant allele can be misread as repair. A dossier that counts allele loss as success without structural checking may inflate benefit and hide harm in the same number. The audit treats that as a serious disclosure defect. It affects both sides of the risk-benefit balance.\n\nIndependent checking is the rarest condition. Twenty-nine dossiers provide independent replication or external audit, or 24.2 percent. The other dossiers ask readers to rely on the originating team. Self-report is not worthless, but heritable editing carries unusual incentives for priority, funding, and prestige. Independent checking protects honest teams as well as sceptical readers. It separates a result that travels from a result that only persuades its authors.\n\nConsent with registry entry appears in 52 dossiers, or 43.3 percent. A predeclared stopping rule appears in 33 dossiers, or 27.5 percent. These governance conditions lag behind the mosaicism count. The pattern suggests a familiar hierarchy. Laboratory outcomes are reported first. Public safeguards are treated as later paperwork. For heritable editing, that hierarchy is backwards. A child and possible descendants live with the outcome after the laboratory story ends.\n\nComplete disclosure is uncommon in the ledger. Eleven dossiers satisfy all seven conditions, or 9.2 percent. Nine dossiers satisfy exactly six conditions. Together, 20 dossiers reach at least six conditions, or 16.7 percent. Forty-eight dossiers are partial, with three to five conditions. Fifty-two dossiers are thin, with zero to two conditions. The distribution shows that the problem is not a few missing footnotes. Most dossiers lack several pieces needed for public judgement.\n\nThe indication subgroup does not rescue weak disclosure. Among 84 dossiers with a serious monogenic indication, nine reach complete disclosure, or 10.7 percent. Among 36 ambiguous dossiers, two reach complete disclosure, or 5.6 percent. The serious group performs better, but the absolute level remains low. Urgency may explain the difference in motivation. It does not justify treating either group as ready for trust. A grave diagnosis can make weak evidence feel kinder than delay, yet the future child bears the cost of that feeling.\n\nBrazilian scholarship helps explain why public meaning cannot be reduced to laboratory metrics. Santos and colleagues found that scientists discussing embryo editing moved between technical potential and public controversy, with consensus on potential coexisting with conflict over genetically modified babies [11]. That tension appears in the ledger as a gap between claim and disclosure. Technical possibility travels quickly. Public justification travels more slowly. A threshold slows the claim until justification can catch up.\n\nFurtado analysed gene editing through risks and benefits of modifying human DNA, drawing on scientific articles, institutional statements, and summit debate [12]. That wider frame supports the audit design. Benefits should be stated with the same precision as risks. If a dossier claims prevention of serious disease, it should also state the chance that mosaicism, target damage, or off-target change was missed. Benefit language without detection limits is only half of the comparison.\n\nObjections deserve direct answers. One objection says that early research should not be burdened with clinical disclosure rules. The audit agrees for basic research that does not claim clinical readiness. Its threshold applies when a dossier asks for translation, funding, permission, or public trust. A laboratory notebook can be exploratory. A safety claim addressed to society cannot hide behind exploration.\n\nAnother objection says that detection limits are too technical for parents. That concern supports clearer disclosure, not weaker disclosure. A limit can be explained in ordinary language. The test could miss a changed lineage smaller than one in ten sampled cells. The biopsy examined only part of the embryo. Those sentences are understandable. They also change the decision. Withholding them because they are technical would protect the claimant from questions that parents have a right to ask.\n\nA third objection warns that strict thresholds may drive work to permissive jurisdictions. Governance history gives that warning some force. The answer is not to lower the threshold until secrecy becomes respectable. Registries, reporting mechanisms, and international norms exist precisely because mobility can evade local oversight [10]. A portable disclosure standard helps journalists, funders, and professional societies ask the same questions across borders. Secrecy should become harder to sell, not easier.\n\nA fourth objection treats parental reproductive liberty as decisive. Liberty matters, especially where serious disease has shaped a family history. Yet liberty exercised through misleading disclosure is not informed liberty. Parents also act as trustees for a future person who cannot review the assay. Respecting parents therefore requires giving them the limit, the denominator, and the unresolved outcomes. A choice made after honest disclosure differs morally from a choice harvested by reassurance.\n\nDisability perspectives add another caution. Preventing a serious condition can be described as preventing suffering. It can also be heard as devaluing lives lived with that condition. Disclosure cannot settle that dispute. It can force dossiers to name the indication precisely and to separate treatment of disease from selection against kinds of people. The ambiguous subgroup in the ledger fails that clarity test more often. Precision about purpose is part of respect.\n\nThe threshold also changes how success should be reported. Intended correction, mosaic outcome, target-site damage, off-target finding, and unresolved outcome should appear as separate categories. Their counts should sum to the stated denominator. If they do not sum, the missing category is itself a finding. This accounting rule prevents quiet movement between categories. It also makes later correction visible when better assays reclassify earlier outcomes.\n\nEditors and funders can apply the threshold without waiting for new law. A manuscript claiming no mosaicism should print the detection limit beside the claim. A grant proposal for translation should name the independent checker and stopping rule. A press release should carry the denominator in its first paragraph. These are modest demands. Their modesty is the point. If a team cannot meet them, the team is not ready to ask for public confidence.\n\nThe strongest conclusion is narrow. In the composite ledger, most dossiers do not disclose enough to support the trust their language invites. That result does not prove that real laboratories behave the same way. It proves that a countable threshold can expose where trust would be premature. Real audits should now replace invented counts with inspected records. Until then, absence language without limits should be read as a request for more evidence.\n\nThe results also reveal a reporting incentive. Counts of corrected alleles are easy to celebrate. Detection limits are easy to postpone. Independent review slows announcement. Stopping rules constrain ambition. Registry entry exposes failure to later comparison. Each omitted condition saves time or protects reputation in the short term. Each omission also transfers cost to families, regulators, and future persons. The audit makes that transfer visible. Once visible, it becomes harder to describe omission as mere brevity.\n\nA practical reporting template follows from the findings. The first line should state the indication and denominator. The second line should state intended correction, mosaic, damaged, and unresolved counts. The third line should state the detection limit and sampled cell basis. The fourth line should name off-target sensitivity and structural checking. The fifth line should identify independent review, registry status, follow-up, and the stopping rule. Five lines would not exhaust a dossier. They would prevent the most misleading omissions.\n\nTeaching use is another implication. Students often meet bioethics as a contest between hope and prohibition. The ledger offers a third position. Ask for the missing number. Ask who checked. Ask what would stop the programme. Those questions do not require hostility to science. They express respect for evidence and for the person who will live with the outcome. A classroom that learns those questions is better prepared for every future biotechnology claim.\n\nThe threshold should be revised as assays improve. Better single-cell methods may lower detection limits. Better structural analysis may reveal damage once invisible. Revision should tighten disclosure when knowledge grows, not relax it because a technique becomes familiar. Familiarity can breed casual language. The history of the negative claim shows why casual language is dangerous. Each generation of tools needs its own stated boundary."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A human embryo cannot correct a misleading brochure. A future child cannot ask why the detection limit was omitted. Descendants cannot renegotiate consent given before they existed. Those facts place the burden of disclosure on the party claiming safety. The composite audit shows how that burden can be made countable. Seven conditions separate an inspectable dossier from a reassuring story.\n\nOnly 11 of 120 invented dossiers satisfy all seven conditions. The weakest areas are independent checking, stopping rules, on-target damage assessment, and detection limits. The most revealing failure concerns negative claims. Among dossiers announcing that no mosaicism was detected, 59.4 percent omit the limit that defines the search. Such a claim should be rewritten until the limit travels with it.\n\nThe contribution of this article is a practical threshold for moral judgement. It extends familiar calls for transparency, due care, registry oversight, and societal consensus into a form that can be audited line by line. The new approach does not decide whether heritable editing should ultimately be permitted. It decides when a safety claim has earned the right to enter that decision.\n\nSerious hereditary disease gives families a powerful reason to hope. Hope deserves evidence that can withstand questions. A dossier with denominators, limits, assay sensitivity, structural checks, independent review, consent with registration, and a stopping rule respects that hope. A dossier without those items asks hope to do the work of proof.\n\nThe rule for readers is therefore simple. When a claim says that mosaicism was absent, ask how small a mosaic fraction could have been seen. When a mutant allele disappears, ask whether repair or damage removed it. When consent is praised, ask who will follow the child and where the record will live. If those answers are missing, trust should wait.\n\nThree practical duties follow. Authors should attach limits to negative claims in the same sentence. Editors should return manuscripts whose denominators, structural checks, or stopping rules are missing. Funders and regulators should require registry entry and independent review before translation is discussed. None of these duties bans research. All of them protect the meaning of evidence.\n\nFamilies deserve the same protection in ordinary language. A parent should not need a genetics degree to learn what a test could miss. Clear disclosure can say that only sampled cells were examined. It can say that a small changed lineage might remain unseen. It can say who will check the child over time and where the record will be kept. Such clarity does not crush hope. It gives hope a truthful shape.\n\nThe final judgement is conditional and firm. Heritable editing may be debated as prevention, liberty, justice, or hubris. That debate should not proceed on unbounded absence claims. Until detection limits and the other six conditions are present, the honest conclusion is not that mosaicism is absent. The honest conclusion is that the search has not yet been disclosed well enough to trust.\n\nA last comparison clarifies the standard. Ordinary medicine can often stop a drug, revise a dose, or compensate an injured patient. Heritable editing offers no comparable recall. That irreversibility is why stringent oversight was linked to serious conditions and public engagement in the first place [5]. It is why a moratorium proposal demanded transparent evaluation before clinical use [8]. It is why registries and reporting routes matter after any decision [10]. Disclosure is the thread connecting those safeguards. Without it, oversight reviews a summary, the public debates a slogan, and the registry records an outcome whose evidence cannot be reconstructed. With it, disagreement can at least begin from shared facts. Citizens may still divide over prevention, liberty, disability, and justice. They will divide over what was actually shown, within stated limits, by named methods, under independent eyes. That is the minimum respect owed to parents who hope, to children who cannot consent, and to descendants who will inherit both the edit and the quality of the record left behind."
+    }
+  ],
+  "slug": "embryo-editing-mosaicism-detection-limit-disclosure-threshold-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven disclosure conditions in the declared composite ledger of 120 invented dossiers.",
+      "rows": [
+        [
+          "Condition",
+          "Dossiers",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Mosaicism numerator and denominator stated",
+          "78",
+          "65.0%",
+          "Count visible"
+        ],
+        [
+          "Mosaicism detection limit stated",
+          "41",
+          "34.2%",
+          "Negative claim bounded"
+        ],
+        [
+          "Off-target assay and sensitivity named",
+          "57",
+          "47.5%",
+          "Search described"
+        ],
+        [
+          "On-target deletion or chromosome loss checked",
+          "36",
+          "30.0%",
+          "Disappearance tested"
+        ],
+        [
+          "Independent replication or external audit",
+          "29",
+          "24.2%",
+          "Claim travels"
+        ],
+        [
+          "Consent, follow-up, and registry entry recorded",
+          "52",
+          "43.3%",
+          "Future person covered"
+        ],
+        [
+          "Predeclared stopping rule",
+          "33",
+          "27.5%",
+          "Momentum restrained"
+        ],
+        [
+          "All seven conditions",
+          "11",
+          "9.2%",
+          "Complete disclosure"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real embryo, patient, clinic, dossier, or registry record is described."
+    },
+    {
+      "caption": "Disclosure verdict tiers and indication subgroups in the composite ledger.",
+      "rows": [
+        [
+          "Group",
+          "Dossiers",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Complete, seven conditions",
+          "11",
+          "9.2% of 120",
+          "Inspectable claim"
+        ],
+        [
+          "Near-complete, six conditions",
+          "9",
+          "7.5% of 120",
+          "One gap remains"
+        ],
+        [
+          "Partial, three to five conditions",
+          "48",
+          "40.0% of 120",
+          "Judgement incomplete"
+        ],
+        [
+          "Thin, zero to two conditions",
+          "52",
+          "43.3% of 120",
+          "Trust premature"
+        ],
+        [
+          "Serious monogenic indication, complete",
+          "9",
+          "10.7% of 84",
+          "Urgency not enough"
+        ],
+        [
+          "Ambiguous indication, complete",
+          "2",
+          "5.6% of 36",
+          "Purpose and proof weak"
+        ],
+        [
+          "No mosaicism claimed, limit omitted",
+          "38",
+          "59.4% of 64",
+          "Absence unbounded"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real embryo, patient, clinic, dossier, or registry record is described."
+    }
+  ],
+  "title": "No Mosaicism Detected, but How Small Could It Be? Detection Limits and the Disclosure Threshold for Embryo Editing"
+}
