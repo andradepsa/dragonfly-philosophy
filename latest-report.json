@@ -1,65 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "ibn-qayyim-madarij-salikin-soul-medicine-virtue",
-      "title": "Ibn Qayyim and Madarij al-Salikin: Medicine of the Soul and Virtue",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:00:30Z",
-      "published_long": "23 December 2026, 14:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine stages of the spiritual wayfarer in the work of Ibn Qayyim al-Jawziyya, centred on Madarij al-Salikin. The method combines close reading, source criticism, and comparison with rival interpretations of Hanbali theology and Madarij al-Salikin. The result shows that Ibn Qayyim joined Hanbali law, Sufi psychology, and scriptural devotion into a medicine of the soul ordered by stations of repentance, patience, and love. Evidence from the patient soul diagnosed by its diseases and Ibn Qayyim imprisoned with his teacher demonstrates how the position works under practical pressure rather than only in abstraction. The conclusion therefore defends a disciplined recovery of stages of the spiritual wayfarer, separating love of God from love of self with criteria readers can apply. This contribution offers a new framework for teaching and debating Islamic philosophy, while marking where the surviving evidence remains uncertain or contested. It also explains why later receptions, including modern Islamic reform movements, transformed the doctrine even when they claimed merely to preserve it faithfully. Keywords and cases are chosen to connect historical scholarship with present questions about spiritual medicine, divine love, and the institutions that sustain them.",
-      "keywords": [
-        "Ibn Qayyim",
-        "Madarij al-Salikin",
-        "soul",
-        "repentance",
-        "Islamic ethics"
-      ],
-      "code": "oG01tCyY3Vd9"
-    },
-    {
-      "slug": "street-lighting-violence-exposure-denominator-avoided-walkers-audit-philosophy",
-      "title": "The Walkers Who Were Not There: Street Lighting, Violence Counts, and the Exposure Denominator Audit",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T08:50:00Z",
-      "published_long": "29 December 2026, 08:50 UTC (GMT)",
-      "abstract": "The walkers who were not there can change what a violence count means after street lighting improves. The objective of this article is to audit the exposure denominator hidden inside claims that new lamps made a neighbourhood safer. The method is a declared composite ledger of 160 invented street segments, comparing incident counts, walker-hours, avoided trips, and reassurance before and after lighting. The results show a count falling from 96 to 72 incidents while exposure rises from 48,000 to 60,000 walker-hours. That pairing moves the rate from 2.00 to 1.20 incidents per 1,000 walker-hours, a 40.0 percent reduction rather than the 25.0 percent suggested by counts alone. A second result is distributive: returning walkers are unevenly spread, so an average rate can hide streets where fear still suppresses ordinary movement. The conclusion is therefore double. Exposure adjustment strengthens some lighting claims, yet it also exposes suppressed freedom as a harm that incident tables cannot register. A just audit must count incidents, count presence, and ask whose absence made the earlier street look deceptively quiet.",
-      "keywords": [
-        "street lighting",
-        "violence counts",
-        "exposure denominator",
-        "avoided walkers",
-        "pedestrian reassurance",
-        "distributive justice"
-      ],
-      "code": "lgbUHlJZLbto"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "iconic-memory-fragile-visual-storage-and-report-limits.json",
-      "reasons": [
-        "abstract too similar to published 'action-individuation-goldman-accordion-effect-and-act-types' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: iconic-memory-fragile-visual-storage-and-report-limits | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'action-individuation-goldman-accordion-effect-and-act-types' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 140621,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-oG01tCyY3Vd9",
-    "Dragonfly-lgbUHlJZLbto"
-  ]
+  "code_check": []
 }
