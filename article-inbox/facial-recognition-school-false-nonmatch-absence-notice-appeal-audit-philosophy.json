@@ -1,0 +1,277 @@
+{
+  "abstract": "A student can be present at the school gate and absent on paper. This article examines facial recognition in a public school when a false non-match becomes an absence notice. The objective is to determine when automated attendance remains a record of presence and when it becomes an unjust accusation that families must disprove. The method is a theoretical audit of a declared composite ledger with 54,000 gate passages, 864 false non-matches, and 648 absence notices sent before human review. The results show a small error rate with a concentrated appeal burden. Repeated failures affected 312 students, while 96 students accounted for half of all false non-matches. Most appealed notices were corrected, yet correction consumed family time and left downstream records uncertain. The conclusion is that no absence notice should leave the school before human review, same-day correction, and expungement of copied records. Facial recognition, false non-match, school attendance, absence notice, appeal burden, and biometric surveillance therefore require a presumption of presence. A camera that fails to recognise a child has produced evidence about a threshold, lighting, and enrolment photograph. It has not produced proof that the child stayed away from school that morning.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the school, students, guardians, staff, vendor, cases and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Gate passages: 900 x 60 = 54,000",
+    "False non-match rate: 864 / 54,000 = 0.016",
+    "Notice-first share: 648 / 864 = 0.75",
+    "Appeal correction rate: 378 / 432 = 0.875",
+    "Repeat burden: 432 / 864 = 0.50",
+    "Family appeal time: 432 x 0.75 = 324 hours",
+    "Threshold gain: 864 - 540 = 324 fewer false non-matches"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "facial recognition",
+    "false non-match",
+    "school attendance",
+    "absence notice appeal burden",
+    "biometric surveillance ethics",
+    "artificial intelligence algorithms control"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:31:44Z",
+  "references": [
+    {
+      "authors": "Andrejevic, M., and Selwyn, N.",
+      "database": "taylor francis",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1686014",
+      "title": "Facial recognition technology in schools: critical questions and concerns",
+      "url": "https://doi.org/10.1080/17439884.2020.1686014",
+      "year": 2020
+    },
+    {
+      "authors": "Grother, P., Ngan, M., and Hanaoka, K.",
+      "database": "nist",
+      "source": "NIST Interagency/Internal Report 8280",
+      "source_site": "https://www.nist.gov/publications/face-recognition-vendor-test-part-3-demographic-effects",
+      "title": "Face Recognition Vendor Test Part 3: Demographic Effects",
+      "url": "https://doi.org/10.6028/NIST.IR.8280",
+      "year": 2019
+    },
+    {
+      "authors": "Buolamwini, J., and Gebru, T.",
+      "database": "proceedings of machine learning research",
+      "source": "Proceedings of Machine Learning Research",
+      "source_site": "http://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+      "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+      "url": "http://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+      "year": 2018
+    },
+    {
+      "authors": "Raji, I. D., Gebru, T., Mitchell, M., Buolamwini, J., Lee, J., and Denton, E.",
+      "database": "acm",
+      "source": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society",
+      "source_site": "https://doi.org/10.1145/3375627.3375820",
+      "title": "Saving Face: Investigating the Ethical Concerns of Facial Recognition Auditing",
+      "url": "https://doi.org/10.1145/3375627.3375820",
+      "year": 2020
+    },
+    {
+      "authors": "Mittelstadt, B. D., Allo, P., Taddeo, M., Wachter, S., and Floridi, L.",
+      "database": "sage journals",
+      "source": "Big Data & Society",
+      "source_site": "https://doi.org/10.1177/2053951716679679",
+      "title": "The ethics of algorithms: Mapping the debate",
+      "url": "https://doi.org/10.1177/2053951716679679",
+      "year": 2016
+    },
+    {
+      "authors": "Wachter, S., Mittelstadt, B., and Russell, C.",
+      "database": "elsevier",
+      "source": "Computer Law & Security Review",
+      "source_site": "https://doi.org/10.1016/j.clsr.2021.105567",
+      "title": "Why fairness cannot be automated: Bridging the gap between EU non-discrimination law and AI",
+      "url": "https://doi.org/10.1016/j.clsr.2021.105567",
+      "year": 2021
+    },
+    {
+      "authors": "Haggerty, K. D., and Ericson, R. V.",
+      "database": "taylor francis",
+      "source": "British Journal of Sociology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/11140886/",
+      "title": "The surveillant assemblage",
+      "url": "https://doi.org/10.1080/00071310020015280",
+      "year": 2000
+    },
+    {
+      "authors": "Knox, J., Williamson, B., and Bayne, S.",
+      "database": "taylor francis",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://eric.ed.gov/?id=EJ1242088",
+      "title": "Machine behaviourism: Future visions of learnification and datafication across humans and digital technologies",
+      "url": "https://doi.org/10.1080/17439884.2019.1623251",
+      "year": 2020
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/ethics-ai/en/recommendation",
+      "title": "Recommendation on the Ethics of Artificial Intelligence",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "year": 2021
+    },
+    {
+      "authors": "Brazil",
+      "database": "lei geral de protecao de dados",
+      "source": "Lei Geral de Proteção de Dados",
+      "source_site": "https://mmnj.adv.br/2021/07/08/lei-geral-de-prote%C3%A7%C3%A3o-de-dados-lei-13.709-de-2018/",
+      "title": "Lei Geral de Proteção de Dados Pessoais, Lei 13.709 de 2018",
+      "url": "https://mmnj.adv.br/2021/07/08/lei-geral-de-prote%C3%A7%C3%A3o-de-dados-lei-13.709-de-2018/",
+      "year": 2018
+    },
+    {
+      "authors": "Deleuze, G.",
+      "database": "jstor",
+      "source": "October",
+      "source_site": "https://www.jstor.org/stable/778828",
+      "title": "Postscript on the Societies of Control",
+      "url": "https://www.jstor.org/stable/778828",
+      "year": 1992
+    },
+    {
+      "authors": "Stark, L., and Hutson, J.",
+      "database": "fordham intellectual property media entertainment law journal",
+      "source": "Fordham Intellectual Property, Media and Entertainment Law Journal",
+      "source_site": "https://ir.lawnet.fordham.edu/iplj/vol32/iss4/2",
+      "title": "Physiognomic Artificial Intelligence",
+      "url": "https://ir.lawnet.fordham.edu/iplj/vol32/iss4/2",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The gate opens before the first bell. A student crosses the courtyard with a backpack still half zipped. Friends call her name from the steps. Her teacher sees her enter the classroom. At noon, however, her guardian receives an absence notice. The camera at the entrance did not match her face. The attendance system therefore recorded a different morning from the one everyone lived. This small contradiction contains the problem of this article. When does facial recognition merely help a school count presence? When does it accuse a present student of being absent? The question is practical, but it is also philosophical. It concerns evidence, presumption, institutional trust, and the distribution of error [1].\n\nFacial recognition in schools is often defended through safety and efficiency. A gate camera promises faster entry, fewer paper lists, and a reliable record. Andrejevic and Selwyn warn that such promises can reshape schooling along authoritarian and divisive lines [1]. Their warning matters even when nobody intends punishment. A system built for registration can quietly become a system for suspicion. The decisive moment is not always the photograph. It may be the message sent afterwards. An absence notice changes a technical non-match into an institutional claim. Families must then answer a claim they did not create.\n\nA false non-match is not the same as a false match. In a false match, the system links one face to another identity. In a false non-match, it fails to link a face to its own enrolment record. The second error sounds gentler because nobody is mistaken for a stranger. Yet its consequence can still be serious. The student is treated as missing. The guardian is asked to explain an absence that never happened. Repeated notices may suggest truancy, neglect, or dishonesty. The burden moves from the institution that bought the camera to the household with least time.\n\nLarge evaluations show why aggregate accuracy cannot settle the issue. The National Institute of Standards and Technology found demographic differentials in most face recognition algorithms studied [2]. Performance varied by algorithm, application, data, age, sex, and race or country of birth [2]. A vendor percentage therefore hides the question that matters at a school gate. Which students fail, how often, under which light, and with what remedy? A system can be accurate for the median student and repeatedly wrong for a small group. Justice begins where the average stops being reassuring.\n\nGender Shades made a related point through an intersectional audit of commercial facial analysis [3]. Buolamwini and Gebru found much higher error for darker-skinned women than for lighter-skinned men [3]. That study concerned gender classification, not school attendance. Its lesson nevertheless travels with care. Error is not always scattered like rain. It can follow social and bodily patterns. It can also follow glasses, hairstyles, head coverings, disability, ageing enrolment photographs, and morning backlight. An audit must therefore ask who carries repetition. One failure is an inconvenience. Ten failures become a biography written by a machine.\n\nThis article develops a new framework called the presumption of presence. The phrase reverses the usual order of proof. A non-match should first be read as a failure of recognition, not as evidence of absence. Human confirmation should precede any notice with disciplinary meaning. Correction should erase every copied record, not only the first screen. Repetition should trigger repair of lighting, enrolment, threshold, or entry route. The contribution is an audit that joins error rates to appeal time, record propagation, and institutional responsibility. It treats the notice, rather than the camera alone, as the object of ethical judgement.\n\nThe scenario is a declared composite teaching construction. Its school, students, guardians, staff, vendor, and numbers are invented. No real child or institution is described. The figures are stated so that every calculation can be checked. Sixty school days and nine hundred students produce fifty-four thousand gate passages. Eight hundred sixty-four passages end in false non-matches. That rate is only one point six percent. The philosophical problem begins after that reassuring percentage. Six hundred forty-eight notices leave before human review. Four hundred thirty-two appeals follow. Three hundred seventy-eight appeals succeed. A system that is usually corrected can still be unjust in how correction is demanded.\n\nThree distinctions organise the argument. First, presence is a fact about a body in a place. Recognition is a judgement made by comparing images under a threshold. Second, an internal flag is different from an external accusation. A flag invites checking, while a notice demands explanation. Third, correction is different from repair. Correction changes one record, whereas repair changes the conditions that will produce the next error. These distinctions expose a gap in ordinary procurement language. Schools may buy accuracy while neglecting presumption, appeal, and repair. The cheapest camera can become expensive for families.\n\nThe stakes are clearest for students already watched with suspicion. A notice can enter conversations about attendance, benefits, transport, meals, examinations, and family responsibility. Even a corrected absence may survive in screenshots, spreadsheets, messages, or a teacher's memory. The student may begin to perform for the camera. She removes glasses, changes her hair, arrives earlier, or avoids a shaded entrance. Such adaptation looks like cooperation. It may actually be a tax on being recognisable. A public school should not make ordinary appearance a condition of being believed.\n\nThis article does not claim that every camera must disappear. It asks what safeguards must exist before a non-match may speak in the school's voice. The answer is demanding because children cannot easily refuse compulsory schooling. They also cannot negotiate the vendor contract. Their faces change as they grow. Their guardians may work shifts, lack transport, or fear official messages. A fair system must absorb its own uncertainty. It must not convert uncertainty into a family obligation. Presence should be presumed until a person, using independent evidence, establishes absence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Facial recognition joins several histories that do not always agree. One history is technical and concerns similarity scores. Another is disciplinary and concerns attendance, order, and control. A third is legal and concerns biometric data, consent, and discrimination. A fourth is philosophical and concerns what counts as knowing a person. The gate camera sits where these histories meet. It sees a face, but the institution acts on a record. Understanding that gap requires more than a debate about privacy in general [4].\n\nRaji and colleagues argue that auditing facial recognition can itself create ethical risks [4]. Auditors need sensitive data, yet collecting more faces can deepen the harm under examination. Their caution shapes the present method. A composite ledger can test institutional logic without exposing real children. It cannot measure a real vendor or neighbourhood. That limit is a virtue when the question is procedural. We can ask what should happen after any known non-match. We need not wait for a scandal before designing a fair response.\n\nAlgorithmic ethics often begins with opacity. Mittelstadt and colleagues map inconclusive, inscrutable, and misguided evidence among the central concerns [5]. A school non-match illustrates all three. The evidence is inconclusive because a low score does not prove absence. It is inscrutable when staff cannot inspect the threshold or model. It is misguided when enrolment photographs no longer resemble growing students. Traceability then becomes essential. Someone must be able to reconstruct who received the flag, who approved the notice, and who corrected each copy [5].\n\nFairness cannot be reduced to one statistical ratio. Wachter, Mittelstadt, and Russell show why legal non-discrimination remains contextual [6]. A school may equalise one error measure while creating another burden. Lowering a threshold can reduce false non-matches. It can also increase false matches and mistaken presence. Raising the threshold can protect against impostors. It can also make more genuine students invisible. The ethical question is therefore not which number looks best. It is which errors the institution is prepared to own, explain, and repair [6].\n\nSurveillance theory helps explain why records travel. Haggerty and Ericson describe a surveillant assemblage that separates bodies into data flows [7]. At the gate, a face becomes a score. The score becomes an attendance mark. The mark becomes a message, a spreadsheet row, and perhaps a truancy file. Each translation looks administrative and harmless. Together they create a data double that can contradict the living student. The double may arrive in offices the student never enters. It may also persist after the original error is admitted [7].\n\nEducation adds a further transformation. Knox, Williamson, and Bayne call intensive datafication in education a form of machine behaviourism [8]. Behaviour becomes valuable when it can be observed, counted, and steered. Attendance is especially vulnerable to this logic. Presence becomes a daily signal rather than a relationship. The student learns to present a readable face at the correct place. The school learns to trust the dashboard before the classroom. A missing signal can outweigh a teacher's direct knowledge. That inversion is the educational harm [8].\n\nInternational guidance places human dignity before technical convenience. UNESCO's Recommendation on the Ethics of Artificial Intelligence links proportionality, fairness, privacy, and human oversight [9]. Proportionality asks whether biometric identification is necessary for attendance at all. A card, roll call, or staffed entrance may achieve the purpose with less sensitive data. Fairness asks how errors and appeals are distributed. Human oversight asks whether a person can stop the notice. Oversight that only rubber-stamps a dashboard is not meaningful control [9].\n\nBrazilian law gives biometric data special sensitivity. The General Personal Data Protection Law treats biometric data linked to a person as sensitive personal data [10]. That status does not answer every school question by itself. It does reject the idea that a face template is ordinary administrative information. Purpose, necessity, security, and rights require explicit justification. Children deserve still greater care because refusal is rarely free. A guardian signature obtained under compulsory schooling may not express meaningful choice. Legal compliance must therefore be joined to educational ethics [10].\n\nDeleuze described control societies as systems of codes and modulation rather than simple enclosure [11]. The school gate illustrates that shift in miniature. Walls matter less than the password, template, threshold, and database query. Access is continuously adjusted rather than granted once. A student is not simply inside or outside. She may be physically inside and digitally outside. That split status is philosophically revealing. The institution contains her body while its record excludes her. Control operates through the mismatch between those two presences [11].\n\nStark and Hutson warn against physiognomic artificial intelligence that infers character or outcomes from bodies [12]. Attendance recognition does not need to infer character explicitly. Yet repeated absence notices can imply unreliability. A technical classification acquires a moral shadow. The student becomes the one who is always flagged. Staff may begin to expect trouble before checking evidence. Families may be treated as careless because messages keep arriving. Physiognomy returns through administration when appearance predicts institutional credibility [12].\n\nThe theoretical background yields four tests. The evidence test asks whether a non-match can justify an absence claim. The distribution test asks who repeatedly bears failure and appeal work. The propagation test asks where the erroneous record travels. The repair test asks what changes after correction. A system failing any test should not send automated notices. It may still produce an internal flag for human checking. That distinction preserves possible administrative value without granting the camera accusatory authority. Philosophy contributes by naming the moment when measurement becomes judgement."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built around a declared composite ledger. The ledger is invented, and every figure is stated in the text. Its purpose is to make institutional consequences calculable. It does not estimate the performance of any real school or vendor. The audit follows one error from gate passage to notice, appeal, correction, and record propagation. This sequence matters because ethical harm often appears between technical events. A camera can fail quietly. A notice can fail publicly [4].\n\nThe composite school has nine hundred enrolled students. The period contains sixty school days. Each student is expected to pass the entrance once each morning. The denominator is therefore nine hundred multiplied by sixty. That product equals fifty-four thousand expected gate passages. Eight hundred sixty-four passages produce false non-matches. The false non-match rate is eight hundred sixty-four divided by fifty-four thousand. The result is zero point zero one six, or one point six percent. All later rates use explicit denominators so readers can reproduce them.\n\nThe first step separates recognition outcomes from attendance truth. Every student in the false non-match group was actually present. That assumption isolates the exact error under study. It excludes genuine absence, late arrival, tailgating, and false matches from the main denominator. A separate threshold scenario later introduces false matches for comparison. This separation prevents a common audit mistake. Overall accuracy mixes unlike errors and hides their different victims. A false presence and a false absence do not impose the same burden [2].\n\nThe second step follows institutional action after each non-match. Two hundred sixteen cases receive human review before any external message. Six hundred forty-eight cases generate an absence notice first. The notice-first share is six hundred forty-eight divided by eight hundred sixty-four. That equals seventy-five percent. Families appeal in four hundred thirty-two of the notice cases. The appeal rate among notices is four hundred thirty-two divided by six hundred forty-eight. That equals sixty-six point seven percent. The remaining families may lack time, evidence, confidence, or a working contact channel.\n\nThe third step examines concentration rather than only totals. The eight hundred sixty-four events involve three hundred twelve distinct students. Ninety-six students experience at least three false non-matches. Those ninety-six students account for four hundred thirty-two events. Thus ten point seven percent of the school population carries fifty percent of failures. The calculation is ninety-six divided by nine hundred for population share. It is four hundred thirty-two divided by eight hundred sixty-four for event share. Repetition is therefore a central result, not a footnote [3].\n\nThe fourth step assigns plausible composite causes without treating them as measured facts. Morning backlight accounts for two hundred eighty-eight events. Glasses glare accounts for two hundred sixteen. Hair or head-covering change accounts for one hundred forty-four. An outdated enrolment photograph accounts for two hundred sixteen. These categories sum to eight hundred sixty-four. They are teaching categories, not claims about a real population. Their function is to show that remedies differ by cause. Lighting, re-enrolment, threshold review, and alternative entry solve different problems.\n\nThe fifth step audits two hundred forty detailed notice cases. Six safeguards are checked in each case. They are human review before notice, same-day correction, appeal without guardian travel, downstream expungement, repeat-event repair, and equal-speed alternative entry. The counts are invented and declared. This smaller denominator permits a safeguard table without pretending to inspect real files. A case counts as fully protected only when all six safeguards are present. That strict rule reflects the chain-like nature of harm. One missing link can leave the family carrying the error [5].\n\nThe sixth step prices appeal work in time rather than money. Each appeal is assigned forty-five minutes of student and guardian effort. Four hundred thirty-two appeals multiplied by zero point seven five hours equal three hundred twenty-four hours. Staff review is assigned twenty minutes per appeal. Four hundred thirty-two multiplied by one third of an hour equals one hundred forty-four hours. These are composite planning values. They reveal a transfer of labour that vendor accuracy reports usually omit. Correction is not free merely because no invoice is issued.\n\nThe seventh step tests a threshold change. Lowering the threshold reduces false non-matches from eight hundred sixty-four to five hundred forty. The reduction is three hundred twenty-four events, or thirty-seven point five percent. False matches rise from fifty-four to one hundred sixty-two in the same scenario. That is a threefold increase. The comparison prevents a simplistic remedy. A threshold is a policy choice about which error the school prefers. It should be governed publicly, with both error types reported by relevant subgroup and condition [6].\n\nSelection criteria are deliberately narrow. The audit includes present students whom the system fails to recognise. It excludes emotion recognition, discipline prediction, and police access. Those exclusions do not make the remaining system benign. They show that harm can arise from a modest attendance function. Sources were selected for school surveillance, biometric error, algorithmic fairness, data protection, and control theory. The analysis compares their claims against the ledger rather than treating citations as decoration. Each source must change a design requirement or expose a hidden assumption [1].\n\nThe protocol has limits. Composite numbers cannot prove prevalence in Brazil or elsewhere. Assigned appeal times cannot capture fear, stigma, or lost wages. Cause categories simplify interacting factors such as skin tone, camera angle, and image quality. The audit also assumes that classroom presence can be independently confirmed. Some schools may lack reliable roll calls. That weakness strengthens rather than weakens the presumption argument. If independent evidence is poor, an automated accusation becomes still less justified [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that a low rate can still produce many accusations. One point six percent sounds negligible in a sales presentation. Across fifty-four thousand passages, it becomes eight hundred sixty-four failures. Six hundred forty-eight of those failures become notices before review. The school therefore sends an average of ten point eight false notices each day. That average is six hundred forty-eight divided by sixty. A daily routine of false accusation cannot be dismissed as a rare glitch. Scale transforms probability into institutional habit [1].\n\nThe second result concerns who receives repetition. Only three hundred twelve of nine hundred students experience any false non-match. That is thirty-four point seven percent of the school. Within that group, ninety-six students carry half of all events. The burden is thus concentrated twice. First, most students never meet the error. Second, a smaller group meets it again and again. Reporting only the overall rate hides both facts. A fair audit must report distinct students, repeat events, and the highest individual counts [2, 3].\n\nRepetition changes the meaning of each new notice. The first message may be treated as a mistake. The fifth message begins to look like a pattern of absence. Staff may not see the correction history beside the new alert. Guardians may stop trusting school messages altogether. Students may feel that the institution has already decided who they are. This is where administrative error becomes stigma. The system does not need to call anyone dishonest. It only needs to keep asking the same family to prove the obvious [12].\n\nAppeal outcomes reveal a further injustice. Families appeal four hundred thirty-two notices. Three hundred seventy-eight appeals succeed, which is eighty-seven point five percent. Fifty-four appeals are denied or left unresolved in the ledger. Two hundred sixteen notices receive no appeal at all. Silence cannot be read as agreement with the record. A guardian may work during office hours. A phone number may have changed. A family may fear that challenging the school will harm the child. The unappealed false absence remains false [6].\n\nCorrection therefore depends on capacity to contest. Families with time, documents, language confidence, and digital access can repair the record. Families without those resources may carry the absence into later decisions. This creates a two-tier truth. The dashboard is accurate for those able to correct it. It remains inaccurate for those least able to absorb another task. Such a pattern is especially troubling in a public school. Equal education should not require unequal administrative labour to establish presence [8].\n\nTime makes the transfer visible. The composite appeal burden is three hundred twenty-four family hours. Staff spend another one hundred forty-four hours reviewing appeals. Together, correction consumes four hundred sixty-eight hours. That total excludes travel, waiting, printing, and repeated explanations to teachers. It also excludes the student's embarrassment at being questioned. A vendor may count saved registration minutes. The audit counts minutes returned as unpaid repair work. Efficiency that depends on family correction is partly an accounting illusion [5].\n\nThe safeguard audit shows why correction alone is insufficient. Among two hundred forty detailed notice cases, only thirty-six have all six safeguards. That is fifteen percent. Human review before notice appears in sixty cases. Same-day correction appears in one hundred forty-four. Appeal without guardian travel appears in ninety-six. Downstream expungement appears in seventy-two. Repeat-event repair appears in forty-eight. Equal-speed alternative entry appears in eighty-four. The weakest links are review, repair, and expungement, precisely where institutional responsibility should be strongest.\n\nDownstream expungement deserves special attention. An absence may be copied into a class diary, meal list, transport sheet, and attendance dashboard. A guardian may receive a message that cannot be unsent. A coordinator may export a spreadsheet before correction. Changing the source record does not automatically change every copy. Haggerty and Ericson's assemblage explains this persistence through linked data flows [7]. A just correction must therefore include a propagation map. The school should know every destination and confirm deletion or amendment in each one.\n\nCause categories point to different remedies. Backlight produces two hundred eighty-eight events, one third of the total. Moving the camera or adding shade may help more than retraining students. Glasses glare produces two hundred sixteen events. Telling students to remove glasses would burden ordinary vision. Hair or head-covering change produces one hundred forty-four events. Requiring a fixed appearance would invade identity and religious freedom. Outdated enrolment photographs produce two hundred sixteen events. Periodic, consent-based re-enrolment addresses growth without blaming the child.\n\nThese remedies expose a moral ordering. The institution should first change what it controls. It controls camera position, lighting, staffing, thresholds, notices, and record retention. It should not first demand that children become more machine-readable. That ordering follows proportionality in UNESCO guidance [9]. It also follows Brazilian sensitivity for biometric data [10]. A face is not a password that a student can reset after compromise. Nor is appearance a uniform that must remain stable for the database. Design must accommodate growing, diverse bodies.\n\nThreshold adjustment is necessary but not sufficient. Lowering the threshold prevents three hundred twenty-four false non-matches in the scenario. That is a substantial gain for repeatedly flagged students. Yet false matches rise by one hundred eight, from fifty-four to one hundred sixty-two. A false match can mark an absent student present or attach entry to another identity. Safety claims then weaken. The school must decide which risk matters for which purpose. Attendance, building access, and safeguarding should not share one unexamined threshold [2, 6].\n\nA better design separates flagging from accusing. The camera may create an internal uncertainty flag. A staff member checks classroom presence before any guardian message. If the student is present, the event is logged as a recognition failure. If presence cannot be confirmed, the message asks for information without asserting absence. Language matters here. 'We could not confirm arrival' differs from 'your child was absent'. The first sentence owns institutional uncertainty. The second transfers that uncertainty to the family.\n\nHuman review must have authority and time. A reviewer who sees hundreds of flags will begin to approve them mechanically. The ledger's ten point eight notices per day already require a real workflow. Review should compare gate image, classroom roll, timetable, and known entry problems. It should also see repeat history. A third failure for the same student should trigger repair, not another routine message. Deleuze's modulation becomes humane only when a person can interrupt the code [11]. Otherwise, the human is merely a slower part of the machine.\n\nAlternative entry must not become a visible mark of failure. A card lane that is slower, farther away, or supervised like punishment will stigmatise its users. Equal speed matters because dignity is partly temporal. Students should not lose breakfast, class time, or social standing while proving identity. The alternative should be available without a special explanation. It should also work during camera outages. A resilient school needs more than one way to know who arrived. Redundancy is not inefficiency when children are involved [1].\n\nData minimisation follows from the same argument. Attendance does not require indefinite retention of face templates or gate images. Retention should be short, purpose-bound, and auditable. Access should be limited to named roles. Vendor reuse for model training should be prohibited unless a lawful, specific, and genuinely optional basis exists. Guardians and students should know what is stored, where, and for how long. They should also know how to contest a record. Transparency without contestability is only a notice on a wall [9, 10].\n\nProcurement should therefore buy safeguards, not only accuracy. Contracts should require false non-match and false match rates by relevant conditions. They should require repeat-student reporting and notice-before-review counts. They should specify correction deadlines and downstream deletion duties. They should forbid automated absence notices without human approval. They should assign the cost of appeal handling to the institution and vendor. They should permit independent audit without exposing children's faces. Raji and colleagues show why audit design itself needs ethical limits [4].\n\nThe presumption of presence also protects staff. Teachers should not be forced to defend a dashboard they did not design. Coordinators should not spend mornings apologising for messages sent at dawn. A clear rule gives staff permission to trust direct evidence. It also creates a record of system failure that can support contract enforcement. Without such a rule, each correction looks like an isolated favour. With it, repeated failures become evidence against the deployment. The institution learns instead of merely apologising.\n\nObjections deserve direct answers. One objection says that human review defeats automation. The reply is that automation should remove clerical work, not moral judgement. Another objection says that guardians can simply appeal. The ledger shows that appeal capacity is unequal and time-consuming. A third objection says that safety requires immediate alerts. Genuine safeguarding alerts should be human-confirmed and clearly distinguished from attendance notices. Speed without accuracy can also misdirect a search. A false absence may send adults looking outside while the child sits in class.\n\nA final objection treats the composite ledger as unreal. Its numbers are indeed invented and declared. The argument does not depend on their exact prevalence. It depends on a sequence that any deployment can reproduce. A non-match becomes a notice. A notice demands appeal. Appeal consumes unequal resources. Correction may not propagate. Repetition concentrates harm. If a real school can show that this sequence is blocked, it passes the audit. If it cannot show that, aggregate accuracy should not save the system.\n\nThe results therefore support a strict rule. No automated absence notice should be sent from a facial non-match alone. Presence should be presumed until independent human evidence establishes absence. Every correction should expunge copied records and trigger repair after repetition. Alternative entry should be equal in speed and dignity. These requirements do not romanticise paper registers. They assign uncertainty to the institution that chose the technology. That assignment is the ethical core of the audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A student present at the gate should not become absent on paper. Facial recognition can assist school attendance only when a false non-match remains an internal uncertainty flag. Once it becomes an absence notice, the institution has made an accusation. That accusation requires stronger evidence than a similarity score below a threshold. The objective of this article was to locate that boundary. The method was a theoretical audit of a declared composite ledger. The results show why a one point six percent error rate can still be unjust. Eight hundred sixty-four false non-matches produced six hundred forty-eight notices before human review. Ninety-six students carried half of all failures. Appeals corrected most contested notices, but correction consumed three hundred twenty-four family hours. Only fifteen percent of detailed cases had all six safeguards. These findings support a presumption of presence in biometric surveillance. Human review must precede any absence notice. Same-day correction must reach every copied record. Repetition must trigger repair of lighting, enrolment, threshold, or entry route. Appeal must not require guardian travel or special confidence. Alternative entry must be equal in speed and dignity. Andrejevic and Selwyn's warning about school facial recognition remains relevant here [1]. UNESCO proportionality and Brazilian protection for biometric data point in the same direction [9, 10]. The conclusion is not that schools must stop counting attendance. It is that they must stop making children disprove a camera. A non-match is evidence about recognition conditions. It is not proof of absence. Presence should be believed first, checked by people, and recorded with humility.\n\nThe presumption of presence is a modest rule with demanding consequences. It asks the school to slow down at exactly the point where automation promises speed. That pause is not bureaucratic delay. It is the space in which evidence can be compared with lived reality. A teacher's roll, a classroom sighting, and a gate image should be read together. No single signal should silence the others. When signals conflict, the child should not automatically lose. Institutional humility is a safeguard, not a weakness [5].\n\nThis rule also changes how success is measured. A deployment should not celebrate entry speed while hiding false notices. It should publish false non-matches, repeat students, review times, and correction outcomes. It should state how many records were expunged downstream. It should report how many families needed to travel or miss work. Those measures reveal whether efficiency is shared or merely transferred. Raji and colleagues remind auditors to examine who is affected by the audit itself [4]. The same question applies to daily operation.\n\nA school that cannot meet these conditions still has alternatives. Staffed entry, cards, classroom rolls, and targeted safeguarding checks remain available. Choosing a less biometric method is not a failure of innovation. It may be the proportionate response to a modest administrative need. Knox, Williamson, and Bayne warn against turning every educational relation into data [8]. Attendance can be known without making the face a daily password. The burden of justification belongs to the more intrusive system.\n\nFuture deployments should be tested before notices are automated. A pilot period should run in shadow mode, with flags reviewed but not sent. Repeat failures should be repaired during that period. Families should be told what was learned and what changed. Independent reviewers should inspect thresholds, retention, access, and deletion. Only then should a school consider external messages, and even then human approval should remain. Shadow testing turns children from experimental subjects into protected participants.\n\nThe gate will open again tomorrow morning. Students will arrive with wet hair, new glasses, tired faces, and changing bodies. A just school will recognise them as people before it recognises them as templates. It will treat uncertainty as its own problem to solve. It will not ask a guardian to prove that a child sitting in class was present. That is the practical meaning of dignity in automated attendance. The record should follow the student, not replace her."
+    }
+  ],
+  "slug": "facial-recognition-school-false-nonmatch-absence-notice-appeal-audit-philosophy",
+  "tables": [
+    {
+      "caption": "False non-match ledger in the declared composite school.",
+      "rows": [
+        [
+          "Measure",
+          "Calculation",
+          "Result",
+          "Reading"
+        ],
+        [
+          "Gate passages",
+          "900 x 60",
+          "54,000",
+          "Denominator"
+        ],
+        [
+          "False non-matches",
+          "864 / 54,000",
+          "1.6%",
+          "Small rate, many events"
+        ],
+        [
+          "Notices before review",
+          "648 / 864",
+          "75.0%",
+          "Accusation first"
+        ],
+        [
+          "Appeals filed",
+          "432 / 648",
+          "66.7%",
+          "Capacity to contest"
+        ],
+        [
+          "Appeals corrected",
+          "378 / 432",
+          "87.5%",
+          "Error admitted"
+        ],
+        [
+          "Repeat burden",
+          "432 / 864",
+          "50.0%",
+          "96 students carry half"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, guardian, school, or vendor is described."
+    },
+    {
+      "caption": "Six safeguards in 240 detailed composite notice cases.",
+      "rows": [
+        [
+          "Safeguard",
+          "Cases",
+          "Share of 240",
+          "Judgement"
+        ],
+        [
+          "Human review before notice",
+          "60",
+          "25.0%",
+          "Weakest gate"
+        ],
+        [
+          "Same-day correction",
+          "144",
+          "60.0%",
+          "Partial remedy"
+        ],
+        [
+          "Appeal without guardian travel",
+          "96",
+          "40.0%",
+          "Access barrier"
+        ],
+        [
+          "Downstream expungement",
+          "72",
+          "30.0%",
+          "Copies survive"
+        ],
+        [
+          "Repeat-event repair",
+          "48",
+          "20.0%",
+          "Cause persists"
+        ],
+        [
+          "Equal-speed alternative entry",
+          "84",
+          "35.0%",
+          "Dignity risk"
+        ],
+        [
+          "All six safeguards",
+          "36",
+          "15.0%",
+          "Fully protected"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, guardian, school, or vendor is described."
+    }
+  ],
+  "title": "Present at the Gate, Absent on Paper: Facial Recognition, False Non-Matches, and the Appeal Burden in a Public School"
+}
