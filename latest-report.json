@@ -1,12 +1,170 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "gettier-problem-justified-true-belief-knowledge-luck-philosophy",
+      "title": "Right by accident: Gettier cases, justified true belief and epistemic luck",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:15:00Z",
+      "published_long": "29 December 2026, 02:15 UTC (GMT)",
+      "abstract": "Objective: This article asks why justified true belief can fail to be knowledge in Gettier cases. The problem is that a belief may be reasonable and true, yet true only by accident, as when Smith is right about coins or Barcelona for the wrong reason. Method: The analysis compares no-false-lemma, causal, reliabilist, sensitivity, safety, virtue and knowledge-first responses across coins, Ford, barn facade, stopped clock and testimony cases. Results: The findings show that anti-luck, ability, environment and explanation must be audited together, because each single condition admits a new counterexample. A diagnostic framework separates justification, truth connection, cognitive ability, environmental luck and credit. Conclusion: Gettier cases therefore contribute a novel audit of knowledge rather than a mere puzzle about definition. The original contribution is a five-part test for when true belief deserves epistemic credit in ordinary and institutional inquiry. Coins, Ford, barn facades, stopped clocks, testimony, science, law and artificial intelligence supply the cases through which accidental correctness is distinguished from epistemic achievement.",
+      "keywords": [
+        "Gettier problem",
+        "justified true belief",
+        "knowledge",
+        "epistemic luck",
+        "safety",
+        "virtue epistemology"
+      ],
+      "code": "U7f41aQ702dg"
+    },
+    {
+      "slug": "moral-luck-outcome-control-blame-responsibility-nagel-williams-philosophy",
+      "title": "Blamed for what chance did: moral luck, control and responsibility",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:15:00Z",
+      "published_long": "29 December 2026, 02:15 UTC (GMT)",
+      "abstract": "Objective: This article asks whether moral luck undermines the principle that people should be blamed only for what they control. The problem is that identical negligence can kill a child or harm nobody, while character, motives and choices are also shaped by luck. Method: The analysis compares resultant, circumstantial, constitutive and causal luck across driving, attempted harm, Gauguin, political action, criminal sentencing and everyday apology cases. Results: The findings show that blame, regret, liability, punishment and moral assessment must be separated, because outcome can matter for repair without proving greater wickedness. A diagnostic framework distinguishes control, foreseeability, character, harm, social meaning and institutional response. Conclusion: Moral luck therefore contributes a novel audit of responsibility rather than a simple denial that luck matters. The original contribution is a five-part test for when outcomes should alter blame, punishment, compensation and self-assessment in moral practice. Driving, medicine, parenting, business and criminal justice supply the practical settings in which the distinction is tested against victims, institutions and public judgement.",
+      "keywords": [
+        "moral luck",
+        "control principle",
+        "blame",
+        "responsibility",
+        "outcome",
+        "agent regret"
+      ],
+      "code": "RHGwl8odqcoE"
+    },
+    {
+      "slug": "peer-disagreement-philosophers-expertise",
+      "title": "When Philosophers Disagree: Peerhood Among Experts Without a Track Record",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this article is to examine when philosophers disagree and to ask what should philosophers infer from persistent disagreement among apparent peers in their own discipline? The approach compares steadfastness grounded in first-order argument with wholesale scepticism about philosophy itself across contrasting cases, including ethicists split over trolley variants and metaphysicians divided on personal identity. The analysis separates peerhood from seniority, and disagreement from refutation, before weighing either side. The central result is that philosophical peerhood lacks calibration data, so disagreement should reduce confidence in methods before it reduces confidence in conclusions. Evidence from the cases shows that performative certainty and sociological sorting into camps do more damage than the familiar errors each side warns against. The article therefore contributes a novel framework, method-level conciliation that audits tools, intuitions, and selection effects before verdicts, as an original advance over one-sided rules. That framework protects intellectual humility without surrendering methodological reform, and it states its own failure conditions in advance. Readers concerned with peer disagreement, philosophy, and expertise will find the distinctions usable in philosophy departments and beyond. Therefore peer disagreement among philosophers should be judged by how it handles disagreement, correction, and unequal exposure to error.",
+      "keywords": [
+        "peer disagreement",
+        "philosophy",
+        "expertise",
+        "meta-philosophy",
+        "track record"
+      ],
+      "code": "scEWDlezN007"
+    },
+    {
+      "slug": "phenomenology-illness-lived-body-disruption-carel",
+      "title": "When the Body Stops Being Transparent: A Phenomenology of Illness and Disruption",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this article is to examine illness as disruption of the lived body and to ask how illness transforms the body's transparency, the world's affordances and the future's openness. The approach combines close reading of Havi Carel's Phenomenology of Illness and patient narratives with conceptual analysis of eight distinctions, four test cases and three objections. The result is a defence of the claim that illness is a disruption of bodily being-in-the-world that medicine must understand alongside disease mechanisms. Central to the argument are lived body, bodily transparency, disruption and disease and illness, each treated as a working distinction rather than a slogan. Cases involving breathlessness turning a staircase into an obstacle and chronic pain reorganizing work and friendship show where the distinctions clarify practice and where they strain. A comparative table and a heuristic equation summarise the relations among the concepts without pretending to measure them. The article contributes a precise vocabulary for readers who need more than a general introduction to the thinker. It also marks the limits of the interpretation, including the objections it cannot fully dissolve. Therefore illness as disruption of the lived body should be read neither as a museum piece nor as a ready-made remedy for present problems. Scholars, teachers and practitioners will find criteria here for testing the interpretation against new cases.",
+      "keywords": [
+        "phenomenology of illness",
+        "lived body",
+        "Carel",
+        "disruption",
+        "medicine"
+      ],
+      "code": "ChtgEDwwONdB"
+    },
+    {
+      "slug": "philodemus-frank-criticism-parrhesia-friendship",
+      "title": "Philodemus on frank criticism: parrhesia, friendship and correction in the Garden",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "This inquiry situates frank criticism in Philodemus inside an Epicurean treatise from Herculaneum on how teachers and friends should rebuke without wounding and asks what still works. The objective is to establish whether Philodemus makes frank speech a therapeutic art inside friendship, where correction must be timed, measured and aimed at the friend's cure rather than victory. Method joins close reading of parrhesia and Herculaneum scrolls to passive conceptual mapping and reception checks. Secondary sources were selected for standing and for genuine disagreement with one another. The result is a twelve-concept architecture held together by productive tension. Formula and table summarise checks that prose alone might let readers forget. Therefore a qualified defence replaces both portable slogan and closed-system reading. The account illuminates action while keeping Greek, Latin, Arabic and Jewish inheritances distinct. Particular attention goes to mutual correction, where image and inference most easily blur. Contribution: a map separating assertion, image and inference for future work.",
+      "keywords": [
+        "Philodemus",
+        "frank criticism",
+        "parrhesia",
+        "friendship",
+        "Epicureanism"
+      ],
+      "code": "Tujq6gLJK6HG"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "grandfather-paradox-time-travel-causality-consistency-philosophy.json",
+      "reasons": [
+        "theme already published or too similar to published 'grandfather-paradoxes-and-time-travel-without-contradiction' title 'Grandfather paradoxes and time travel without contradiction' (title word overlap 50%/27%, must be under 40%; shared words: ['grandfather', 'time', 'travel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grandfather-paradox-time-travel-causality-consistency-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'grandfather-paradoxes-and-time-travel-without-contradiction' title 'Grandfather paradoxes and time travel without contradiction' (title word overlap 50%/27%, must be under 40%; shared words: ['grandfather', 'time', 'travel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mary-room-knowledge-argument-qualia-physicalism-consciousness-philosophy.json",
+      "reasons": [
+        "theme already published or too similar to published 'consciousness-hard-problem-qualia-and-physicalism' title 'Consciousness, the Hard Problem, Qualia, and the Limits of Physicalism' (title word overlap 50%/27%, must be under 40%; shared words: ['limits', 'physicalism', 'qualia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'mary-knowledge-argument-phenomenal-learning' title 'Mary and the Knowledge Argument: What Phenomenal Learning Adds to Physical Facts' (title word overlap 50%/31%, must be under 40%; shared words: ['argument', 'knowledge', 'mary', 'what']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mary-room-knowledge-argument-qualia-physicalism-consciousness-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'consciousness-hard-problem-qualia-and-physicalism' title 'Consciousness, the Hard Problem, Qualia, and the Limits of Physicalism' (title word overlap 50%/27%, must be under 40%; shared words: ['limits', 'physicalism', 'qualia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'mary-knowledge-argument-phenomenal-learning' title 'Mary and the Knowledge Argument: What Phenomenal Learning Adds to Physical Facts' (title word overlap 50%/31%, must be under 40%; shared words: ['argument', 'knowledge', 'mary', 'what']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "phenomenology-waiting-anticipation-suspended-time.json",
+      "reasons": [
+        "theme already published or too similar to published 'waiting-rooms-existential-time-bureaucracy' title 'Waiting Rooms: Bureaucratic Time Suspended Existence' (title word overlap 50%/33%, must be under 40%; shared words: ['suspended', 'time', 'waiting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: phenomenology-waiting-anticipation-suspended-time | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'waiting-rooms-existential-time-bureaucracy' title 'Waiting Rooms: Bureaucratic Time Suspended Existence' (title word overlap 50%/33%, must be under 40%; shared words: ['suspended', 'time', 'waiting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-existentialism-determinism-university-classrooms-curriculum-and-progression-989.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' title 'Metaphysics and Justice in University Classrooms: Curriculum And Progression' (title word overlap 67%/50%, must be under 40%; shared words: ['classrooms', 'curriculum', 'progression', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-existentialism-determinism-university-classrooms-curriculum-and-progression-989 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' title 'Metaphysics and Justice in University Classrooms: Curriculum And Progression' (title word overlap 67%/50%, must be under 40%; shared words: ['classrooms', 'curriculum', 'progression', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-for-children-dialogue-wonder-reasons.json",
+      "reasons": [
+        "theme already published or too similar to published 'philosophy-children-inquiry-community-thinking' title 'Philosophy With Children: Inquiry, Wonder and the Community of Thinkers' (title word overlap 50%/30%, must be under 40%; shared words: ['children', 'philosophy', 'wonder']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'astrology-test-case-precise-charts-empirical' (abstract similarity 0.70, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-for-children-dialogue-wonder-reasons | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'philosophy-children-inquiry-community-thinking' title 'Philosophy With Children: Inquiry, Wonder and the Community of Thinkers' (title word overlap 50%/30%, must be under 40%; shared words: ['children', 'philosophy', 'wonder']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'astrology-test-case-precise-charts-empirical' (abstract similarity 0.70, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-phenomenology-determinism-university-classrooms-curriculum-and-progression-990.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' title 'Metaphysics and Justice in University Classrooms: Curriculum And Progression' (title word overlap 67%/50%, must be under 40%; shared words: ['classrooms', 'curriculum', 'progression', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-phenomenology-determinism-university-classrooms-curriculum-and-progression-990 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' title 'Metaphysics and Justice in University Classrooms: Curriculum And Progression' (title word overlap 67%/50%, must be under 40%; shared words: ['classrooms', 'curriculum', 'progression', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 505388,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-U7f41aQ702dg",
+    "Dragonfly-RHGwl8odqcoE",
+    "Dragonfly-scEWDlezN007",
+    "Dragonfly-ChtgEDwwONdB",
+    "Dragonfly-Tujq6gLJK6HG"
+  ]
 }
