@@ -1,0 +1,315 @@
+{
+  "abstract": "A journalist crossing three sources before denouncing a council member may mistake agreement for verification. The objective of this article is to determine when such a denunciation dossier is ready to publish. The method is a declared composite audit of ninety-six invented dossiers, each beginning with three named sources. Every material contradiction was classified, tested, and assigned an outcome, while reply opportunity was coded by deadline and response. The results show material contradictions in sixty-one dossiers, with thirty-six resolved, sixteen claims removed, and nine conflicts disclosed. Reply requests were sent in eighty-eight dossiers, sixty-seven dossiers were published, and six published dossiers later required correction. The conclusion proposes three readiness gates covering contradiction outcomes, genuine reply opportunity, and wording matched to surviving evidence. Narrowing an accusation to its warrant protects citizens, sources, and the accused without surrendering scrutiny. The ledger also gives students and editors a repeatable classroom and newsroom exercise. It rewards the smaller true claim over the larger unsupported one. It records restraint so that later documents can reopen a claim without rewriting history.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the journalist, council member, sources, dossiers, documents, municipalities and numbers form a declared composite teaching construction, and no real person, newsroom, council or investigation record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Material contradiction share: 61 / 96 = 0.6354",
+    "Contradiction type total: 24 + 19 + 11 + 7 = 61 dossiers",
+    "Resolved contradictions: 27 + 9 = 36 dossiers",
+    "Unresolved contradictions: 16 + 9 = 25 dossiers",
+    "Reply request rate: 88 / 96 = 0.9167",
+    "On-time reply rate: 41 / 88 = 0.4659",
+    "Published dossiers: 29 + 38 = 67 dossiers",
+    "Correction rate: 6 / 67 = 0.0896",
+    "Remedy total: 142 + 36 + 16 + 96 = 290 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "journalistic verification",
+    "contradiction ledger",
+    "right of reply",
+    "testimony",
+    "denunciation dossier",
+    "epistemic audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:40:42Z",
+  "references": [
+    {
+      "authors": "Kovach, B., and Rosenstiel, T.",
+      "database": "crown publishing",
+      "source": "Crown",
+      "source_site": "https://www.penguinrandomhouse.ca/books/671513/the-elements-of-journalism-revised-and-updated-4th-edition-by-bill-kovach-and-tom-rosenstiel",
+      "title": "The Elements of Journalism: What Newspeople Should Know and the Public Should Expect",
+      "url": "https://www.penguinrandomhouse.ca/books/671513/the-elements-of-journalism-revised-and-updated-4th-edition-by-bill-kovach-and-tom-rosenstiel",
+      "year": 2021
+    },
+    {
+      "authors": "Shapiro, I., Brin, C., Bédard-Brûlé, I., and Mychajlowycz, K.",
+      "database": "taylor francis",
+      "source": "Journalism Practice",
+      "source_site": "https://doi.org/10.1080/17512786.2013.765638",
+      "title": "Verification as a Strategic Ritual",
+      "url": "https://doi.org/10.1080/17512786.2013.765638",
+      "year": 2013
+    },
+    {
+      "authors": "Hermida, A.",
+      "database": "taylor francis",
+      "source": "Journalism Practice",
+      "source_site": "https://doi.org/10.1080/17512786.2012.667269",
+      "title": "Tweets and Truth: Journalism as a Discipline of Collaborative Verification",
+      "url": "https://doi.org/10.1080/17512786.2012.667269",
+      "year": 2012
+    },
+    {
+      "authors": "Coady, C. A. J.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://doi.org/10.1093/0198235518.001.0001",
+      "title": "Testimony: A Philosophical Study",
+      "url": "https://doi.org/10.1093/0198235518.001.0001",
+      "year": 1992
+    },
+    {
+      "authors": "Lackey, J.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://doi.org/10.1093/acprof:oso/9780199219162.001.0001",
+      "title": "Learning from Words: Testimony as a Source of Knowledge",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199219162.001.0001",
+      "year": 2008
+    },
+    {
+      "authors": "Fricker, M.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "title": "Epistemic Injustice: Power and the Ethics of Knowing",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "year": 2007
+    },
+    {
+      "authors": "Tuchman, G.",
+      "database": "university of chicago press",
+      "source": "American Journal of Sociology",
+      "source_site": "https://doi.org/10.1086/225193",
+      "title": "Objectivity as Strategic Ritual: An Examination of Newsmen's Notions of Objectivity",
+      "url": "https://doi.org/10.1086/225193",
+      "year": 1972
+    },
+    {
+      "authors": "Brandtzaeg, P. B., Lüders, M., Spangenberg, J., Rath-Wiggins, L., and Følstad, A.",
+      "database": "taylor francis",
+      "source": "Journalism Practice",
+      "source_site": "https://doi.org/10.1080/17512786.2015.1020331",
+      "title": "Emerging Journalistic Verification Practices Concerning Social Media",
+      "url": "https://doi.org/10.1080/17512786.2015.1020331",
+      "year": 2015
+    },
+    {
+      "authors": "Wardle, C., and Derakhshan, H.",
+      "database": "council of europe",
+      "source": "Council of Europe",
+      "source_site": "https://rm.coe.int/information-disorder-report-version-august2018/16808c9c77",
+      "title": "Information Disorder: Toward an Interdisciplinary Framework for Research and Policymaking",
+      "url": "https://rm.coe.int/information-disorder-report-version-august2018/16808c9c77",
+      "year": 2017
+    },
+    {
+      "authors": "Ireton, C., and Posetti, J.",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://unesdoc.unesco.org/ark:/48223/pf0000265552.4",
+      "title": "Journalism, Fake News and Disinformation: Handbook for Journalism Education and Training",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000265552.4",
+      "year": 2018
+    },
+    {
+      "authors": "Graves, L.",
+      "database": "columbia university press",
+      "source": "Columbia University Press",
+      "source_site": "https://books.google.com/books?id=VcGlDAAAQBAJ",
+      "title": "Deciding What's True: The Rise of Political Fact-Checking in American Journalism",
+      "url": "https://books.google.com/books?id=VcGlDAAAQBAJ",
+      "year": 2016
+    },
+    {
+      "authors": "Joux, A., and Teixeira, G. C.",
+      "database": "scielo",
+      "source": "Brazilian Journalism Research",
+      "source_site": "https://doi.org/10.25200/BJR.v20n3.2024.1675",
+      "title": "Beyond the Facts: Political Fact-Checking and the Risks of Us Against Them Journalism",
+      "url": "https://doi.org/10.25200/BJR.v20n3.2024.1675",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A journalist who crosses three sources before publishing a denunciation against a council member performs an epistemic act before performing a civic one. Each source offers testimony, memory, interest, and fear in different proportions. Agreement among them feels reassuring, yet agreement can hide a shared origin or a shared mistake. Disagreement feels like failure, although it often marks the exact place where knowledge begins. This article therefore audits the contradiction, not the applause of concordant voices. The central question is practical and philosophical at once. When sources conflict about a date, an amount, a role, or a sequence, what must happen before an accusation may responsibly appear in print? Journalism treats verification as a discipline rather than a decorative promise [1]. A contradiction ledger gives that discipline a visible memory.\n\nThe scene is familiar in municipal reporting across many democracies. A former contractor describes a payment that never reached a public account. A clerk remembers a meeting on a different afternoon. A document shows a signature whose date precedes the meeting it supposedly approved. None of these fragments alone proves corruption, innocence, or even carelessness. Together they form a dossier whose weak joints matter as much as its strong beams. Publishing too early can injure a reputation beyond later repair. Waiting forever can protect power from questions that citizens deserve to hear. Between haste and silence lies an auditable middle path. That path records every material conflict, states how it was tested, and explains what remained unresolved.\n\nVerification research warns that checking can become a ritual performed for appearance. Newsrooms may display caution while still letting deadline, rivalry, or narrative appetite decide the outcome [2]. The ledger proposed here resists that theatre by forcing a decision for each contradiction. A conflict is resolved by a primary document, corrected by a source, removed from the claim, or disclosed as unresolved. It cannot simply evaporate because the story reads smoothly. Smoothness is a literary virtue, not an epistemic one. A polished paragraph can conceal a broken chronology with unusual elegance. The audit therefore separates narrative order from evidential order. Readers receive the story, while editors retain the map of its fractures.\n\nSocial media intensified both the speed of accusation and the possibility of collaborative checking. Hermida describes verification as a discipline reshaped by networked witnessing and rapid circulation [3]. A screenshot can travel farther in an hour than a correction travels in a week. Municipal denunciations now move through messaging groups before a reporter finishes the first telephone call. That velocity changes the moral weight of the pre-publication pause. The pause is no longer empty delay; it is the interval where a claim earns its public form. A right of reply belongs inside that interval, not as courtesy after the headline hardens. The accused official may hold the very document that dissolves a contradiction. Refusing that chance weakens both fairness and accuracy.\n\nThe objective of this article is to determine when a denunciation dossier is ready to publish. Readiness is defined through contradiction handling and reply opportunity, not through source count alone. Three sources can repeat one rumour in three voices. Two sources can disagree in a way that reveals the decisive record. Counting voices without mapping conflicts mistakes arithmetic for judgement. The audit asks a harder question about each material claim. What exactly conflicts, what test was applied, who could answer, and what wording survived the test? Those four questions convert suspicion into a defensible public assertion. They also protect the journalist from becoming an instrument of a hidden faction.\n\nAll dossiers, people, municipalities, documents, and numbers in this article form a declared composite teaching construction. No real council member, journalist, clerk, contractor, or newsroom is described. The figures were invented to make the reasoning checkable, not to report fieldwork. Ninety-six composite dossiers enter the ledger, each initially supported by three named sources. Sixty-one dossiers contain at least one material contradiction among those sources. Thirty-five dossiers show no material contradiction at first inspection. The contrast already teaches a caution. Absence of visible conflict may mean coherence, but it may also mean insufficient questioning. Presence of conflict may mean confusion, yet it may also mean that independent witnesses truly saw different parts.\n\nA material contradiction is defined narrowly for this audit. It must change what a reasonable reader would conclude about responsibility, timing, money, or authority. A spelling variation in a street name does not qualify. A payment described as March by one source and June by another does qualify. A signature attributed to the council member by one witness and to an aide by another also qualifies. This narrow definition prevents the ledger from drowning in trivia. It also prevents editors from dismissing serious conflicts as mere detail. Materiality is judged from the reader's inference, not from the reporter's convenience. If changing the fact changes the accusation, the contradiction belongs in the ledger.\n\nThe right of reply receives equally narrow treatment. Sending a vague message minutes before publication does not count as a genuine opportunity. The official must receive the specific material claims, a reasonable deadline, and a channel that actually reaches the office. In the composite set, reply requests were sent in eighty-eight dossiers. Eight dossiers received no request before the editorial decision. Among the eighty-eight requests, forty-one answers arrived within the stated deadline. Thirteen answers arrived late, and thirty-four requests received no answer. Silence after a fair request carries a different meaning from silence after no request. The ledger preserves that distinction because fairness depends on documented opportunity.\n\nThe contribution of this article is a new framework for pre-publication readiness in denunciation reporting. The article proceeds from theory to method and then to consequences. The theoretical background joins testimony, credibility, objectivity, and information disorder. The approach defines the composite ledger, its categories, and its arithmetic. The development examines contradiction types, resolution paths, reply deadlines, publication outcomes, and corrections. The conclusion states a readiness rule that students and editors can apply. That rule is deliberately demanding without demanding certainty. Public accusations rarely enjoy mathematical certainty, and democracy cannot wait for it. They can, however, show their work. A dossier that shows its contradictions has already begun to respect its readers, its sources, and even its accused."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Testimony is the ordinary infrastructure of public knowledge. Citizens learn about budgets, meetings, contracts, and payments largely through the words of others. Coady argues that reliance on testimony is central to the economy of knowledge, not a shameful substitute for direct observation [4]. A reporter cannot personally witness every signature or transfer. She must decide whose telling deserves trust, under what conditions, and for which proposition. That decision is rational when it remains answerable to evidence. It becomes credulity when a confident voice settles every question. The contradiction ledger keeps testimony answerable by preserving the points where tellings collide. Collision does not destroy testimony; it locates the need for a further test.\n\nLackey's work on testimony complicates any simple rule about speakers and hearers. A speaker may transmit knowledge even while believing something false, and a hearer may need background reasons before acceptance is justified [5]. For the newsroom, this means that sincerity and accuracy must be scored separately. A frightened clerk may be honest about a meeting yet wrong about its date. A polished spokesperson may be accurate about a date yet evasive about responsibility. The ledger therefore records claim by claim, not person by person. Global labels such as reliable source or liar hide the exact proposition under dispute. Claim-level recording also allows partial trust, which municipal reporting constantly requires. One witness may know the corridor conversation and know nothing about the bank transfer.\n\nCredibility is never distributed in a social vacuum. Fricker shows how identity prejudice can produce a credibility deficit for a speaker who deserves to be believed [6]. In a council scandal, a cleaning worker may be doubted while a suited contractor receives instant deference. A young woman clerk may be interrupted where an older male auditor is quoted at length. The ledger cannot abolish prejudice by formatting alone. It can, however, force the same tests onto every material claim. If a document is demanded from the powerless witness, a document should also be demanded from the powerful one. Equal testing is a modest procedural answer to testimonial injustice. It also improves accuracy, because status is a poor proxy for memory.\n\nObjectivity has long been studied as a set of newsroom routines rather than a state of purity. Tuchman describes objectivity as a strategic ritual through which journalists manage credibility and risk [7]. Attribution, balance, and quotation can protect a story while leaving its central inference untested. A denunciation may quote the accused, quote the accuser, and still mislead through selection. The contradiction ledger adds a routine that rituals of balance cannot replace. It asks whether the quoted claims can all be true together. When they cannot, balance becomes arithmetic theatre. Two opposing quotations do not cancel into truth. They mark a fork where evidence must choose, narrow, or suspend the claim.\n\nVerification practices changed again when social platforms became sources, channels, and rivals. Brandtzaeg and colleagues examine emerging journalistic verification practices concerning social media content [8]. Images, posts, and messages now arrive with timestamps that look precise and contexts that remain obscure. A photograph of a council member beside a contractor proves proximity, not payment. A forwarded audio may preserve a voice while losing the question that prompted it. The ledger treats digital artefacts as testimony with a chain of custody. Who captured it, who forwarded it, what was cropped, and what original file survives? Those questions belong beside the contradiction they are meant to settle. Without them, a screenshot becomes a rumour wearing the costume of a document.\n\nInformation disorder names the wider environment in which denunciations now circulate. Wardle and Derakhshan distinguish misinformation, disinformation, and malinformation by falseness and intent to harm [9]. A true document can still be weaponised through selective timing or misleading caption. A false claim can spread through sincere citizens who believe they are defending the town. The journalist therefore audits more than factual accuracy in isolation. She audits the use to which a fragment will predictably be put. A contradiction disclosed in the article may be stripped away in the share card. Headlines, summaries, and social posts must carry the same caution as the body text. Otherwise the newsroom publishes nuance and distributes certainty.\n\nPhilosophy contributes a distinction between believing, asserting, and accusing. Belief may remain private and tentative while evidence accumulates. Assertion commits the speaker before an audience. Accusation adds moral and legal gravity because it assigns blame to an identifiable person. Each step raises the evidential threshold that responsible speech should meet. A reporter may believe a contractor and still lack grounds to accuse the council member. She may assert that documents conflict without asserting who falsified them. This ladder of speech acts gives editors precise alternatives to publish or suppress. Narrowing a claim is not cowardice when the evidence supports only the narrower sentence. It is fidelity between wording and warrant.\n\nThe right of reply also has an epistemic function beyond politeness. The accused person often controls records, calendars, staff explanations, and the missing half of a sequence. Asking that person is therefore a method of inquiry, not merely a defensive ritual. A refusal to answer can be reported, but it cannot be converted into proof of guilt. Silence may reflect legal advice, contempt, confusion, or a broken email system. The ledger records the request, the deadline, the channel, and the response category. It forbids the lazy inference from no comment to confession. Fairness and accuracy converge here. A genuine opportunity to answer produces either better evidence or a cleaner record of its absence.\n\nArgument quality depends on how evidence is selected, not only on how much is gathered. A dossier can contain many true fragments arranged into a false whole. Dates may be accurate while the implied sequence is impossible. Amounts may be accurate while the budget line is misidentified. Roles may be accurate while authority over the decision belonged elsewhere. The contradiction ledger tests the joints between fragments. It asks whether the payment could precede the approval it supposedly rewarded. It asks whether the person named could sign the document attributed to that office. Such questions belong to hypothesis testing in civic life. They turn a pile of clippings into an argument whose weak points are known.\n\nStudents often imagine that good reporting means finding sources who agree. The theory reviewed here suggests the opposite discipline. Agreement should trigger a search for common origin, shared interest, or repeated error. Disagreement should trigger a search for the record that discriminates between accounts. Neither reaction assumes bad faith. Memory fails, calendars shift, and honest witnesses observe from different doors. The philosophical virtue is calibrated trust under public stakes. Calibrated trust neither worships testimony nor despises it. It gives each claim the test proportionate to the harm of being wrong. That proportionality is the moral centre of the ledger."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a survey of real newsrooms. Ninety-six invented denunciation dossiers were constructed for teaching and arithmetic transparency. Each dossier begins with three named sources and one identifiable council member as the accused official. The sources vary among clerks, contractors, residents, auditors, aides, and documents treated as testimonial artefacts. No dossier describes a real person, municipality, contract, or investigation. The numbers were chosen so that every total can be recomputed by hand. Composite construction is declared here, in the tables, and in the declarations. Its purpose is to test a readiness rule, not to estimate how often real journalists fail. Readers must not quote the percentages as field evidence.\n\nEach dossier received a contradiction ledger with four fields. The first field states the material claim in one sentence. The second field records the conflicting versions without smoothing their differences. The third field names the discriminating test that could separate the versions. The fourth field records the outcome and the wording that survived. UNESCO's handbook for journalism education treats verification and fact-checking as teachable practices within a wider concern for truth and trust [10]. The ledger follows that pedagogical spirit by making each step visible to a student. A hidden intuition cannot be marked, corrected, or improved. A written field can be challenged by an editor before publication. Visibility is therefore both method and safeguard.\n\nMaterial contradictions were classified by their primary type. Date contradictions concern when an act occurred. Amount contradictions concern how much money, material, or time was involved. Identity or role contradictions concern who acted or who held authority. Sequence contradictions concern the order in which acts could have influenced one another. Sixty-one dossiers contained at least one material contradiction. Their primary types were twenty-four date cases, nineteen amount cases, eleven identity or role cases, and seven sequence cases. The four counts sum to sixty-one, as the first table shows. Thirty-five dossiers contained no material contradiction under the narrow definition. Those thirty-five were not automatically approved, because reply opportunity still had to be checked.\n\nResolution paths were recorded for the sixty-one contradictory dossiers. Twenty-seven contradictions were resolved by a primary document. Nine were resolved when a source corrected an earlier statement. Sixteen remained unresolved and the disputed claim was removed. Nine remained unresolved and were published with explicit disclosure of the conflict. The four paths sum to sixty-one dossiers. Resolved cases therefore total thirty-six, while unresolved cases total twenty-five. Removal and disclosure are different editorial acts with different risks. Removal protects the accused from an unsupported claim but may hide a public question. Disclosure preserves the question while warning readers that the answer is unsettled. The ledger requires the editor to choose consciously between them.\n\nFact-checking scholarship shows that verdicts depend on routines for selecting claims and evidence. Graves studies political fact-checking as a practice that remakes journalistic ethics and authority [11]. The present audit borrows that attention to routine while changing the object. Instead of rating a politician's statement after publication, it rates a dossier before accusation. The unit is not a slogan but a claim inside a developing investigation. That shift matters because pre-publication choices are less visible to readers. A removed claim leaves no trace in the published article. A disclosed contradiction leaves a trace that rivals may quote without its caution. Recording both choices allows later review when new documents emerge. The ledger becomes the newsroom's memory of its own restraint.\n\nReply opportunity was coded independently from contradiction resolution. Requests were sent in eighty-eight dossiers and not sent in eight. Among sent requests, fifty-two allowed at least seventy-two hours. Twenty-eight allowed between twenty-four and seventy-one hours. Eight allowed less than twenty-four hours before the editorial decision. These three bands sum to eighty-eight sent requests. Forty-one replies arrived within the stated deadline. Thirteen replies arrived after the deadline, and thirty-four requests received no reply. Those three outcomes also sum to eighty-eight. A late reply was not discarded; it triggered a wording review. The deadline governed planning, not the right to be heard.\n\nBrazilian and French fact-checking research warns that method can become a badge of authority. Joux and Teixeira examine political fact-checking and the risk of an us-against-them journalism [12]. That warning applies to the ledger as well. A completed form can create false confidence if the underlying tests were weak. Editors must therefore inspect the discriminating test, not only its outcome box. A primary document may itself be forged, incomplete, or misread. A source correction may reflect pressure rather than recovered memory. The audit codes the path taken, while the discussion questions its strength. Procedure earns trust only when it remains corrigible. A ledger that cannot be challenged becomes another ritual.\n\nPublication outcomes complete the composite design. Twenty-nine dossiers were published as drafted. Thirty-eight were published after narrowing the claim. Twenty-one were held for further reporting. Eight were abandoned. The four outcomes sum to ninety-six dossiers. Published dossiers therefore total sixty-seven. Six of those sixty-seven later required a correction. Four corrections followed publication as drafted, and two followed narrowed publication. Remedy units were also counted to price the work of care. Extra document checks numbered one hundred forty-two, reply-window extensions thirty-six, claim deletions sixteen, and editor second reads ninety-six. Those units sum to two hundred ninety, a figure the discussion interprets cautiously."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that contradiction was normal, not exceptional. Sixty-one of ninety-six composite dossiers contained a material conflict. That share equals 63.5% of the 96 constructed dossiers, with 61 conflicts against 35 dossiers without material conflict. A newsroom that treats conflict as embarrassment will therefore hide most of its real work, a ritual risk verification research already describes [2]. A newsroom that treats conflict as information gains a map of where to dig. Date contradictions formed the largest primary type, with twenty-four cases. Amount contradictions followed with nineteen cases. Identity or role conflicts numbered eleven, and sequence conflicts numbered seven. The ordering is invented, so it proves nothing about real municipalities. It does show how a ledger converts anxiety into categories that can be assigned, tested, and closed.\n\nDate conflicts deserve special suspicion because they often look harmless. A meeting moved by one week can destroy an alleged motive. A payment dated before an election tells a different story from the same payment after it. Witnesses remember seasons, festivals, and paydays better than calendar squares. Documents carry timestamps that may record printing rather than signing. The discriminating test must therefore ask what event the date actually marks. Creation, approval, delivery, registration, and publication are different moments. Collapsing them creates a contradiction where none exists. It can also erase a contradiction that proves backdating. Precision about the dated act is the first remedy.\n\nAmount conflicts test whether the story concerns theft, waste, error, or scale. A difference between small and large sums changes the moral temperature of an accusation. Sources may quote the contract value, the paid instalment, or the amount after amendments. Each figure can be accurate while answering a different question. The ledger forces the claim to name its denominator and its stage. Was the money authorised, transferred, received, spent, or merely promised? Without that stage, arithmetic becomes rhetoric. Readers deserve the unit, the period, and the document line. An editor who cannot state those three items does not yet have an amount. She has a number looking for a meaning.\n\nIdentity and role conflicts protect against the easiest injustice in local reporting. The person photographed at a site may not be the person who authorised the work. An aide may sign routine papers without the council member's knowledge. A council member may pressure staff without leaving a signature anywhere. Responsibility can be real while the named act belongs to someone else. The ledger separates presence, signature, instruction, benefit, and knowledge. Each verb requires its own evidence. Accusations often smuggle all five verbs inside one dramatic sentence. Unpacking them slows the sentence and improves its truth. It also gives the accused a specific claim to answer.\n\nSequence conflicts are the most philosophical because they concern causation. A benefit after a vote may suggest reward, while the same benefit before a vote may suggest inducement. A complaint filed after publication cannot explain a decision taken before it. Reporters love narrative order, yet chronology is an argument, not a decoration. The ledger draws the timeline before drafting the lead paragraph. Arrows between events must be labelled as documented, inferred, or merely adjacent. Adjacency is the weakest arrow and the most abused. Two events in the same month do not thereby explain each other. A sequence contradiction often reveals that the story has a plot in search of a mechanism.\n\nResolution by primary document occurred in twenty-seven contradictory dossiers. That path feels strongest, and often it is. A bank record, signed minute, or official registry can discriminate between memories. Yet documents have authors, custodians, and incentives too. A minute can be sanitised after a controversial meeting. A registry entry can copy an earlier error with bureaucratic confidence. The ledger therefore asks for provenance beside content. Who created the document, when, from what inputs, and who could alter it? A document that answers those questions earns more trust. A document that arrives as an anonymous screenshot earns a further test.\n\nSource correction resolved nine contradictions in the composite set. A witness who revises a date after seeing a calendar may be recovering accuracy. A witness who revises after a threatening phone call may be surrendering. The ledger records what prompted the correction. New evidence, refreshed memory, fear, loyalty, and payment point in different directions. Editors should preserve the original statement in the file. Deleting it destroys the history of the claim. Readers need not see every abandoned version in print. The newsroom, however, must know that the version changed. Correction without memory becomes another form of smoothing.\n\nSixteen unresolved contradictions led to removal of the disputed claim. Removal is the cleanest protection against unsupported accusation. It can also become quiet censorship when the claim concerns powerful people. The difference lies in whether reporting continues after removal. A held claim with an assigned test remains alive. A deleted claim with no owner disappears from institutional memory. The ledger therefore pairs removal with a revisit date. It also records whether the remaining article still implies the removed claim. Implication can accuse without asserting, which is worse than honest disclosure. Headlines and photographs must be audited for that residue.\n\nNine unresolved contradictions were published with explicit disclosure. Disclosure respects readers by showing the fork in the evidence, in line with transparency as a journalistic discipline [3]. It also risks laundering a rumour through professional formatting. The sentence we could not confirm can still plant the suspicion it pretends to bracket. Disclosure is justified only when the conflict itself is newsworthy. Contradictory official records may reveal administrative chaos worth reporting. A lone anonymous claim against a documented denial rarely deserves that stage. The ledger asks what public decision improves because readers know the conflict. If no decision improves, disclosure may be curiosity dressed as transparency. Restraint remains a journalistic virtue.\n\nReply opportunity separated fair silence from manufactured silence. Eight dossiers never received a reply request before the decision. Those eight cannot claim that the official declined to comment. Among eighty-eight sent requests, forty-one answers arrived on time. Thirteen arrived late and still deserved reading before any update. Thirty-four received no answer after a documented request. Only that last group supports a careful no-response sentence. Even then, the sentence must state the deadline and channel. Readers can then judge whether the opportunity was genuine. A vague attempt to contact hides more than it reveals.\n\nDeadline length changed the meaning of the request. Fifty-two requests allowed at least seventy-two hours. The middle band, from 24 to 71 hours, covered 28 requests. Only 8 requests allowed less than 24 hours. A complex contract accusation cannot be answered responsibly overnight. Staff must locate files, consult records, and sometimes seek legal advice. A short deadline may be justified by imminent harm or a vote the next morning. It is not justified merely by a rival outlet's rumoured publication. Competition explains haste without excusing it. The ledger requires the urgency reason to be written beside the deadline. Future editors can then see whether speed served citizens or vanity.\n\nPublication outcomes show narrowing as the most common responsible act. Twenty-nine dossiers appeared as drafted, while thirty-eight appeared after narrowing. Twenty-one were held and eight were abandoned. Narrowing is sometimes misread as failure by reporters who equate impact with maximal accusation. In this audit, narrowing means the wording finally matched the warrant. A claim about a meeting survived while a claim about a bribe was removed. A document conflict was reported while motive remained unasserted. Such articles may look less explosive and serve citizens better. They also leave room for follow-up when stronger evidence arrives. Credibility compounds across stories, unlike a single day's outrage.\n\nCorrections appeared in 6 of 67 published dossiers, a feedback loop fact-checking routines are meant to create [11]. That rate equals nine percent of published cases in the composite set. Four corrections followed publication as drafted. Two followed narrowed publication. The invented numbers cannot prove that narrowing prevents error in real newsrooms. They illustrate the bookkeeping needed to learn whether it does. A newsroom without a ledger cannot connect correction to pre-publication choice. It remembers embarrassment but not the decision that produced it. The ledger turns correction into feedback rather than shame. Feedback is how a discipline improves instead of merely apologising.\n\nRemedy units price the labour that caution requires. Extra document checks numbered one hundred forty-two. Reply-window extensions numbered thirty-six. Claim deletions numbered sixteen, matching the unresolved removals. Editor second reads numbered ninety-six, one for every dossier. The total reaches 290 units, from 142 document checks, 36 extensions, 16 deletions, and 96 second reads. Units are not money, hours, or moral worth. They prevent the false claim that care is free. A small newsroom must budget checking time as seriously as travel time. If care is unfunded, deadlines will quietly abolish it. The audit makes that abolition visible before readers pay for it.\n\nAnonymous sources require one additional line in the ledger. Anonymity may protect a clerk from dismissal or a resident from retaliation. It also removes a public check on motive, proximity, and past reliability. The editor must therefore record why anonymity was granted and what substitute test replaced public identification. A document, a second witness, or a verifiable detail can carry part of that burden. Anonymous testimony should rarely carry the most damaging verb alone. When it does, the published wording must shrink to what independent evidence supports. Protecting a source and protecting readers are compatible duties. Both fail when anonymity becomes a shortcut around contradiction.\n\nThe readiness rule emerging from these results has three gates. First, every material contradiction must have a recorded outcome. Second, the accused official must receive specific claims and a defensible deadline, unless documented urgency overrides it. Third, the published wording must match the strongest surviving claim, including headline and share text. A dossier failing any gate may still become a narrower article. It may report a document conflict, a refusal to answer, or a question under investigation. It may not borrow the language of proven corruption. That distinction protects both democratic scrutiny and individual reputation. It also teaches students that ethics is a form of precision."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A denunciation is ready to publish when its contradictions have been faced, not when its sources merely agree. Agreement can be borrowed, coached, or mistaken in chorus. Contradiction, handled openly, shows where evidence was tested. The composite ledger found material conflict in sixty-one of ninety-six invented dossiers. Thirty-six conflicts were resolved, sixteen claims were removed, and nine conflicts were disclosed. Reply requests reached eighty-eight dossiers, while eight received none. Sixty-seven dossiers were published, and six later required correction. These figures are teaching constructions, not measurements of real journalism. Their value lies in the decisions they force editors to name.\n\nThe philosophical lesson concerns calibrated trust. Testimony deserves neither worship nor contempt [4]. Credibility must be protected from prejudice through equal testing [6]. Objectivity must exceed ritual balance and confront incompatible claims [7]. Verification must survive speed, screenshots, and competitive panic [3]. A ledger joins those lessons into one humble artefact. It is a table, a timeline, a deadline record, and a promise to revisit. Humility is appropriate because every gate can still fail. Documents can deceive, witnesses can coordinate, and officials can answer with polished falsehood. The audit reduces avoidable error; it does not manufacture certainty.\n\nFor students, the exercise is immediately usable in a classroom. Give each group three conflicting accounts of one municipal decision. Require a ledger before any headline is written. Mark the discriminating test, the reply request, and the surviving sentence. Reward narrowing when the evidence demands it. That reward reverses the usual incentive toward maximal drama. It teaches that a smaller true claim outranks a larger unsupported one. Citizens need accusations they can trust more than accusations they can share. Trust is built when a newsroom shows restraint under pressure. Restraint, recorded and explained, becomes a public credential.\n\nFor editors, the rule is equally direct. No material contradiction leaves the file without an outcome. No accused official is described as silent without a documented opportunity to answer. No headline asserts more than the ledger survived. Those three sentences fit on a newsroom wall. Their difficulty lies in obeying them when a rival is circling. That is precisely when they matter most. A correction after a reckless accusation rarely catches the original charge. A delayed article with a discriminating document often changes the town. Speed is a value, but it is not the supreme value. Accuracy under accusation is the value that makes speed worth having.\n\nThe council member in the composite scene remains unnamed because the scene is invented. Real officials deserve the same procedural care that the invented one received. Real citizens deserve reporting brave enough to ask hard questions. Bravery and care are not opponents in this account. Care is what allows bravery to survive scrutiny, lawsuits, and the morning after publication. A journalist who crosses three sources should also cross their contradictions. Only then does the denunciation earn its public voice. The ledger closes, the deadline passes, and the article may finally speak. It speaks more quietly than rumour, and for that reason it can be believed.\n\nOne final caution keeps the proposal honest. A ledger can be completed lazily, gamed by a determined reporter, or ignored by an editor chasing traffic. No form abolishes character, incentives, or institutional courage. The form only makes evasion harder to hide from colleagues and from the future. That modest function is enough to justify its cost. Public knowledge improves through modest, repeatable acts of care. The contradiction ledger is one such act, performed before the accusation rather than after the damage. Its discipline belongs wherever testimony, power, and reputation meet in print."
+    }
+  ],
+  "slug": "denunciation-dossier-contradiction-ledger-right-of-reply-deadline-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Material contradictions and resolution paths in the composite denunciation ledger.",
+      "rows": [
+        [
+          "Category",
+          "Calculation",
+          "Cases",
+          "Reading"
+        ],
+        [
+          "Date contradiction",
+          "primary type",
+          "24",
+          "Largest group"
+        ],
+        [
+          "Amount contradiction",
+          "primary type",
+          "19",
+          "Stage must be named"
+        ],
+        [
+          "Identity or role contradiction",
+          "primary type",
+          "11",
+          "Verbs separated"
+        ],
+        [
+          "Sequence contradiction",
+          "primary type",
+          "7",
+          "Causation tested"
+        ],
+        [
+          "All material contradictions",
+          "24 + 19 + 11 + 7",
+          "61",
+          "63.5% of 96"
+        ],
+        [
+          "Resolved by primary document",
+          "path",
+          "27",
+          "Provenance checked"
+        ],
+        [
+          "Resolved by source correction",
+          "path",
+          "9",
+          "Prompt recorded"
+        ],
+        [
+          "Unresolved, claim removed",
+          "path",
+          "16",
+          "Revisit required"
+        ],
+        [
+          "Unresolved, disclosed",
+          "path",
+          "9",
+          "Conflict newsworthy"
+        ],
+        [
+          "All resolution paths",
+          "27 + 9 + 16 + 9",
+          "61",
+          "Ledger closed"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real journalist, council member, source, municipality, or newsroom is described."
+    },
+    {
+      "caption": "Reply opportunity, publication outcomes, corrections, and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Reply request sent",
+          "52 + 28 + 8",
+          "88 dossiers",
+          "91.7% of 96"
+        ],
+        [
+          "Reply within deadline",
+          "of 88 sent",
+          "41 dossiers",
+          "46.6% of sent"
+        ],
+        [
+          "Late reply",
+          "of 88 sent",
+          "13 dossiers",
+          "Still read"
+        ],
+        [
+          "No reply after request",
+          "of 88 sent",
+          "34 dossiers",
+          "Fair silence"
+        ],
+        [
+          "Published as drafted",
+          "outcome",
+          "29 dossiers",
+          "Wording survived"
+        ],
+        [
+          "Published narrowed",
+          "outcome",
+          "38 dossiers",
+          "Warrant matched"
+        ],
+        [
+          "Held or abandoned",
+          "21 + 8",
+          "29 dossiers",
+          "Not published"
+        ],
+        [
+          "Corrections after publication",
+          "6 of 67",
+          "9.0%",
+          "Feedback recorded"
+        ],
+        [
+          "Remedy bundle total",
+          "142 + 36 + 16 + 96",
+          "290 units",
+          "Care has a cost"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real journalist, council member, source, municipality, or newsroom is described."
+    }
+  ],
+  "title": "Three Sources, One Contradiction: Auditing a Denunciation Dossier and the Right-of-Reply Deadline"
+}

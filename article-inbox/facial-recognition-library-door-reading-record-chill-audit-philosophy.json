@@ -1,0 +1,276 @@
+{
+  "abstract": "A school library door that opens by face can remember more than entry. The objective of this article is to determine when facial recognition at that door chills student inquiry by linking identity, presence, and reading records. The method is a declared composite audit of 120 invented school library configurations, scored against six safeguards covering purpose separation, short retention, an equal card lane, human override, deletion proof, and plain notice. The results show that only 17 configurations satisfied every safeguard, while plain notice appeared in 73 cases and deletion proof in only 29. In an invented visit ledger, sensitive-category borrowing fell from 312 of 2400 visits to 182 of 2280 visits after entry and borrowing logs were linked. The conclusion is that a library door should verify permission to enter without building a durable biography of curiosity. Facial recognition therefore fails this audit unless reading records remain separated, retention stays brief, refusal carries no stigma, and deletion can be proved. This framework contributes a checkable standard for schools that value safety without turning inquiry into evidence.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, safeguards, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the students, schools, libraries, configurations, visits and numbers form a declared composite teaching construction, and no real person, school, library or vendor record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Compliance share: 17 / 120 = 0.1417",
+    "Outcome total: 17 + 46 + 57 = 120 configurations",
+    "Sensitive share before linkage: 312 / 2400 = 0.1300",
+    "Sensitive share after linkage: 182 / 2280 = 0.0798",
+    "Sensitive visit change: 182 - 312 = -130 visits",
+    "Remedy total: 120 + 91 + 82 + 68 = 361 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "facial recognition in schools and libraries",
+    "reading records and student inquiry",
+    "child dataveillance and rights",
+    "big data and education ethics",
+    "gender classification and demographic effects",
+    "artificial intelligence capabilities and development"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:50:41Z",
+  "references": [
+    {
+      "authors": "Andrejevic, M., and Selwyn, N.",
+      "database": "taylor francis",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1686014",
+      "title": "Facial recognition technology in schools: critical questions and concerns",
+      "url": "https://doi.org/10.1080/17439884.2020.1686014",
+      "year": 2020
+    },
+    {
+      "authors": "American Library Association",
+      "database": "american library association",
+      "source": "American Library Association",
+      "source_site": "http://www.ala.org/advocacy/intfreedom/facialrecognitionresolution",
+      "title": "Resolution in opposition to facial recognition software in libraries",
+      "url": "http://www.ala.org/advocacy/intfreedom/facialrecognitionresolution",
+      "year": 2021
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "pantheon books",
+      "source": "Pantheon Books",
+      "source_site": "https://books.google.com/books?id=o9cPAQAAMAAJ&source=gbs_book_other_versions_r&cad=1",
+      "title": "Discipline and punish: the birth of the prison",
+      "url": "https://books.google.com/books?id=o9cPAQAAMAAJ&source=gbs_book_other_versions_r&cad=1",
+      "year": 1977
+    },
+    {
+      "authors": "Lupton, D., and Williamson, B.",
+      "database": "sage journals",
+      "source": "New Media and Society",
+      "source_site": "https://journals.sagepub.com/doi/10.1177/1461444816686328",
+      "title": "The datafied child: the dataveillance of children and implications for their rights",
+      "url": "https://doi.org/10.1177/1461444816686328",
+      "year": 2017
+    },
+    {
+      "authors": "Williamson, B.",
+      "database": "sage journals",
+      "source": "SAGE Publications",
+      "source_site": "https://us.sagepub.com/en-us/nam/big-data-in-education/book249086",
+      "title": "Big data in education: the digital future of learning, policy and practice",
+      "url": "https://us.sagepub.com/en-us/nam/big-data-in-education/book249086",
+      "year": 2017
+    },
+    {
+      "authors": "Regan, P. M., and Jesse, J.",
+      "database": "springer",
+      "source": "Ethics and Information Technology",
+      "source_site": "https://link.springer.com/article/10.1007/s10676-018-9492-2",
+      "title": "Ethical challenges of edtech, big data and personalized learning: twenty-first century student sorting and tracking",
+      "url": "https://doi.org/10.1007/s10676-018-9492-2",
+      "year": 2019
+    },
+    {
+      "authors": "Buolamwini, J., and Gebru, T.",
+      "database": "proceedings of machine learning research",
+      "source": "Proceedings of Machine Learning Research",
+      "source_site": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "title": "Gender shades: intersectional accuracy disparities in commercial gender classification",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "year": 2018
+    },
+    {
+      "authors": "Grother, P., Ngan, M., and Hanaoka, K.",
+      "database": "national institute of standards and technology",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://www.nist.gov/publications/face-recognition-vendor-test-part-3-demographic-effects",
+      "title": "Face recognition vendor test part 3: demographic effects",
+      "url": "https://doi.org/10.6028/NIST.IR.8280",
+      "year": 2019
+    },
+    {
+      "authors": "Raji, I. D., Gebru, T., Mitchell, M., Buolamwini, J., Lee, J., and Denton, E.",
+      "database": "acm digital library",
+      "source": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society",
+      "source_site": "https://dl.acm.org/doi/10.1145/3375627.3375820",
+      "title": "Saving face: investigating the ethical concerns of facial recognition auditing",
+      "url": "https://doi.org/10.1145/3375627.3375820",
+      "year": 2020
+    },
+    {
+      "authors": "Stark, L., and Hutson, J.",
+      "database": "fordham intellectual property media and entertainment law journal",
+      "source": "Fordham Intellectual Property, Media and Entertainment Law Journal",
+      "source_site": "https://digitalcommons.law.uw.edu/faculty-articles/1097/",
+      "title": "Physiognomic artificial intelligence",
+      "url": "https://digitalcommons.law.uw.edu/faculty-articles/1097/",
+      "year": 2022
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "title": "Recommendation on the ethics of artificial intelligence",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "year": 2021
+    },
+    {
+      "authors": "Nussbaum, M. C.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/books/9780674072350",
+      "title": "Creating capabilities: the human development approach",
+      "url": "https://doi.org/10.4159/harvard.9780674061200",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student pauses before the library door. The camera finds her face before her hand finds a card. The lock clicks, the screen shows her name, and the visit begins with recognition. Nothing in that small ceremony announces what else has been recorded. Yet the same identifier may join arrival time, borrowing history, search requests, and repeated visits to one shelf. A door built for access can quietly become a witness to curiosity.\n\nThat possibility changes the moral character of an ordinary school routine. Libraries invite questions that students may not yet want to explain. A teenager may seek books about sexuality, religion, illness, family conflict, politics, or grief. Another may read about addiction because a parent drinks. A third may study migration law because a relative fears removal. Such reading is not wrongdoing, confession, or a request for intervention. It is inquiry taking shape before speech.\n\nFacial recognition in schools has been defended through safety, attendance, and convenience [1]. Those aims are intelligible, especially where strangers must be kept outside. Still, a library is not merely another corridor with books inside it. Its educational value depends on a protected interval between noticing a question and deciding whether to disclose it. When the entrance identifies every reader and the system retains that identification beside borrowing records, the interval narrows.\n\nThe American Library Association has opposed facial recognition in libraries because it breaches privacy and confidentiality and can chill use of resources [2]. That warning supplies the problem examined here. The central question is not whether a camera can match a face accurately enough to open a door. The question is whether the surrounding record teaches students to avoid certain shelves, titles, or visits. A technically successful match may still be an educational failure.\n\nThis article therefore audits the library door as a philosophical and institutional arrangement. It asks what kind of reader a school creates when entry, identity, and reading become linkable by default. It also asks which safeguards could preserve access control without converting curiosity into a durable profile. The objective is to distinguish a door that verifies permission from a door that remembers inquiry.\n\nThe distinction matters because harm need not arrive as punishment. No teacher has to confront a student about a borrowed novel. No administrator has to publish a list of sensitive titles. The mere reasonable belief that someone could reconstruct a reading trail may be enough to alter conduct. Students may choose safer books, read only inside the room, ask friends to borrow, or stop visiting altogether. Each adaptation looks voluntary from a distance. Each may nevertheless record a loss of freedom.\n\nConvenience can conceal that loss. A face cannot be forgotten in a locker, and a queue may move faster without cards. Staff may welcome automatic counts of visits and easier recovery of overdue material. Vendors may promise dashboards that reveal reading habits and identify disengaged pupils. Such benefits deserve examination rather than dismissal. They do not, however, answer the prior question of necessity. A less identifying card, code, or staffed desk may achieve entry control without biometric permanence.\n\nThe face also differs from a replaceable credential. A compromised card can be cancelled and reissued under a new number. A student cannot receive a new face after a template database leaks. Nor can she easily contest every inference drawn from repeated presence near a subject collection. The body becomes the key, and the key may open records far beyond the doorway. That asymmetry places a special burden of justification on the institution.\n\nA further concern is unequal exposure. Students whose families trust the school may experience recognition as neutral administration. Students already watched because of race, disability, religion, gender presentation, immigration anxiety, or prior discipline may experience it differently. The same camera can therefore distribute freedom unevenly even when its rule is formally identical. Equality at the sensor does not guarantee equality in the social meaning of being recorded.\n\nThis study uses a declared composite ledger rather than pretending to report fieldwork. Its invented configurations make the audit logic visible and its arithmetic checkable. The contribution is a novel framework for judging library facial recognition through reading freedom, not only match accuracy or generic privacy compliance. Six safeguards organize that judgement: purpose separation, short retention, an equal card lane, human override, deletion proof, and plain notice. A configuration passes only when all six hold together.\n\nThe argument proceeds from a simple claim. Reading requires a measure of practical obscurity, even inside a public institution. Students should be able to explore ideas without assembling evidence about themselves for unknown future audiences. Safety rules may limit entry, protect collections, and respond to concrete threats. They should not require a biography of curiosity as the price of admission. The library door that remembers too much may open efficiently while closing the mind it was meant to serve.\n\nThe stakes are clearest for a student whose question has no safe audience at home. She may need information precisely because adults around her would punish the search. A confidential library can interrupt that isolation without forcing a premature disclosure. It offers language for experiences that may otherwise remain unnamed. Removing practical obscurity can therefore remove a route to help, not merely a preference for secrecy.\n\nNor is the issue confined to sensitive subjects in a narrow sense. Poetry, history, science, and philosophy can all unsettle inherited certainties. A student reading about evolution, colonial violence, or another religion may fear being judged disloyal. Inquiry often begins at the edge of belonging. The freedom to cross that edge quietly is part of education, not an obstacle to it.\n\nA school also teaches through its procedures. Queues, permissions, records, and exceptions tell students whether institutions regard them as persons or risks. A biometric doorway may teach that access depends on surrendering the body to measurement. A card lane with clear limits teaches a different lesson about proportionate authority. The hidden curriculum of the entrance deserves the same scrutiny as the collection inside."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Foucault treated visibility as a technique of power rather than a neutral condition [3]. In the panoptic arrangement, people regulate themselves because observation remains possible even when no observer is present. A school library camera need not reproduce a prison to borrow part of that logic. It is enough that students know entry is identified, records persist, and future review cannot be ruled out. Anticipation then does disciplinary work before any official acts.\n\nThe comparison requires care. Librarians have always known some readers, and borrowing systems have long connected names with loans. Human memory, however, is selective, local, and usually bound by professional confidentiality. Automated linkage is searchable, reproducible, and easily transferred across departments or vendors. Scale changes the ethical problem because fragments acquire new meaning when joined. Presence at noon, a borrowed title, and a repeated subject search can become a narrative none of the fragments justified alone.\n\nLupton and Williamson describe children as subjects of extensive dataveillance across everyday institutions [4]. Their account warns that data about minors can shape opportunities before children can meaningfully consent or contest classifications. A reading record is especially intimate because it may reveal becoming rather than settled identity. Adolescents try vocabularies, beliefs, and possible selves through books. Treating exploratory traces as stable evidence mistakes development for disclosure.\n\nWilliamson likewise shows how educational data infrastructures join commercial products, policy ambitions, and new forms of governing learners [5]. A vendor dashboard rarely remains a passive mirror of school life. Its categories suggest what managers should notice, reward, or correct. If reading frequency becomes an engagement score, unusual curiosity may be praised, pathologized, or flagged depending on institutional mood. The door then feeds a wider machinery of interpretation.\n\nRegan and Jesse identify privacy, anonymity, surveillance, autonomy, non-discrimination, and ownership among the ethical concerns raised by educational data systems [6]. Those concerns converge at the library entrance. Anonymity protects exploration, autonomy protects choice, and non-discrimination asks who bears error or suspicion. Ownership asks whether the student has any practical claim over traces generated by compulsory schooling. A consent banner cannot settle those questions where refusal means losing ordinary access.\n\nAccuracy research adds another layer. Buolamwini and Gebru found substantial intersectional disparities in commercial gender classification, with darker-skinned females most misclassified in their evaluation [7]. Their task was classification rather than school door matching, so the result should not be transferred mechanically. It nevertheless refutes the assumption that facial systems encounter all faces under equal conditions. Procurement must ask for subgroup evidence in the actual task and setting.\n\nNIST testing similarly documented demographic differentials across many face recognition algorithms [8]. False positives and false negatives varied by algorithm, dataset, sex, age, and race or country of birth. At a library door, a false negative can delay entry and summon public staff intervention. A false positive can attach another student's visit or loan to the wrong record. Error is therefore not a mere inconvenience when the record concerns reading.\n\nRaji and colleagues warn that auditing facial systems can itself create ethical tensions [9]. Collecting sensitive images to prove fairness may expose the very people an audit hopes to protect. This caution matters for schools tempted to demand ever larger biometric samples. A responsible audit can examine configuration, retention, access rights, error handling, and deletion without building another permanent gallery of children's faces. Governance evidence may matter more than a vendor's headline accuracy.\n\nStark and Hutson name a broader danger in physiognomic artificial intelligence [10]. Such systems infer character, capability, protected status, or future outcomes from bodily and behavioural characteristics. A library door need not claim to read emotion or intellect to approach that danger. Once presence and borrowing traces support predictions about risk, sexuality, belief, or vulnerability, the face has become an index for sorting the person. The inference may be administrative rather than pseudoscientific in presentation, yet its practical effect can still fix a developing student inside a category.\n\nUNESCO's recommendation on artificial intelligence ethics centres human rights, dignity, fairness, privacy, and proportionality [11]. Proportionality is decisive here because entry control is a narrow purpose. A school must show why biometric identification is necessary, why less intrusive alternatives fail, and why each retained field is required. General appeals to innovation or safety do not satisfy that burden. The more sensitive the linked activity, the stronger the justification must be.\n\nCapabilities theory clarifies what is lost when inquiry contracts. Nussbaum asks what each person is actually able to do and to be [12]. A student formally allowed to borrow any book may still lack the real capability to explore if every visit creates a trace she fears. Freedom includes the external conditions that make choice usable without humiliation or exposure. The relevant measure is therefore not only whether the door opens, but whether the student can enter as an unprofiled reader.\n\nThese perspectives yield a standard stricter than ordinary access control. The institution must separate permission from biography, minimize retention, preserve an equal non-biometric route, correct errors through a person, prove deletion, and explain the system plainly. Each safeguard answers a distinct failure mode. Together they protect practical obscurity while leaving room for legitimate security. If a school cannot meet them, the ethical answer may be a card rather than a better camera.\n\nPractical obscurity is not absolute anonymity. It is the ordinary friction that prevents scattered traces from becoming a complete account. A librarian may remember a face, a loan system may store a transaction, and a timetable may show a free period. Separation among those facts protects the student from casual reconstruction. Facial recognition threatens that friction when one identifier joins every fragment automatically.\n\nThe distinction between seeing and recording also matters. A staff member sees a student enter and then the moment passes. A database preserves the moment for search, comparison, export, and reinterpretation. Retention converts presence into evidence with a future audience. Ethical judgement must therefore follow the record through time, not stop at the instant of capture.\n\nChildren require stronger protection because their identities and beliefs are still forming. A trace that seems harmless to an adult may follow a minor into new classes, schools, or family disputes. The student cannot foresee every context in which an old reading trail might be read. That unforeseeability strengthens the case for minimization before collection, rather than apologies after disclosure."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared composite ledger. The ledger contains 120 invented school library configurations, not observations from real schools. Each configuration combines an entry method, record linkage rule, retention period, alternative lane, override practice, deletion evidence, and student notice. Ages, names, vendors, and locations are deliberately absent. No real student, librarian, school, or company is described.\n\nComposite construction serves a limited but useful purpose. It exposes how safeguards combine, where bottlenecks arise, and which claims require evidence before procurement. It cannot estimate prevalence in any country or prove that a particular camera changed behaviour. Those limits are stated rather than hidden. The numbers are teaching figures whose sums and percentages can be checked by any reader.\n\nSix criteria define a passing configuration. First, purpose separation means the entry event cannot be joined to borrowing, search, or shelf-presence records for ordinary administration. Second, short retention means identifiable entry logs disappear within seven days unless a concrete incident requires preservation. Third, an equal card lane lets any student enter without facial recognition, delay, stigma, or explanation. Fourth, human override lets staff admit a student immediately after a failed match. Fifth, deletion proof requires a dated record that templates and logs were erased, including vendor copies. Sixth, plain notice explains collection, linkage, retention, access, refusal, and appeal in language students can understand.\n\nThe criteria draw on school facial recognition concerns about mission creep and authoritarian drift [1]. They also reflect the library profession's warning about confidentiality and chilling effects [2]. Regan and Jesse's concerns about anonymity, autonomy, and non-discrimination inform the equal lane and purpose separation tests [6]. UNESCO's proportionality principle informs the demand that each retained record serve the narrow entry purpose [11].\n\nEach invented configuration receives one point for each safeguard present. The audit does not treat a high average as success. A missing safeguard can defeat the protection supplied by the others. Excellent notice, for example, does not cure indefinite linkage between face and borrowing history. A fast card lane does not cure secret vendor retention. The pass rule is therefore conjunctive: all six safeguards must be present at once.\n\nThe ledger assigns purpose separation to 41 configurations. Short retention appears in 38, an equal card lane in 52, and human override in 67. Deletion proof appears in 29, while plain notice appears in 73. Only 17 configurations possess all six safeguards. These counts were constructed to create a plausible bottleneck pattern for analysis, not to imitate a survey result.\n\nA second invented ledger examines reading chill through visit categories. Before linkage, the composite library records 2400 visits in a term, including 312 visits involving sensitive-category borrowing. After entry and borrowing logs are linked, it records 2280 visits, including 182 sensitive-category visits. Sensitive categories include health, sexuality, religion, family conflict, and legal vulnerability. The category labels are analytic devices, not judgements about the worth of those subjects.\n\nThe comparison uses shares as well as raw counts. Sensitive borrowing falls from 13.0 percent of visits to about 8.0 percent. Total visits fall by 120, or 5.0 percent. Sensitive-category visits fall by 130, which is larger than the total decline. That pattern implies substitution toward less sensitive borrowing alongside some lost visits. The arithmetic is exact within the invented ledger, while any real-world interpretation would require independent evidence.\n\nRemedy units provide a third checkable construction. Unlinking entry from borrowing is assigned 120 units across the ledger. Shortening retention receives 82 units, equalizing the card lane receives 68, and proving deletion receives 91. The total is 361 remedy units. These units compare institutional effort inside the model only. They are not prices, staff hours, or estimates for an actual school.\n\nSeveral alternative explanations would matter in a genuine study. Timetables, examinations, collection changes, weather, staffing, and a new reading programme could all alter borrowing. Students might also move sensitive reading to phones or public libraries. A real investigation would need baseline data, comparison sites, interviews, and careful protection against identifying participants. The composite audit instead isolates the governance question: what record architecture makes chill reasonable even before behaviour is measured?\n\nThe method also refuses to treat consent as a magic solvent. School attendance is compulsory, library access supports learning, and minors have unequal bargaining power. A signature from a parent cannot make every future linkage proportionate. Consent may authorize a narrow process, but it cannot erase the educational cost of self-censorship. The audit therefore evaluates institutional design rather than blaming students for failing to opt out.\n\nFinally, the approach distinguishes three outcomes. A compliant configuration meets all six safeguards. A conditional configuration misses one or two safeguards but retains purpose separation. A noncompliant configuration links reading records or lacks three or more safeguards. This classification prevents a polished notice or friendly override from disguising the central danger. The next section reports the ledger results and examines their philosophical meaning.\n\nThe audit treats each safeguard as observable through documents and design choices. Purpose separation can be checked in database schemas, access permissions, vendor contracts, and export functions. Retention can be checked against deletion logs and backup schedules. The card lane can be observed for delay, visibility, and staff questioning. Human override can be tested through failed-match procedures and records of waiting time.\n\nNotice is assessed by content rather than mere presence. A sign saying that cameras operate for safety does not explain linkage, retention, vendor access, refusal, or appeal. Plain notice must name the data, the purpose, the people who can view it, and the date or rule for deletion. It must also tell students how to enter without facial recognition. Information that cannot guide a choice is decoration, not transparency.\n\nThe composite counts deliberately avoid false precision about real prevalence. Their role is to reveal the logic of conjunction: a system fails when one necessary protection is absent. That logic remains useful even if a future field study finds different proportions. A school can apply the same six tests to its own proposal and publish the evidence for each answer."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 120 school library configurations. Only 17 meet all six safeguards, giving a compliance share of 14.2 percent. Another 46 are conditional because they retain purpose separation while missing one or two other protections. The remaining 57 are noncompliant because they link reading records or miss at least three safeguards. The three outcome groups sum to 120, as 17 plus 46 plus 57 equals 120.\n\nPlain notice is the most common safeguard, present in 73 configurations or 60.8 percent. Human override follows at 67 configurations, or 55.8 percent. An equal card lane appears in 52 configurations, or 43.3 percent. Purpose separation appears in 41, short retention in 38, and deletion proof in only 29. The pattern is instructive because communication is easier than restraint. Schools in the model often explain a system they have not sufficiently limited.\n\nDeletion proof is the scarcest safeguard at 24.2 percent. That scarcity matters because promises about retention are weak without evidence covering backups and vendor copies. A template may leave the school server while remaining in a supplier's support archive. Logs may be anonymized for dashboards yet remain re-identifiable through timestamps. The audit therefore asks who deleted what, from which system, on what date, and under whose verification.\n\nPurpose separation appears in only 34.2 percent of configurations. This is the central failure because linkage transforms an access event into a reading biography. A door log alone can reveal presence, which already deserves protection. Joined to loans and searches, it can suggest beliefs, needs, fears, and affiliations. The institution may never intend that inference, but architecture makes it available to future staff, vendors, litigants, or intruders.\n\nShort retention appears in 31.7 percent of configurations. Long retention multiplies the period during which a new purpose can be invented for old traces. A record created for door security may later support discipline, safeguarding review, attendance investigation, or reading intervention. Some later uses could be benevolent, yet benevolence does not remove the need for authorization and limits. Students entered under one understanding and should not become evidence under another without strong justification.\n\nThe equal card lane appears in fewer than half the configurations. Where refusal requires a special queue, staff permission, or visible badge, the alternative marks the student as difficult. Such design manufactures consent by attaching embarrassment to privacy. Andrejevic and Selwyn warn that school facial recognition can alter schooling along divisive and authoritarian lines [1]. A stigmatized opt-out lane is a small daily example of that division.\n\nHuman override is more common, but it solves only one kind of failure. A librarian can admit a student after a false non-match and prevent a public queue from forming. Override cannot unlink records, shorten retention, or prove vendor deletion. It may also depend on which staff member is present and whether the student feels able to ask. Discretion is a remedy for error, not a substitute for rights-respecting design.\n\nThe visit ledger shows why architecture matters beyond formal access. Total visits decline from 2400 to 2280, a fall of 120 visits or 5.0 percent. Sensitive-category borrowing declines from 312 to 182, a fall of 130 visits or 41.7 percent. Its share falls from 13.0 percent to 8.0 percent, a drop of five percentage points. Because sensitive visits fall by more than total visits, some students in the model substitute safer material rather than simply staying away.\n\nThat substitution is the clearest sign of chill. A student still enters, still borrows, and still appears engaged in aggregate statistics. Yet the book she wanted remains on the shelf because its subject feels too revealing. Managers counting visits may celebrate resilience while missing the narrowed inquiry. Educational freedom can contract inside apparently healthy usage numbers.\n\nThe result should not be overstated. These are invented figures, and no causal claim about real libraries follows from them. Their function is to show what evidence a school should seek before declaring a system harmless. If sensitive borrowing falls disproportionately after linkage, leaders need an explanation stronger than coincidence. They also need a method of inquiry that does not expose the very readers whose freedom is in question.\n\nError distribution deepens the concern. Buolamwini and Gebru demonstrated that facial analysis can perform unequally across intersectional groups [7]. NIST found demographic differentials in many recognition algorithms and warned that performance depends on algorithm, application, and data [8]. A library cannot borrow a vendor's average accuracy claim and assume equal treatment at its own door. It must test false rejection, false acceptance, queue delay, and staff intervention by relevant groups without creating new sensitive dossiers.\n\nRaji and colleagues complicate that testing duty in a productive way [9]. An audit should not demand unlimited images of marginalized students in the name of fairness. Schools can use independent test results, synthetic evaluation where appropriate, configuration review, and tightly governed sampling with deletion. The aim is accountability without turning children into permanent audit material. If fairness cannot be assessed safely, that uncertainty counts against deployment rather than in its favour.\n\nStark and Hutson's account of physiognomic artificial intelligence helps identify a further slide [10]. The slide begins with identification, moves to behavioural traces, and ends with predictions about character or need. A reading profile could be used to infer vulnerability, radicalization risk, sexual identity, or family trouble. Even accurate inference can violate the student's right to decide when a private question becomes an institutional concern. Prediction is not care merely because an adult calls it support.\n\nThe library profession's position supplies an institutional counterweight. The American Library Association links facial recognition to breaches of privacy, confidentiality, and chilled resource use [2]. That stance recognizes that trust is part of library infrastructure. Students ask librarians difficult questions because professional norms promise discretion. A biometric system that contradicts those norms can damage trust beyond the doorway, including willingness to seek help from staff.\n\nRegan and Jesse's six ethical concerns also expose the weakness of a narrow security frame [6]. Information privacy asks what is collected, anonymity asks whether exploration can remain unattributed, and surveillance asks who watches. Autonomy asks whether students can choose otherwise, non-discrimination asks who bears burdens, and ownership asks who controls the resulting record. A proposal answering only the security question has not answered the educational one.\n\nUNESCO's proportionality principle requires the least intrusive means capable of achieving a legitimate aim [11]. If a card lane works for refusers, the school must explain why it cannot work for everyone. If staff override resolves failed matches, the school must explain why staffed entry is impossible. If seven-day retention suffices after incidents, indefinite storage lacks justification. Each safeguard thus becomes a question that can defeat the claimed necessity of biometrics.\n\nNussbaum's capabilities approach shifts attention from formal permission to real freedom [12]. A student who avoids a book about depression because entry and borrowing are linked has lost part of her capability for thought and imagination. The loss remains real even if no official sees the record. Institutions shape freedom through anticipated consequences, not only through direct prohibition. Protecting inquiry therefore requires designing against reasonable fear, not merely punishing actual misuse.\n\nSeveral objections deserve direct answers. One objection says students already surrender data to phones, platforms, and school accounts. Prior exposure does not license every additional exposure, especially by a compulsory public institution. Another says librarians could already inspect borrowing records. Professional access under confidentiality differs from automated linkage available for search, export, and vendor analysis. A third says safety outweighs speculative chill. Concrete threats may justify temporary measures, but permanent biometric linkage requires evidence that narrower tools cannot work.\n\nA fourth objection treats reading records as beneficial personalization. Recommendations can help students discover books, yet help should be invited rather than extracted through the door. A student may choose a reading profile, inspect it, correct it, and delete it. Compulsory identification for entry should not silently enrol her in behavioural analytics. The ethical line lies between offered assistance and ambient capture.\n\nRemedy units in the model total 361. Unlinking entry from borrowing accounts for 120 units, deletion proof for 91, shorter retention for 82, and equalizing the card lane for 68. The sum is 120 plus 91 plus 82 plus 68, which equals 361. Divided by 120 configurations, the average is about 3.01 units per configuration. The figures are comparative devices, but they show that the deepest remedy is architectural separation rather than better wording.\n\nProcurement should therefore begin with refusal conditions. A school should reject any system that cannot separate entry from borrowing, delete vendor copies verifiably, support an equal card lane, and report subgroup error. Contracts should forbid secondary use, model training, sale, and undisclosed subcontractor access. Retention should default to the shortest operational period, with incident preservation requiring named authorization. Students should receive notice before installation, not after the camera becomes normal.\n\nGovernance should continue after purchase. Access to logs needs role limits, audit trails, and periodic review by people independent of the vendor. Deletion certificates should cover templates, images, backups, exports, and support tickets. Error and override reports should be examined for unequal burdens. A sunset clause should force the school to justify the system again rather than letting inertia renew it.\n\nThe strongest conclusion is not that every camera in every library is identical. A camera used for a specific, time-limited threat differs from permanent facial identification linked to borrowing. A local template that never leaves a student-held card would raise different questions from a central vendor database. Context matters, but context must be proved through architecture and contract, not asserted through reassurance. The burden belongs to the institution proposing biometric capture.\n\nWhere safeguards cannot be met, the card lane should become the main lane. Cards can be replaced, codes can change, and staffed entry can recognize context that software misses. Those alternatives preserve the library as a place where a question may remain unfinished. They also teach a civic lesson: safety and freedom are not enemies, but power must accept limits before it asks children for their faces."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The library door that remembers poses a problem of educational freedom. The objective was to determine when facial recognition chills student inquiry by linking identity, presence, and reading records. The method was a declared composite audit of 120 invented configurations scored against six safeguards. The results showed only 17 fully compliant configurations, with deletion proof scarcest and purpose separation present in barely one third.\n\nThe invented visit ledger sharpened the meaning of chill. Sensitive-category borrowing fell from 312 of 2400 visits to 182 of 2280 after linkage. That decline exceeded the fall in total visits, suggesting substitution toward safer books. Although the figures are composite, they identify the evidence schools must examine before calling biometric entry harmless.\n\nFacial recognition in schools cannot be judged by match speed alone [1]. Library confidentiality and freedom from chilled resource use are central institutional values [2]. Nussbaum's capabilities approach likewise asks whether students are really able to think, imagine, and explore without exposure [12]. A door may open for every face while narrowing the questions students dare to bring inside.\n\nThe conclusion is therefore conditional but firm. Separate entry from reading records, retain identifiable logs only briefly, provide an equal card lane, guarantee human override, prove deletion, and explain the system plainly. If those safeguards cannot be met together, the school should choose a replaceable credential over a child's face. Reading freedom begins before the first page, at a door that verifies permission without remembering curiosity.\n\nA library should be one of the places where a young person can think before being classified. That purpose is fragile because it depends on trust, discretion, and the ability to explore without an audience. Biometric entry puts those conditions under pressure whenever the face becomes a key to reading history. The pressure is greatest for students whose questions concern health, belief, sexuality, family conflict, or legal vulnerability.\n\nThe audit also shows why partial safeguards are not enough. Notice without separation merely announces exposure. Override without deletion leaves the record intact. A card lane that stigmatizes refusal manufactures consent. Short retention without purpose separation still permits intense profiling during the retention window. Each protection answers a different route by which curiosity becomes evidence, so the six must operate together.\n\nSchools considering such systems should publish their answers before procurement. They should identify the concrete threat, test less intrusive alternatives, disclose subgroup error, forbid secondary use, and prove deletion across vendor systems. They should also ask students, including those least likely to trust authority, whether the design would change what they borrow. Silence from students should not be mistaken for consent.\n\nThe final standard is simple to state and demanding to meet. Verify permission to enter, then forget what the institution does not need to know. Protect the collection without profiling the reader. Respond to concrete danger without making every act of inquiry permanently attributable. A school library worthy of trust opens its door to questions and refuses to turn those questions into a record against the questioner.\n\nThat restraint is not hostility to technology or indifference to safety. It is a decision about what kind of attention a school owes its students. Attention can protect, teach, and invite; it can also watch, sort, and deter. The library door should embody the first kind. When it verifies entry and then steps aside, it leaves the reader alone with the book, which is where inquiry begins."
+    }
+  ],
+  "slug": "facial-recognition-library-door-reading-record-chill-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six safeguards in the composite library-door ledger.",
+      "rows": [
+        [
+          "Safeguard",
+          "Configurations",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Purpose separation",
+          "41",
+          "34.2%",
+          "Reading biography blocked"
+        ],
+        [
+          "Short retention",
+          "38",
+          "31.7%",
+          "Exposure window limited"
+        ],
+        [
+          "Equal card lane",
+          "52",
+          "43.3%",
+          "Refusal without stigma"
+        ],
+        [
+          "Human override",
+          "67",
+          "55.8%",
+          "Error corrected in person"
+        ],
+        [
+          "Deletion proof",
+          "29",
+          "24.2%",
+          "Scarcest protection"
+        ],
+        [
+          "Plain notice",
+          "73",
+          "60.8%",
+          "Explanation without restraint"
+        ],
+        [
+          "All six safeguards",
+          "17",
+          "14.2%",
+          "Compliant configuration"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, school, library, librarian, or vendor is described."
+    },
+    {
+      "caption": "Outcomes, visit change, and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or measure",
+          "Calculation",
+          "Result",
+          "Reading"
+        ],
+        [
+          "Compliant configurations",
+          "17 of 120",
+          "14.2%",
+          "All safeguards present"
+        ],
+        [
+          "Conditional configurations",
+          "46 of 120",
+          "38.3%",
+          "Separation retained"
+        ],
+        [
+          "Noncompliant configurations",
+          "57 of 120",
+          "47.5%",
+          "Linkage or major gaps"
+        ],
+        [
+          "Sensitive borrowing before linkage",
+          "312 / 2400",
+          "13.0%",
+          "Baseline share"
+        ],
+        [
+          "Sensitive borrowing after linkage",
+          "182 / 2280",
+          "8.0%",
+          "Chill signal"
+        ],
+        [
+          "Remedy bundle total",
+          "120 + 91 + 82 + 68",
+          "361 units",
+          "3.01 per configuration"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, school, library, librarian, or vendor is described."
+    }
+  ],
+  "title": "The Library Door That Remembers: Facial Recognition, Reading Records, and the Chilling of Student Inquiry"
+}
