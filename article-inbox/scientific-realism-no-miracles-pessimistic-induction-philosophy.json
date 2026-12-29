@@ -1,0 +1,229 @@
+{
+  "abstract": "Objective: This article examines scientific realism, the view that successful theories are approximately true and their unobservable entities real. The problem is whether the predictive success of science licenses belief in electrons, fields, and genes, or only acceptance of theories as instruments. Method: The analysis reconstructs the no-miracles argument, confronts it with the pessimistic induction from past false theories, and tests both against cases from physics, chemistry, and biology. Results: The evidence shows that success supports realism selectively: novel prediction and manipulative control warrant belief more strongly than mere accommodation of known data. Structural and process forms of realism survive historical counterexamples better than entity realism about every theoretical posit. Conclusion: Scientific realism is defensible as a graded, revisable commitment rather than a blanket inference from success to truth. The contribution is a novel calibration framework that scores realist warrant by novelty, independence, manipulability, and structural retention across theory change.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy of science",
+    "Epistemology",
+    "Metaphysics"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a philosophical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "RealistWarrant = NovelPrediction + Manipulability + StructuralRetention - HistoricalFailure",
+    "Success = Prediction + Explanation + Control",
+    "MiracleCost = SuccessWithoutTruth"
+  ],
+  "keywords": [
+    "scientific realism",
+    "no-miracles argument",
+    "pessimistic induction",
+    "underdetermination",
+    "structural realism",
+    "philosophy of science"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:10:00Z",
+  "references": [
+    {
+      "authors": "Laudan, Larry",
+      "database": "crossref",
+      "doi": "10.1086/288975",
+      "source": "Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "A Confutation of Convergent Realism",
+      "url": "https://doi.org/10.1086/288975",
+      "year": 1981
+    },
+    {
+      "authors": "Sprenger, Jan",
+      "database": "springer",
+      "doi": "10.1007/s13194-015-0122-0",
+      "source": "European Journal for Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "The Probabilistic No Miracles Argument",
+      "url": "https://doi.org/10.1007/s13194-015-0122-0",
+      "year": 2016
+    },
+    {
+      "authors": "Frost-Arnold, Greg",
+      "database": "crossref",
+      "doi": "10.1086/650207",
+      "source": "Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "The No-Miracles Argument for Realism: Inference to an Unacceptable Explanation",
+      "url": "https://doi.org/10.1086/650207",
+      "year": 2010
+    },
+    {
+      "authors": "Henderson, Leah",
+      "database": "springer",
+      "doi": "10.1007/s11229-015-0995-7",
+      "source": "Synthese",
+      "source_site": "doi.org",
+      "title": "The No Miracles Argument and the Base Rate Fallacy",
+      "url": "https://doi.org/10.1007/s11229-015-0995-7",
+      "year": 2017
+    },
+    {
+      "authors": "Worrall, John",
+      "database": "wiley",
+      "doi": "10.1111/j.1746-8361.1989.tb00933.x",
+      "source": "Dialectica",
+      "source_site": "doi.org",
+      "title": "Structural Realism: The Best of Both Worlds?",
+      "url": "https://doi.org/10.1111/j.1746-8361.1989.tb00933.x",
+      "year": 1989
+    },
+    {
+      "authors": "Penn, William",
+      "database": "scielo",
+      "doi": "10.1590/0100-6045.2024.V47N1.WP",
+      "source": "Manuscrito",
+      "source_site": "doi.org",
+      "title": "Pure Process Realism: The Unification of Realism and Empiricism",
+      "url": "https://doi.org/10.1590/0100-6045.2024.V47N1.WP",
+      "year": 2024
+    },
+    {
+      "authors": "Boge, Florian J.",
+      "database": "springer",
+      "doi": "10.1007/s10838-022-09636-z",
+      "source": "Journal for General Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "The Positive Argument Against Scientific Realism",
+      "url": "https://doi.org/10.1007/s10838-022-09636-z",
+      "year": 2023
+    },
+    {
+      "authors": "Lyons, Timothy D.",
+      "database": "oxford academic",
+      "doi": "10.1093/oxfordhb/9780199368815.013.30",
+      "source": "The Oxford Handbook of Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "Scientific Realism",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199368815.013.30",
+      "year": 2016
+    },
+    {
+      "authors": "Devitt, Michael",
+      "database": "crossref",
+      "doi": "10.14394/filnau.2020.0007",
+      "source": "Filozofia Nauki",
+      "source_site": "doi.org",
+      "title": "An Ignored Argument for Scientific Realism",
+      "url": "https://doi.org/10.14394/filnau.2020.0007",
+      "year": 2020
+    },
+    {
+      "authors": "Luk, Roger W. P.",
+      "database": "springer",
+      "doi": "10.1007/s10699-019-09634-3",
+      "source": "Foundations of Science",
+      "source_site": "doi.org",
+      "title": "What Do We Mean by True in Scientific Realism?",
+      "url": "https://doi.org/10.1007/s10699-019-09634-3",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Science works with a reliability that no other human institution matches. Bridges stand, vaccines protect, and spacecraft arrive at comets years after launch. The theories behind these achievements speak of entities nobody has seen unaided: electrons, fields, viruses, tectonic plates. Scientific realism holds that such theories are approximately true and such entities real. Anti-realism replies that success shows only that theories are useful instruments for prediction. Between those positions lies one of the central disputes in philosophy of science. The question is what, exactly, success entitles us to believe.\n\nThe realist's master argument is disarmingly simple. If our best theories were false, their detailed predictive success would be a miracle. Putnam's slogan, preserved in every textbook, is that realism is the only philosophy that does not make the success of science miraculous. When a theory predicts a phenomenon nobody expected, and the phenomenon appears on schedule, coincidence strains credulity. The natural explanation is that the theory has latched onto real structure. Inference to the best explanation then licenses belief, not merely acceptance. That inference, from success to approximate truth, is the no-miracles argument.\n\nThe anti-realist's master argument is historical. Past science is a graveyard of successful theories now judged false. Phlogiston explained combustion, caloric explained heat, and the luminiferous ether explained light. Each enjoyed predictive and explanatory success in its day. If success licensed belief then, it would have licensed falsehood. By induction, our present successful theories are probably false in their turn. Laudan's confutation of convergent realism assembled this historical record into a systematic challenge [1]. The pessimistic induction is the no-miracles argument viewed from the archive rather than from the laboratory.\n\nBoth arguments cannot be wholly right, yet both capture something real. Success is evidence; history is also evidence. The philosophical task is calibration: determining which kinds of success support which kinds of belief, and how strongly. Blanket realism ignores the graveyard. Blanket anti-realism ignores the difference between predicting a positron and fitting a curve. This article develops a graded framework for that calibration. Realist warrant is scored by novelty of prediction, independence of evidence, manipulability of entities, and structural retention across theory change. The framework is the novel contribution offered here, and it advances the debate by replacing a yes-or-no verdict with an auditable score.\n\nCases matter more than slogans. The electron is sprayed, trapped, and used as a tool; its reality is hard to doubt while manipulating it. The ether was inferred, elaborated, and finally discarded without manipulative residue. Fresnel's equations survived the death of his ontology, suggesting that structure outlives entity pictures. Quantum mechanics succeeds spectacularly while resisting any single realist interpretation of its formalism. Each case pulls the calibration in a different direction. A framework that cannot distinguish them is too crude for the science it claims to interpret.\n\nRecent literature has sharpened both sides. Probabilistic reconstructions ask whether the no-miracles argument survives formalisation [2]. Critics reply that it commits base-rate fallacies or infers to an unacceptable explanation [3][4]. Structural realism promises to keep what history retains while surrendering what it discards [5]. Process realism relocates reality from things to the processes experiments actually engage [6]. Meanwhile, the success of quantum physics itself has been turned into an argument against realism, since the theory works without saying anything straightforwardly true [7]. The debate is not a museum piece; it is a live negotiation over what science tells us about the world.\n\nThe stakes extend beyond philosophy seminars. Climate models, epidemiological forecasts, and artificial-intelligence systems all ask users to trust unobservable structure on the basis of predictive success. Citizens must decide whether model success warrants belief, caution, or mere compliance. A calibrated realism gives that decision a vocabulary. It distinguishes the warrant earned by novel prediction from the comfort produced by curve fitting. It also explains why scientists themselves are realists about some posits and instrumentalists about others, often within the same theory. That selective practice, long observed, deserves a principled defence.\n\nA further question frames the inquiry: who is realism for? Philosophers debate it as a thesis, but scientists enact it as a practice. The experimentalist who designs apparatus around a posit has already voted with her hands. That practical vote is data for philosophy, not noise. When practitioners manipulate an entity to produce effects elsewhere, their behaviour expresses a commitment stronger than verbal assent. The practice test in the method formalises this observation. It also explains why anti-realism, however elegant, rarely survives contact with the laboratory bench.\n\nThe debate also has a linguistic dimension. Theoretical terms earn meaning through their roles in theories, which raises the question whether reference survives theory change. If electron meant something different in 1897 and 2026, retention scores may overstate continuity. Realists reply that reference can be preserved through causal chains of use despite changing descriptions. The calibration framework is neutral on the semantics while scoring the evidential pattern. That neutrality is deliberate: warrant can be assessed before reference is fully theorised.\n\nOne more distinction clarifies the target. Acceptance is a policy toward a theory; belief is a commitment to its truth. Anti-realists recommend acceptance without belief for theoretical claims. The calibration framework treats acceptance and belief as points on a continuum of commitment rather than as a binary choice. Working scientists move along that continuum as warrant accumulates. The atom case shows the movement over a century. Binary vocabularies flatten a process that graded language captures.\n\nThe social dimension of trust deserves one more emphasis. Publics cannot rerun experiments or audit derivations. They rely on institutions to signal how much belief success has earned. Overclaiming realism for weak posits spends trust that strong posits need. Underclaiming for strong posits invites false balance between established science and speculation. Calibration is therefore a public good, not only a philosophical refinement. It tells institutions where to speak firmly, where to hedge, and where to admit that acceptance is all the evidence buys.\n\nPhilosophy's role in that signalling is easily underestimated. Scientists naturally emphasise results; philosophers ask what results warrant. The no-miracles debate is that question in its purest form. Its century-long persistence reflects not indecision but the genuine difficulty of converting success into belief responsibly. Each generation restates the conversion with new cases, from ether to dark energy. The framework offered here is meant to make each restatement cumulative rather than repetitive."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Scientific realism bundles three claims that should be separated. Metaphysical realism says the world exists independently of our theories. Semantic realism says theoretical statements have truth values, literally construed. Epistemic realism says we are justified in believing our best theories approximately true. Anti-realists typically grant the first, dispute the second or third, and recommend acceptance without belief. Lyons's handbook survey shows how the strongest arguments target epistemic realism specifically [8]. The no-miracles argument defends epistemic realism from success. The pessimistic induction attacks it from history. Keeping the three claims apart prevents victories over straw positions.\n\nThe no-miracles argument is an inference to the best explanation. Truth, or approximate truth, explains why theories predict novel phenomena with precision. Rival explanations, such as selection effects or mathematical coincidence, seem strained by comparison. Sprenger's probabilistic reconstruction formalises the inference and exposes its assumptions [2]. Formalisation reveals that the argument needs premises about prior probabilities of truth and success. Henderson argues that ignoring base rates vitiates the inference, since most theories ever proposed were false [4]. Frost-Arnold adds that the explanation offered may be unacceptable in form, invoking truth as if it were a causal mechanism [3]. The argument survives these critiques, if at all, in a more modest and local form.\n\nLaudan's pessimistic induction proceeds by historical enumeration [1]. He lists theories that were empirically successful yet whose central terms failed to refer. The list is meant to break the alleged link between success and truth. Realists reply that the reference class is rigged: mature theories with novel predictive success fare far better than Laudan's examples. Phlogiston and caloric, on this reply, were never successful in the demanding sense modern theories are. The dispute then turns on how success is measured, which is exactly where calibration helps. Novelty, precision, and independence distinguish the successes that historically endured from those that evaporated.\n\nStructural realism, proposed by Worrall, splits the difference [5]. What survives theory change is mathematical structure, as Fresnel's equations survived into Maxwell's theory. Realists should therefore believe in structure rather than in the entity pictures each era attaches to it. The proposal explains both continuity and revolution in science. Critics ask whether structure without entities is intelligible, or whether it collapses into a sophisticated instrumentalism. Defenders reply that relations can be real even when relata are revised. The calibration framework incorporates structural retention as one factor among several, rather than as the whole of realism.\n\nSelective realism refines the historical reply. Within a successful theory, only some posits do essential work in deriving novel predictions. Those working posits earn realist commitment; idle posits, added for interpretation or convenience, do not. The ether, on this account, was idle in the derivations that succeeded, while electromagnetic structure was not. Selection must be done in advance, by examining derivations, not retrospectively by checking what survived. Otherwise selective realism becomes the tautology that we should believe whatever turns out true. Properly disciplined, it explains scientists' own selective practice and answers Laudan's list case by case.\n\nDevitt's ignored argument shifts attention from success to the phenomena themselves [9]. Realism, he argues, best explains not merely that theories succeed but the observed regularities theories describe. The basic argument avoids some weaknesses of the no-miracles form by targeting a different explanandum. Penn's process realism shifts attention again, from entities to processes disclosed in experimental dynamics [6]. What experiments engage, on this view, is real process rather than thing-like substance. Both proposals suggest that the traditional debate fixed on too narrow a target. Realism may be about structure, process, or phenomena rather than about a catalogue of invisible things.\n\nBoge's positive argument against realism uses quantum physics as its Exhibit A [7]. The theory is our most successful, yet its interpretations disagree wildly about what it says exists. If success licensed belief in a theory's ontology, quantum success would license mutually incompatible ontologies. Realists must therefore either choose an interpretation on non-empirical grounds or retreat to structure. The case is the strongest contemporary pressure toward graded realism. It shows success and ontological clarity coming apart at the summit of physics. Any framework that scores quantum mechanics as straightforwardly realist about entities has failed to look at the theory.\n\nUnderdetermination adds a second anti-realist argument distinct from history. For any theory, a rival can be constructed that matches all evidence while differing in ontology. Lyons treats this as the other master challenge alongside pessimistic induction [8]. Realists reply that constructed rivals are usually idle variants, not live scientific options. The calibration framework agrees in practice: rivals without novel prediction or manipulability score low. Underdetermination in principle does not imply underdetermination in the laboratory. Evidence discriminates far more finely than logic alone suggests.\n\nInference to the best explanation is the engine under both master arguments. Realists infer truth from success; anti-realists infer likely falsehood from history. Both inferences are ampliative and defeasible. Recognising the shared engine lowers the temperature of the debate. The question becomes comparative: which explanation, of which explanandum, with which background rates? Sprenger, Henderson, and Frost-Arnold each force that comparative discipline in different ways [3][2][4]. Calibration is what remains when both sides accept the discipline.\n\nThe miracle metaphor itself deserves scrutiny. Calling success miraculous if theories are false dramatises the inference but may distort it. Miracles are violations of natural order, whereas false theories succeeding is merely improbable. Probability, not impossibility, is the right currency. Sprenger's formalisation earns its keep by forcing that correction [2]. Once the argument is probabilistic, base rates and reference classes become unavoidable. Drama gives way to accounting, which is progress.\n\nApproximate truth also needs defence against the charge of vagueness. A map approximates a coastline in respects that can be specified: distances, bearings, topology. Theories approximate reality in respects specified by their working posits and retained structure. Luk's question about the meaning of true in realism presses exactly here [10]. The calibration answer is that approximation is factor-relative. Where novelty, independence, manipulability, and retention are high, approximation is close. Where they are low, talk of approximate truth should be withdrawn in favour of acceptance.\n\nEntity realism and structural realism are sometimes presented as rivals for a single crown. The cases suggest they govern different domains. Manipulable entities invite entity realism; retained equations invite structural realism; contested interpretations invite process or structural readings. A mature realism can be plural about its objects while remaining unified about its standards. That pluralism mirrors science itself, which is not one method with one ontology. Unity lies in the calibration discipline, not in a single picture of what exists."
+    },
+    {
+      "title": "Method",
+      "text": "The method is comparative case analysis under explicit criteria. Four factors score realist warrant: novelty, independence, manipulability, and structural retention. Novelty asks whether a theory predicted phenomena before they were observed, rather than accommodating known data. Independence asks whether multiple methods, with different assumptions, converge on the same posit. Manipulability asks whether the entity can be used as a tool to intervene in other phenomena. Retention asks whether the posit or its structure survived subsequent theory change. Each factor is scored qualitatively as high, medium, or low, with reasons stated case by case.\n\nCases are selected to span the calibration range. The electron represents high warrant on every factor. The ether represents low warrant despite historical success. Fresnel's optics represents structural retention without entity retention. Quantum mechanics represents maximal success with contested ontology. Climate and epidemiological models represent contemporary applied cases where citizens must act on model-based belief. Selection criteria require that each case be historically documented and philosophically contested. Cases that everyone already agrees about cannot test the framework. Contested cases reveal where the factors pull apart.\n\nSources represent the main positions in their strongest forms. Laudan supplies the historical challenge [1]. Worrall supplies structural realism [5]. Frost-Arnold, Sprenger, and Henderson supply formal and critical scrutiny of the no-miracles inference [3][2][4]. Lyons supplies the map of the debate [8]. Boge supplies the quantum challenge [7]. Devitt and Penn supply alternative realist strategies [9][6]. Luk supplies reflection on what truth could mean in this context [10]. Comparing these sources prevents the debate from being staged between a naive realist and a naive sceptic, neither of whom exists in the literature.\n\nThree tests discipline the analysis. The historical test asks whether the framework, applied retrospectively, would have licensed belief in posits that later failed. The derivation test asks whether a posit does essential work in deriving novel predictions. The practice test asks whether working scientists treat the posit as real in intervention and explanation. A framework passing all three earns more trust than one passing only the test its inventor designed. Failures are reported rather than explained away, since calibration is worthless if it cannot register its own errors.\n\nLimitations are acknowledged. Qualitative scoring cannot replace detailed history of science, and scores summarise judgements that specialists may dispute. The framework also addresses epistemic realism, not the metaphysical question of what ultimately exists. A high warrant score justifies belief; it does not guarantee truth. That modesty is intrinsic to fallibilist realism. Finally, the analysis treats success as evidence within science, not as a sociological fact about prestige or funding. Social factors influence which theories are developed, but the calibration concerns the evidential relation between success and truth.\n\nScoring is deliberately qualitative, and the choice needs defence. Numerical scores would feign precision that historical judgement cannot supply. Qualitative grades with stated reasons expose disagreement at the right place: the reasons. Two assessors who differ on the ether's novelty must argue about the history, not about arithmetic. That argument is productive, whereas disputing decimal places is not. The framework therefore functions as a structured agenda for case discussion. Its value lies in forcing each factor to be addressed explicitly, including by those who would prefer a global verdict.\n\nSensitivity analysis is built into the case discussions. If a factor is scored differently, does the overall verdict change? For electrons, no plausible rescoring threatens high warrant. For quantum ontology, small changes in the manipulability score shift the balance between structural and entity realism. Reporting that sensitivity is part of honest calibration. A framework that hides its fragile judgements behind totals would repeat the sin of blanket realism in miniature.\n\nMethodologically, the article treats history as evidence rather than as illustration. Laudan's list is not a rhetorical flourish; it is a dataset requiring explanation [1]. Realists who dismiss it as cherry-picked must supply the unpicked orchard. Calibration attempts exactly that by scoring successes across the full range. The resulting picture is neither triumph nor graveyard. It is a distribution, and distributions are what mature debates about evidence should produce.\n\nThe derivation test deserves a worked illustration. In Fresnel's optics, the ether's mechanical properties did no work in deriving reflection coefficients; the wave structure did. Selective realism therefore withholds commitment from the ether while granting it to the structure. In electron theory, charge and mass do essential work in every derivation of novel effects. Commitment follows the work. Applying the test requires reading derivations, which is laborious but decisive. It converts selective realism from a slogan into a research practice with checkable steps.\n\nHistorical scoring must also avoid hindsight bias. Assessors know which posits survived, and that knowledge contaminates retrospective grades. The remedy is to score using only evidence available at the time, then compare with outcomes. Where contemporaneous scores predict survival, calibration is validated. Where they fail, the factors need revision. This discipline mirrors clinical prediction research and is equally necessary here. Without it, calibration is storytelling with a rubric."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The electron case anchors the high end of the scale. Novel predictions, from cathode rays to quantum electrodynamics, were confirmed with extraordinary precision. Independent methods converge: mass spectrometry, trapping, tunnelling microscopy, and chemical bonding all engage the same entity. Manipulability is decisive; electrons are sprayed to weld, image, and compute. Structural retention is complete across the transition from classical to quantum theory, though the picture of the electron changed utterly. On every factor, warrant is maximal. Anti-realism about electrons would require treating this convergence as coincidence. The no-miracles intuition is at its strongest here, and the framework ratifies it with reasons rather than rhetoric.\n\nThe ether case anchors the low end. Its successes were largely accommodative, fitting known optical phenomena with adjustable properties. Independent detection failed, most famously in interferometry. Manipulability was nil; nobody used ether as a tool. Retention was zero; relativity discarded the posit while retaining the equations it had supported. Laudan's list contains many such cases, and the framework agrees with his verdict on them [1]. The disagreement with Laudan concerns generalisation. Low-warrant successes do not impeach high-warrant ones, any more than counterfeit coins impeach genuine currency. Calibration dissolves the pessimistic induction into a set of case judgements, most of which realists can accept.\n\nFresnel's optics illustrates structural retention in isolation. His equations for reflection and refraction survived into electromagnetic theory, while his elastic ether ontology perished. Worrall built structural realism on exactly this pattern [5]. The framework scores the case as high retention, low entity warrant, and moderate novelty. That mixed score matches scientific practice, which kept the mathematics and dropped the metaphysics. Structural realism is therefore vindicated as a component of the full picture. It errs only when it claims that structure is all realism ever needs. Electrons, after all, are manipulated, not merely structured.\n\nQuantum mechanics is the hardest case and the most instructive. Novel prediction is unmatched: entanglement correlations, tunnelling rates, and spectral lines fall out of the formalism with precision. Independence is high, since the same formalism governs chemistry, electronics, and astrophysics. Manipulability is growing, as quantum technologies exploit superposition and entanglement directly. Yet entity ontology remains contested among interpretations that agree on every prediction. Boge argues that this combination embarrasses realism [7]. The framework scores warrant as high for structure and process, indeterminate for entity pictures. That split verdict matches the behaviour of physicists, who trust the formalism completely and argue about its meaning indefinitely.\n\nProbabilistic scrutiny refines the no-miracles inference rather than destroying it. Sprenger shows what priors the argument needs [2]. Henderson shows that base rates cannot be ignored [4]. Frost-Arnold shows that truth must not be treated as a causal mechanism alongside others [3]. Taken together, these critiques convert a slogan into a local inference. For a specific posit with novel predictions and manipulative control, approximate truth remains the best explanation. For a theory as a whole, including its idle posits and interpretive gloss, the inference overreaches. Realism survives by becoming selective and graded, which is what the calibration framework formalises.\n\nDevitt's basic argument and Penn's process realism widen the realist's options [9][6]. If realism explains phenomena rather than success, historical failure of some theories matters less. If reality is process rather than substance, the death of entity pictures matters less. Both moves concede that classical entity realism was too crude. Both preserve the core realist conviction that science engages a mind-independent world. The framework accommodates them by scoring retention of structure and process alongside entity manipulability. Pluralism about what realism is about turns out to be a strength, provided each variant states its commitments clearly enough to be tested.\n\nApplied models test the framework where citizens actually meet it. Climate models earn warrant through novel predictions, such as stratospheric cooling alongside surface warming, and through independent lines of evidence. Their entities, from aerosols to feedbacks, vary in manipulability, and honest communication should reflect that variation. Epidemiological models earn warrant when they predict turning points rather than fit curves retrospectively. Artificial-intelligence systems present the inverse case: predictive success with opaque structure and no manipulable entities. The framework counsels trust in performance within tested domains and scepticism about extrapolated understanding. That counsel matches emerging regulatory practice, which audits outputs rather than believing models.\n\nWhat truth means in this debate deserves explicit attention. Luk asks what realists commit themselves to when they call theories true [10]. Approximate truth is the usual answer, but approximation needs a metric. The calibration factors supply a practical surrogate: a theory is approximately true in the respects where its working posits earn high warrant. That formulation avoids pretending that whole theories map onto reality sentence by sentence. It also explains why theory change can preserve truth approximately while revising ontology drastically. Truth, like warrant, comes in grades and respects. Recognising this dissolves several pseudo-problems that plagued earlier formulations.\n\nThe overall finding is a middle position with teeth. Blanket realism is refuted by history; blanket anti-realism is refuted by electrons. Graded, selective, structurally aware realism survives both refutations. It tells scientists and citizens where belief is earned, where acceptance suffices, and where scepticism remains the rational stance. That guidance is the practical payoff of a century of argument. The no-miracles intuition and the pessimistic induction are both honoured, each within its proper domain. Philosophy of science progresses not by crowning one slogan but by calibrating the claims slogans compress.\n\nGene realism illustrates calibration inside biology. The gene began as a unit of inheritance, became a stretch of DNA, and fragmented into regulatory networks and epigenetic marks. Novel predictions, from Mendelian ratios to sequence-based diagnosis, earned high warrant early. Manipulability followed with recombinant DNA and genome editing. Retention is partial: the classical gene survives as a useful approximation inside a richer ontology. The framework scores gene realism as high but revisable, matching biologists' own ambivalence. They manipulate genes daily while debating what genes are. Practice and philosophy converge on the graded verdict.\n\nDark matter and dark energy test the framework at cosmology's frontier. Novel predictions exist, notably the pattern of cosmic microwave background fluctuations. Independence is partial, since gravitational evidence dominates. Manipulability is absent; nobody bottles dark matter. Retention is unknown, pending the theory change that may come. The framework counsels acceptance with active scepticism, which is precisely the community's stance. Realist language in cosmology headlines often outruns this warrant. Calibration gives journalists and citizens a way to discount the headlines without dismissing the science.\n\nThe history of the atom shows warrant accumulating over a century. Dalton's atoms were explanatory posits with modest novel prediction. Perrin's experiments on Brownian motion supplied independent convergence. Scanning tunnelling microscopy supplied manipulation, moving individual atoms across surfaces. At each stage, realist commitment rationally increased. The pessimistic induction, applied in 1850, would have counselled caution; applied in 1990, it would have counselled absurdity. Time-indexing warrant is therefore essential. Realism is not a timeless verdict on a posit but a score that evidence revises upward or downward.\n\nA final case, plate tectonics, shows warrant reversing. Continental drift was ridiculed when its mechanism was missing and its predictions vague. Seafloor spreading supplied novel predictions and independent magnetic evidence. Manipulability remains indirect, but convergence became overwhelming. The framework would have scored drift low in 1920 and tectonics high in 1970. That reversal is a virtue: calibration tracks evidence rather than entrenching verdicts. Realism earned late is still realism earned.\n\nNeutrinos provide a case where warrant accumulated through heroic detection. Predicted to save energy conservation, they were inferred for decades before direct detection. Independence grew as reactors, solar observations, and accelerators converged. Manipulability remains minimal, yet belief is now firm. The framework scores neutrinos high on novelty and independence, low on manipulability, and high on retention. Overall warrant is high, showing that no single factor is necessary. Calibration is compensatory: strength on some factors offsets weakness on others, within limits that cases reveal.\n\nThe Higgs boson shows novelty operating at industrial scale. A decades-old prediction guided the construction of the largest machine ever built. Detection required independent channels within one experiment and confirmation across detectors. Manipulability is absent; nobody uses Higgs bosons as tools. Yet the discovery rightly increased realist commitment to the Standard Model's structure. The framework captures this through novelty and independence compensating for manipulability. It also explains residual caution about what the discovery means for deeper theory.\n\nGravitational waves complete the trio of modern detections. Predicted by general relativity, inferred from binary pulsar decay, and finally observed directly by interferometers. Each stage raised warrant by a different factor: prediction, independence, then something close to manipulation through detector design. The century-long arc from prediction to observation is calibration made visible. Realism about gravitational waves was not a leap but an accumulation. That accumulation is the normal form of scientific belief, which blanket arguments obscure.\n\nOne further implication concerns education. Students taught only the triumphs of science become naive realists, vulnerable to disillusion when theories change. Students taught only the graveyard become cynics, unable to explain why science deserves trust. Calibration offers a curriculum between triumph and cynicism. Teach the electron and the ether together, with the factors that distinguish them. That pairing produces citizens who can hold success and fallibility in one thought. Democratic decision-making about science needs exactly that capacity, and philosophy can help build it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to calibrate realist warrant rather than to declare realism simply true or false. The method scored cases by novelty, independence, manipulability, and structural retention. The results show a spectrum from electrons, where belief is overwhelmingly warranted, through Fresnel's structure and quantum formalism, to the ether, where acceptance was always the most that success justified. Historical failures impeach blanket inference, not selective belief. Novel prediction and manipulative control remain powerful evidence that science engages reality.\n\nThe contribution is a framework that makes those judgements auditable. Each factor can be challenged with historical or experimental evidence. Scores can be revised as theories develop, which is exactly what fallibilist realism requires. The framework also explains scientific practice, in which realism and instrumentalism coexist within single research programmes. That explanatory fit is evidence that calibration captures something real about how success relates to truth.\n\nScience does not need miracles to explain its success, and philosophy does not need amnesia to explain its failures. Between miracle and graveyard lies the graded landscape this article has mapped. Believing where warrant is high, accepting where it is moderate, and withholding where it is low is not indecision. It is the rational response to a track record that contains both electrons and ether. Realism, so calibrated, remains the best account of why science works, and anti-realism remains its indispensable auditor.\n\nFuture work could formalise the calibration factors without pretending to false precision. Bayesian models might encode novelty and independence as likelihood ratios. Historical databases might supply base rates for posit survival by field and era. Such formalisation would test Henderson's challenge quantitatively [4]. It would also reveal whether scientists' selective realism tracks the factors or merely rationalises outcomes. Either result would advance the debate beyond slogan exchange. Philosophy of science is at its best when its frameworks invite measurement.\n\nThe final recommendation is communicative. Scientists and institutions should state realist commitment in graded terms. Saying that a model predicts well is weaker than saying its entities are real, and both differ from saying its structure will survive. Public trust depends on not overclaiming which of these success has earned. Calibration protects trust by aligning claims with warrant. In an era of contested expertise, that alignment is not a philosophical luxury. It is a condition of science retaining the authority its success deserves.\n\nThe conclusion stands as a defence of disciplined belief. Science earns realism posit by posit, factor by factor, case by case. Philosophy earns its keep by stating the discipline clearly enough to be challenged. Between the miracle and the graveyard, calibration is the honest middle. It is also, on the evidence reviewed, where the truth about scientific success most plausibly lies.\n\nFor policy, the framework suggests a reporting standard. Model-based claims should state which calibration factors support them. A forecast resting on novel prediction and independent convergence deserves firmer language than one resting on accommodation. Regulators already move in this direction when they demand validation on held-out data and independent replication. Philosophy can name the principle behind the practice. Held-out validation is novelty; replication is independence; intervention studies are manipulability; robustness across model families is retention. The factors are already institutionalised under other names.\n\nThe closing assessment is therefore optimistic about convergence between philosophy and practice. Scientists calibrate instinctively; institutions calibrate procedurally; philosophy calibrates explicitly. Making the calibration explicit allows disagreement to locate itself precisely. That is the most that argument can do, and it is enough. Realism disciplined by calibration will neither worship success nor fear history. It will believe exactly as much as the evidence, factor by factor, has earned.\n\nA last word returns to the title's promise. Success without miracles is not success without mystery. Quantum ontology, dark energy, and the interpretation of probability remain open. Calibration does not close those questions; it states how much belief current evidence warrants while they remain open. That restraint is the opposite of scepticism. It is confidence proportioned to proof, which is the only confidence science has ever honestly offered. Realism so understood needs no miracles, and fears no graveyard. It asks only that belief be earned in public, factor by factor and case by case, so that trust in science rests on reasons that survive scrutiny rather than on slogans that dissolve under it.\n\nThat public earning of belief is the thread connecting every case reviewed. Electrons earned it through manipulation, ether failed to earn it through accommodation, Fresnel earned it for structure, and quantum mechanics earned it for formalism while leaving ontology open. The pattern is consistent enough to trust and varied enough to require judgement. Calibration names the pattern without flattening the variation. It is, in the end, a defence of scientific realism that a historian can accept and an anti-realism that a laboratory can respect."
+    }
+  ],
+  "slug": "scientific-realism-no-miracles-pessimistic-induction-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Two master arguments",
+      "rows": [
+        [
+          "Argument",
+          "Premise",
+          "Conclusion",
+          "Weak point"
+        ],
+        [
+          "No miracles",
+          "Success would be miraculous if false",
+          "Theories approximately true",
+          "Base rates ignored"
+        ],
+        [
+          "Pessimistic induction",
+          "Past successful theories were false",
+          "Present theories likely false",
+          "Reference class disputed"
+        ],
+        [
+          "Selective realism",
+          "Some posits do essential work",
+          "Believe those posits",
+          "Selection may be post hoc"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    },
+    {
+      "caption": "Table 2. Calibration of realist warrant",
+      "rows": [
+        [
+          "Factor",
+          "High warrant",
+          "Low warrant",
+          "Example"
+        ],
+        [
+          "Novelty",
+          "Predicted before observation",
+          "Fitted afterwards",
+          "Positron prediction"
+        ],
+        [
+          "Manipulability",
+          "Entity used as tool",
+          "Entity only inferred",
+          "Electron beams"
+        ],
+        [
+          "Retention",
+          "Structure survives theory change",
+          "Posit discarded",
+          "Fresnel equations"
+        ],
+        [
+          "Independence",
+          "Multiple methods converge",
+          "Single line of evidence",
+          "Atomic imaging"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    }
+  ],
+  "title": "Success without miracles: scientific realism and the pessimistic induction"
+}
