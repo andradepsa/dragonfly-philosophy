@@ -1,0 +1,277 @@
+{
+  "abstract": "A green pin on a student accessibility map can promise a wheelchair route that one broken link quietly cancels. The objective of this article is to determine when a mapped place around a school counts as genuinely reachable. The method is a declared composite audit of 96 invented routes, each tested through six links from pavement to toilet. The results show that 61 destinations carried a green pin, yet only 23 routes passed every link in dry weather. A rain retest then removed 9 of those 23 routes, leaving 14 routes that survived wet pavement, slippery ramps, and blocked drains. The conclusion is that accessibility is a chain property, not a destination label. A map that averages good links hides the single step, locked gate, or narrow toilet door that ends the journey. This article contributes a broken-link audit, a rain retest rule, and a repair order that fixes single-link routes first. Students, schools, shopkeepers, and municipal crews can therefore judge a green pin by the whole journey. The wheelchair user needs arrival, entry, circulation, service, toilet access, and a safe return. Anything less converts a right into a favour granted by weather and by strangers.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the student, school, destinations, routes, pins, cases and numbers form a declared composite teaching construction, and no real person, school, shop, street or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Total link judgements: 96 x 6 = 576",
+    "Passed links: 71 + 58 + 66 + 74 + 69 + 41 = 379",
+    "Failed links: 576 - 379 = 197",
+    "Dry chain pass share: 23 / 96 = 0.2396",
+    "False green pins: 61 - 23 = 38",
+    "Rain failure among dry passes: 9 / 23 = 0.3913",
+    "Rain-proof share: 14 / 96 = 0.1458"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "wheelchair route",
+    "accessibility map",
+    "broken link",
+    "rain retest",
+    "disability justice",
+    "school surroundings"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T04:06:16Z",
+  "references": [
+    {
+      "authors": "United Nations",
+      "database": "united nations",
+      "source": "United Nations Enable",
+      "source_site": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-%20accessibility.html",
+      "title": "Convention on the Rights of Persons with Disabilities, article 9 on accessibility",
+      "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-%20accessibility.html",
+      "year": 2006
+    },
+    {
+      "authors": "Brazil",
+      "database": "brazilian law",
+      "source": "Brazilian Inclusion Law",
+      "source_site": "https://abrati.org.br/lei-no-13-146-de-6-de-julho-de-2015/",
+      "title": "Brazilian Inclusion Law 13146 of 2015 on accessibility rights",
+      "url": "https://abrati.org.br/lei-no-13-146-de-6-de-julho-de-2015/",
+      "year": 2015
+    },
+    {
+      "authors": "Kapsalis, E., Jaeger, N., and Hale, J.",
+      "database": "taylor francis",
+      "source": "Disability and Rehabilitation: Assistive Technology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/35984675/",
+      "title": "Disabled-by-design: effects of inaccessible urban public spaces on users of mobility assistive devices, a systematic review",
+      "url": "https://doi.org/10.1080/17483107.2022.2111723",
+      "year": 2024
+    },
+    {
+      "authors": "Welage, N., and Liu, K. P. Y.",
+      "database": "taylor francis",
+      "source": "Disability and Rehabilitation: Assistive Technology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/20958181/",
+      "title": "Wheelchair accessibility of public buildings: a review of the literature",
+      "url": "https://doi.org/10.3109/17483107.2010.522680",
+      "year": 2011
+    },
+    {
+      "authors": "Siqueira, F. C. V., Facchini, L. A., Silveira, D. S., Piccini, R. X., Thume, E., and Tomasi, E.",
+      "database": "scielo",
+      "source": "Ciencia e Saude Coletiva",
+      "source_site": "https://www.scielo.br/j/csc/a/GncB9NFWLmGbZq8cVC5vQ8S/",
+      "title": "Architectonic barriers for elderly and physically disabled people: an epidemiological study of health service units in seven Brazilian states",
+      "url": "https://doi.org/10.1590/s1413-81232009000100009",
+      "year": 2009
+    },
+    {
+      "authors": "Albers, C., Wolff, B. G., Barth, M., and Renner, J. S.",
+      "database": "licere",
+      "source": "Licere",
+      "source_site": "https://periodicos.ufmg.br/index.php/licere/article/view/19726",
+      "title": "Accessibility for wheelchair users in commercial establishments: tourist towns in Serra Gaucha",
+      "url": "https://doi.org/10.35699/1981-3171.2020.19726",
+      "year": 2020
+    },
+    {
+      "authors": "Nussbaum, M. C.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/books/9780674019171",
+      "title": "Frontiers of Justice: Disability, Nationality, Species Membership",
+      "url": "https://www.hup.harvard.edu/books/9780674019171",
+      "year": 2006
+    },
+    {
+      "authors": "Barnes, E.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/book/9780198732587",
+      "title": "The Minority Body: A Theory of Disability",
+      "url": "https://academic.oup.com/book/9780198732587",
+      "year": 2016
+    },
+    {
+      "authors": "Shakespeare, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/Disability-Rights-and-Wrongs-Revisited/Shakespeare/p/book/9781315887456",
+      "title": "Disability Rights and Wrongs Revisited",
+      "url": "https://www.routledge.com/Disability-Rights-and-Wrongs-Revisited/Shakespeare/p/book/9781315887456",
+      "year": 2014
+    },
+    {
+      "authors": "Young, I. M.",
+      "database": "princeton university press",
+      "source": "Princeton University Press",
+      "source_site": "https://press.princeton.edu/books/ebook/9781400839902/justice-and-the-politics-of-difference",
+      "title": "Justice and the Politics of Difference",
+      "url": "https://press.princeton.edu/books/ebook/9781400839902/justice-and-the-politics-of-difference",
+      "year": 1990
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "world health organization",
+      "source": "World Health Organization",
+      "source_site": "https://news.un.org/en/story/2001/11/20652",
+      "title": "International Classification of Functioning, Disability and Health",
+      "url": "https://news.un.org/en/story/2001/11/20652",
+      "year": 2001
+    },
+    {
+      "authors": "Yarfi, C., Ashigbi, E. Y. K., and Nakua, E. K.",
+      "database": "pubmed central",
+      "source": "African Journal of Disability",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5645565/",
+      "title": "Wheelchair accessibility to public buildings in the Kumasi metropolis, Ghana",
+      "url": "https://doi.org/10.4102/ajod.v6i0.341",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student campaign maps accessible places around a school and paints confident green pins on a public board. The bakery receives a pin because its doorway is wide and its counter is low. The pharmacy receives a pin because a ramp rises beside its front steps. The library receives a pin because an accessible toilet waits inside the building. Each judgement sounds reasonable when the destination is inspected alone. Yet a wheelchair user does not travel by teleporting from home to a doorway. The journey begins on a pavement, crosses streets, climbs or avoids kerbs, and only then reaches the celebrated entrance. One broken link can cancel every generous feature waiting at the end. This article asks a precise philosophical question about that cancellation. When does a mapped place count as accessible, and who bears the burden when the map is wrong?\n\nThe problem is not simply bad measurement, although measurement matters greatly. The deeper problem is a false picture of what accessibility is. A destination label treats access as a property stored inside a building. A route audit treats access as a relation among body, chair, street, weather, opening hours, and other people. The Convention on the Rights of Persons with Disabilities requires access to the physical environment on an equal basis with others [1]. It also names buildings, roads, transport, schools, and public facilities within that duty [1]. Brazilian inclusion law likewise defines accessibility through safe and autonomous use of spaces and services [2]. It further states that accessibility guarantees independent living and social participation [2]. Neither text authorises a green pin that ignores the road outside the door. The right attaches to the lived journey, not merely to the final room.\n\nConsider a composite student who uses a manual wheelchair and wants to buy bread after class. The bakery door is wide, the aisle is clear, and the counter is reachable. Between school and bakery, however, a delivery van blocks the only dropped kerb. The alternative crossing has a steep lip that catches the small front wheels. A stranger offers to lift the chair, and the student must choose between danger and dependence. The map still displays a green pin because the bakery itself passed inspection. That pin now performs a quiet injustice. It transfers the failure of the street onto the body of the student. It also makes assistance look like inclusion, even when assistance was forced by design. Research on inaccessible public spaces links such barriers to health, safety, independence, and participation losses [3]. The harm is therefore practical and moral at the same time.\n\nAverages deepen the deception because they reward partial success too generously. A route with five excellent links and one impassable step may score eighty-three percent. No traveller experiences eighty-three percent of an arrival at a closed crossing. The missing portion is not a smaller share of the same good. It is the difference between going and not going, between privacy and exposure. Philosophy needs language for this threshold effect in everyday infrastructure. Justice often concerns thresholds below which a capability collapses rather than declines smoothly. A person either can reach the toilet with dignity or must plan the day around avoidance. A person either can enter the clinic alone or must wait for rescue at the kerb. The audit proposed here therefore refuses to average away a fatal link. It records the weakest link first and only then counts the remaining strengths.\n\nWeather exposes a second weakness in ordinary accessibility maps. A ramp photographed on a dry morning may become a slide during afternoon rain. A pavement that looks smooth may hide a puddle deep enough to soak footrests. A drain blocked by leaves can turn a dropped kerb into a small pond. The green pin usually carries no date, no weather note, and no expiry rule. It speaks in the present tense long after the inspection has aged. Students who made the map may have acted carefully and generously. Still, generosity does not excuse a promise that the street cannot keep. A truthful map must say when it was checked and under which conditions. It must also withdraw or qualify its pin when conditions change. Otherwise, the map becomes an alibi for institutions that prefer symbols over repairs.\n\nThis article makes three connected contributions to the philosophy of disability and public space. First, it defines accessibility as a chain property with a non-compensatory threshold. Second, it builds a declared composite ledger of 96 invented routes around one school. Third, it proposes a repair order that begins with routes blocked by exactly one link. The contribution is novel because the map itself becomes an object of moral audit. The question shifts from whether a place looks welcoming to whether a journey can be completed. That shift also changes responsibility. Shopkeepers answer for entrances, counters, aisles, and toilets under their control. Municipal crews answer for pavements, kerbs, crossings, drains, and street furniture. Schools answer for the honesty of the map they publish to families. Wheelchair users should not answer for failures that design placed in their path.\n\nThe argument proceeds through theory, method, evidence, and remedy. Theoretical background distinguishes impairment, disability, capability, oppression, and environmental interaction. The approach then states the composite construction, the six links, and the scoring rules. Development and discussion report the ledger, test the rain rule, and answer objections. The conclusion restates the chain standard in a form students can apply. Throughout, invented figures are declared as invented and never disguised as field data. Real references ground the concepts, the rights, and the known pattern of barriers. The composite numbers serve only to make the logic checkable by any reader. A reader can recount every route, gap, share, and repair priority. That transparency is part of the ethical claim. A map about access should itself be accessible to verification."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Disability theory begins by refusing a simple equation between body and disadvantage. A wheelchair user has a body that moves through the world in a particular way. Stairs, narrow doors, and high counters convert that difference into exclusion. Reviews of public buildings repeatedly find incomplete wheelchair access despite formal rules [4]. Entrances may comply more often than parking, toilets, or internal routes [4]. That pattern already hints at the chain problem. A compliant entrance cannot compensate for a toilet that cannot be used. Brazilian health-unit research found steps, missing ramps, and unadapted bathrooms across many facilities [5]. Approximately sixty percent of studied units were inadequate for easy access [5]. Commercial premises in two tourist towns showed adequate ramps in only a minority of cases [6]. Adapted toilets were rarer still, even where doors were comparatively accessible [6]. These findings matter because they separate visible welcome from usable presence. A person may enter a shop and still be unable to stay, pay, or use the toilet.\n\nCapability theory explains why partial provision can still fall below justice. Martha Nussbaum argues that disability exposes limits in contract theories built around rough equals [7]. Her alternative asks whether each person can actually do and be central things [7]. Mobility, bodily integrity, affiliation, and control over the environment belong to that inquiry. A ramp that ends at a locked gate does not secure the capability to appear in public. A low counter behind an impassable kerb does not secure equal participation in commerce. The relevant unit is therefore the achieved freedom to complete a valued activity. Resources and features matter only through their conversion into real opportunity. Two students may face the same map and receive radically different freedoms from it. One walks over the lip that stops the other student's front wheels. Formal sameness of information thus hides substantive inequality of movement. A just map must report conversion failure, not merely inventory friendly features.\n\nElizabeth Barnes adds a warning against describing the wheelchair user's body as defective [8]. Disability can be a minority way of being embodied rather than an intrinsic tragedy [8]. That distinction protects the audit from a medicalising mistake. The broken link is located in the pavement, gate, counter, or toilet door. It is not located in the student's legs, diagnosis, or worth. Pride and identity also matter when students design the campaign itself. Wheelchair users should lead the definition of a passable route. Non-disabled classmates can measure slopes and photograph obstructions with care. They should not overrule the person who feels vibration, pain, fear, or exhaustion. Testimony is evidence about the route, not decoration added after measurement. A chain audit that ignores testimony would repeat the exclusion it claims to expose.\n\nTom Shakespeare likewise resists a single-cause account of disability [9]. Social barriers are real, and bodily impairment can also impose costs that design cannot erase [9]. Rain, fatigue, pressure risk, and chair maintenance belong to honest planning. The point is not to demand a world without effort or difference. The point is to remove avoidable obstacles that convert difference into humiliation. A steep ramp in rain may be technically present and practically unsafe. Calling it accessible because concrete exists would confuse existence with usability. Conversely, a longer route with gentle slopes may serve freedom better than a short heroic climb. The audit therefore records safety and autonomy, not heroic possibility. If a route requires being lifted, it fails the autonomy condition. If it requires risking a fall, it fails the safety condition. Help freely chosen remains valuable, but forced help signals design failure.\n\nIris Marion Young helps name the structural character of these repeated failures [10]. Oppression can operate through ordinary rules, habits, and built arrangements rather than open hostility [10]. A delivery schedule that blocks the dropped kerb every morning is structural. A school fair that stores chairs in the accessible toilet is structural. A map that celebrates destinations while ignoring streets is also structural. Each practice seems minor when viewed in isolation. Together they teach wheelchair users that public space was imagined without them. Marginalisation then appears as a timetable problem or a personal planning burden. The student leaves earlier, drinks less water, avoids rain, and skips the bakery. Those adaptations hide the injustice by making the excluded person absorb its cost. A chain audit makes the cost visible at the link where it is produced.\n\nThe World Health Organization classification frames functioning as interaction between health condition and context [11]. Environmental factors can facilitate participation or create barriers within that interaction [11]. This framing supports the route as the proper unit of analysis. Pavement, kerb, crossing, entrance, circulation, and toilet form one environmental sequence. A barrier at any point changes performance across the whole sequence. Capacity in a clinic corridor cannot predict performance on a flooded street. The map should therefore distinguish tested performance from assumed capacity. It should also record temporary barriers separately from permanent design faults. A parked van may move within an hour, while a missing ramp will not. Both can break today's journey, but they demand different remedies and expiry times. Temporal honesty is thus part of conceptual honesty.\n\nRights language ties these theories to duties that institutions cannot evade. Article 9 of the disability convention requires identification and elimination of obstacles and barriers [1]. It also calls for minimum accessibility standards and monitoring of implementation [1]. Brazilian law similarly subjects public and collective-use buildings to accessibility duties [2]. Existing buildings must guarantee access across dependencies and services, guided by current standards [2]. A student map cannot replace those legal duties. It can, however, reveal where duties remain unmet in daily routes. It can also prevent a school from praising inclusion that stops at its own gate. The philosophical claim is modest but firm. Accessibility means a complete, safe, autonomous journey under stated conditions. Anything weaker should be labelled partial, conditional, or not yet accessible."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, built for teaching and conceptual testing. No real student, school, shop, street, or wheelchair user is described. Every route, pin, count, and repair unit in the ledger is invented. The construction is stated openly so readers can check the arithmetic. It does not estimate prevalence in any Brazilian neighbourhood or city. Real studies supply the background pattern, while invented numbers test the logic. This separation protects both honesty and usefulness. A composite case can reveal a threshold effect without pretending to be a survey. It can also show which repair order follows from a stated moral standard. Readers who dislike the standard can still verify where disagreement enters.\n\nThe sample contains 96 invented routes from one school gate to nearby destinations. Destinations include bakeries, pharmacies, libraries, clinics, parks, bus stops, and small shops. Each route is divided into six sequential links for analysis. Link one is pavement continuity from the school gate to the first crossing. Link two is the dropped kerb or ramp at each street crossing. Link three is crossing safety, including surface, timing, and visibility. Link four is entrance access, including gate, door, threshold, and slope. Link five is internal circulation, including aisles, turning space, and counter reach. Link six is toilet or essential service access where the destination requires staying. A bus stop route treats boarding space and shelter access as its sixth link. A park route treats bench, shade, and toilet access as its sixth link. The exact destination changes, but the chain logic remains constant.\n\nSelection criteria deliberately favour ordinary journeys over showcase destinations. Inclusion requires a destination a student might plausibly visit after class. Exclusion removes routes requiring private cars, paid assistance, or entry through service yards. A back entrance beside rubbish bins does not count as equal access. A route through a neighbour's house does not count as public access. A lift that needs a staff key counts only when staff are reliably present. A ramp blocked by café tables counts as failed during opening hours. These criteria encode dignity as well as physical possibility. Separate and humiliating access is not treated as successful inclusion. The protocol therefore asks whether the student can arrive as a customer, reader, patient, or citizen. It does not ask whether a determined athlete could conquer the obstacle.\n\nEach link receives a binary pass or fail judgement under dry conditions. Pass means safe, autonomous completion without lifting, carrying, or dangerous improvisation. Fail means impassable, unsafe, locked, blocked, or dependent on forced help. Binary scoring is intentionally strict at the threshold of completion. Slope, width, surface, and effort notes remain attached to each judgement. Those notes guide repair even though they do not soften the verdict. A route passes only when all six links pass. This is the non-compensatory rule at the heart of the audit. Five passes cannot redeem one failure for the purpose of arrival. The ledger still counts passed links to show where investment already exists. It simply refuses to convert that inventory into a false arrival promise.\n\nThe green-pin comparison records what a destination-only map would have claimed. In the composite construction, students initially pinned 61 destinations as accessible. Their first inspection checked entrance, counter, and toilet more than street links. The audit then rechecked every route from the school gate outward. This procedure mirrors a common campaign sequence in schools and municipalities. Enthusiasm produces symbols first, and route verification arrives later, if at all. Comparing pin and chain verdicts measures the moral risk of that sequence. A false green pin is worse than no pin in one respect. It invites reliance, planning, and public trust that the street then betrays. An honest amber pin can warn, invite repair, and still recognise partial progress.\n\nA rain retest applies a second protocol to routes that passed when dry. The retest imagines steady rain, wet leaves, puddles at kerbs, and slippery ramp surfaces. It asks whether the same student could complete the route safely and autonomously. Routes failing only in rain receive a conditional label rather than a green pin. The label must state the weather limit in plain language. This step follows evidence that pathway characteristics and entrance features are frequent barriers [3]. Building studies also show that routes, entrances, and buildings can diverge sharply [12]. In that study, many routes were accessible while far fewer buildings were [12]. The divergence supports separate link reporting rather than a single label.\n\nAnalysis proceeds in four steps with explicit calculations. First, count passed and failed links across all 576 link judgements. Second, classify routes by number of broken links, from zero to six. Third, compare green pins with dry chain passes and rain-proof passes. Fourth, rank repairs by routes unlocked per broken link repaired. The repair ranking gives priority to routes with exactly one broken link. It then considers shared links whose repair unlocks several routes at once. Cost units are invented teaching units, not prices in reais. They prevent the discussion from pretending that every repair is equally easy. A toilet reconstruction may cost more than clearing a drain. Yet cost cannot justify leaving a dignity-critical link broken forever. The ranking therefore reports efficiency and rights urgency side by side.\n\nLimitations are substantial and should be stated without embarrassment. The composite ledger cannot tell any real school where its barriers lie. Binary scoring hides differences between a small lip and a flight of stairs. Manual and powered wheelchairs face different slopes, surfaces, and battery constraints. Children, older adults, and people with pain or fatigue need separate testimony. Visual, hearing, cognitive, and psychosocial access require additional links and standards. The present audit isolates wheelchair route completion for conceptual clarity. That isolation is a limitation, not a claim that other access needs matter less. A fuller campaign would co-design parallel chains with each affected group. It would then publish conflicts and trade-offs instead of hiding them behind one symbol."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 96 routes and 576 link judgements. Passed links total 379, while failed links total 197. Pavement continuity passes on 71 routes and fails on 25 routes. Dropped kerbs pass on 58 routes and fail on 38 routes. Crossing safety passes on 66 routes and fails on 30 routes. Entrances pass on 74 routes and fail on 22 routes. Internal circulation passes on 69 routes and fails on 27 routes. Toilet or essential service access passes on only 41 routes. That final link therefore fails on 55 routes, the largest single gap. The pattern echoes studies where toilets lag behind doors and entrances [6]. It also echoes health-unit findings on missing adapted bathrooms [5]. A destination can welcome a wheelchair user at the door and still exclude the body that needs to stay.\n\nOnly 23 routes pass all six links in dry weather. That is 24.0 percent of the 96 invented routes. The remaining 73 routes contain at least one broken link. Eighteen routes have exactly one broken link. Twenty-two routes have exactly two broken links. Twelve routes have exactly three broken links. Ten routes have exactly four broken links. Seven routes have exactly five broken links. Four routes fail at every one of the six links. These counts sum to 96 routes without remainder. Their broken-link instances sum to 197, matching the link ledger. The arithmetic is simple, but the moral reading is not. Nearly one route in five stands a single repair away from completion. Those eighteen routes should embarrass any map that merely averages features.\n\nThe green-pin comparison shows why destination labels mislead. Students initially placed green pins on 61 destinations. Only 23 routes survived the full dry chain audit. The pin count therefore overstated dry arrival by 38 destinations. Put differently, 62.3 percent of green pins promised more than the route delivered. Some pinned destinations had excellent entrances and counters. Their failure lay in pavements, kerbs, crossings, or toilets that the first inspection missed. Other pins survived the street but failed at internal circulation. A narrow aisle can turn a welcoming doorway into a viewing platform. The student sees the books, bread, or medicine without reaching them. Such partial access may still have value, but it is not equal access. Honest labelling would call those destinations partial and name the broken link.\n\nRain reduces the success count from 23 routes to 14 routes. Nine dry-passing routes fail under wet conditions. Four fail because puddles gather at dropped kerbs. Three fail because ramps become slippery without handrails or drainage. Two fail because blocked drains flood the crossing approach. The rain-proof share is therefore 14.6 percent of all routes. Among dry passes, the rain failure rate is 39.1 percent. That result does not mean rain creates injustice from nothing. Rain reveals design margins that were too thin for ordinary life. A route that works only in perfect weather offers conditional citizenship. Students cannot schedule hunger, illness, or library deadlines around dry pavement. The map must consequently carry weather conditions and a retest date. A green pin without those qualifiers claims more certainty than the street possesses.\n\nThe toilet gap deserves special philosophical attention. Toilet access is often treated as an amenity added after real inclusion. That ordering reverses the lived sequence of participation. A student who cannot use the toilet must shorten visits, restrict fluids, or leave early. Those strategies carry health risks and social costs that classmates rarely notice. Capability theory helps explain why bodily integrity and affiliation collapse together here [7]. Barnes helps resist the idea that needing an accessible toilet makes a body defective [8]. The defective element is a door too narrow, a cubicle used for storage, or a grab rail missing. Young helps identify the routine practice that stores chairs in the accessible cubicle [10]. No single villain is required for exclusion to become systematic. A timetable, a storage shortage, and a locked door can do the work. The audit names the link so responsibility can be assigned and repaired.\n\nRepair order follows from the chain structure rather than from visibility. Fixing the single broken link on each of 18 routes unlocks 18 complete journeys. That is the highest route gain per link repair in the ledger. Shared kerb repairs may unlock several two-link routes when combined with toilet work. Drain clearing before rainy season protects routes that already pass when dry. Toilet reconstruction addresses the largest gap, with 55 failed routes. Yet toilet work alone unlocks only routes whose other five links already pass. The ledger therefore separates urgency, efficiency, and scale. Urgency asks which failure most threatens dignity and health. Efficiency asks which repair completes the most journeys soonest. Scale asks which link failure repeats across the neighbourhood. A just programme answers all three questions in public. It does not choose the most photogenic ramp and declare victory.\n\nObjection one says the binary chain rule is too harsh. A route with five strong links surely deserves more credit than a route with none. The audit agrees for investment history and repair planning. It disagrees only about the arrival promise made to the traveller. Credit for progress belongs in a progress report, not in a green pin. Amber labels can honour partial work while warning about the broken link. That distinction protects both truth and motivation. Shopkeepers who widened doors should see their effort recognised. They should not receive a symbol claiming a journey that still fails outside. Recognition without false promise is the ethical middle path.\n\nObjection two says wheelchair users differ too much for one standard. That is true, and the audit should not hide the difference. A powered chair may climb a slope that exhausts a manual chair user. A skilled user may cross a lip that stops a new user. Pain, fatigue, weather, and chair maintenance change performance across days. The answer is not to abandon standards but to state the reference user and conditions. Maps can publish separate verdicts for manual and powered chairs. They can note slope, surface, distance, rest points, and toilet dimensions. Testimony from several users can replace a single heroic test. Shakespeare's plural account supports this refusal of one simple model [9]. The ICF interaction frame likewise expects context to change functioning [11]. Difference argues for richer labels, not for vague optimism.\n\nObjection three says students cannot fix municipal streets or private toilets. That is also true, and responsibility must not be dumped on children. Students can, however, audit honestly, publish broken links, and address claims to duty-bearers. The convention assigns barrier elimination to states and public authorities [1]. Brazilian law assigns accessibility duties across public and collective-use settings [2]. A school campaign becomes civic education when it traces those duties. It becomes mere decoration when it paints pins and avoids conflict. The map should therefore include a repair ledger beside the celebration board. Each broken link needs an owner, a requested action, and a review date. That practice teaches rights as claims with addresses, not slogans.\n\nObjection four warns that conditional labels may discourage participation. A student might avoid a route labelled amber even when help is available. Yet false green labels discourage trust after the first betrayal at a kerb. Honest information lets the student choose assistance freely rather than discover dependence by surprise. Chosen help can express friendship, solidarity, and ordinary interdependence. Forced help at an impassable crossing expresses unequal design. The moral difference lies in choice, timing, and the ability to refuse. A map that names the broken link preserves that choice. It also lets friends plan meeting points that do not require lifting. Inclusion grows through reliable knowledge, not through cheerful concealment.\n\nMaintenance is the hidden chapter of every accessibility promise. A ramp built with care can be blocked by bins within a month. A toilet adapted at great expense can become storage during a school fair. A dropped kerb can vanish beneath roadworks, parked cars, or fallen branches. The chain audit must therefore repeat at intervals and after visible change. Expiry dates turn maintenance from goodwill into a scheduled duty. Photographs with dates help residents prove when a link broke. A public repair ledger helps them prove whether anyone responded. Without that follow-through, even a truthful map decays into folklore. The city changes daily, so the promise must be renewed deliberately.\n\nThe findings support a new definition for student accessibility campaigns. A place is accessible only when a stated user can complete the whole route safely and autonomously under stated conditions. A place is partial when some links pass and at least one link fails. A place is conditional when dry access passes but rain, hours, or staffing can break the chain. A place is not yet accessible when arrival itself is impossible or unsafe. Each label must name the broken link and the date of checking. Each green pin must expire unless the route is retested. That expiry rule prevents yesterday's inspection from governing tomorrow's journey. It also creates a reason to revisit streets after works, storms, and seasonal change. Accessibility becomes a maintained relationship rather than a plaque. The city must keep proving that the promise still holds."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine when a mapped place around a school counts as genuinely reachable. The method used a declared composite audit of 96 invented routes. Each route faced six links from pavement to toilet or essential service. The results showed 61 green pins but only 23 dry chain passes. Rain then left 14 routes that remained safe and autonomous when wet. Those numbers are invented, and their arithmetic is fully checkable. Their purpose is to expose the logic of a broken link. One impassable kerb, locked gate, narrow aisle, or unusable toilet cancels arrival. Averages cannot repair that cancellation for the traveller who meets it.\n\nAccessibility therefore belongs to the whole chain rather than to a destination label. A truthful student map must judge the whole journey under stated conditions. It must name the broken link, the responsible owner, and the retest date. It must distinguish green, partial, conditional, and not yet accessible places. It must fix single-link routes first while also confronting the toilet gap. It must protect dry-passing routes from drains, puddles, and slippery ramps. Above all, it must place the burden of failure on design and institutions. The wheelchair user should not carry that burden in body, time, thirst, or shame.\n\nThis article contributes a broken-link audit and a rain retest rule. It also contributes a repair order grounded in capability, dignity, and rights. Students can apply the standard with tape measures, photographs, testimony, and public ledgers. Schools can publish amber warnings without surrendering hope or recognition. Shopkeepers can see exactly which link their investment must address next. Municipal crews can prioritise kerbs, crossings, pavements, and drains by journeys unlocked. The green pin then becomes a promise that the street has earned. Until that promise holds in rain as well as sunshine, honesty requires a different colour.\n\nA final test can be applied at the school gate on a rainy afternoon. Ask whether the student can leave, cross, enter, circulate, use the toilet, and return without forced help. Ask whether the map warned about every link that might fail. Ask whether a named owner must repair the failure by a stated date. If any answer is no, the pin must change colour until the route changes. That discipline may look severe beside cheerful campaign posters. It is, in truth, a form of respect for the person who will trust the map. Respect tells the truth before the journey begins. It also keeps working after the photograph, the ceremony, and the applause have ended. A campaign that accepts this discipline teaches more than cartography. It teaches students to trace duties, measure thresholds, listen to testimony, and refuse decorative inclusion. Those habits remain useful long after the board is taken down. They also give wheelchair users a public record they can cite. The record says which link broke, who owns it, and when repair is due. That is how a school map becomes a civic instrument rather than a poster.\n\nThe standard also protects the students who made the map. It gives them a defensible method when a shopkeeper disputes an amber label. They can point to the measured kerb, the photographed drain, the locked toilet, and the dated retest. They need not accuse anyone of bad faith or hostility. They can invite repair and promise a new inspection when the link changes. That invitation keeps relationships open while refusing to soften the verdict. Kindness and accuracy then reinforce each other in public. A neighbourhood that learns this practice gains more than accessible routes. It gains a shared language for promises, thresholds, evidence, and repair. Wheelchair users gain journeys they can plan with confidence. Classmates gain a truer picture of the streets they thought they knew. The green pin, earned link by link, finally means arrival."
+    }
+  ],
+  "slug": "wheelchair-route-broken-link-rain-retest-accessibility-map-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six route links in the composite accessibility ledger.",
+      "rows": [
+        [
+          "Link",
+          "Pass",
+          "Fail",
+          "Reading"
+        ],
+        [
+          "Pavement continuity",
+          "71",
+          "25",
+          "Street begins the chain"
+        ],
+        [
+          "Dropped kerb",
+          "58",
+          "38",
+          "Frequent cancellation point"
+        ],
+        [
+          "Crossing safety",
+          "66",
+          "30",
+          "Risk concentrated mid-journey"
+        ],
+        [
+          "Entrance access",
+          "74",
+          "22",
+          "Welcome is not arrival"
+        ],
+        [
+          "Internal circulation",
+          "69",
+          "27",
+          "Seeing is not reaching"
+        ],
+        [
+          "Toilet or essential service",
+          "41",
+          "55",
+          "Largest dignity gap"
+        ],
+        [
+          "All links",
+          "379",
+          "197",
+          "576 judgements total"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, school, shop, street, or wheelchair user is described."
+    },
+    {
+      "caption": "Green pins, chain passes, rain retest, and repair priority.",
+      "rows": [
+        [
+          "Verdict",
+          "Calculation",
+          "Routes",
+          "Reading"
+        ],
+        [
+          "Green pins claimed",
+          "61 of 96",
+          "63.5%",
+          "Destination label"
+        ],
+        [
+          "Dry chain passes",
+          "23 of 96",
+          "24.0%",
+          "Whole journey works"
+        ],
+        [
+          "False green pins",
+          "61 - 23",
+          "38 pins",
+          "Promise exceeds route"
+        ],
+        [
+          "Rain-proof routes",
+          "14 of 96",
+          "14.6%",
+          "Wet-weather citizenship"
+        ],
+        [
+          "Single broken link",
+          "18 of 96",
+          "18.8%",
+          "Repair first"
+        ],
+        [
+          "Broken-link instances",
+          "576 - 379",
+          "197",
+          "Matches link ledger"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, school, shop, street, or wheelchair user is described."
+    }
+  ],
+  "title": "One Broken Kerb Cancels the Green Pin: Wheelchair Routes, Rain Retests, and the Audit of a Student Accessibility Map"
+}
