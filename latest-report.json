@@ -1,96 +1,21 @@
 {
-  "approved": [
-    {
-      "slug": "icu-one-bed-waiting-queue-deterioration-transfer-refusal-audit-philosophy",
-      "title": "One ICU Bed and the Waiting Queue: Deterioration, Transfer Refusal, and the Ethics Audit of Those Not Chosen First",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T14:14:53Z",
-      "published_long": "29 December 2026, 14:14 UTC (GMT)",
-      "abstract": "One intensive care unit bed opens, two gravely ill patients need it, and the patient not chosen first enters a waiting queue. The objective of this article is to audit what justice owes that waiting patient after the allocation decision. The method is a declared composite audit of 120 invented intensive care referrals, scored against six queue protections covering timestamped referral, scheduled reassessment, deterioration triggers, family communication, transfer search, and comfort care. The results show that 48 patients were admitted immediately and 72 waited, yet only 14 waiting cases received all six protections, while deterioration was recorded in 41 waiting cases. Transfer was attempted for 30 waiting patients and refused by the receiving hospital in 12 of those attempts. The conclusion is that choosing who receives the one bed does not end the ethical duty toward the patient who waits. A fair waiting queue requires visible order, timed reassessment, honest communication, an active transfer search, and comfort care that never waits for a bed. This novel contribution extends triage ethics from the moment of choice to the hours of deterioration, transfer refusal, and accountable waiting that follow.",
-      "keywords": [
-        "ICU bed allocation",
-        "waiting queue",
-        "deterioration while waiting",
-        "transfer refusal",
-        "triage ethics",
-        "distributive justice"
-      ],
-      "code": "zp9CGrkuP1iz"
-    },
-    {
-      "slug": "mall-guard-follow-duration-comparator-shopper-intervention-threshold-audit-philosophy",
-      "title": "Nine Minutes Between the Racks: Follow Duration, Comparator Shoppers, and the Intervention Threshold for a Black Teenager in a Mall Store",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T14:23:34Z",
-      "published_long": "29 December 2026, 14:23 UTC (GMT)",
-      "abstract": "A Black teenager enters an expensive clothing store carrying only a school backpack. A guard follows him between racks for nine minutes, although he touches two shirts and buys nothing. The objective of this article is to determine when protective surveillance becomes racialised suspicion that a mall must answer for. The method is a declared composite audit of 240 invented paired visits, comparing 120 Black teenage shoppers with 120 white teenage shoppers following the same script. The results show prolonged following in 84 Black visits and 18 white visits, a gap of 55 percentage points, while documented behaviour triggers were nearly equal. Interventions such as bag checks also fell unevenly, reaching 36 Black shoppers and 6 white shoppers. The conclusion is that duration, comparator treatment, and an intervention threshold convert an easily denied impression into checkable evidence. A store may protect merchandise, but it may not make Black adolescence itself function as probable cause. This novel audit contributes a practical standard for managers, guards, families, schools, and consumer bodies judging dignity in commercial space.",
-      "keywords": [
-        "consumer racial profiling",
-        "Black teenager",
-        "mall security",
-        "follow duration",
-        "comparator audit",
-        "intervention threshold"
-      ],
-      "code": "4FmKQyWzD6G6"
-    },
-    {
-      "slug": "street-lighting-violence-three-ledger-reclassification-bridge-audit-philosophy",
-      "title": "Three Ledgers Under the New Lamps: Street Lighting, Recorded Violence, and the Reclassification Bridge",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T14:19:14Z",
-      "published_long": "29 December 2026, 14:19 UTC (GMT)",
-      "abstract": "Three ledgers under the new lamps frame this audit of street lighting, recorded violence, and the reclassification bridge that separates them. The objective is to decide how much of a headline fall in recorded violence survives when category changes, duplicate entries, altered time windows, and boundary shifts are made explicit. The method builds a declared composite neighbourhood, harmonizes police, clinic, and school gate records across treated and comparison streets, and tests claims of increasing strength against each ledger. The results show a reported fall from 240 to 168 incidents, or 30 percent, shrinking to 204 incidents, or 15 percent, after the bridge corrections. Clinic injuries and school gate incidents fall by smaller margins, while extra patrol hours confound any purely luminous explanation. The conclusion is that the evidence supports a modest reduction associated with the lighting package, not the mayoral claim that lamps alone cut violence by almost one third. This novel contribution is a new approach for students and citizens: never ask only whether the number fell, but which ledger, which category, and which counterfactual would have to hold for the fall to mean what a speaker says it means.",
-      "keywords": [
-        "street lighting",
-        "recorded violence",
-        "police recording",
-        "reclassification audit",
-        "causal inference",
-        "severe testing"
-      ],
-      "code": "etBUfLHhmQE6"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "bilocation-multilocation-persons-place-ontology.json",
+      "file": "dotson-philosophy-of-music-through-art-and-performance.json",
       "reasons": [
-        "abstract too similar to published 'absolute-pitch-categorical-hearing-musical-perception' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'simondon-metaphor-in-public-deliberation' title 'Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice' (title word overlap 50%/29%, must be under 40%; shared words: ['history', 'meaning', 'practice', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bilocation-multilocation-persons-place-ontology | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'absolute-pitch-categorical-hearing-musical-perception' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "nozick-social-epistemology-within-institutions.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'nagarjuna-social-epistemology-through-work-and-labour' title 'Nagarjuna on Social Epistemology Through Work and Labour: Concepts, Cases and Consequences' (title word overlap 62%/42%, must be under 40%; shared words: ['cases', 'concepts', 'consequences', 'epistemology', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nozick-social-epistemology-within-institutions | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'nagarjuna-social-epistemology-through-work-and-labour' title 'Nagarjuna on Social Epistemology Through Work and Labour: Concepts, Cases and Consequences' (title word overlap 62%/42%, must be under 40%; shared words: ['cases', 'concepts', 'consequences', 'epistemology', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dotson-philosophy-of-music-through-art-and-performance | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'simondon-metaphor-in-public-deliberation' title 'Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice' (title word overlap 50%/29%, must be under 40%; shared words: ['history', 'meaning', 'practice', 'social']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 236267,
+  "batch_inbox_bytes": 46595,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-zp9CGrkuP1iz",
-    "Dragonfly-4FmKQyWzD6G6",
-    "Dragonfly-etBUfLHhmQE6"
-  ]
+  "code_check": []
 }
