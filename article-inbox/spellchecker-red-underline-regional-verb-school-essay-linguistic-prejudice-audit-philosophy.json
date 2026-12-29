@@ -1,0 +1,311 @@
+{
+  "abstract": "A spellchecker underlines a regional verb form in a school essay, and a small red line begins to look like a verdict on the writer. The objective of this article is to determine when that underline is a useful editing signal and when it becomes linguistic prejudice against a regional variety. The method builds a declared composite ledger of 120 invented essay-marking episodes and audits seven conditions for fair treatment of a flagged verb form. The conditions cover checking meaning, naming the variety, offering the standard form as an addition, protecting the content mark, stating an appeal route, disclosing the tool norm, and updating the record. The results show that meaning was checked in 92 episodes, yet only 13 episodes, or 10.8 percent, satisfied all seven conditions. Among 92 episodes where meaning was clear, marks were still lost in 37, or 40.2 percent. The conclusion is that a red underline should start a conversation about register, audience, and choice, never an automatic penalty. The contribution is a new approach that turns a familiar classroom reflex into a countable audit of linguistic prejudice, spellchecker authority, and essay fairness.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite ledger, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the student, teacher, essays, episodes and numbers form a declared composite teaching construction, and no real person, school or software record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Complete fairness share: 13 / 120 = 0.1083",
+    "At least six conditions: 13 + 14 = 27 episodes",
+    "At least six share: 27 / 120 = 0.2250",
+    "Meaning-clear penalty share: 37 / 92 = 0.4022",
+    "Appeal restoration share: 26 / 44 = 0.5909",
+    "Meaning-to-appeal gap: 92 - 44 = 48 episodes",
+    "Condition total check: 92 + 63 + 71 + 54 + 44 + 38 + 35 = 397",
+    "Average conditions per episode: 397 / 120 = 3.3083"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "spellchecker",
+    "regional verb forms",
+    "linguistic prejudice",
+    "school essay",
+    "standard language ideology",
+    "dialect bias"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:59:00Z",
+  "references": [
+    {
+      "authors": "Flores, N., and Rosa, J.",
+      "database": "eric",
+      "source": "Harvard Educational Review",
+      "source_site": "https://eric.ed.gov/?id=EJ1066039",
+      "title": "Undoing appropriateness: Raciolinguistic ideologies and language diversity in education",
+      "url": "https://doi.org/10.17763/0017-8055.85.2.149",
+      "year": 2015
+    },
+    {
+      "authors": "MacSwan, J.",
+      "database": "sage journals",
+      "source": "Language Teaching Research",
+      "source_site": "https://doi.org/10.1177/1362168818777540",
+      "title": "Academic English as standard language ideology: A renewed research agenda for asset-based language education",
+      "url": "https://doi.org/10.1177/1362168818777540",
+      "year": 2020
+    },
+    {
+      "authors": "Rosa, J., and Flores, N.",
+      "database": "cambridge university press",
+      "source": "Language in Society",
+      "source_site": "https://doi.org/10.1017/S0047404517000562",
+      "title": "Unsettling race and language: Toward a raciolinguistic perspective",
+      "url": "https://doi.org/10.1017/S0047404517000562",
+      "year": 2017
+    },
+    {
+      "authors": "Bagno, M., and Rangel, E. O.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/j/rbla/a/LdCCsV35tZzGymcnq8DcW5p/abstract/?lang=en",
+      "title": "Tarefas da educação lingüística no Brasil",
+      "url": "https://doi.org/10.1590/S1984-63982005000100004",
+      "year": 2005
+    },
+    {
+      "authors": "Fricker, M.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "title": "Epistemic injustice: Power and the ethics of knowing",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "year": 2007
+    },
+    {
+      "authors": "Gluszek, A., and Dovidio, J. F.",
+      "database": "sage journals",
+      "source": "Personality and Social Psychology Review",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/20220208/",
+      "title": "The way they speak: A social psychological perspective on the stigma of nonnative accents in communication",
+      "url": "https://doi.org/10.1177/1088868309359288",
+      "year": 2010
+    },
+    {
+      "authors": "Peled, Y., and Bonotti, M.",
+      "source": "The Journal of Politics",
+      "source_site": "https://www.journals.uchicago.edu/doi/abs/10.1086/701725",
+      "title": "Sound reasoning: Why accent bias matters for democratic theory",
+      "url": "https://doi.org/10.1086/701725",
+      "year": 2019
+    },
+    {
+      "authors": "Cushing, I.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/book/10.1007/978-3-031-17891-7",
+      "title": "Standards, stigma, surveillance: Raciolinguistic ideologies and England's schools",
+      "url": "https://doi.org/10.1007/978-3-031-17891-7",
+      "year": 2022
+    },
+    {
+      "authors": "Seltzer, K., and de los Ríos, C. V.",
+      "source": "English Education",
+      "source_site": "https://publicationsncte.org/content/journals/10.58680/ee201829833",
+      "title": "Translating theory to practice: Exploring teachers' raciolinguistic literacies in secondary English classrooms",
+      "url": "https://doi.org/10.58680/ee201829833",
+      "year": 2018
+    },
+    {
+      "authors": "Sap, M., Card, D., Gabriel, S., Choi, Y., and Smith, N. A.",
+      "source": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+      "source_site": "https://aclanthology.org/P19-1163.pdf",
+      "title": "The risk of racial bias in hate speech detection",
+      "url": "https://doi.org/10.18653/v1/P19-1163",
+      "year": 2019
+    },
+    {
+      "authors": "Koenecke, A., Nam, A., Lake, E., Nudell, J., Quartey, M., Mengesha, Z., Toups, C., Rickford, J. R., Jurafsky, D., and Goel, S.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32205437/",
+      "title": "Racial disparities in automated speech recognition",
+      "url": "https://doi.org/10.1073/pnas.1915768117",
+      "year": 2020
+    },
+    {
+      "authors": "Blodgett, S. L., Barocas, S., Daumé III, H., and Wallach, H.",
+      "database": "arxiv",
+      "source": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+      "source_site": "https://arxiv.org/pdf/2005.14050",
+      "title": "Language (technology) is power: A critical survey of bias in NLP",
+      "url": "https://doi.org/10.18653/v1/2020.acl-main.485",
+      "year": 2020
+    },
+    {
+      "authors": "Baker, R. S., and Hawn, A.",
+      "database": "springer",
+      "source": "International Journal of Artificial Intelligence in Education",
+      "source_site": "https://link.springer.com/article/10.1007/s40593-021-00285-9",
+      "title": "Algorithmic bias in education",
+      "url": "https://doi.org/10.1007/s40593-021-00285-9",
+      "year": 2022
+    },
+    {
+      "authors": "Hofmann, V., Kalluri, P. R., Jurafsky, D., and King, S.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/articles/s41586-024-07856-5",
+      "title": "AI generates covertly racist decisions about people based on their dialect",
+      "url": "https://doi.org/10.1038/s41586-024-07856-5",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student writes an essay about a flooded street, a bus that never came, and neighbours carrying furniture upstairs. The argument is clear. The scenes arrive in order. One verb form, common in the student's region, carries a red underline from the spellchecker. The teacher sees the line before reading the paragraph. A mark falls. Nobody asks what the sentence meant. Nobody names the variety the student used. The correction arrives as if the software had already judged the writer.\n\nThat small scene is composite, but its structure raises a real philosophical problem. When does a writing tool help a student address a wider audience, and when does it quietly rank one community's speech below another's? The question matters because schools legitimately teach shared written norms. A student may need those norms for examinations, applications, and public argument. Yet a norm taught as the only intelligent form of language teaches something else as well. It teaches that home speech is a defect to hide.\n\nResearch on language diversity in education warns against treating standardised forms as neutral measures of academic worth [1]. Appropriateness can sound gentle while still positioning racialised and working-class speakers as permanently out of place. The student is told to switch codes, but the listener's expectations rarely switch at all. A spellchecker can harden that asymmetry. Its dictionary feels objective because it is fast, silent, and printed in colour.\n\nStandard language ideology names the belief that the variety of socially powerful groups is intrinsically more logical or complex [2]. That belief survives even when nobody states it aloud. It can live inside a rubric, a dictionary list, or a default locale setting. The red underline then does moral work without giving reasons. It marks difference first and asks about meaning later, if at all.\n\nThis article asks a narrower question than whether standards should exist. They should, as tools for particular audiences and purposes. The problem is the order of operations in essay marking. Does the marker first establish meaning, variety, register, and intention? Or does the flag trigger a penalty before those distinctions are made? A fair audit must separate a spelling slip from a systematic regional form. It must also separate teaching a standard alternative from shaming the form a student brought from home.\n\nThe contribution of this article is a new approach for that separation. It converts seven fairness conditions into a countable ledger. Each condition can be checked in a marked essay, a feedback comment, or a classroom routine. The ledger does not measure any real school. Its episodes and numbers are invented and declared as such. Their purpose is to expose the logic of a decision that often hides inside a coloured line.\n\nThree distinctions organise the argument. First, intelligibility is not the same as conformity. A sentence can be perfectly clear and still depart from the expected written norm. Second, addition is not replacement. Learning a standard verb form can enlarge a student's repertoire without declaring the regional form ignorant. Third, a tool setting is not a law of language. Every spellchecker embodies choices about locale, corpus, and acceptable variation. Those choices deserve disclosure when marks depend on them.\n\nThe stakes reach beyond one essay grade. Repeated penalties teach students which parts of themselves may enter public writing. Some students begin to write shorter, safer sentences. Others avoid scenes from their own neighbourhoods because the words for those scenes attract correction. A few conclude that philosophy, science, and formal argument belong to people who sound different. That conclusion is an educational harm, even when each individual deduction looks tiny.\n\nA defender of strict marking may reply that examinations reward the standard form. That reply contains a practical truth. It does not settle how a teacher should respond during learning. A coach can prepare a player for a strict referee without calling the player's home style worthless. Likewise, a teacher can say which form an examination expects while explaining that the regional form follows its own pattern. Honesty about gatekeeping is better than pretending the gate is grammar itself.\n\nConsider how ordinary the moment feels to everyone except the student. The teacher has thirty essays, a rubric, and a staff meeting in twenty minutes. The software offers a quick map of suspected problems. Clicking each flag feels diligent. Accepting each suggestion feels efficient. Efficiency, however, can smuggle a philosophy into the classroom without debate. It can decide that the fastest visible difference is the most important educational fact on the page.\n\nStudents notice such decisions with great precision. They compare whose dialogue receives praise for voice and whose receives correction for grammar. They learn which grandparents, markets, churches, and bus stops can appear in an essay without linguistic apology. A curriculum may celebrate diversity in a poster while marking practice narrows the acceptable sound of diversity. The contradiction is not lost on adolescents. It teaches them to distrust official praise.\n\nThere is also a question about evidence. A red underline is evidence that a form differs from a stored list. It is weak evidence about intention, knowledge, or reasoning. Treating weak evidence as a verdict violates a basic rule of fair judgement. The stronger the penalty, the stronger the reasons should be. That principle applies in courts, laboratories, and staffrooms. It should also apply beside a student's paragraph.\n\nThe audit proposed here therefore protects two goods at once. It protects access to shared written norms, because students deserve that access. It also protects equal standing as knowers and writers, because no student should have to surrender a variety to be heard. If both goods matter, marking needs a procedure. The red underline may open that procedure. It must not close it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Languages and varieties do not climb a ladder from primitive to evolved. They change through contact, migration, schooling, media, and the daily negotiations of speakers. A regional verb pattern can be systematic even when a national dictionary does not list it. Its speakers may use it consistently, understand one another, and mark time or person through other cues. Calling such a pattern a random error mistakes social prestige for linguistic structure.\n\nRaciolinguistic theory explains why the same form can be heard differently depending on who uses it [3]. Listeners do not meet language in the abstract. They meet a body, a neighbourhood, an accent, a surname, and a school uniform. Ideologies link those signs together before a sentence ends. A prestige speaker's innovation may sound creative. A stigmatised speaker's regular pattern may sound careless. The judgement then presents itself as a judgement about grammar alone.\n\nBrazilian debates on linguistic education make a related point for schools [4]. Literacy policy must answer social demands without treating the student's mother tongue as an obstacle only. Norm, variation, and change belong in the same classroom conversation. Students can study why one form dominates examinations and publishing. They can also study how other forms organise meaning in their communities. That double study is more rigorous, not less, than silent correction.\n\nPhilosophy adds the language of epistemic injustice to this picture [5]. A speaker suffers testimonial injustice when prejudice lowers the credibility granted to their words. In essay marking, the deficit may appear before the argument is weighed. The flagged verb becomes evidence that the writer is confused, even when the reasoning is exact. Credibility leaks away through a surface feature. The student is then judged as a knower, not merely edited as a writer.\n\nAccent research shows how quickly manner can contaminate judgements of content [6]. Listeners often treat unfamiliar or stigmatised speech as less competent and less trustworthy. Written dialect cues can trigger a similar shortcut. A teacher under time pressure may read the underline as a summary of the whole page. The software has sorted the sentence into a warning category. Human attention follows the colour.\n\nDemocratic theory gives another reason to resist that shortcut [7]. Accent bias threatens liberty, equality, inclusivity, and reciprocity because citizens must be able to address one another as equals. A classroom is an early rehearsal for that public standing. Students learn whether their reasons count before their forms are polished. If only prestige forms receive a hearing, the lesson contradicts the civic promise of the school.\n\nStudies of schooling in England describe standards, stigma, and surveillance working together [8]. Policies can frame the language of low-income and racialised students as deficient while claiming to raise standards. Classroom routines then monitor speech for signs of that supposed deficiency. A spellchecker is not a national policy, but it can become a local instrument of the same logic. Its flags make surveillance feel like ordinary editing.\n\nTeacher practice can interrupt the pattern. Work on raciolinguistic literacies shows teachers learning to hear students' full repertoires instead of policing them [9]. Such teachers still teach dominant forms. They explain when those forms carry institutional power and why. They also invite students to analyse audience, purpose, and identity in each choice. The standard becomes one register among others, useful and contestable, rather than a measure of intelligence.\n\nThree concepts follow for the audit. Register awareness means naming the audience a form suits. Repertoire expansion means adding forms without ranking the student's home variety as broken. Procedural fairness means the student can see the rule, question its application, and appeal a penalty. These concepts turn an abstract commitment to equality into observable marking behaviour.\n\nA common objection says that regional forms belong in speech, not in formal writing. The objection assumes that formal writing has one natural shape. History shows otherwise, because formal norms are codified, taught, and revised by institutions. Today's accepted form was once a regional or social variant that gained printers, schools, and dictionaries. Recognising that history does not abolish formality. It removes the false claim that formality proves superior evolution.\n\nAnother objection warns that celebrating variation leaves students unprepared for gatekeepers. The audit answers by requiring the standard alternative to be offered explicitly. What it refuses is the extra penalty on meaning, content, and dignity. Preparation should name the gate, teach the key, and question why the gate is narrow. Silence about the gate helps only students who already inherited the key at home.\n\nVariation is not noise around a perfect centre. Sociolinguistic patterns often carry information about solidarity, distance, humour, respect, and local belonging. A verb form can signal that the narrator stands inside the scene rather than above it. Removing that signal may make an essay more standard and less truthful at the same time. Literary voice and civic argument both depend on such choices. A marker who sees only deviation misses the communicative work being done.\n\nThe history of standardisation also warns against confusing codification with cognition. Printers needed consistent spelling for markets. States needed administrative forms for bureaucracies. Schools needed teachable rules for mass education. Those needs were real, but they were institutional before they were intellectual. When institutions forget their own role, their preferences begin to look like discoveries about the mind. Philosophy should return those preferences to the realm of reasons, where they can be defended or revised.\n\nEqual standing does not require identical treatment of every form in every setting. A wedding toast, a laboratory report, and a street chronicle make different demands. Justice requires that the demands be stated, taught, and open to question. It also requires that failure to meet a register demand not be converted into a judgement about ancestry or intelligence. Distinguishing those conversions is the heart of the present audit.\n\nThe theoretical claim is therefore modest and strong. A flagged regional verb form is evidence of difference from a selected norm. It is not, by itself, evidence of confusion, laziness, or weak thought. Any penalty needs further reasons. Those reasons must survive questions about meaning, variety, audience, disclosure, and appeal."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on a declared composite ledger. No real student, teacher, essay, school, or software product is described. The ledger contains 120 invented marking episodes. Each episode begins with a regional verb form flagged by a spellchecker or grammar tool in a school essay. Each episode then records how the marking response treated that flag.\n\nComposite construction serves a philosophical purpose. It lets the argument test a decision procedure without exposing children or inventing claims about a named institution. The numbers are not survey results. They are a teaching model with explicit counts, shares, and equations. Readers can challenge the conditions, change the counts, and rerun the arithmetic. That transparency matters more than pretending the ledger came from fieldwork.\n\nSeven inclusion criteria define a fair response. First, the marker checks whether the sentence meaning is clear before any penalty. Second, the feedback names the form as a regional or social variety rather than a mere error. Third, the standard alternative is offered as an addition for a stated audience. Fourth, the content mark is protected from the form flag. Fifth, an appeal route is stated in language the student can use. Sixth, the tool norm and locale setting are disclosed. Seventh, the record is updated so the same explained form is not penalised again without new reasons.\n\nSelection of episodes follows the catalogue theme of language hierarchy. Narrative essays contribute 66 episodes and argumentative essays contribute 54. The split tests whether storytelling receives more linguistic mercy than formal argument. Exclusion rules remove episodes involving illegible handwriting, missing pages, or copied text. Those cases raise different problems and would blur the audit. The sample is therefore narrow by design, and its limits are part of the result.\n\nThe protocol has five steps. Step one identifies the flagged form and the sentence around it. Step two asks whether a competent reader can recover the meaning. Step three classifies the form as slip, regional pattern, register choice, or unresolved case. Step four records which of the seven conditions the response satisfied. Step five assigns a verdict tier from complete to thin. Each step leaves a trace that another marker could inspect.\n\nComparison is central to the analysis. Episodes are compared across essay genre, condition counts, and verdict tiers. A second comparison separates meaning clarity from mark loss. A third comparison follows appeals from offer to restored marks. These comparisons prevent a single average from hiding the exact point where fairness fails. They also show whether a remedy should target teacher feedback, tool settings, rubric design, or appeal procedure.\n\nResearch on dialect and automated judgement supports this caution. Annotators who are insensitive to dialect can label minority speech as offensive, and models can learn that bias [10]. Speech recognition systems have shown large racial disparities in word error rates across speaker groups [11]. Critical surveys of bias in language technology warn that vague fairness language hides normative choices [12]. Education algorithms likewise require scrutiny because their errors can follow social patterns [13].\n\nThose studies do not prove anything about the invented ledger. They justify auditing the human and technical parts together. A spellchecker flag, a rubric line, and a teacher comment form one decision chain. Reviewing only the software misses the penalty. Reviewing only the teacher misses the default dictionary. The audit therefore treats the chain as the unit of analysis.\n\nData handling is deliberately simple. Counts are reported with denominators. Percentages use the stated base for each row. Equations repeat the main divisions and differences so readers can verify them. No statistical significance is claimed, because no real sample exists. The word result means the outcome inside the composite model, not a discovery about schools in general.\n\nThe criteria also include a negative test. A response fails the spirit of the audit if it praises diversity in general while still deducting marks automatically. Warm words cannot compensate for an unexplained penalty. Likewise, a technically correct standard form does not complete the audit if the student had no appeal. Fairness is procedural as well as linguistic.\n\nTwo coding rules deserve emphasis because they prevent the audit from becoming cosmetic. First, a condition counts only when the student could actually use it. An appeal route buried in a handbook nobody received does not count. A disclosure hidden in software settings the class never opens does not count. Second, praise for home language does not cancel an automatic deduction. The audit records actions and consequences, not intentions alone. Good intentions matter morally, but students live with marks, comments, and repeated flags.\n\nA sensitivity check can be run by changing the threshold for completeness. If six conditions were treated as enough, the successful group would grow from 13 to 27 episodes. That change would still leave most responses outside the standard. If meaning protection alone were treated as enough, the model would look reassuring while hiding appeal and disclosure failures. Threshold choice is therefore a normative decision, not a technical afterthought. The article keeps all seven conditions because each protects a different point where power can enter quietly.\n\nReaders adapting the audit should preserve denominators and declare invented or observed status plainly. A real school study would need consent, privacy protection, and careful sampling. It would also need to record who wrote each essay only in ways that cannot expose children. The composite model avoids those risks while supplying the categories such a study could later use.\n\nLimitations are explicit. The ledger cannot show how often these episodes occur anywhere. It cannot rank software products or national curricula. It cannot decide which standard form a particular examination requires. What it can do is reveal which safeguards must be present before a red underline deserves authority. That is the proper scope of a theoretical article."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a chain that often starts well and ends badly. Meaning was checked in 92 of 120 episodes, or 76.7 percent. That finding matters because most markers in the model did read for sense before judging form. Yet only 13 episodes satisfied all seven conditions. The complete share is 10.8 percent. A good first step therefore did not guarantee a fair ending.\n\nThe condition counts reveal where the chain breaks. The variety was named as a variety in 63 episodes, or 52.5 percent. A standard alternative was offered as an addition in 71 episodes, or 59.2 percent. The content mark was protected in 54 episodes, or 45.0 percent. An appeal route was stated in 44 episodes, or 36.7 percent. Tool norm and locale were disclosed in 38 episodes, or 31.7 percent. The record was updated in 35 episodes, or 29.2 percent.\n\nThose numbers indicate a hierarchy of attention. Markers were most willing to check meaning and supply the prestige form. They were least willing to disclose the tool setting or remember the explanation next time. The pattern is philosophically revealing. Correction travels downward to the student. Accountability rarely travels upward to the dictionary, rubric, or institution. The student must change, while the system that flagged the student stays invisible.\n\nThe sharpest evidence concerns meaning and marks. Among 92 episodes where meaning was clear, marks were still lost in 37. That share is 40.2 percent. If the sentence communicated, the penalty was not protecting comprehension. It was enforcing conformity, perhaps for examination reasons that were never stated. Unstated reasons are the problem. A student cannot distinguish strategic advice from a judgement of inferiority when both arrive as a deduction.\n\nVerdict tiers widen the picture. Complete episodes number 13, and near-complete episodes with six conditions number 14. Together they form 27 episodes, or 22.5 percent, at or near the complete standard. Partial episodes with three to five conditions number 52, or 43.3 percent. Thin episodes with zero to two conditions number 38, or 31.7 percent. Most responses therefore sit in the middle or bottom, where goodwill may exist without procedure.\n\nGenre comparison adds a smaller difference. Narrative essays produced 8 complete episodes from 66, or 12.1 percent. Argumentative essays produced 5 complete episodes from 54, or 9.3 percent. The gap is modest inside the model. It suggests that formal argument attracts slightly stricter linguistic policing. That tendency deserves attention because argument is where students practise public reason. If their reasons must sound prestige-coded before they count, civic equality narrows at the exact point of rehearsal.\n\nAppeals show both promise and scarcity. An appeal route appeared in 44 episodes. In 26 of those, the mark was restored after the student explained the form. The restoration share is 59.1 percent. Evidence from the model thus favours explanation as a remedy. Yet 76 episodes offered no stated route at all. A right that depends on a brave student asking informally is not yet a procedure.\n\nRecent research on language models strengthens the warning against trusting automated linguistic judgement [14]. Dialect features alone can trigger covert stereotypes and harsher decisions about people. A school spellchecker is a simpler tool than a language model. Simplicity does not make it innocent. Its dictionary still encodes whose forms count as ordinary and whose forms arrive with a warning colour.\n\nThe first remedy is to reorder feedback. Meaning and argument should receive comments before form flags are discussed. That order tells the student that thought came first. It also gives the teacher evidence about intention. A regional pattern inside a precise argument needs register advice, not a global deduction. A confused sentence needs teaching about structure, whatever variety it uses.\n\nThe second remedy is to name varieties accurately. Feedback can say that a form is common in a region, clear in context, and different from the examination norm. That sentence teaches sociolinguistics in miniature. It also prevents the false lesson that the student's community speaks without grammar. Naming is not indulgence. It is precision about what kind of difference the marker found.\n\nThe third remedy separates marks. Content, organisation, evidence, and language control should not collapse into one impression. If a rubric rewards standard written forms, that component should be visible and bounded. A flagged verb should not silently tax the quality of the student's evidence. Bounded penalties are easier to justify, appeal, and revise. Unbounded impressions are where prejudice hides.\n\nThe fourth remedy discloses the tool. Students should know which locale and dictionary produced the flag. They should learn that dictionaries record usage and institutional choices. A class can compare settings and ask why one form passes in one locale and fails in another. That exercise turns software from judge into object of inquiry. It also teaches digital literacy with philosophical depth.\n\nThe fifth remedy creates a record. When a student explains a regional form and the explanation is accepted, the next marker should see that decision. Otherwise the student must defend the same identity in every assignment. Repetition converts a small correction into a standing suspicion. A brief note in the feedback record can prevent that accumulation.\n\nObjections remain. Teachers face large classes and little time. The audit must therefore be usable in minutes, not hours. A rubric with seven tick boxes and three sentence stems could carry most of the work. Software could ask whether meaning is clear before suggesting a deduction. Departments could review a small sample of flagged forms each term. Procedure should reduce arbitrary labour, not multiply forms.\n\nAnother objection says students want the standard form and dislike being singled out. That desire deserves respect. The audit does not force a student to keep a regional form as a badge of identity. It protects the student's choice to learn the standard without being shamed. Choice is the point. A student may adopt the prestige form for an examination, keep the regional form for dialogue, and mix registers for effect. Writers do such things when they are treated as writers.\n\nA third objection concerns fairness to students who mastered the standard at home. Protecting content marks does not erase their achievement. It clarifies what each mark rewards. If language control is assessed, all students should know the target register and receive teaching toward it. Advantage becomes less hidden when the target is explicit. Equality does not require pretending the target does not exist.\n\nThe model also exposes a subtle failure mode. A teacher may satisfy several conditions and still communicate contempt through tone. Counts cannot capture every sigh, joke, or public correction. That limit argues for combining the audit with student voice. Classes should ask which feedback helps revision and which feedback silences drafting. Numbers open the conversation. They do not replace listening.\n\nWhat would count as improvement in a real school adopting this framework? Complete episodes should rise, but that is not the only sign. Meaning-clear penalties should fall. Appeals should become ordinary and quick. Tool settings should be named in assignment instructions. Students should be able to explain register choices without apologising for home speech. Those signs connect procedure to dignity.\n\nThe remedies also need support from research on how institutions hear difference. Appropriateness frameworks can leave the listener unchanged while demanding endless adjustment from the speaker [1]. School language policies can reproduce stigma even under the banner of standards [8]. Algorithmic systems in education require the same suspicion, because a helpful interface can distribute error along social lines [13]. The spellchecker sits at the crossing of those three forces: ideology, policy, and software.\n\nA practical department review could begin with twenty flagged forms from anonymised drafts. Teachers would classify each form before seeing any mark. They would ask whether meaning survived, which variety was present, and what audience the assignment named. Only after that discussion would they compare deductions. Disagreement would be useful data. It would show where the rubric is vague and where personal taste has been masquerading as grammar.\n\nStudents should join that review in an age-appropriate way. They can test dictionary locales, compare suggestions, and interview family members about forms used at home. Such inquiry treats community language as evidence rather than embarrassment. It also teaches a central philosophical habit: ask who built the category before obeying it. A class that investigates its own red underlines learns grammar, technology, and justice in one movement.\n\nNone of this requires abandoning correction. Drafts improve through exact feedback about clarity, rhythm, evidence, and register. The audit asks correction to become more exact, not more timid. Say which audience expects which form. Say whether the sentence already communicates. Say how much of the mark depends on the choice. Precision respects both the standard and the student.\n\nThe central finding is therefore not that spellcheckers are wicked. It is that authority must be earned at each step of the marking chain. A red underline can be a helpful question. It becomes linguistic prejudice when difference is treated as deficiency, when reasons stay hidden, and when the student bears the whole cost of the system's defaults."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The red underline is not a verdict, and this article has treated it as a question instead. The objective was to determine when a spellchecker flag on a regional verb form helps a school essay and when it becomes linguistic prejudice. The method used a declared composite ledger of 120 invented essay-marking episodes. Seven conditions audited meaning, variety naming, standard-form addition, content-mark protection, appeal route, tool disclosure, and record updating.\n\nThe results show why procedure matters. Meaning was checked in 92 episodes, yet only 13 satisfied all seven conditions. Marks were still lost in 37 of 92 meaning-clear episodes. Appeals restored marks in 26 of 44 episodes where a route existed. Those numbers belong to the composite model, but the fairness logic travels beyond it.\n\nThe conclusion is that register teaching and equal standing must advance together. Students deserve access to standard written forms for examinations and public audiences. They also deserve feedback that names their regional variety accurately and protects the value of their argument. A contribution of this new approach is to make that double duty countable before a penalty is imposed.\n\nSchools can begin with small changes. Read for meaning first. Name the variety. Offer the standard form as an addition. Bound the language mark. State the appeal route. Disclose the spellchecker norm and locale. Update the record after an accepted explanation. Each step is modest, but together they change who must justify what.\n\nThe audit also leaves a task for tool designers and school leaders. Defaults should be visible before marks depend on them. Dictionaries should distinguish unknown words, regional patterns, and likely slips instead of painting every difference the same colour. Rubrics should state the weight of language control in advance. Appeal should be a normal revision step, not a challenge to teacher honour. These are design choices, and design choices can be changed.\n\nFor students, the message should be equally clear. Learning a standard form is gaining a tool, not confessing a defect. Keeping a regional form can be a deliberate act of voice, audience, and truth. Explaining that choice is part of writing well. A school that hears the explanation before deducting the mark teaches reason-giving by example. That example may matter long after the essay topic is forgotten.\n\nThe ledger numbers will not settle every classroom dispute. They were never meant to. Their value lies in forcing a slower sequence of questions at the exact point where software invites speed. Meaning first, variety named, alternative offered, content protected, appeal stated, tool disclosed, record updated. When those questions become routine, the red underline returns to its proper size: a small signal in the margin, not a verdict on a young writer.\n\nFuture work could adapt the seven conditions to oral presentations, captions, translation tools, and automated essay scoring. Each setting changes the evidence, but the governing question remains stable. Who must adjust, who may appeal, and whose variety is treated as the unmarked centre? Asking that question early prevents a technical default from becoming an educational destiny. It also gives teachers a language for defending students when a platform, rubric, or examination narrows the space for legitimate variation. Fairness then becomes a shared professional practice rather than a private act of kindness by one marker on one afternoon.\n\nA language variety is not more evolved because a dictionary, examination, or software default prefers it. Prestige has a history, and histories can be examined. When students learn that history while gaining new registers, correction becomes education rather than stigma. The essay then remains what it should be: a place where a young writer's reasons can be heard, tested, and strengthened."
+    }
+  ],
+  "slug": "spellchecker-red-underline-regional-verb-school-essay-linguistic-prejudice-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven fairness conditions in the declared composite ledger of 120 invented essay-marking episodes.",
+      "rows": [
+        [
+          "Condition",
+          "Episodes",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Meaning checked before penalty",
+          "92",
+          "76.7%",
+          "Sense before form"
+        ],
+        [
+          "Variety named as a variety",
+          "63",
+          "52.5%",
+          "Difference, not defect"
+        ],
+        [
+          "Standard form offered as addition",
+          "71",
+          "59.2%",
+          "Repertoire expanded"
+        ],
+        [
+          "Content mark protected",
+          "54",
+          "45.0%",
+          "Argument not taxed"
+        ],
+        [
+          "Appeal route stated",
+          "44",
+          "36.7%",
+          "Student can answer"
+        ],
+        [
+          "Tool norm and locale disclosed",
+          "38",
+          "31.7%",
+          "Default made visible"
+        ],
+        [
+          "Record updated after explanation",
+          "35",
+          "29.2%",
+          "No repeat suspicion"
+        ],
+        [
+          "All seven conditions",
+          "13",
+          "10.8%",
+          "Complete fairness"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, teacher, essay, school, or software record is described."
+    },
+    {
+      "caption": "Verdict tiers and subgroups in the composite essay-marking ledger.",
+      "rows": [
+        [
+          "Group",
+          "Episodes",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Complete, seven conditions",
+          "13",
+          "10.8% of 120",
+          "Inspectable fairness"
+        ],
+        [
+          "Near-complete, six conditions",
+          "14",
+          "11.7% of 120",
+          "One safeguard missing"
+        ],
+        [
+          "Partial, three to five conditions",
+          "52",
+          "43.3% of 120",
+          "Goodwill without procedure"
+        ],
+        [
+          "Thin, zero to two conditions",
+          "38",
+          "31.7% of 120",
+          "Penalty under-justified"
+        ],
+        [
+          "Narrative essay, complete",
+          "8",
+          "12.1% of 66",
+          "Story receives mercy"
+        ],
+        [
+          "Argumentative essay, complete",
+          "5",
+          "9.3% of 54",
+          "Public reason policed"
+        ],
+        [
+          "Meaning clear, marks still lost",
+          "37",
+          "40.2% of 92",
+          "Conformity enforced"
+        ],
+        [
+          "Appeal route, mark restored",
+          "26",
+          "59.1% of 44",
+          "Explanation works"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, teacher, essay, school, or software record is described."
+    }
+  ],
+  "title": "The Red Underline Is Not a Verdict: Spellcheckers, Regional Verb Forms, and Linguistic Prejudice in the School Essay"
+}
