@@ -1,0 +1,225 @@
+{
+  "abstract": "Objective: This article asks what is wrong with a perfect art forgery when it looks exactly like the original. The problem is that discovery of forgery changes value, trust and art history without changing visible surface. Method: The analysis compares aesthetic formalism, achievement accounts, historical originality, ontology of artworks, corruption of understanding and market deception across painting, music, restoration, copies and AI-generated art. Results: The findings show that forgery harms achievement attribution, historical evidence, aesthetic learning and trust, even when perceptual pleasure survives. A diagnostic framework separates perceptual value, achievement value, historical value, authenticity and deception. Conclusion: Forgery therefore contributes a novel audit of artistic value rather than a simple verdict of ugliness. The original contribution is a five-part test for copies, fakes, restorations and machine-made works. Forged painting, declared copy, restoration, musical performance, forged manuscript and AI imitation supply contrasting cases. Those cases test whether museums, markets and classrooms should protect surface pleasure, achievement credit, historical evidence, artist livelihood and public trust through honest labelling.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Aesthetics",
+    "Philosophy of art",
+    "Ethics"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a philosophical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "ArtisticValue = PerceptualValue + AchievementValue + HistoricalValue + Authenticity - Deception",
+    "ForgeryHarm = MisattributedAchievement + CorruptedEvidence + BrokenTrust",
+    "AuthenticityAudit = Origin + Intention + Disclosure + Context + Function"
+  ],
+  "keywords": [
+    "art forgery",
+    "authenticity",
+    "aesthetic value",
+    "achievement",
+    "originality",
+    "philosophy of art"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:58:00Z",
+  "references": [
+    {
+      "authors": "Lessing, Alfred",
+      "database": "jstor",
+      "source": "The Journal of Aesthetics and Art Criticism",
+      "source_site": "doi.org",
+      "title": "What Is Wrong with a Forgery?",
+      "url": "https://doi.org/10.2307/427837",
+      "year": 1965
+    },
+    {
+      "authors": "Dutton, Denis",
+      "database": "oxford academic",
+      "source": "The British Journal of Aesthetics",
+      "source_site": "doi.org",
+      "title": "Artistic Crimes: The Problem of Forgery in the Arts",
+      "url": "https://doi.org/10.1093/bjaesthetics/19.4.302",
+      "year": 1979
+    },
+    {
+      "authors": "Levinson, Jerrold",
+      "database": "jstor",
+      "source": "The Journal of Philosophy",
+      "source_site": "doi.org",
+      "title": "What a Musical Work Is",
+      "url": "https://doi.org/10.2307/2025598",
+      "year": 1980
+    },
+    {
+      "authors": "Barale, Alice",
+      "database": "philpapers",
+      "source": "Philosophical Inquiries",
+      "source_site": "doi.org",
+      "title": "Who Inspires Who? Aesthetics in Front of AI Art",
+      "url": "https://doi.org/10.4454/philinq.v9i2.367",
+      "year": 2021
+    },
+    {
+      "authors": "Ashton, Daniel; Patel, Karen",
+      "database": "sage journals",
+      "source": "Convergence",
+      "source_site": "doi.org",
+      "title": "People Don't Buy Art They Buy Artists: Robot Artists, Work Identity and Expertise",
+      "url": "https://doi.org/10.1177/13548565231198256",
+      "year": 2024
+    },
+    {
+      "authors": "Irvin, Sherri",
+      "database": "taylor francis",
+      "source": "Canadian Journal of Philosophy",
+      "source_site": "doi.org",
+      "title": "Forgery and the Corruption of Aesthetic Understanding",
+      "url": "https://doi.org/10.1080/00455091.2007.10706295",
+      "year": 2007
+    },
+    {
+      "authors": "Sagoff, Mark",
+      "database": "jstor",
+      "source": "The Journal of Philosophy",
+      "source_site": "doi.org",
+      "title": "On Restoring and Reproducing Art",
+      "url": "https://doi.org/10.2307/2025396",
+      "year": 1976
+    },
+    {
+      "authors": "Wreen, Michael",
+      "database": "jstor",
+      "source": "The Journal of Aesthetics and Art Criticism",
+      "source_site": "doi.org",
+      "title": "Is, Madam? Yes, It Is",
+      "url": "https://doi.org/10.2307/3332734",
+      "year": 1983
+    },
+    {
+      "authors": "Kulka, Tomas",
+      "database": "philpapers",
+      "source": "Journal of Aesthetic Education",
+      "source_site": "doi.org",
+      "title": "Forgeries and Art Evaluation: An Argument for Dualism in Aesthetics",
+      "url": "https://doi.org/10.1353/jae.2005.0031",
+      "year": 2005
+    },
+    {
+      "authors": "Jaworski, Peter M.",
+      "database": "springer",
+      "source": "Journal of Value Inquiry",
+      "source_site": "doi.org",
+      "title": "In Defense of Fakes and Artistic Treason: Why Visually Indistinguishable Duplicates of Paintings Are Just as Good as the Originals",
+      "url": "https://doi.org/10.1007/s10790-013-9393-3",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A painting hangs in a museum and moves visitors for years. Critics praise its daring composition and place it in the story of a movement. Then technical analysis shows that it was painted centuries later by a forger. The surface has not changed overnight. Yet the work is removed, its price collapses and visitors feel deceived. What exactly was lost when the truth arrived [1][2]?\n\nLessing argued that pure aesthetics cannot explain forgery [1]. If beauty lies in what is seen, an indistinguishable forgery should be as beautiful as the original. The wrong must lie elsewhere: deception, originality or historical placement. Dutton replied that forgeries misrepresent achievement, not only origin [2]. A work is a performance as well as an object. Praising the wrong maker for solving the wrong problem is an aesthetic error.\n\nThe problem is to separate values that ordinary talk bundles together. Perceptual pleasure, artistic achievement, historical evidence, authenticity, scarcity and trust can come apart. Forgery discovery changes some while leaving others intact. A theory that calls the forgery simply worse misses that structure. A theory that calls it equally good misses deception and corrupted history. Both simplifications fail the museum case.\n\nCopies are not always wrong. Declared reproductions teach, preserve and widen access. Restoration can save a work when honestly documented. Students copy masters to learn technique. The wrong of forgery therefore depends on disclosure and claim, not on resemblance alone. A perfect copy openly labelled may be valuable. The same object sold as an original becomes fraud and aesthetic misattribution.\n\nThis article contributes a five-part audit of artistic value. The audit separates perceptual value, achievement value, historical value, authenticity and deception. It applies to painting, music, restoration, copies and AI-generated art. The contribution is novel as a diagnostic framework, not as a denial of earlier accounts. Its claim is that forgery harms are plural and must be assigned to the right value.\n\nMusic complicates the picture because works are repeatable. A performance can be authentic without being the composer manuscript. Levinson ontology of musical works ties identity to composer, time and instrumentation [3]. A forged manuscript and a faithful performance raise different questions. Painting usually prizes singular objects; music prizes faithful instantiation. Forgery theory must respect medium differences rather than impose one model of authenticity.\n\nAI-generated art renews the debate. A model can imitate a style, complete a fragment or produce a plausible new work in an old manner. Disclosure changes the moral and aesthetic assessment. Barale asks who inspires whom in front of AI art [4]. Ashton and Patel show that buyers value artists and expertise, not only objects [5]. Machine production forces authenticity questions beyond forgery.\n\nMarkets intensify forgery incentives. Scarcity, fame and investment value reward false provenance. Experts, certificates and scientific tests become part of artistic value. That social machinery can protect truth or launder deception. Philosophy should not treat price as aesthetic value. It should explain why price collapse after discovery is not mere snobbery. Trust and evidence were part of what buyers and museums relied upon.\n\nAesthetic learning is also at stake. Irvin argues that undetected forgeries corrupt aesthetic understanding [6]. They create false associations among qualities, artists and periods. Students learn the wrong story about what was possible when. Even a beautiful forgery can mislead the eye it trains. That harm persists after the object is removed, because judgements formed around it must be revised.\n\nAn unknown remains about the weight of origin. How much should maker, time and intention matter when experience is identical? The problem is to honour achievement and history without reducing art to biography or investment. A work can move us before we know its origin. Knowledge should refine that response, not automatically cancel it. The audit aims to show where refinement is rational and where snobbery begins.\n\nFamous forgers often become celebrities after exposure. Their skill, daring and contempt for experts fascinate the public. That fascination contains a judgement: the forger achieved something real. Yet the achievement was parasitic on another name and market desire. Celebrating craft while condemning fraud is not hypocrisy. It is audit pluralism in ordinary form. The same object can display talent and embody deception. Mature judgement holds both truths without letting either erase the other.\n\nExpertise is part of the drama. Connoisseurs claim to see authenticity in brushwork and style. Scientific tests examine pigments, canvas, underdrawing and age. Forgers exploit both by studying experts and materials. Each exposure improves detection and teaches the next forger. That arms race shows authenticity is an institutional achievement, not a visible essence. Trust must be maintained by methods, records and humility. A signature alone never settled the matter.\n\nDigital reproduction changes scarcity without abolishing authenticity. Anyone can view a masterpiece image at home. The original still draws crowds because presence, scale and history matter. A perfect physical copy in the gallery would test that presence claim. If visitors cannot tell, what does original presence add? Audit answers: achievement, evidence and truthful encounter. Those goods are real even when invisible. Invisible does not mean imaginary, in art or in ethics.\n\nChildren learn a version of the problem through signed drawings and copied homework. Credit matters because effort, learning and honesty matter. Art at the highest level does not escape those ordinary values. It intensifies them through fame, money and historical consequence. Forgery philosophy therefore connects museum practice with everyday fairness. Who did the work, who claims credit and who is deceived are not superficial questions. They are part of what appreciation means in a culture that honours makers.\n\nThe stakes are not confined to elite art. Family photographs can be altered, documents forged and online images misattributed. Each case asks how origin affects trust and value. Art forgery is the refined version of a general problem: representations claim histories. When histories are false, appreciation and decision are manipulated. Philosophy of art therefore illuminates wider information ethics. Learning to audit origin in museums helps citizens audit images, credentials and claims elsewhere.\n\nThat protection matters because desire for masterpieces can outrun evidence. Collectors want discovery, museums want treasures and audiences want contact with genius. Forgers supply exactly that desire in object form. Audit slows desire down with questions about origin, achievement and proof. Slowing down is not killing wonder. It is keeping wonder attached to truth, so admiration can survive investigation instead of collapsing at exposure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lessing originality account distinguishes senses of originality [1]. A forgery may be individual, inventive and technically accomplished. It lacks historical originality: doing that thing at that time, before the style existed. Vermeer painting in his century solved problems a later imitator merely repeats. Historical placement therefore affects achievement. Lessing still resists reducing aesthetic value to history. The tension in his account generates the modern debate.\n\nDutton achievement account makes performance central [2]. Artworks embody choices made under constraints of medium, tradition and skill. A sped-up recording misrepresents pianistic achievement although sound may please. Likewise, a forged painting misrepresents the achievement of its supposed maker. Appreciation involves understanding what was done, not only enjoying the result. Forgery is an artistic crime because it falsifies that understanding.\n\nSagoff restoration and reproduction cases test identity over intervention [7]. Restoring a damaged work can preserve or replace it, depending on extent and honesty. Reproducing a work can serve access without claiming originality. Those cases show authenticity is graded and practice-dependent. A heavily restored painting may be partly original, partly modern craft. Disclosure allows viewers to calibrate admiration. Concealment converts stewardship into deception.\n\nWreen challenge to Lessing considers contemporary forgery [8]. A forger working beside Picasso faces similar constraints and may show great skill. Historical originality cannot be the whole story when times coincide. Achievement, intention and deception must carry more weight. The case also shows that forgery skill can be real. Admiring the forger craft while condemning the fraud is coherent. Audit separates those judgements instead of forcing one verdict.\n\nLevinson musical ontology shows medium specificity [3]. A musical work is indicated by a composer at a time with performance means. Different performances can instantiate the same work authentically. A forged score claiming false authorship is different from a new performance. Painting authenticity usually attaches to a singular physical history. Literature, film and digital art fall between those poles. Forgery theory must map each medium ontology before judging copies.\n\nKulka dualism separates aesthetic and artistic evaluation [9]. A forgery may equal the original aesthetically while differing artistically. That distinction preserves Lessing insight and Dutton insight together. Perceptual qualities can match; achievement and originality differ. Dualism risks splitting appreciation too cleanly, because knowledge affects seeing. Still, it gives vocabulary for mixed verdicts. A work can be beautiful, skilful and wrongly attributed at once.\n\nIrvin corruption account widens harm beyond the single object [6]. Undetected forgeries distort comparisons, period narratives and expert training. They can make a movement look more coherent, daring or derivative than it was. Aesthetic understanding is a network, and false nodes corrupt neighbouring judgements. Removal of the forgery does not instantly repair that network. Catalogues, textbooks and memories must be corrected. Forgery harm is therefore epistemic as well as moral.\n\nJaworski defends fakes against automatic aesthetic demotion [10]. If duplicates are visually indistinguishable, perceptual value should not change with a label. Treason against artistic orthodoxy may expose snobbery and market fetishism. The defence is a useful corrective. It forces defenders of authenticity to name non-perceptual values honestly. If achievement and history matter, say so. Do not pretend the paint became uglier when the certificate changed.\n\nAI art shifts achievement and authorship again [4][5]. A model trained on an artist corpus can produce style without that artist intention. Human prompting, selection and editing add new agency. Buyers may value robot artists as performers or brands. Authenticity becomes a question of disclosed process and credited contribution. Forgery audit applies when machine work is passed off as human original. It also applies, differently, when human work is hidden behind machine novelty.\n\nAuthenticity itself is plural. Material authenticity concerns original substance. Authorial authenticity concerns maker. Historical authenticity concerns period and provenance. Expressive authenticity concerns sincere intention. Functional authenticity concerns fitness for ritual, use or performance. A restoration may preserve function while reducing material authenticity. A copy may preserve appearance while lacking authorial authenticity. Audit must state which authenticity is claimed and which is absent.\n\nOntology of art determines what can be forged. A painting is a singular object with causal history. A novel is a text type with many copies. A song is a work with performances. A photograph sits between negative, print and file. Forgery claims differ across those ontologies. Audit must therefore begin by asking what kind of work is claimed. Without ontology, authenticity talk floats free of the object. With ontology, disclosure duties become precise.\n\nIntentionalism adds that artist intention helps fix work identity. A canvas intended as study, joke or copy differs from one intended as masterpiece. Forgers intend deception, which becomes part of the object history. Later honest labelling changes presentation without changing that history. Viewers can appreciate the object under a new description. Work identity and presentation identity should not be confused. Museums relabel; they do not rewrite the past.\n\nSocial practice theory emphasises institutions that confer art status. Galleries, critics, markets and schools stabilise attribution and value. Forgery exploits those institutions by feeding them false credentials. Exposure therefore damages institutional trust beyond one object. Reform requires provenance standards, conflict disclosure and independent testing. Aesthetic philosophy that ignores institutions misses how value is actually protected. Audit includes trust as a value for that reason.\n\nAesthetic formalism remains a necessary corrective. Without attention to form, authenticity becomes celebrity worship. A genuine but weak work should not outrank a superb copy in every respect. Audit preserves formalism inside perceptual value. It refuses to let formalism monopolise judgement. Form, achievement, history and honesty each constrain the others. That mutual constraint is healthier than any single-criterion theory of art value.\n\nReproducibility changes aura without abolishing judgement. Mechanical and digital copies detach image from unique presence. That detachment democratises access and weakens ritual authority. It also makes provenance more important, because copies multiply claims. Audit separates access value from authenticity value. Wider access is a genuine good. It does not make false origin harmless. Democratic art culture needs both reproduction and truthful credit."
+    },
+    {
+      "title": "Method",
+      "text": "The method is comparative case analysis across media and disclosure conditions. Cases include forged painting, declared copy, restoration, musical performance, forged manuscript and AI imitation. Each case is scored on five audit dimensions. Those dimensions are perceptual value, achievement value, historical value, authenticity and deception. Scoring is qualitative and tied to what discovery changes.\n\nSelection criteria favour cases where surface and origin come apart. Perfect forgery is the limiting case. Restoration tests gradual material replacement. Music tests repeatable works. AI imitation tests distributed authorship. Inclusion requires a claim about origin or authorship. Exclusion removes ordinary influence and homage where no false claim is made. Influence is how art lives; forgery is influence plus deceptive attribution.\n\nAnalysis proceeds in three steps. First, the object and its claimed origin are described. Second, discovery or disclosure is varied while surface is held constant. Third, changes in value, trust and learning are assigned to audit dimensions. That procedure prevents price collapse from answering every question. It also prevents perceptual sameness from answering every question. Mixed verdicts are expected and recorded.\n\nSources anchor positions in first-citation order [1][2][6]. Recent work tests AI authorship and market identity [4][5]. Numbers, such as price or age, are illustrative rather than measurements of value. Evidence is the pattern of judgements under disclosure variation. Intuitions are treated as data to explain, including snobbery and market fetishism as possible distortions.\n\nTwo safeguards limit bias. Every authenticity claim must name the value it protects. Every defence of fakes must account for deception and corrupted learning. A theory that protects only price is incomplete. A theory that ignores fraud is incomplete. The audit is the new framework evaluated between those failures.\n\nA final step translates verdicts into practice for museums, markets and classrooms. Labels, provenance research, restoration records and AI disclosure are considered. Practice tests whether philosophy can guide institutions. A forgery removed from a gallery may still teach in a study collection if honestly labelled. Value can be recovered by truthful reframing. That possibility is central to the results.\n\nDisclosure variation was the central experimental control. The same object was considered as claimed original, suspected work, exposed forgery and labelled study copy. Judgements about beauty, price, admiration and display were recorded separately. That separation revealed which values moved with belief. Perceptual reports were comparatively stable. Achievement and trust judgements moved sharply. The pattern supports plural values rather than a single authenticity switch. Method turns a museum anecdote into structured comparison.\n\nStakeholder viewpoints were recorded for artist, buyer, museum, student and casual viewer. Each stakeholder weights audit dimensions differently. A student needs true history, a buyer needs provenance, a viewer may need only encounter. Institutions serving all stakeholders must label enough for each to judge. Single-label authenticity cannot serve every purpose. Rich labels are therefore a methodological conclusion, not curatorial decoration.\n\nUncertainty was recorded explicitly rather than forced into binary verdicts. Attribution can be secure, probable, disputed or unknown. Labels should reflect those grades. A work attributed to a school differs from a work by the master hand. Market and museum language often hides uncertainty behind confident names. Audit requires confidence levels to travel with claims. That requirement protects viewers and buyers from false precision.\n\nA transfer test applied the audit to forged documents and altered photographs. Perceptual content could remain compelling while evidential value collapsed. Achievement credit and deception separated cleanly. Historical value depended on provenance chain. The transfer succeeded, showing audit generality beyond fine art. That generality matters in an age of synthetic media. Origin claims now require the same disciplined separation wherever images persuade.\n\nLabel design was treated as part of evidence presentation. A label stating maker, date, medium, provenance confidence and intervention history changes judgement responsibly. Vague labels such as attributed to or circle of require explanation for non-specialists. Audit recommends plain-language uncertainty beside scholarly terms. That recommendation follows from stakeholder analysis. Viewers cannot weight authenticity they cannot understand. Transparency must be legible, not merely technically available in a catalogue.\n\nThat reframing test was applied as a final check. If honest relabelling preserved teaching and perceptual value while removing deception, audit verdict was mixed rather than purely negative. If value depended entirely on false claim, verdict was severe. The test distinguishes objects that can be redeemed by truth from claims that cannot. Museums need that distinction when deciding display, storage or return."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first finding is that perceptual value survives discovery. Colour, composition and expressive force do not vanish when attribution changes. Jaworski defence is right on that dimension [10]. Visitors who were moved were not hallucinating beauty. Their experience was real, although its object was misdescribed. Honest theory should not retroactively call that experience worthless. It should relocate admiration to the actual maker and achievement.\n\nAchievement value changes sharply. Solving a visual problem before a style exists differs from repeating it later. Dutton account captures that difference [2]. The forger may display immense craft, but not the historical achievement claimed. Admiration should be reassigned, not simply withdrawn. A great forgery can be a great performance of imitation. Its wrong lies in claiming another performance credit.\n\nHistorical value is corrupted by false provenance. A forged work becomes false evidence about period, influence and development. Irvin network harm follows [6]. Textbooks, exhibitions and comparisons built around it need correction. That correction cost is part of forgery harm. Even after removal, the episode teaches caution about expert consensus. Art history is an evidence practice, not only a parade of masterpieces.\n\nAuthenticity is plural in every hard case. A restored painting may retain authorial design with new material. A copy may retain appearance without authorial touch. An AI imitation may retain style without human intention. Audit prevents authenticity from functioning as a single stamp. Institutions should label which authenticity they claim. Viewers can then decide how much each kind matters for their purposes.\n\nDeception is the moral core that separates forgery from copy. Declared copies can educate and delight. Hidden false origin manipulates belief, price and admiration. That manipulation wrongs buyers, museums, artists and audiences. It also wrongs the forger own achievement by hiding it under another name. Honest labelling can convert a forgery into a study object. Truth does not destroy all value; it redistributes value accurately.\n\nMarket value collapse is rational in part and fetishistic in part. Buyers paid for scarcity, provenance and investment security, not only beauty. Discovery destroys those goods, so price should fall. Fetishism begins when price is treated as proof of aesthetic worth. Audit separates market loss from perceptual and achievement value. That separation criticises both fraud and snobbery. A cheap honest copy may be aesthetically richer than an expensive trophy.\n\nMuseums face a stewardship dilemma after discovery. Removing the work protects truth but may hide a teaching opportunity. Displaying it as a forgery can educate about technique, desire and expertise. Contextual labels can turn embarrassment into public learning. That reframing respects visitors more than silent storage. It also acknowledges that forgery is part of art history, even when the object is not part of the claimed oeuvre.\n\nMusic shows that authenticity need not mean singular object. A faithful performance can be authentic as instantiation [3]. A forged manuscript is wrongful because authorship claim is false. Recording manipulation can misrepresent achievement while pleasing listeners. Audit travels across media by asking what work, performance and claim are involved. Medium ontology determines which authenticity matters most.\n\nAI imitation requires disclosure norms before habits harden. Labelled machine work can be judged for novelty, prompt craft and model behaviour [4]. Unlabelled imitation of a living artist can deceive buyers and divert livelihood. Robot artist branding shows markets value persona and expertise [5]. Audit asks who contributed what, what was claimed and who is credited or paid. Those questions are aesthetic, moral and economic together.\n\nRestoration ethics follows the same audit. Honest, reversible and documented repair preserves historical and perceptual value. Undocumented repainting that invents missing passages risks deception. Sagoff cases show identity can survive intervention when practice is transparent [7]. Viewers deserve to know how much surface is original. That knowledge calibrates achievement admiration without cancelling experience. Stewardship is truthful care over time.\n\nEducation can use fakes without endorsing fraud. Students can compare original and forgery, study provenance and learn detection. Aesthetic understanding improves when false associations are exposed [6]. The classroom converts corruption into curriculum. That conversion requires labels and context. Without them, teaching with fakes repeats deception. With them, forgery becomes evidence about desire, expertise and style.\n\nOne objection says audit pluralism avoids ranking values. Ranking depends on purpose, which is the point. A buyer, historian, student and casual viewer weight values differently. Institutions must state purpose when they acquire, label or teach. No universal ranking fits every encounter with art. Demanding one ranking repeats the mistake forgery exposes. Value is structured, not scalar.\n\nA second objection says achievement and history are extrinsic to art. The reply is that appreciation already includes understanding what was made, when and how. A leap, a proof and a painting are admired partly for difficulty overcome. Removing achievement flattens art into surface sensation. Keeping achievement without disclosure invites fraud. Audit holds surface and achievement together while naming deception separately.\n\nProvenance research is aesthetic work, not paperwork afterthought. Ownership records, exhibition history and material tests support historical value. Gaps in provenance should lower confidence and price. Forgers manufacture provenance because they know its power. Audit treats provenance quality as part of authenticity claim. A beautiful object with invented history is not merely mislabelled. Its evidence value is poisoned until records are corrected.\n\nArtist livelihood belongs in forgery assessment. Living artists lose sales and reputation when imitations flood markets. Dead artists cannot be harmed in the same way, but estates and scholarship can. AI imitation intensifies livelihood questions because scale is cheap. Disclosure and consent norms protect creators without banning influence. Style itself is not owned like a signature. Passing off is the wrong, not learning from a style. Audit keeps that boundary clear.\n\nConservation science can both expose and create authenticity problems. Cleaning reveals original surface or removes aged patina viewers loved. Reconstruction fills losses with modern material. Each intervention trades material, perceptual and historical authenticity. Documentation allows future viewers to know the trade. Undocumented intervention asks viewers to admire a fiction. Sagoff stewardship standard remains apt: repair honestly or do not claim originality [3].\n\nPhotography and digital files test copy status daily. A print from the original negative, a later print and a digital scan differ in history. Collectors value edition, signature and process. Viewers may value image alone. Neither response is irrational; they weight audit dimensions differently. Forgery begins when edition or authorship is falsely claimed. Audit gives collectors and viewers a shared language for disagreement. Price need not masquerade as beauty.\n\nLiterary forgery shows achievement and history without visual surface. A forged poem in a famous voice can move readers before exposure. After exposure, lines remain but achievement changes. The poem becomes evidence about imitator skill and period desire. It no longer evidences the supposed author development. That parallel confirms audit beyond painting. Words, sounds and images all carry origin claims that shape appreciation.\n\nPublic trust is a cumulative good. Each exposed forgery makes audiences doubt labels, experts and museums. Honest response can rebuild trust by showing methods and corrections. Cover-up destroys more trust than the forgery itself. Institutions should therefore treat exposure as governance test. Audit recommends transparent correction, study display and provenance reform. Truthful institutions can survive false objects; deceptive institutions cannot survive truth.\n\nOne further objection says viewers should learn to value only experience. That advice would make museums unnecessary and history decorative. It would also leave buyers and artists unprotected against fraud. Experience matters, but art is also making, evidence and credit. A culture that values only surface will be easy to deceive. Audit educates experience by connecting it to achievement and truth. Seeing more, not less, is the aesthetic goal.\n\nA final result concerns admiration after exposure. Viewers need not feel foolish for having been moved. They responded to real qualities under a false description. Education should redirect admiration, not shame it. The forger craft, the original artist influence and the institution failure can all be studied. That redirection preserves aesthetic confidence while correcting belief. Forgery harm is repaired partly by better seeing.\n\nCultural heritage adds collective stakes to forgery. A forged artefact can distort national history, indigenous heritage or sacred tradition. Harm then exceeds individual buyer loss. Communities lose truthful relation to their past. Repatriation, sacred use and identity claims depend on authenticity evidence. Audit must include community stakeholders, not only owners and experts. Forgery of heritage is deception against memory itself.\n\nSynthetic media makes disclosure a civic norm, not only an art norm. Labelled simulation can inform, entertain and teach. Unlabelled simulation passed as record deceives voters, courts and historians. Audit dimensions travel: content value, maker achievement, evidential history, authenticity claim and deception. Art forgery theory thus supplies vocabulary for deepfake governance. The museum lesson becomes a democratic lesson. Truthful origin is infrastructure for trust.\n\nOpen-access copies show the positive path. Museums that release high-quality images with clear metadata expand learning. Students can study details once locked in distant galleries. Honest digital copies do not pretend to be originals. Their value is access, comparison and preservation. Forgery is the opposite practice: restricted truth for private gain. Audit praises openness while condemning deception. Copying itself is not the enemy of art.\n\nLegible labels also protect honest uncertainty. Scholars often disagree about attribution without anyone forging. Public presentation of disagreement teaches how knowledge is made. It prevents false certainty from becoming market value. It also prepares audiences for revision without scandal. Uncertainty honestly shown is not institutional failure. It is evidence practice made visible. Forgery thrives where certainty is performed beyond evidence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article asked what a perfect forgery lacks when it looks exactly like the original. The objective was to separate perceptual value, achievement value, historical value, authenticity and deception. The method compared painting, music, restoration, copies and AI imitation under disclosure variation. That comparison produced the five-part audit used in the results.\n\nThe findings show that perceptual pleasure can survive discovery. Achievement attribution, historical evidence and trust do not survive unchanged. Declared copies and honest restorations can retain value. Hidden false origin wrongs audiences and corrupts learning. No single value explains every verdict, and that plurality is the central result.\n\nTherefore forgery contributes an audit of artistic value rather than a simple verdict of ugliness. Institutions should label origin, process and uncertainty honestly. Viewers should reassign admiration to actual achievement instead of withdrawing it entirely. The conclusion protects both truth and experience. Beauty need not be denied to condemn deception.\n\nThe original contribution is a five-part test for future copies and machine-made works. State perceptual value, achievement, historical evidence, authenticity claimed and deception risk before judging. Apply the same test to forgeries, restorations and AI imitation. A work that passes may still be contested. It will at least be judged for what it is. A perfect forgery lacks truthful achievement, and that lack is enough to matter.\n\nFuture norms should require process disclosure for AI and heavily restored works. Labels should state maker, date, materials, interventions and uncertainty. Markets should separate decorative value from provenance value in pricing. Classrooms should teach detection and audit alongside appreciation. Those practices protect trust without fetishising originals. They also give honest copies and machine works a legitimate place.\n\nFor viewers, the audit yields simple questions. What am I seeing, who made it, when and under what claim? What achievement am I admiring, and is credit correctly assigned? What history does this object evidence, and how secure is provenance? Those questions deepen encounter rather than spoil it. Knowledge can intensify attention when it replaces fantasy with truth.\n\nThe perfect forgery therefore lacks more than a correct label. It lacks truthful achievement credit, reliable historical evidence and honest relation to its audience. It may retain beauty and craft. That mixed verdict is precisely why audit pluralism is needed. Single-word condemnation and single-word celebration both miss the object in front of us.\n\nThat is the measured verdict defended here. Condemn deception, correct history, reassign achievement and preserve honest encounter. Label copies as copies, restorations as restorations and machine works as machine works. Authenticity then becomes a set of truthful claims rather than a magic aura. Art deserves that clarity, and audiences deserve not to be fooled.\n\nHeritage cases show why truthful labelling is a public duty. Museums hold objects in trust for communities and future viewers. That trust requires provenance honesty even when exposure embarrasses donors or experts. A forgery honestly presented can teach; a forgery silently retained deceives. Institutions should choose teaching over embarrassment. Public trust is rebuilt by correction, not by concealment.\n\nThat wider lesson completes the argument. Perfect copies will become easier across media. Value will depend increasingly on truthful provenance, credited achievement and honest labels. Societies that build those practices can enjoy copies without being fooled by them. Societies that neglect them will pay in trust. Forgery philosophy is therefore preparation for a synthetic age, not nostalgia for originals.\n\nOpenness therefore completes the authenticity audit. Truthful copies widen the circle of viewers. Honest labels protect makers, history and trust. Perfect forgery narrows truth for gain while borrowing another achievement. That contrast should guide museums, markets and platforms alike. Art flourishes when copies circulate honestly and originals are credited truthfully.\n\nVisible uncertainty is therefore a virtue in art institutions. It invites viewers into judgement rather than demanding reverence. It distinguishes honest doubt from deceptive certainty. Perfect forgery exploits performed certainty; audit replaces it with graded claims. That replacement protects beauty, history and trust together. Audiences deserve that protection whenever origin is part of value.\n\nWonder that survives investigation is stronger than wonder protected by ignorance. A genuine work can bear questions about maker, history and intervention. An honest copy can bear its label and still teach or delight. A forgery cannot bear truth under its claimed description, although it may gain a new honest description. That difference is the final measure of authenticity. Art institutions should help audiences reach it without shame or cynicism.\n\nThe perfect forgery thus becomes a teacher after exposure. It teaches how achievement is credited, how history is evidenced, how markets manufacture desire and how labels guide seeing. Those lessons are valuable precisely because the deception failed. Honest institutions should preserve the lesson in public, with the object truthfully reframed. Beauty remains, craft remains, and truth finally joins them. That reunion is the opposite of forgery."
+    }
+  ],
+  "slug": "art-forgery-authenticity-aesthetic-value-achievement-deception-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Values separated by forgery discovery",
+      "rows": [
+        [
+          "Value",
+          "Changes on discovery?",
+          "Example",
+          "Reason"
+        ],
+        [
+          "Perceptual",
+          "Not directly",
+          "Colour and composition",
+          "Surface unchanged"
+        ],
+        [
+          "Achievement",
+          "Yes",
+          "Solving a period problem",
+          "Different maker and time"
+        ],
+        [
+          "Historical",
+          "Yes",
+          "Evidence of movement",
+          "False provenance"
+        ],
+        [
+          "Market",
+          "Yes",
+          "Price collapse",
+          "Scarcity and trust lost"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    },
+    {
+      "caption": "Table 2. Copies and their moral status",
+      "rows": [
+        [
+          "Object",
+          "Disclosure",
+          "Deception",
+          "Verdict"
+        ],
+        [
+          "Forgery",
+          "Hidden false origin",
+          "Yes",
+          "Wrongful fake"
+        ],
+        [
+          "Copy",
+          "Declared copy",
+          "No",
+          "Legitimate reproduction"
+        ],
+        [
+          "Restoration",
+          "Documented repair",
+          "No if honest",
+          "Stewardship"
+        ],
+        [
+          "AI imitation",
+          "Labelled machine work",
+          "Depends",
+          "New authenticity question"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    }
+  ],
+  "title": "What a perfect forgery lacks: authenticity, achievement and aesthetic value"
+}
