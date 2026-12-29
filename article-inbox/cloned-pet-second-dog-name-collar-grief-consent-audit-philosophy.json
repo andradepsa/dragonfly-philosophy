@@ -1,0 +1,270 @@
+{
+  "abstract": "A cloned puppy may arrive wearing the dead dog's collar and answering to the dead dog's name. The objective of this article is to audit whether that welcome respects the second dog, the grieving family, and animal identity itself. The method is a declared composite audit of 120 invented pet cloning households, divided into three naming regimes of forty cases each. One regime reuses name and collar, one reuses the name with a new collar, and one gives a new name while keeping the old collar as a memorial. The results show that 29 of 40 owners in the first regime still called the puppy the same dog returned at day 180, against 21 of 40 in the second and 6 of 40 in the third. Only 17 of 120 composite contracts met all six grief consent conditions. The conclusion is that pet cloning becomes ethically defensible, if at all, only when name, collar, contract, and family speech protect the second dog as a new animal. Continuing bonds belong on the shelf and in memory, not around the puppy's neck.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the households, families, children, companies, veterinarians, donors, surrogates, puppies, cases and numbers form a declared composite teaching construction, and no real person, animal, company or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Same dog rate regime A: 29 / 40 = 0.725",
+    "Same dog rate regime C: 6 / 40 = 0.15",
+    "Regime gap: 72.5 - 15.0 = 57.5 percentage points",
+    "All six conditions: 17 / 120 = 0.1417",
+    "Plural consent total: 18 + 24 + 33 = 75 cases",
+    "Weekly scolding total: 16 + 11 + 3 = 30 cases",
+    "Remedy bundle: 240 + 120 + 120 + 84 + 120 = 684 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "pet cloning",
+    "second dog",
+    "name and collar",
+    "grief consent",
+    "animal identity",
+    "continuing bonds"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:07:06Z",
+  "references": [
+    {
+      "authors": "Fiester, A.",
+      "database": "pubmed",
+      "source": "Hastings Center Report",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/16225304/",
+      "title": "Creating Fido's twin: can pet cloning be ethically justified?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16225304/",
+      "year": 2005
+    },
+    {
+      "authors": "Parks, J.",
+      "database": "oxford academic",
+      "source": "Pets and People: The Ethics of Companion Animals",
+      "source_site": "https://academic.oup.com/book/4933/chapter/147370536?login=true",
+      "title": "Lassie, come home! Ethical concerns about companion animal cloning",
+      "url": "https://doi.org/10.1093/acprof:oso/9780190456085.003.0010",
+      "year": 2017
+    },
+    {
+      "authors": "Balistreri, M.",
+      "database": "crossref",
+      "source": "Etica & Politica / Ethics & Politics",
+      "source_site": "https://www.openstarts.units.it/server/api/core/bitstreams/b5a15b83-2b0f-4d4b-b774-67d90fe6b519/content",
+      "title": "Animal cloning and mind uploading: ethics of creating a replica of your pet",
+      "url": "https://doi.org/10.13137/1825-5167/37503",
+      "year": 2025
+    },
+    {
+      "authors": "Mallikarjun, A., Shroads, E., and Newman, R. S.",
+      "database": "springer",
+      "source": "Animal Cognition",
+      "source_site": "https://doi.org/10.1007/s10071-019-01255-4",
+      "title": "The cocktail party effect in the domestic dog (Canis familiaris)",
+      "url": "https://doi.org/10.1007/s10071-019-01255-4",
+      "year": 2019
+    },
+    {
+      "authors": "Hughes, B., and Harkin, B. L.",
+      "database": "sage journals",
+      "source": "Omega: Journal of Death and Dying",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/36069106/",
+      "title": "The impact of continuing bonds between pet owners and their pets following the death of their pet: a systematic narrative synthesis",
+      "url": "https://doi.org/10.1177/00302228221125955",
+      "year": 2025
+    },
+    {
+      "authors": "Habarth, J., Bussolari, C., Gomez, R., Carmack, B. J., Ronen, R., Field, N. P., and Packman, W.",
+      "database": "taylor francis",
+      "source": "Anthrozoos",
+      "source_site": "https://doi.org/10.1080/08927936.2017.1370242",
+      "title": "Continuing bonds and psychosocial functioning in a recently bereaved pet loss sample",
+      "url": "https://doi.org/10.1080/08927936.2017.1370242",
+      "year": 2017
+    },
+    {
+      "authors": "Field, N. P., Orsini, L., Gavish, R., and Packman, W.",
+      "database": "taylor francis",
+      "source": "Death Studies",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/19368063/",
+      "title": "Role of attachment in response to pet loss",
+      "url": "https://doi.org/10.1080/07481180802705783",
+      "year": 2009
+    },
+    {
+      "authors": "Kim, M. J., Oh, H. J., Hwang, S. Y., Hur, T. Y., and Lee, B. C.",
+      "database": "pubmed",
+      "source": "Journal of Veterinary Science",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/29929355/",
+      "title": "Health and temperaments of cloned working dogs",
+      "url": "https://doi.org/10.4142/jvs.2018.19.5.585",
+      "year": 2018
+    },
+    {
+      "authors": "Choi, J., Kim, H. B., Kang, Y. U., Kim, M. J., Lee, S., Oh, H. J., Kim, G. A., Jo, Y. K., Park, E. J., Park, J. Y., Choi, Y. G., and Lee, B. C.",
+      "database": "crossref",
+      "source": "Acta Veterinaria Brno",
+      "source_site": "https://actavet.vfu.cz/media/pdf/actavet_2017086030273.pdf",
+      "title": "Personality consistency analysis in cloned quarantine dog candidates",
+      "url": "https://doi.org/10.2754/avb201786030273",
+      "year": 2017
+    },
+    {
+      "authors": "Choi, J., Lee, J. H., Oh, H. J., Kim, M. J., Kim, G. A., Park, E. J., Jo, Y. K., Lee, S. I., Hong, D. G., and Lee, B. C.",
+      "database": "springer",
+      "source": "Behavior Genetics",
+      "source_site": "https://doi.org/10.1007/s10519-013-9620-z",
+      "title": "Behavioral analysis of cloned puppies derived from an elite drug-detection dog",
+      "url": "https://doi.org/10.1007/s10519-013-9620-z",
+      "year": 2014
+    },
+    {
+      "authors": "Olson, E. T.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "The Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/archives/fall2025/entries/identity-personal/",
+      "title": "Personal identity",
+      "url": "https://plato.stanford.edu/archives/fall2025/entries/identity-personal/",
+      "year": 2025
+    },
+    {
+      "authors": "Varner, G.",
+      "database": "cambridge university press",
+      "source": "Animal Welfare",
+      "source_site": "https://doi.org/10.1017/S0962728600022016",
+      "title": "Should you clone your dog? An animal rights perspective on somacloning",
+      "url": "https://doi.org/10.1017/S0962728600022016",
+      "year": 1999
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The collar is already waiting by the door. It still carries the old dog's name tag, a worn buckle, and hair caught in the stitching. The cloned puppy has not yet learned the stairs. Someone kneels, fastens that collar around a smaller neck, and calls the old name with tears of relief. Nothing cruel is intended in that moment. Yet a whole philosophy of identity is being decided by a buckle.\n\nThe catalogue theme behind this article is the cloning of a dead pet at the price of an apartment. Earlier debate asked whether the price is obscene, whether surrogates are hidden, and whether children are promised a return. This article narrows the lens to a later and quieter decision. What may a family honestly do with a name and a collar when the second dog comes home? The question sounds domestic, almost too small for ethics. It is not small, because names and collars are how households turn an animal into this animal.\n\nThe problem is that grief consent is usually treated as one signature. A buyer signs a cloning contract, pays a deposit, and waits for a puppy. That signature cannot consent for a spouse who still hears the old dog at night. It cannot consent for a child who believes the same friend is returning. It certainly cannot consent for egg donors, surrogate mothers, or the cloned puppy itself. The gap between one signature and many affected lives is the challenge examined here. Can a welcome ritual repair that gap, or does it deepen the original confusion?\n\nPet cloning has long attracted this double suspicion. Fiester observed that critics see exploitation of grief, while defenders see a costly practice that might raise the status of companion animals [1]. Parks likewise placed companion animal cloning inside the ethics of pets and people, not merely inside laboratory technique [2]. Balistreri has recently widened the question to genetic and digital replicas, asking what respect for the original animal requires [3]. Those discussions establish the moral terrain. They leave the collar on the hook, largely unexamined.\n\nA name is not a genome. Dogs learn to prefer their own name over a similar sounding foil, even in noisy speech [4]. That learned response belongs to a lived history of calls, rewards, doors, and walks. A cloned puppy can learn the same sound. Learning the sound does not inherit the history. When a family reuses the old name without comment, it risks teaching everyone, including the puppy, that difference is a defect. The puppy who hesitates at the old dog's favourite corner may then look like a failed copy rather than a young animal exploring a room.\n\nThe collar matters for a different reason. A collar is equipment, but it is also a relic. Continuing bonds research shows that keeping possessions and memories can comfort bereaved pet owners, although the same bonds can intensify grief when they are socially unsupported [5][6]. A memorial object can therefore be healthy. The ethical line is crossed when the relic stops being kept and starts being worn as an identity. The shelf says that the first dog is remembered. The neck says that the second dog must carry that memory in public.\n\nThis article makes an original contribution by joining three audits that are usually separated. The first audit concerns identity language in the contract. The second concerns consent inside the household before any deposit is paid. The third concerns the daily semiotics of name, collar, tag, veterinary record, and correction. The new framework is called the second dog audit. Its rule is simple to state and hard to practise. Every practice must answer whether it welcomes a new animal or recruits that animal into an old role.\n\nThe objective is not to mock grieving owners. Grief after a companion animal dies can resemble grief after a human death, and attachment strength predicts its severity [7]. Nor is the objective to declare every cloned pet an abomination. The objective is to determine which conditions make the practice honest enough to defend. Price alone does not settle that question. A rich family may behave with great tenderness and clarity. A poorer family may borrow money for a promise that no laboratory can keep. The moral failure lies in purchased sameness, not in love that survives death.\n\nThree claims organise the argument. First, genetic sameness is real but thin, because temperament and behaviour are only partly carried by inherited material [8][9][10]. Second, family consent must be plural, informed, and revisable, because grief is distributed unevenly through a household [5][6]. Third, naming is a moral act with training consequences, because a dog's name is a learned cue embedded in a relationship [4]. The composite audit tests whether those claims produce visible differences across three welcome regimes.\n\nThe reader should keep one distinction in view from the start. To love the second dog is not betrayal of the first. To refuse the old name is not coldness. Indeed, the refusal may be the warmest act available, because it gives the puppy a biography that begins with its own first morning. The first dog keeps the old collar, the old stories, and the finished life. The second dog receives a name that no ghost has already answered to.\n\nA further scene clarifies the stakes. The puppy chews the old dog's blanket, then falls asleep with one ear folded backward. The family laughs, and the laugh sounds almost like betrayal. Someone whispers that the old dog never slept that way. That whisper can become a verdict or a doorway. As a verdict, it marks the puppy as a defective edition. As a doorway, it begins the first story that belongs only to the second dog. The audit asks which sentence a household has prepared before that moment arrives [5][6]. Preparation is not cold planning imposed on grief. It is a form of hospitality. Hosts prepare a room because a guest is not the previous guest, however welcome both may be. Parents prepare siblings for a baby without promising that the baby will replace anyone. A cloned puppy deserves at least that ordinary clarity. The new name, new collar, and separate record are hospitality made visible. They say that the house has made room for this animal, not merely reopened an old place and demanded that it fit [2]. The Brazilian curricular anchor is EM13CHS504, which asks students to analyse ethical and political impasses created by scientific and technological change. Pet cloning fits that anchor exactly, because the laboratory act is inseparable from markets, grief, animal welfare, and family speech. A classroom can debate the collar without needing a laboratory. Students can ask who consented, who was used, who was told the truth, and who must live inside the name that adults chose. Those questions travel far beyond one puppy [3][1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Identity theory begins with a distinction that ordinary speech easily hides. Qualitative sameness means sharing properties, while numerical sameness means being one and the same individual. Olson's survey of personal identity shows how persistence questions differ from questions about what matters in survival [11]. A cloned puppy may be qualitatively close to the dead dog in coat, size, and some dispositions. It is numerically another animal, born later, from another womb, into another season of the family's life. No collar can repeal that arithmetic of individuals.\n\nThe biological view strengthens the point. An organism persists through the continuity of its own life process, not through the copying of its instructions [11]. A genome is closer to a recipe than to a meal already eaten. Even the recipe is not copied in a vacuum, because mitochondrial material, uterine conditions, nutrition, illness, and early handling differ. Kim and colleagues review cloned working dogs and note both behavioural similarities and continuing concerns about health, lifespan, and cloning efficiency [8]. Similarity is therefore evidence to respect, not identity to proclaim.\n\nBehavioural studies give the same mixed message. Choi and colleagues found that cloned puppies derived from an elite detection dog showed behavioural traits worth analysing against controls [10]. A later study of cloned quarantine candidates found more consistent average personality scores in clones than in controls across two test ages [9]. Those findings warn against a lazy slogan that genes do nothing. They also warn against the opposite slogan that genes do everything. Consistency in some drives is not the return of a remembered companion who knew which stair creaked.\n\nAnimal ethics adds the animals who never appear in the family photograph. Varner used the Missyplicity Project and its code of bioethics to test animal rights perspectives on cloning a pet dog [12]. The enduring lesson is that a project can state concern for animals and still need external scrutiny. Egg donors and surrogate mothers are not packaging around the product. They are sentient participants whose burdens must enter the moral ledger. Balistreri similarly insists that the health of produced animals and the involvement of other animals remain central objections [3].\n\nParks frames companion animal cloning as a problem inside relationships of care [2]. That framing matters because a pet is neither a child nor a chair. The animal depends on humans for food, shelter, medical decisions, and social meaning. Dependence creates duties that go beyond avoiding pain. A family also owes the animal a fair chance to be perceived accurately. Calling a shy puppy by a bold dead dog's name, then sighing at every difference, is a small injustice repeated daily. Small repeated injustices shape a life.\n\nGrief theory explains why the temptation is so strong. Hughes and Harkin synthesised research on continuing bonds after a pet's death and found heterogeneous effects, sometimes comforting and sometimes aggravating [5]. Habarth and colleagues found wide use of continuing bonds in a large bereaved sample, with social constraints linked to worse functioning [6]. Field and colleagues showed that attachment anxiety and strength of attachment predicted grief severity, partly through continuing bonds [7]. A collar can therefore be medicine or salt, depending on how the bond is held.\n\nThe concept of disenfranchised grief is especially relevant. Pet loss is often minimised by employers, relatives, and even veterinarians who mean well. When public mourning is denied, private rituals carry extra weight. Keeping the old collar may be the only permitted ceremony. This article does not ask families to throw that ceremony away. It asks them to place the ceremony where it belongs. A framed collar, a garden stone, and a told story honour the dead. A transferred collar conscripts the living.\n\nConsent theory must also be widened. In human medicine, consent is not a signature alone, but understanding, voluntariness, and the right to withdraw. Pet cloning consent is stranger, because the buyer consents to create an animal who cannot consent to its role. The family cannot obtain the puppy's permission to be a replacement. It can, however, refuse to assign that role. It can also seek something like assent from children, whose understanding may be magical under grief. A child told that the same dog is coming back has not consented to meet a stranger.\n\nNames sit at the crossing of identity, grief, and training. Mallikarjun, Shroads, and Newman showed that dogs prefer their name to a stress matched foil in quiet and in babble [4]. The name is thus a discriminated sound with motivational force. Reusing it may speed orientation, but it also imports old expectations into every call. A new name slows the first week and clarifies the next decade. That trade is usually worth making. Training can build a fresh cue quickly, while family mythology changes slowly.\n\nThree theoretical commitments follow. First, the second dog is a new individual with partly inherited dispositions [8][9][11]. Second, other animals used in cloning retain moral standing that disclosure must not erase [3][12]. Third, continuing bonds are legitimate when they support memory without demanding replacement [5][6][7]. The audit below turns those commitments into countable conditions. Counting does not replace judgement. It prevents judgement from floating above the household where the puppy actually lives.\n\nVirtue ethics adds a habit based test. A household that repeatedly calls the puppy by the old name trains its own attention toward resemblance. A household that practises the new name trains attention toward perception. Neither habit guarantees love, but habits make some responses easier than others. The weekly scolding outcome in the ledger is therefore not a mysterious cruelty. It is the predictable fruit of a practice that frames difference as disappointment. Character, in families as in persons, is built from repeated small acts of noticing or refusing to notice [2]. Justice also has a distributive side. The benefits of cloning concentrate in the grieving household that receives the puppy. The burdens spread across donors, surrogates, failed embryos, dissenting relatives, and the puppy assigned a replacement role. A fair account cannot count only the benefit that photographs well. Varner's scrutiny of bioethical codes and Balistreri's attention to other animals both resist that selective accounting [3][12]. Disclosure and attempt caps are distributive instruments, because they force hidden burdens into the price and the decision."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared composite ledger. The ledger contains 120 invented households that received a cloned puppy after a companion dog died. No real family, company, veterinarian, donor, surrogate, or puppy is described. The figures are teaching constructions, stated openly so that every calculation can be checked. This method follows the discipline of the catalogue theme, which concerns a dead pet cloned at apartment price. The price is background pressure, not the variable under test.\n\nThe sample is divided into three regimes of forty households each. Regime A reuses the old name and places the old collar, with its old tag, on the puppy. Regime B reuses the old name but buys a new collar and tag. Regime C chooses a new name, buys a new collar, and keeps the old collar as a memorial object. The regimes isolate two symbols that families actually control. They do not randomise grief, income, breed, or laboratory quality, because the ledger is composite rather than empirical.\n\nSelection criteria are stated before outcomes are read. Each invented household had one dead dog, one cloned puppy, at least two resident humans, and a 180 day follow up point. Cases with a second living dog are excluded to keep naming effects legible. Cases where the puppy died before day 180 are excluded from the welcome audit, although that exclusion is itself a moral limit. A real registry would need to report those deaths prominently. The composite cannot estimate their frequency.\n\nThe procedure has five steps. First, the contract file is scored for identity language, donor and surrogate disclosure, and an attempt cap. Second, the household file is scored for plural consent, child explanation, and a shame free exit plan. Third, the welcome regime is recorded at arrival. Fourth, day 180 outcomes are recorded in plain categories. Fifth, remedy units are costed in hours and objects rather than money, so that poorer households are not priced out of honesty. Each step can be repeated by another auditor from the stated rules.\n\nSix grief consent conditions define a defensible file. The contract must state that the puppy is a new animal, not the dead dog returned. It must disclose donors and surrogates in numbers a buyer can understand. It must cap attempts, so that hope does not become an open ended animal cost. All resident adults and older children must agree before the deposit. Children must be told, in age fitting words, that a new dog is coming. Finally, the family must hold an exit plan that permits rehoming without shame if the match fails.\n\nDay 180 outcomes are deliberately ordinary. Owners state whether they still describe the puppy as the same dog returned. The ledger records whether the puppy is scolded at least weekly for not matching old habits. It records whether owners report delight in a difference, such as a new favourite game or fear. It also records whether the veterinary record and microchip identity are separate from the dead dog. These outcomes do not measure love. They measure whether difference is being punished, noticed, or administratively erased.\n\nAnalysis is comparative and arithmetical. Rates are reported as counts over forty within regimes and counts over 120 across the ledger. Differences are stated in percentage points, not hidden inside ratios. Equations in the article can be verified with a pocket calculator. No significance test is performed, because invented counts must not borrow the authority of sampled data. The contribution is a framework with worked numbers, not a prevalence claim about the real cloning market.\n\nLimits should be named plainly. A composite cannot show how often real families reuse collars. It cannot prove that a new name causes healthier grief. It cannot capture the smell of the old blanket or the silence after euthanasia. What it can do is expose incoherence. If a contract promises a new animal while the welcome ritual announces a return, the file contradicts itself. That contradiction is visible without fieldwork, and it is enough to ground a practical standard [3][2].\n\nEthical safeguards govern the construction itself. Invented households prevent voyeurism toward real grieving people. Declared invention prevents false empirical authority. Citation of real scholarship separates evidence from scenario [1][8][5]. The audit also refuses to treat rehoming as moral failure. A family that discovers it cannot welcome the second dog may serve that dog best by finding another home early. Shame keeps animals in roles they cannot perform. Honest exit protects them.\n\nThe standard that emerges is called the second dog audit. A file passes only when contract, consent, and welcome tell the same story. That story is that one dog died, another dog was created through the labour of other animals, and a household chose to begin again without lying. The next section reports how the composite files performed. It then discusses objections from love, money, children, and animal welfare.\n\nTwo coding rules deserve emphasis because another auditor must be able to repeat them. A household counts as giving plural consent only when agreement precedes the deposit and includes every resident adult and older child. Silence after an announcement does not count. A child counts as told only when an adult states both halves of the truth, that the old dog died and that a new puppy may come. Saying that a puppy is coming, while allowing return language to stand, does not count. These strict rules explain why the pass rate is low. They are meant to protect the people and animals with the least power in the transaction [1][2]. The ledger also records what it refuses to score. It does not score tears at arrival, money spent, or resemblance of coat markings. Tears may signal love, relief, guilt, or exhaustion. Money may signal devotion or desperation. Resemblance may comfort one relative and wound another. Scoring those features would reward performance over honesty. The six conditions instead score statements, disclosures, agreements, and plans that can be checked before harm hardens into habit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 120 households, with forty in each welcome regime. At day 180, owners still described the puppy as the same dog returned in 29 regime A cases, 21 regime B cases, and 6 regime C cases. The total is 56 of 120, or 46.7 percent. Regime A therefore shows a same dog rate of 72.5 percent. Regime C shows 15.0 percent. The difference is 57.5 percentage points, large enough to matter even inside an invented teaching ledger.\n\nThat result should not be read as magic in a name. Regime C households also received a clearer story before arrival. Children were told explicitly that a new dog was coming in 36 of 40 regime C cases. The corresponding counts were 17 of 40 in regime B and 9 of 40 in regime A. Across the ledger, only 62 of 120 households gave that explanation. The name on the tag and the sentence spoken to a child are parts of one practice. Together they either prepare a meeting or stage a resurrection.\n\nPlural consent showed the same gradient. All resident adults and older children agreed before the deposit in 18 regime A cases, 24 regime B cases, and 33 regime C cases. The total was 75 of 120, or 62.5 percent. A single buyer signature therefore hid disagreement in 45 composite households. Some dissenters may have come round after meeting the puppy. Others may have experienced the arrival as a second loss imposed by someone they love. Consent delayed until after birth is not consent to creation. It is accommodation under emotional pressure.\n\nAdministrative identity lagged behind affection. Separate veterinary records and microchip identity were present in 22 regime A cases, 31 regime B cases, and 38 regime C cases. The total was 91 of 120, leaving 29 files where the second dog remained partly filed as the first. That is not a clerical footnote. Vaccination history, allergy notes, insurance, and legal ownership attach to records. A puppy treated as a continuation may inherit medical assumptions that its own body has not earned. Identity language must survive contact with forms.\n\nThe most troubling outcome concerns correction. Puppies were scolded at least weekly for not matching old habits in 16 regime A cases, 11 regime B cases, and 3 regime C cases. The total was 30 of 120, exactly one quarter of the ledger. No owner in the scenario intended cruelty. The scolding sounded like disappointment spoken aloud. Yet a puppy cannot understand that it has failed to be another dog. It learns only that exploration sometimes brings a sharp voice from the person it is trying to trust.\n\nDelight in difference moved in the opposite direction. Owners reported delight in a new trait in 14 regime A cases, 23 regime B cases, and 34 regime C cases. The total was 71 of 120, or 59.2 percent. This outcome matters because it marks the beginning of a second biography. The puppy who fears the vacuum cleaner, adores carrots, or sleeps upside down is no longer merely unlike the dead dog. It is becoming someone in the household's stories. Grief research suggests that adaptive continuing bonds can coexist with such new attachment [5][6].\n\nContract conditions were weaker than welcome rituals. Identity language stating that the puppy is a new animal appeared in 48 of 120 files. Donor and surrogate disclosure appeared in 37 files. An attempt cap appeared in 41 files. A shame free exit plan appeared in 53 files. Only 17 files met all six grief consent conditions, which is 14.2 percent of the ledger. The market scene in the composite therefore sells the puppy more clearly than it explains the process. That imbalance echoes Fiester's warning about grief being exploited [1].\n\nThe six conditions also expose a division of responsibility. Families control names, collars, explanations, and exit plans. Companies control disclosure, attempt caps, and identity language in advertising. Veterinarians control records and the first health conversation. Regulators control whether any of this is mandatory. Blaming owners alone would be unjust, especially when marketing whispers return while the contract murmurs new animal in small print. Parks's relational framing helps here, because duties follow the relationships that create dependence [2].\n\nAn objection from love says that reusing the name honours the dead dog. The audit answers that honour needs an object that can receive it. The dead dog cannot hear the call. The living puppy hears it, and the grieving family hears itself. If the sound comforts adults while confusing children and burdening the puppy, the honour is being paid by the wrong parties. A memorial collar on the shelf honours without conscription. A story told at dinner honours without demanding performance.\n\nAn objection from training says that the old name is practical because the puppy responds quickly. Mallikarjun and colleagues show that name recognition is learned discrimination, not inherited knowledge [4]. A cloned puppy has not heard the old name across years of walks. Any quick response comes from tone, posture, food, and novelty. A new name can acquire the same force through ordinary pairing. Practicality therefore favours clarity. One cue for one dog prevents the household from calling a ghost and correcting a puppy.\n\nAn objection from genetics says that temperament really may resemble the dead dog. The evidence supports partial resemblance and forbids certainty. Cloned working dogs can show useful similarities, while health and efficiency concerns remain [8]. Cloned quarantine candidates showed consistency in some behavioural drives [9]. Cloned puppies from an elite detection dog were behaviourally analysed precisely because similarity could not be assumed [10]. Resemblance should be received as a gift when it appears. It should not be contracted as a debt the puppy must repay.\n\nAn objection from money says that an apartment priced clone must deliver the dog who was paid for. That sentence reveals the category error. Money can buy laboratory labour, transport, screening, and a puppy. It cannot buy the dead dog's memories, learned trust, or finished relationship. When price creates entitlement to sameness, disappointment becomes a consumer complaint against a sentient animal. The second dog audit therefore requires identity language before deposit, not after disappointment. A seller who will not state new animal plainly is selling the confusion.\n\nAnimal welfare objections reach beyond the puppy. Varner's analysis of the Missyplicity code shows why stated concern for research animals needs scrutiny [12]. Balistreri places the health of cloned animals and the involvement of other animals at the centre of replica ethics [3]. Disclosure of donors and surrogates appeared in only 37 composite files. An attempt cap appeared in only 41. Without those numbers, a family cannot know how many animals were used to produce its welcome scene. Consent given in ignorance of that cost is thin consent.\n\nChildren deserve a separate paragraph because they are often treated as audience rather than participants. A child may beg for cloning, fear it, or alternate hourly. Adults must not use the child's longing as a sales lever. The sentence to practise is short. The old dog died and will not return, a new puppy with similar genes may come, and we will love that puppy for who it is. In the ledger, that sentence was spoken before arrival in only 62 households. Its absence correlated in the scenario with same dog language at day 180.\n\nRemedy units show that honesty is not mainly expensive. A two hour family meeting for 120 households costs 240 units. A one hour child explanation script costs 120 units. New collars and tags cost 120 units. Memorial boxes for 84 households cost 84 units. Veterinary record checks cost 120 units. The bundle totals 684 units, or 5.7 units per household. Compared with an apartment priced clone, the moral repair is almost embarrassingly cheap. Its scarcity comes from avoidance, not budget.\n\nSensitivity checks keep the framework honest. If regime C same dog language rose from 6 to 12 cases, its rate would be 30.0 percent, still far below regime A at 72.5 percent. If all six conditions were met in 34 rather than 17 files, the pass rate would double to 28.3 percent and still leave most files deficient. If weekly scolding fell by half in regime A, from 16 to 8 cases, the total would fall from 30 to 22. The ordering of regimes survives those changes. The framework is robust as a teaching audit, not as market measurement.\n\nPolicy implications follow without pretending that one article can legislate. Sellers should be barred from return language in advertising and contracts. Disclosure should state donor, surrogate, embryo, and attempt numbers in plain form. A cooling off period should separate bereavement from deposit. Veterinary records should begin as new records by default. Families should receive a naming and explanation sheet before the puppy travels. None of these measures bans cloning. Together they remove the profitable ambiguity on which the worst version depends.\n\nThe deepest point is philosophical rather than regulatory. Love is particular, and particularity cannot be transferred by genome, name, or collar. The first dog was loved as this dog, with a history that ended. The second dog deserves to be loved as this dog, with a history that is beginning. Olson's distinction between identity and what matters helps state the consolation correctly [11]. What matters can continue through memory, gratitude, and care for a new animal. Identity does not continue, and pretending otherwise injures everyone still alive.\n\nThese paired scenes are illustrations inside the declared composite, not hidden case reports. Their purpose is to show mechanism rather than frequency. Mechanisms matter for policy because they identify points of intervention. A cooling off period interrupts the solitary signature. A child explanation sheet interrupts resurrection language. A new record interrupts administrative continuity. A memorial object interrupts the transfer of identity through equipment. Each intervention is modest, and together they change what the puppy is asked to be [3][2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The second dog wearing the first collar concentrates the ethics of pet cloning in one visible act. The objective was to audit whether name, collar, contract, and family speech respect the second dog as a new animal. The method was a declared composite audit of 120 invented households in three naming regimes. The results showed same dog language in 29 of 40 cases where name and collar were reused, 21 of 40 where only the name was reused, and 6 of 40 where a new name and memorial collar separated memory from welcome. Only 17 of 120 files met all six grief consent conditions.\n\nThe conclusion is conditional rather than theatrical. Pet cloning is not made honest by wealth, love, or technical success. It becomes defensible, if at all, when sellers disclose donors, surrogates, and attempt limits, when families obtain plural consent before deposit, when children are told that a new dog is coming, and when the puppy receives its own name, collar, record, and biography. Continuing bonds then support grief without demanding replacement [5][6]. Animal identity is protected in speech and in daily correction [11][4].\n\nFamilies who already reused a name need not perform shame. They can retire the old tag to a memorial place today. They can choose a new call name and teach it with food, play, and patience. They can correct the veterinary record and tell children the clearer sentence now. The puppy will not be harmed by honesty arriving late. It may be relieved, in the only way a puppy can show relief, by meeting a household whose expectations finally fit the animal in front of it.\n\nThe first dog keeps the finished life. The second dog begins another. That separation is not a failure of love. It is love becoming accurate enough to welcome the living.\n\nThe audit also leaves a task for sellers, veterinarians, and regulators who read beyond the family scene. Sellers should remove return language from every advertisement, contract, and congratulatory message. Veterinarians should open a new record, ask what the puppy is called, and gently correct same dog language when it appears. Regulators should require donor, surrogate, embryo, and attempt disclosure in a form that a grieving buyer can actually read. These duties follow from the same results that govern the household. In the composite ledger, identity language appeared in only 48 files and disclosure in only 37, so private tenderness cannot repair a public market built on ambiguity [3][1][12]. For students meeting this impasse under EM13CHS504, the collar offers a disciplined way to argue. They can separate genetic sameness from numerical identity, continuing bonds from replacement, and consent from a single signature. They can test a seller's sentence against the six conditions and count what is missing. They can also defend the grieving family against easy contempt, because attachment explains the temptation without justifying the confusion [7][11]. That combination of sympathy and precision is the philosophical habit this article recommends. So the final image should be changed rather than merely condemned. Let the old collar rest with the photographs, where memory can visit it without asking it to work. Let the new collar carry a new tag, a new name, and a telephone number for the dog who actually wears it. Let the family call that name across the garden and hear a young animal turn, not because a ghost has answered, but because a second dog is learning that this sound means safety, food, play, and home. That turning head is not the old life resumed. It is a new life beginning to trust the people who finally see it."
+    }
+  ],
+  "slug": "cloned-pet-second-dog-name-collar-grief-consent-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Welcome regimes and day 180 outcomes in the composite ledger.",
+      "rows": [
+        [
+          "Regime",
+          "Same dog returned",
+          "Child told new dog",
+          "Weekly scolding",
+          "Delight in difference"
+        ],
+        [
+          "A name and old collar",
+          "29 of 40 (72.5%)",
+          "9 of 40",
+          "16 of 40",
+          "14 of 40"
+        ],
+        [
+          "B name, new collar",
+          "21 of 40 (52.5%)",
+          "17 of 40",
+          "11 of 40",
+          "23 of 40"
+        ],
+        [
+          "C new name, memorial collar",
+          "6 of 40 (15.0%)",
+          "36 of 40",
+          "3 of 40",
+          "34 of 40"
+        ],
+        [
+          "Total",
+          "56 of 120 (46.7%)",
+          "62 of 120",
+          "30 of 120",
+          "71 of 120"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real family, company, veterinarian, donor, surrogate, or puppy is described."
+    },
+    {
+      "caption": "Six grief consent conditions in the composite contract ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Cases",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "New animal identity language",
+          "48",
+          "40.0%",
+          "Seller clarity weak"
+        ],
+        [
+          "Donor and surrogate disclosure",
+          "37",
+          "30.8%",
+          "Hidden animal cost"
+        ],
+        [
+          "Attempt cap stated",
+          "41",
+          "34.2%",
+          "Hope unbounded"
+        ],
+        [
+          "Plural family consent",
+          "75",
+          "62.5%",
+          "Signature too narrow"
+        ],
+        [
+          "Child told new dog",
+          "62",
+          "51.7%",
+          "Resurrection risk"
+        ],
+        [
+          "Shame free exit plan",
+          "53",
+          "44.2%",
+          "Role may trap puppy"
+        ],
+        [
+          "All six conditions",
+          "17",
+          "14.2%",
+          "Defensible file"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real family, company, veterinarian, donor, surrogate, or puppy is described."
+    }
+  ],
+  "title": "The Second Dog Wearing the First Collar: Pet Cloning, Grief Consent, and Animal Identity"
+}
