@@ -1,8 +1,50 @@
 {
   "approved": [
     {
-      "slug": "a-zookeeper-deciding-whether-an-aging-elephant-should-be-moved",
-      "title": "A zookeeper deciding whether an aging elephant should be moved",
+      "slug": "ai-sentencing-judges-algorithmic-discretion",
+      "title": "Algorithmic Sentencing Advice: Judges, Scores and Human Judgement",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T18:23:00Z",
+      "published_long": "22 December 2026, 18:23 UTC (GMT)",
+      "abstract": "The objective of this article is to examine using algorithmic risk scores to advise criminal sentencing and to judge algorithmic sentencing advice by explicit ethical criteria. The approach combines a concrete case in courtrooms deciding liberty and punishment, theoretical analysis of individualized justice, equality and accountable judgement, and comparison of four policy options against six criteria. The criteria are bias in training data, defendant ability to challenge, consistency across judges, vendor transparency, individualized mitigation, public legitimacy. The results show that scores trained on arrest data reproduce policing patterns as risk, while the benefit case rests on the claim that consistent scores could reduce arbitrary variation between judges. Evidence also indicates that judges defer to numbers whose errors they cannot inspect, so design details matter more than abstract approval or condemnation. The strongest option is to ban algorithmic scores in sentencing, provided that open models with defendant challenge rights and judicial override duties is enforceable in practice. Therefore, the article contributes a reusable framework linking algorithmic sentencing, criminal justice and bias to institutional design, monitoring and appeal. Affected groups, especially defendants, victims and sentencing judges, must be able to contest decisions made by courts, software vendors and legislators.",
+      "keywords": [
+        "algorithmic sentencing",
+        "criminal justice",
+        "bias",
+        "judicial discretion",
+        "explainability"
+      ],
+      "code": "C5QzIrYzsFjA",
+      "republished": true
+    },
+    {
+      "slug": "algorithmic-hiring-screening-bias-explainability-and-appeal",
+      "title": "Algorithmic hiring screening: bias, explainability and rights of appeal",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:06:00Z",
+      "published_long": "21 December 2026, 19:06 UTC (GMT)",
+      "abstract": "The objective of this article is to examine algorithmic screening of job applicants in labour markets where software ranks candidates before human review. It asks how equal opportunity in hiring can be protected without ignoring efficient selection or contestability of decisions. The method is structured normative analysis, comparing bias audits with adverse-impact testing with plausible alternatives and the status quo. Cases such as a model penalising career gaps after childbirth test the criteria under realistic pressure. The result is conditional rather than absolutist: hiring algorithms must prove job relevance and fairness, with a real route of appeal. Evidence and argument show that consistent screening of large pools depends heavily on validation against job performance. Without that safeguard, historical bias reproduced at scale can fall on job applicants while benefits are widely shared. The article therefore proposes an ordered framework with a protected floor, transparent reasons and periodic review. Implementation capacity, remedy routes and periodic review are treated as moral requirements. The framework is plural but ordered, with a protected floor and balancing above it. Its contribution is to connect principle with institutional design, measurable outcomes and routes of remedy.",
+      "keywords": [
+        "algorithmic hiring screening",
+        "bias",
+        "explainability and rights of appeal",
+        "algorithmic screening of job applicants",
+        "equal opportunity in hiring"
+      ],
+      "code": "EDoeNCGZ7qYz",
+      "republished": true
+    },
+    {
+      "slug": "an-adopted-adult-searching-for-birth-records-sealed-by-a-court",
+      "title": "An adopted adult searching for birth records sealed by a court",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "review",
@@ -10,136 +52,96 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-22T20:00:00Z",
       "published_long": "22 December 2026, 20:00 UTC (GMT)",
-      "abstract": "This review examines a zookeeper deciding whether an aging elephant should be moved as a problem of autonomy and habit in a concrete yard before the morning feeding. The aim is to state when moving the elephant to a larger sanctuary protects animal welfare and when it merely protects comfort. Selection criteria favored recognized scholarly sources that treat captivity beside concrete cases rather than slogans. Scenario variants stress the choice by changing time, knowledge, dependence and reversibility one condition at a time. Results show care holding where costs are named early and the aging elephant can object before harm hardens. Findings indicate that repair after error restores more trust than flawless performance without explanation. A novel contribution is a practical test of voice, waiting costs and funded repair for practitioners. In conclusion, the argument returns to responsibility, animal welfare and habit as tests of legitimacy in a concrete yard before the morning feeding. Keywords such as elephants, animal welfare, captivity, care name the terrain where theory meets routine practice and contested judgment. Attention to the transport crate can keep the argument grounded in material detail rather than abstract preference alone. The discussion gives the rival course its strongest form before defending any preferred outcome.",
+      "abstract": "This review examines an adopted adult searching for birth records sealed by a court as a problem of truth and promises in a records office with rows of steel cabinets. The aim is to state when opening the sealed record for the adopted adult protects origins and when it merely protects comfort. Scenario variants stress the choice by changing time, knowledge, dependence and reversibility one condition at a time. The approach compares opening the sealed record for the adopted adult with keeping the record sealed as originally promised beside the adoption certificate, using criteria drawn from right to origins and intergenerational justice. Evidence across the coded scenarios shows procedure shaping outcomes as strongly as intention does. The analysis finds asymmetry decisive: the party with more control should carry the heavier burden of justification. The review contributes criteria that extend narrative identity into ordinary settings where legitimacy is earned daily. In conclusion, the argument returns to consent, privacy and identity as tests of legitimacy in a records office with rows of steel cabinets. Keywords such as adoption, identity, privacy, origins name the terrain where theory meets routine practice and contested judgment. Attention to the sealed envelope can keep the argument grounded in material detail rather than abstract preference alone.",
       "keywords": [
-        "elephants",
-        "animal welfare",
-        "captivity",
-        "care"
+        "adoption",
+        "identity",
+        "privacy",
+        "origins"
       ],
-      "code": "kBglYGwTZxgn",
+      "code": "KEEa5pNnnJIi",
       "republished": true
     },
     {
-      "slug": "academic-freedom-censorship-university-lectures",
-      "title": "Lecturing Censorship: Academic Freedom Nineteenth Century",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this study is to examine state censorship of university teaching and to defend a explicit answer to a persistent problem. The approach combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include lecturing, each examined in the setting where it does practical work. Main concepts include utilitarian change, ideology and autonomy, each distinguished from neighbouring notions in Kant and Nineteenth-Century Philosophy. The analysis indicates that academic freedom grew as a professional position before it became a right. Findings from theories of historical progress and instances such as a missionary school teaching empire as progress indicates where inherited categories mislead evaluation. The result is a framework balancing appearance against thing in itself without surrendering either value entirely. Findings demonstrate that procedural equity, stated justifications and avenues of appeal change outcomes materially. The conclusion contributes a concrete recommendation for university academic liberty and a research agenda for Kant and Nineteenth-Century Philosophy. Therefore, debates about genealogy should be judged by arguments that survive objections, not by confidence. This study extends scholarship on state censorship of university teaching by connecting account with institutional routine.",
-      "keywords": [
-        "genealogy",
-        "dialectic of spirit",
-        "phenomena",
-        "kant and nineteenth-century philosophy",
-        "universal"
-      ],
-      "code": "HcanysjDlNTv",
-      "republished": true
-    },
-    {
-      "slug": "adolescent-fertility-preservation-gonadotoxic-cancer-treatment",
-      "title": "Fertility preservation for adolescents before gonadotoxic cancer treatment",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:19:00Z",
-      "published_long": "22 December 2026, 13:19 UTC (GMT)",
-      "abstract": "The objective of this article is to examine fertility preservation for adolescents before gonadotoxic cancer treatment through applied ethical analysis. The method is a structured review combining conceptual analysis, stakeholder mapping, comparative policy assessment, and failure mode testing. The analysis compares deciding solely through parental consent, shared decision making centred on assent, and postponing all preservation until adulthood against autonomy, welfare, justice, and legitimacy. Results show that the adolescent's emerging autonomy and parental protection and hope cannot be balanced responsibly through slogans, paperwork, or unrestricted discretion. Evidence from recognised scholarship indicates that assent-based counselling with posthumous use rules improves transparency, accountability, and opportunities for correction after error. The findings also show that invasive procedures during a frightening diagnosis must be weighed against future reproductive choice after survival with attention to distribution. Monitoring uptake, regret and later use of stored material alongside complaints, appeals, withdrawal, and equity outcomes reveals burdens hidden by average success. Therefore, the article contributes a conditional framework requiring proportionality, independent audit, genuine appeal, and periodic sunset review. The conclusion is that legitimacy depends on justified limits, funded safeguards, and reasons affected people can contest. This contribution extends familiar principles into procedures, metrics, remedies, and revision triggers for paediatric oncology services.",
-      "keywords": [
-        "fertility preservation",
-        "adolescents",
-        "assent",
-        "cancer treatment",
-        "reproductive future"
-      ],
-      "code": "iwPuQrPl6TPR",
-      "republished": true
-    },
-    {
-      "slug": "agamben-bare-life-at-a-detention-centre-visiting-room",
-      "title": "Agamben bare life at a detention centre visiting room",
+      "slug": "an-astronomer-naming-a-crater-after-a-forgotten-assistant",
+      "title": "An astronomer naming a crater after a forgotten assistant",
       "discipline": "Philosophy",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T05:50:00Z",
-      "published_long": "23 December 2026, 05:50 UTC (GMT)",
-      "abstract": "The guiding scene, agamben bare life at a detention centre visiting room, anchors the discussion of bare life. The objective of this learned review is to examine bare life via the concrete setting of a detention melodious core visiting room with fixed tables. The approach compares the state of exception turn into permanent technique against a rights account that assumes protection follows personhood throughout 26 declared variants. Deliberate Evidence indicates that life exposed to force stripped of political standing eases wherever exception is explained openly, subject to the urban shadow of the flag. Therefore the article contributes a quiet distinction among bare life and sovereignty for teaching, prior to the bridge is locked for the night. The conclusion is modest, given that a detention spotless core visiting room with fixed tables cannot settle every example of bare life. The approach compares the camp as paradigm of modern politics opposed to a rights account that assumes protection follows personhood over 26 declared variants. Selection criteria for the mental method required a legal adviser waiting, a vending machine and a real tension, where the token catches the secular light. The finding that counts most links sovereignty to the presence of the visits officer. The result is that bare life held in 21 of 26 coded variants. Therefore the article contributes a distinction in the space between bare life and sovereignty for teaching, over the turbulent harsh ground by the cloister.",
+      "published_at": "2026-12-22T12:17:00Z",
+      "published_long": "22 December 2026, 12:17 UTC (GMT)",
+      "abstract": "The objective of this review is to examine an astronomer naming a crater after a forgotten assistant as a problem of scientific credit, commemorative naming and invisible labour in an observatory dome above cold hills. The central question asks how the astronomer should weigh scientific credit against commemorative naming when the forgotten assistant bears the cost. The approach compares analytical variants of naming the crater for a famous patron and naming the crater for the assistant, using explicit criteria for cost, recognition and precedent around the crater name. Drawing on work concerning habit formed through repeated action and fairness tested behind ignorance of rank, the analysis treats plate glass negatives stacked in drawers as evidence rather than decoration. Results show that historical correction decides many cases before institutional memory is even named by the astronomer or the forgotten assistant. The evidence also indicates that naming the crater for the assistant protects a discipline that remembers its heroes selectively only when its intact costs are acknowledged openly. A novel distinction between eponymy and belated recognition helps explain why similar acts earn praise in one setting and blame in another. The conclusion is therefore conditional rather than heroic. This original account aims to advance debate on credit, memory, naming and justice by keeping burden, dignity and precedent in one frame.",
       "keywords": [
-        "bare life",
-        "sovereignty",
-        "exception",
-        "camp"
+        "credit",
+        "memory",
+        "naming",
+        "justice"
       ],
-      "code": "RELGgkFfwzGS",
+      "code": "MSf98Kjnpg69",
       "republished": true
-    },
-    {
-      "slug": "deleuze-virtue-epistemology-within-legal-orders",
-      "title": "Deleuze on Virtue Epistemology Within Legal Orders: Evidence, Interpretation and Open Questions",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T07:41:00Z",
-      "published_long": "24 December 2026, 07:41 UTC (GMT)",
-      "abstract": "This article examines virtue epistemology in the work of Deleuze, situated within French post-structuralism, within legal orders. The objective is to clarify what virtue epistemology means within legal orders and why standard readings remain incomplete. The method combines close reconstruction, comparison with neighbouring concepts and analysis of equivocation, confidence and inclination. The study reviews the primary texts alongside recent scholarship in epistemology. Results show that virtue epistemology is best understood as a practice involving facticity, realism and complexity rather than a static property. The findings indicate that Deleuze anticipates contemporary debates about endurance and pornography. Evidence from the cases discussed demonstrates variation in interaction, falsification and anonymity within legal orders. The conclusion therefore contributes a novel framework, an original advance for research on virtue epistemology. Further attention to accessibility, mastery and correction sharpens the interpretation of virtue epistemology within legal orders. Further attention to credibility, vaccination and mediation sharpens the interpretation of virtue epistemology within legal orders. Further attention to occupation, reportage and lawrence sharpens the interpretation of virtue epistemology within legal orders. Keywords of the argument include evidence, interpretation and open questions, teleosemantics, expression and sourcehood.",
-      "keywords": [
-        "virtue epistemology",
-        "epistemology",
-        "deleuze",
-        "within legal orders",
-        "philosophy"
-      ],
-      "code": "cAmvOqzYz7LD"
     }
   ],
   "rejected": [
     {
-      "file": "augustine-scepticism-under-algorithmic-governance.json",
+      "file": "cardano-de-subtilitate-nature-ingenuity.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "repeated series theme: title starts with 'augustine on' like 2 already published in this discipline ['augustine-time-memory-confession-and-god', 'augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: augustine-scepticism-under-algorithmic-governance | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'augustine on' like 2 already published in this discipline ['augustine-time-memory-confession-and-god', 'augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cardano-de-subtilitate-nature-ingenuity | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "carbon-tax-dividends-climate-justice.json",
+      "file": "category-theoretic-logic-topoi-subobject-classifiers-and-internal-languages.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-tax-dividends-climate-justice | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: category-theoretic-logic-topoi-subobject-classifiers-and-internal-languages | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "han-moral-attention-through-art-and-performance.json",
+      "file": "causation-in-science-interventionism-woodward-and-invariance.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'mignolo-moral-testimony-under-climate-change' title 'Mignolo on Moral Testimony Under Climate Change: Readings, Contexts and Critique' (title word overlap 44%/29%, must be under 40%; shared words: ['contexts', 'critique', 'moral', 'readings']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: han-moral-attention-through-art-and-performance | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'mignolo-moral-testimony-under-climate-change' title 'Mignolo on Moral Testimony Under Climate Change: Readings, Contexts and Critique' (title word overlap 44%/29%, must be under 40%; shared words: ['contexts', 'critique', 'moral', 'readings']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: causation-in-science-interventionism-woodward-and-invariance | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "korsgaard-critical-theory-within-families.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: korsgaard-critical-theory-within-families | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "naess-the-sublime-in-post-conflict-settings.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: naess-the-sublime-in-post-conflict-settings | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "philosophy-language-deontology-university-classrooms-challenges-and-responses-1147.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'philosophy-language-truth-university-classrooms-theory-and-application-94' title 'Language and Truth in University Classrooms: Theory And Application' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'language', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'philosophy-language-truth-university-classrooms-theory-and-application-94' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "abstract too similar to published 'philosophy-empiricism-truth-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'language and' like 2 already published in this discipline ['philosophy-language-virtue-workplace-training-equity-and-access-40', 'philosophy-language-truth-university-classrooms-theory-and-application-94']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-language-deontology-university-classrooms-challenges-and-responses-1147 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'philosophy-language-truth-university-classrooms-theory-and-application-94' title 'Language and Truth in University Classrooms: Theory And Application' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'language', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'philosophy-language-truth-university-classrooms-theory-and-application-94' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. abstract too similar to published 'philosophy-empiricism-truth-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n5. repeated series theme: title starts with 'language and' like 2 already published in this discipline ['philosophy-language-virtue-workplace-training-equity-and-access-40', 'philosophy-language-truth-university-classrooms-theory-and-application-94']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 375806,
+  "batch_inbox_bytes": 474609,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-kBglYGwTZxgn",
-    "Dragonfly-HcanysjDlNTv",
-    "Dragonfly-iwPuQrPl6TPR",
-    "Dragonfly-RELGgkFfwzGS",
-    "Dragonfly-cAmvOqzYz7LD"
+    "Dragonfly-C5QzIrYzsFjA",
+    "Dragonfly-EDoeNCGZ7qYz",
+    "Dragonfly-KEEa5pNnnJIi",
+    "Dragonfly-MSf98Kjnpg69"
   ]
 }
