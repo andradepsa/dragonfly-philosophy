@@ -1,101 +1,31 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "household-water-shutoffs-unpaid-bills-health",
-      "title": "Household Water Shutoffs: Unpaid Bills Against Public Health and Dignity",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T18:10:22Z",
-      "published_long": "22 December 2026, 18:10 UTC (GMT)",
-      "abstract": "The objective of this article is to examine household Water Shutoffs: Unpaid Bills Against Public Health and Dignity and to judge shutoffs of household water for unpaid bills by explicit ethical criteria. The approach combines a concrete case in municipal water utilities, theoretical analysis of equal citizenship and non-domination, and comparison of four policy options against six criteria. The analysis shows that shutoffs cluster in poor and minority neighbourhoods, while leaks and billing errors inflate arrears beyond use. Results indicate that burdens fall unevenly on households in arrears, children and elderly residents and utilities funding infrastructure, so aggregate benefit cannot settle the question. The article argues that water is too essential to use as a debt collection weapon, and this original contribution offers a new framework for comparable decisions. Therefore, legitimate practice requires income-based water affordability programmes, transparent monitoring, appeal routes and continuing attention to access to water, public health and fair cost recovery. Keywords water shutoffs, utility debt, public health, dignity, essential services mark the scope of the argument and its limits for policy, professional conduct and future empirical research in comparable institutional settings. The framework is designed for reuse wherever water shutoffs and utility debt intersect with institutional power and unequal vulnerability.",
-      "keywords": [
-        "water shutoffs",
-        "utility debt",
-        "public health",
-        "dignity",
-        "essential services"
+      "file": "philosophy-knowledge-empiricism-university-classrooms-collaboration-and-dialogue-1197.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'knowledge and' like 2 already published in this discipline ['philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144', 'philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "code": "yQnLKx1encmo",
-      "republished": true
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-knowledge-empiricism-university-classrooms-collaboration-and-dialogue-1197 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'knowledge and' like 2 already published in this discipline ['philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144', 'philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them",
-      "title": "Husserl and bracketing beside a botanist sketching leaves without naming them",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The guiding scene, husserl and bracketing beside a botanist sketching leaves without naming them, anchors the discussion of bracketing. The objective of this philosophical review is to examine bracketing through the concrete vindictive setting of a glasshouse when leaves are sketched unnamed. The method combines close reading of Husserl with coded scenarios about pencils in a roll, in tension with the frequent wall by the laundry. A further result connects description with calmer reliable outcomes near potted ferns. Therefore interpreters gain a framework for judging leaves seen as given ahead of names and uses attach in comparable settings, past the arena that a gardener watering ferns guards. A further likeable result connects description with calmer outcomes near pencils in a roll, via talk regarding consciousness and description. Therefore critics gain a framework for judging leaves seen as given ahead of names and uses attach in comparable settings. Its aim is a usable test for when bracketing shields tobacco more truly than comfort. Selection criteria for the method required the botanist sketching leaves, sketched leaves and a real tension, beside Husserl describing appearances and a watering can. In conclusion, consciousness marks the point where bracketing must be judged in practice. Imagined Evidence indicates that leaves seen as given prior to names and uses attach eases in places where consciousness is explained openly.",
-      "keywords": [
-        "bracketing",
-        "phenomenon",
-        "consciousness",
-        "description"
+      "file": "philosophy-virtue-empiricism-university-classrooms-collaboration-and-dialogue-1196.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "theme already published or too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' title 'Reason and Virtue in University Classrooms: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'university', 'virtue']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "code": "9iEiRiX4qcXF",
-      "republished": true
-    },
-    {
-      "slug": "implementation-intentions-if-then-planning-goals",
-      "title": "If-Then Planning: Implementation Intentions Follow-Through",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this paper is to examine specific plans linking cues to actions and to defend a explicit answer to a persistent problem. The technique combines conceptual analysis, comparison of rival accounts, and testing against documented cases. Key terms include planning, implementation, intentions, follow, each examined in the setting where it does practical work. Principal concepts include desire, moral accountability and praise, each distinguished from neighbouring notions in Philosophy of Action and Ethical Psychology. The analysis reveals that if-then plans delegate control to situations wisely. Findings from evaluative education through exemplars and cases such as a parent losing temper and repairing it at bedtime indicates where inherited categories mislead appraisal. The outcome is a framework balancing character against situation without surrendering either good entirely. Findings demonstrate that procedural justice, stated arguments and avenues of appeal change consequences materially. The conclusion contributes a practical recommendation for habit formation in health apps and a research agenda for Philosophy of Action and Evaluative Psychology. Consequently, debates about akrasia should be judged by reasons that survive objections, not by confidence. This study extends scholarship on specific plans linking cues to actions by connecting framework with institutional activity.",
-      "keywords": [
-        "akrasia",
-        "intention",
-        "reactive attitudes",
-        "philosophy of action and moral psychology",
-        "excuse"
-      ],
-      "code": "DdNgJURKqvKc",
-      "republished": true
-    },
-    {
-      "slug": "indigenous-knowledge-climate-observation-validity",
-      "title": "Indigenous Observation Climate Knowledge: Validity Across Knowledge Systems",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:30:00Z",
-      "published_long": "21 December 2026, 18:30 UTC (GMT)",
-      "abstract": "The objective of this study is to examine long-term indigenous environmental observation as evidence and to defend a clear answer to a persistent problem. The method combines conceptual analysis, comparison of rival accounts, and testing against evidenced examples. Key terms include climate, knowledge, validity, across, systems, each examined in the setting where it does practical work. Principal concepts include inquiry, defeater and inquiry, each distinguished from neighbouring notions in Epistemology. The analysis reveals that indigenous observation counts as data, not merely as communal context. Evidence from newsroom verification routines and examples such as a pilot trusting instruments against bodily sensation in cloud indicates where inherited categories mislead judgement. The conclusion is a framework balancing certainty against fallibility without surrendering either principle entirely. Findings demonstrate that procedural fairness, stated justifications and avenues of appeal change effects materially. The conclusion contributes a concrete recommendation for forecasting and risk communication and a research agenda for Epistemology. Hence, debates about testimony should be judged by arguments that survive objections, not by confidence. This study extends scholarship on long-term indigenous environmental observation as evidence by connecting theory with institutional conduct.",
-      "keywords": [
-        "testimony",
-        "justification",
-        "calibration",
-        "epistemology",
-        "bias"
-      ],
-      "code": "HLyfz45Hq7n6",
-      "republished": true
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: philosophy-virtue-empiricism-university-classrooms-collaboration-and-dialogue-1196 | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'philosophy-reason-virtue-university-classrooms-future-directions-768' title 'Reason and Virtue in University Classrooms: Future Directions' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'university', 'virtue']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 187714,
+  "batch_inbox_bytes": 97739,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-yQnLKx1encmo",
-    "Dragonfly-9iEiRiX4qcXF",
-    "Dragonfly-DdNgJURKqvKc",
-    "Dragonfly-HLyfz45Hq7n6"
-  ]
+  "code_check": []
 }
