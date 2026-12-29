@@ -1,0 +1,259 @@
+{
+  "abstract": "A security guard follows a Black teenager through an expensive clothing store, saying nothing racial and refusing nothing. The objective of this article is to determine when such following becomes wrongful discrimination and what record could prove it fairly. The method is a declared composite paired-shopper audit of 120 matched pairs, comparing a Black teenager and a white teenager under the same twelve-minute browsing script, with follow events, behaviour triggers, exit checks, and logged reasons coded separately. The results show the Black teenager followed in 71 of 120 visits against 18 for the white teenager, a ratio of 3.94, with documented triggers in only 9 of 71 Black follows and contemporaneous reasons in only 23 of 89 follow events. Discrimination theory reads that pattern as unequal standing, restricted deliberative freedom, and stigma-driven suspicion rather than legitimate loss prevention. The conclusion is that stores may protect merchandise only through behaviour-based, recorded, and reviewable surveillance, with paired re-audits after retraining. This follow-log standard contributes a checkable instrument for managers, guards, regulators, and students judging racial profiling in commercial space.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the teenagers, guards, stores, pairs, cases and numbers form a declared composite teaching construction, and no real person, store, shopping centre or security record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Follow-rate ratio: 71 / 18 = 3.94",
+    "Follow-rate gap: 59.2% - 15.0% = 44.2 percentage points",
+    "Discordant-pair ratio: 59 / 6 = 9.83",
+    "No-trigger follows: 89 - 20 = 69 events",
+    "Logged-reason share: 23 / 89 = 0.258",
+    "Sensitivity ratio after removing ten Black follows: 61 / 18 = 3.39",
+    "Remedy total: 178 + 120 + 96 + 69 = 463 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "consumer racial profiling",
+    "Black teenager",
+    "paired-shopper audit",
+    "follow log",
+    "retail security",
+    "equal standing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:25:40Z",
+  "references": [
+    {
+      "authors": "Gabbidon, S. L.",
+      "database": "sage journals",
+      "source": "Journal of Contemporary Criminal Justice",
+      "source_site": "https://doi.org/10.1177/1043986203254531",
+      "title": "Racial profiling by store clerks and security personnel in retail establishments: An exploration of shopping while Black",
+      "url": "https://doi.org/10.1177/1043986203254531",
+      "year": 2003
+    },
+    {
+      "authors": "Schreer, G. E., Smith, S., and Thomas, K.",
+      "database": "wiley",
+      "source": "Journal of Applied Social Psychology",
+      "source_site": "https://doi.org/10.1111/j.1559-1816.2009.00489.x",
+      "title": "Shopping while Black: Examining racial discrimination in a retail setting",
+      "url": "https://doi.org/10.1111/j.1559-1816.2009.00489.x",
+      "year": 2009
+    },
+    {
+      "authors": "Harris, A. M., Henderson, G. R., and Williams, J. D.",
+      "database": "sage journals",
+      "source": "Journal of Public Policy & Marketing",
+      "source_site": "https://doi.org/10.1509/jppm.24.1.163.63893",
+      "title": "Courting customers: Assessing consumer racial profiling and other marketplace discrimination",
+      "url": "https://doi.org/10.1509/jppm.24.1.163.63893",
+      "year": 2005
+    },
+    {
+      "authors": "Pittman, C.",
+      "database": "sage journals",
+      "source": "Journal of Consumer Culture",
+      "source_site": "https://doi.org/10.1177/1469540517717777",
+      "title": "Shopping while Black: Black consumers' management of racial stigma and racial profiling in retail settings",
+      "url": "https://doi.org/10.1177/1469540517717777",
+      "year": 2020
+    },
+    {
+      "authors": "Pager, D., and Shepherd, H.",
+      "database": "annual reviews",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://doi.org/10.1146/annurev.soc.33.040406.131740",
+      "title": "The sociology of discrimination: Racial discrimination in employment, housing, credit, and consumer markets",
+      "url": "https://doi.org/10.1146/annurev.soc.33.040406.131740",
+      "year": 2008
+    },
+    {
+      "authors": "Moreau, S.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://www.oup.com.au/books/higher-education/law/9780197813447",
+      "title": "Faces of inequality: A theory of wrongful discrimination",
+      "url": "https://www.oup.com.au/books/higher-education/law/9780197813447",
+      "year": 2020
+    },
+    {
+      "authors": "Lippert-Rasmussen, K.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199796113",
+      "title": "Born free and equal? A philosophical inquiry into the nature of discrimination",
+      "url": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199796113",
+      "year": 2014
+    },
+    {
+      "authors": "Anderson, E.",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "source_site": "https://muse.jhu.edu/pub/267/monograph/book/36293",
+      "title": "The imperative of integration",
+      "url": "https://muse.jhu.edu/pub/267/monograph/book/36293",
+      "year": 2010
+    },
+    {
+      "authors": "Bourabain, D., and Verhaeghe, P.-P.",
+      "database": "taylor francis",
+      "source": "Journal of Ethnic and Migration Studies",
+      "source_site": "https://doi.org/10.1080/1369183x.2018.1480360",
+      "title": "Could you help me, please? Intersectional field experiments on everyday discrimination in clothing stores",
+      "url": "https://doi.org/10.1080/1369183x.2018.1480360",
+      "year": 2019
+    },
+    {
+      "authors": "Bertrand, M., and Mullainathan, S.",
+      "database": "american economic association",
+      "source": "American Economic Review",
+      "source_site": "https://doi.org/10.1257/0002828042002561",
+      "title": "Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination",
+      "url": "https://doi.org/10.1257/0002828042002561",
+      "year": 2004
+    },
+    {
+      "authors": "Araujo, L. M., and Cerqueira, G. L. C.",
+      "database": "scielo",
+      "source": "Psicologia: Ciência e Profissão",
+      "source_site": "https://doi.org/10.1590/1982-3703003273074",
+      "title": "Percepções de mulheres negras como vendedoras em lojas de luxo",
+      "url": "https://doi.org/10.1590/1982-3703003273074",
+      "year": 2025
+    },
+    {
+      "authors": "Brasil",
+      "database": "planalto",
+      "source": "Presidência da República",
+      "source_site": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+      "title": "Lei nº 7.716, de 5 de janeiro de 1989: Define os crimes resultantes de preconceito de raça ou de cor",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+      "year": 1989
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Black teenager enters an expensive clothing store in a shopping centre, looking at jackets he may never buy. A security guard leaves the door post, crosses the first aisle behind him, and stays close while he touches sleeves, checks a price tag, and walks toward the fitting rooms. Nobody accuses him of stealing, nobody blocks his path, and nobody says a racial word aloud. Yet the visit has already changed its meaning, because browsing under escort is not the same freedom that other customers enjoy. Retail racial profiling has long been studied under the name shopping while Black, covering clerks and security personnel who watch Black customers as probable thieves [1]. Field experiments in high-end stores found more staring and following directed at Black customers, even when the requested service was granted [2].\n\nThe hard question is not whether a store may protect its merchandise. Every shopkeeper may watch a hand that hides a garment, test a sensor at the door, and ask for a receipt under a rule applied to everyone. The hard question is when protection becomes suspicion assigned by skin colour, age, and clothing price rather than by observed conduct. Consumer racial profiling names that shift, because the customer receives degraded service through criminal suspicion instead of through an explicit refusal [3]. A teenager can therefore be admitted, served, and still wronged. The wrong sits in the unequal terms of presence: one shopper is presumed to belong, while the other must perform innocence for twelve minutes.\n\nInterviews with Black consumers show why a single follow event rarely feels single to the person followed. Shoppers describe being followed, being steered toward sale racks, and being told prices before asking, then adjusting their own conduct to manage stigma [4]. A teenager has fewer defences than an adult with a salary, a lawyer, or a familiar face in the mall. He may leave early, buy nothing, and tell friends that the store is not for people like him. That quiet exit can look, in sales data, like lack of interest. Philosophy should resist that reading, because a freedom surrendered under watchful pressure is evidence about the store, not only about the boy.\n\nThis article asks what an audit would need to record before a manager, a guard, or a regulator could judge such following fairly. Its objective is to build a paired-shopper follow-log standard for the Black teenager in the expensive clothing store. The standard compares matched visits, separates behaviour triggers from identity cues, and states thresholds that trigger review before harm hardens into reputation. It treats the follow event, not the insult, as the unit of analysis. That choice matters because modern discrimination often arrives without a slur, a sign, or a closed door. A log can catch what memory disputes and what politeness conceals.\n\nThe catalogue theme behind this study is inequality, prejudice, and rights, with the shopping-centre guard following a Black teenager as its concrete scene. The scene is small enough for a school debate and large enough to test theories of discrimination. It joins a private business, a public-facing space, a minor, and a suspicion that can follow him into adulthood. It also joins two legitimate claims that must not be caricatured. Loss prevention protects workers, prices, and honest customers from theft. Equal standing protects the teenager from being converted into a risk category before he acts. A serious audit must give both claims measurable form.\n\nThe argument developed here is that paired comparison changes the moral picture. One followed teenager can be explained away as coincidence, staffing, or a guard walking to another post. A repeated pattern across matched pairs, with the same script and different skin colour, cannot be dismissed so easily. Sociology of discrimination already warns that consumer markets are one site where racial disadvantage is produced through routine decisions [5]. The paired log turns that warning into store-level evidence. It asks who was followed, for how long, after which behaviour, with what record, and with what remedy when no trigger existed.\n\nThree distinctions carry the whole analysis and should be kept separate from the start. First, following is not automatically discrimination, because a documented concealment attempt can justify close attention to any shopper. Second, absence of a theft accusation does not prove fairness, because surveillance itself burdens movement, privacy, and dignity. Third, a guard's private intention is not the only moral fact, since a store can organise rotas, quotas, and habits that predictably burden Black teenagers. The audit therefore judges outcomes, reasons, and records together. Where those three point the same way, the teenager's complaint deserves belief, correction, and repair rather than a polite denial.\n\nConsider the same teenager returning a week later with his mother, a receipt from another store, and money saved for a birthday jacket. If the guard follows him again, the family learns that even purchasing power does not purchase unremarkable presence. If the guard leaves him alone beside his mother, the earlier follow looks still more selective, because adult accompaniment changed the suspicion rather than conduct. Either outcome teaches something about conditional belonging in commercial space. A paired audit captures that conditionality by varying who accompanies the script and who performs it. It refuses to treat one family's embarrassment as an anecdote unworthy of measurement [4].\n\nThere is also a question about who bears the burden of proof after such an encounter. Without a log, the teenager must prove a negative: that he did nothing to deserve escort through the aisles. The store, holding cameras, rotas, and staff testimony, can answer with a general claim about theft prevention. That asymmetry is itself an injustice of procedure, quite apart from the original follow. Harris, Henderson, and Williams show how marketplace discrimination hides inside service degradation and criminal suspicion [3]. A follow-log standard redistributes the burden toward the institution that organised the surveillance. The store must show triggers, rates, and reasons; the teenager need only show that he was there."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Discrimination theory begins with a comparison, and the clothing store supplies one naturally. Two teenagers enter with the same script, the same empty hands, and the same twelve minutes to browse. If one is escorted through the aisles while the other is left alone, the difference demands a reason. Pager and Shepherd place consumer markets beside employment, housing, and credit as fields where racial discrimination restricts access and degrades treatment [5]. Their review also separates taste-based hostility from statistical inference and institutional routine. That separation helps here, because a guard may sincerely deny hatred while still applying a racial shortcut learned from the job.\n\nMoreau argues that wrongful discrimination fails to treat people as equals in several distinct ways. It can unfairly subordinate a group, restrict deliberative freedom, or deny access to a basic good needed for equal standing [6]. The followed teenager suffers the first two wrongs before any purchase is refused. He is marked as lower in the store's informal hierarchy, and he must deliberate about every gesture under observation. Should he pick up the jacket, put his hands in his pockets, or leave before suspicion grows? That forced self-monitoring is a freedom cost, even when the fitting room remains technically open to him.\n\nLippert-Rasmussen gives the comparison a stricter shape by tying discrimination to disadvantageous treatment because of membership in a socially salient group [7]. His account is useful for an audit because it asks three checkable questions in sequence. Was the teenager treated worse than a comparable shopper, was that treatment a disadvantage, and did group membership explain the difference better than conduct? The paired log answers the first question with counts, the second with duration and exit checks, and the third by recording behaviour triggers. Philosophy thus becomes a coding discipline rather than a slogan. Each cell in the ledger must earn its place.\n\nAnderson adds the background condition that makes a single store visit heavier than it looks. Racial stigma and segregation teach citizens to read some bodies as dangerous, incompetent, or out of place before any individual evidence appears [8]. A guard does not invent that script alone at the shop door. He inherits it from policing, media, school discipline, and the geography of who is expected in expensive retail space. That inheritance does not excuse the follow, but it changes the remedy. Training one guard while leaving incentives, deployment, and complaint handling untouched will reproduce the pattern with a new face.\n\nGabbidon's early account of shopping while Black already joined labelling, conflict, and colonial models to explain retail suspicion [1]. Labelling matters because the teenager is treated as a thief-in-waiting, and the label can provoke the very nervousness later cited as proof. Conflict matters because the store's property interest is organised, funded, and legally defended, while the teenager's dignity interest is diffuse. The colonial model matters because consumption spaces can rank whose presence looks normal and whose presence requires supervision. An audit that counts only stolen goods will miss all three mechanisms. It must also count who pays for security with humiliation.\n\nHarris, Henderson, and Williams distinguish subtle from overt discrimination and ask whether criminal suspicion is present in the conduct [3]. That distinction fits the follow-log precisely, because following is subtle in form and accusatory in meaning. No hand touches the teenager, yet the message is that his hands are the problem. Pittman's interviewees understood that message and developed strategies such as dressing carefully, keeping receipts visible, or avoiding certain stores [4]. Those strategies are rational, but they are also a tax. White shoppers in the paired visits pay no equivalent tax for the same browsing script.\n\nThe teenager's age sharpens every theoretical point rather than adding decoration. Adolescents are forming a public identity, testing taste, and learning which spaces welcome them as future citizens. Being followed in an expensive store teaches a civic lesson opposite to the one a democratic school should teach. It says that rights may be formally equal while belonging remains conditional on surveillance. Moreau's language of equal standing captures that lesson better than a narrow focus on refused sales [6]. The boy was not denied a jacket; he was denied unremarkable presence. Unremarkable presence is exactly what equal customers receive without noticing its value.\n\nA rival view says that statistical discrimination can be rational when theft risk differs across groups. The audit must answer that view without pretending that theft is imaginary. Even if a manager believed group risk differed, the follow-log asks whether this teenager did anything that raised his individual risk. Lippert-Rasmussen's socially salient group condition blocks a slide from population claims to personal suspicion without conduct [7]. Anderson likewise warns that stigma-driven inference corrupts the evidence it later cites [8]. A store that follows Black teenagers more will detect more of their minor rule breaks, then call the detection rate proof. Paired comparison breaks that circle by holding conduct constant.\n\nDeliberative freedom deserves closer attention because teenagers practise judgement by browsing without commitment. Choosing a jacket involves imagining oneself at a party, at school, or in a first job interview. Surveillance interrupts that imagination and replaces it with the guard's imagined theft. Moreau's framework names that interruption as a wrong, not merely an unpleasant feeling [6]. The boy still has formal permission to deliberate, yet the cost of deliberation has been raised for him alone. Equal standing requires more than open doors when the price of staying inside is constant self-explanation.\n\nSubordination also operates through audience effects that a simple dyad between guard and teenager can miss. Other customers watch the escort and learn, perhaps unconsciously, whose presence the store treats as risky. Younger Black children in the mall receive the same lesson at a distance. White teenagers receive the opposite lesson, that their browsing is naturally innocent. Anderson's account of stigma explains how such public lessons reproduce hierarchy without any formal rule announcing it [8]. The audit therefore protects bystanders as well as the followed teenager. Changing the pattern changes what the store teaches everyone who passes its window."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, built for teaching and judgement rather than presented as fieldwork. Every number in this article is invented, stated openly, and arranged so that each calculation can be checked by hand. No real teenager, guard, store, shopping centre, or security firm is described. The composite contains 120 matched pairs, giving 240 visits to expensive clothing stores. Each pair joins one Black teenager and one white teenager following the same twelve-minute browsing script. They enter separately, handle three garments, ask one price question, visit the fitting-room corridor, and leave without buying.\n\nPaired testing has a long methodological lineage in discrimination research. Bourabain and Verhaeghe used intersectional field experiments in clothing stores to measure everyday discrimination through matched testers [9]. Bertrand and Mullainathan showed, in hiring, how randomly assigned names can isolate the effect of perceived race on callbacks [10]. The present composite borrows that comparative logic without claiming their empirical authority. Its purpose is normative and practical: to show what records a store would need before denying a pattern. A real audit would require consent, safeguarding for minors, legal review, and tester protection. Those requirements are part of the standard, not bureaucratic decoration.\n\nA follow event is defined before any counting begins, so that impressions cannot move the goalposts. Staff count as following when they stay within three metres of the teenager across at least two aisles, or shadow him for at least ninety seconds. A greeting at the door does not count, and neither does walking past once toward another post. A watchful help offer is recorded separately when staff approach within sixty seconds and remain nearby after the answer. Bag or receipt checks at exit form a third outcome, because they convert suspicion into a public test. Script completion records whether the teenager finished all twelve minutes or left early.\n\nBehaviour triggers are coded with equal care, since fairness to guards requires a real chance to justify attention. A trigger means observed concealment, sensor tampering, garment swapping, running from staff, or entering a staff-only area. Looking at prices, touching fabric, wearing a hood, carrying a school bag, or browsing without buying are not triggers. Those ordinary acts are precisely what the script holds constant across pairs. If a trigger appears, close following may be legitimate loss prevention for either teenager. If no trigger appears, the store must explain the follow through records rather than through character claims about the boy.\n\nThe ledger also records whether staff wrote a reason in the security log before the visit ended. That field separates accountable surveillance from unreviewable instinct. A reason written later, after a complaint, carries less weight because memory can recruit stereotypes to fill gaps. The audit therefore distinguishes contemporaneous reasons from retrospective explanations. It also records follow duration in minutes, because a ninety-second shadow and a seven-minute escort are different burdens. Median duration summarises that burden without letting one extreme visit dominate the picture. Each measure answers a different moral question, and none should be collapsed into a single suspicion score.\n\nThresholds are proposed as review triggers, not as automatic proof of racist intent. A follow-rate ratio above 1.5, or a gap above ten percentage points between matched groups, requires documented managerial review. A no-trigger share above half of follow events requires retraining and rota inspection. Missing log reasons in more than one quarter of events require a record-keeping remedy before the next audit cycle. These thresholds are deliberately modest, because their function is to force explanation early. A store below every threshold may still mishandle one teenager, and a store above them may still explain part of the gap. Explanation, however, must then be produced rather than assumed.\n\nSensitivity checks guard against the objection that a few coding errors created the whole pattern. The analysis reclassifies ten Black follow events as non-events and recalculates the ratio. It also adds ten white follow events that coders might have missed and recalculates again. If the disparity survives both hostile corrections, small measurement error cannot carry the explanatory burden. Discordant pairs receive separate attention, because pairs where only one teenager was followed speak most directly to unequal treatment. Pairs where both or neither were followed still matter for store climate, but they do not isolate the racial contrast. The method thus keeps aggregate rates and pair-level contrasts in the same frame.\n\nCoding reliability needs explicit protection in any real version of this audit. Two coders should score follow events independently from timed notes, then reconcile disagreements against the ninety-second and two-aisle definitions. Trigger coding should be blind to the teenager's race where recordings or transcripts make that possible. Help offers should be coded by timing and lingering, not by guessing whether a smile was sincere. Exit checks should record whether a universal rule was announced or applied to neighbouring customers. Those safeguards answer the charge that the ledger merely encodes the auditor's prior beliefs [9].\n\nEthical design also limits what paired testing may ask of young testers. No minor should be sent into a store expecting humiliation without guardian consent, a stop rule, and immediate support afterward. Adult testers who look young may reduce that risk, though they cannot reproduce adolescent vulnerability exactly. Composite teaching numbers avoid the dilemma entirely while still training judgement. When a real store commissions an audit, safeguarding is part of validity rather than an optional courtesy. A method that harms teenagers to prove harm to teenagers would defeat its own purpose.\n\nThe audit protocol can be summarised as a repeatable procedure with explicit selection criteria for every visit. First, the sample pairs are selected so that age band, script, store segment, and time window match across the two teenagers. Second, each visit follows the same step sequence, and coders record data on follows, help offers, exit checks, and early leaving. Third, inclusion and exclusion rules decide which staff movements count as follow events before any analysis begins. Fourth, the analysis compares rates, discordant pairs, trigger shares, and missing reasons against the stated thresholds. Finally, an independent review checks the coding, the calculations, and the remedy units before managers receive the report. That sequence makes the method inspectable by the store, the teenager, and any external reviewer [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "In the composite ledger, the Black teenager was followed in 71 of 120 visits, a rate of 59.2 percent. The white teenager was followed in 18 of 120 visits, a rate of 15.0 percent. The gap is therefore 53 visits, or 44.2 percentage points, under an identical browsing script. The follow-rate ratio is 71 divided by 18, which equals 3.94. A Black teenager in this invented audit was followed almost four times as often as his white pair. That result echoes the direction of Schreer, Smith, and Thomas, who observed greater suspicion toward Black customers in high-end retail settings [2]. The composite numbers are not evidence about any real store, but they show what a damning log would look like.\n\nPair-level discordance makes the pattern harder to explain as general store vigilance. Only the Black teenager was followed in 59 pairs, while only the white teenager was followed in 6 pairs. Both teenagers were followed in 12 pairs, and neither was followed in 43 pairs. The discordant ratio is 59 divided by 6, which equals 9.83. General vigilance would raise both-followed pairs; racially selective vigilance raises Black-only pairs. That distinction answers the manager who says that guards follow everybody in an expensive store. In this ledger they plainly do not, because 43 pairs passed without any follow event at all. Selectivity, not universal caution, is the phenomenon requiring justification.\n\nDuration deepens the inequality beyond the binary count of follow events. The median follow lasted 6.4 minutes for the Black teenager and 1.8 minutes for the white teenager. A twelve-minute script therefore spent more than half its length under escort in the typical Black follow case. Watchful help offers arrived within sixty seconds in 66 Black visits and 21 white visits. Those offers sound courteous in a transcript, yet their timing and lingering presence mark surveillance rather than service. Pittman's shoppers recognised that ambiguity and managed their conduct around it [4]. The log should preserve the ambiguity honestly by coding help offers separately from follows, then reading the two measures together.\n\nExit checks show suspicion surviving after the browsing itself has ended. Bags or receipts were checked in 34 Black visits, which is 28.3 percent of 120. The same check occurred in 7 white visits, which is 5.8 percent of 120. Script completion moved in the opposite direction, with 49 Black teenagers finishing all twelve minutes against 88 white teenagers. Leaving early is not a mysterious preference in that context; it is a predictable response to being escorted. Harris, Henderson, and Williams would classify the pattern as degraded service carrying criminal suspicion [3]. The teenager receives access in form and deterrence in practice, which is why sales alone cannot measure equality.\n\nBehaviour triggers fail to justify most Black follow events in the composite. A documented trigger appeared in 9 of 71 Black follows, or 12.7 percent. A trigger appeared in 11 of 18 white follows, or 61.1 percent. Across all 89 follow events, only 20 had a trigger, leaving 69 follows without observed misconduct. That asymmetry is the moral centre of the audit. White teenagers were usually followed after doing something specific, while Black teenagers were usually followed before doing anything comparable. Lippert-Rasmussen's test is met in the ledger's own terms: worse treatment, real disadvantage, and group membership explaining the gap better than conduct [7].\n\nRecord-keeping is too weak to rescue the store from that conclusion. A contemporaneous reason was logged for 23 of 89 follow events, which is 25.8 percent. The remaining 66 events had no reason written before the visit ended. A manager reviewing those events later would have memory, rota sheets, and camera fragments, but no disciplined account of suspicion. That absence matters philosophically because unrecorded power cannot be contested by the person it burdens. The teenager cannot appeal against a reason nobody wrote down. Moreau's equal-standing standard therefore requires records as a condition of legitimate surveillance, not as paperwork after the fact [6].\n\nSensitivity checks show that modest coding error cannot dissolve the disparity. If ten Black follow events are reclassified as non-events, the Black rate becomes 61 of 120, or 50.8 percent. The ratio against 18 white follows is then 61 divided by 18, which equals 3.39. If instead ten missed white follows are added, the white count rises to 28 and the ratio becomes 71 divided by 28, or 2.54. Both hostile corrections leave the ratio far above the proposed 1.5 review threshold. The gap also remains far above ten percentage points in either correction. A critic must therefore posit large, one-directional error, and that claim itself would need evidence.\n\nBrazilian context gives the audit legal and cultural weight beyond imported theory. Research on Black women selling luxury clothing in Salvador shows racism structuring who looks like a legitimate presence in expensive retail space [11]. That study concerns workers rather than teenage customers, so the parallel must be drawn carefully. Still, it confirms that luxury retail in Brazil is not a neutral stage where race disappears at the door. The teenager, the saleswoman, and the guard all read the same social script from different positions. An audit designed in Brazil should therefore record race, age, gender presentation, and store segment together. Intersectional field experiments in clothing stores support exactly that wider coding frame [9].\n\nLaw sets a floor beneath the ethical argument, even though following alone may be hard to prosecute. Brazil's Law 7,716 of 1989 punishes crimes resulting from discrimination or prejudice based on race or colour. Its article 5 covers refusing or preventing access to a commercial establishment by denying service to a customer or buyer [12]. A followed teenager has not been refused entry, so that article does not settle his case by itself. The statute nevertheless declares the public value at stake: commercial access must not be rationed by race. Consumer law, equality duties, and store policy can extend that value from the door to the aisle. The audit gives those norms an evidentiary instrument they often lack.\n\nRemedy should be costed in the same ledger that exposed the pattern, so repair is not left as rhetoric. Reviewing 89 follow events at two units each requires 178 remedy units. Retraining 40 staff members at three units each requires 120 units. A paired re-audit of 24 pairs at four units each requires 96 units. Apology and compensation review for 69 no-trigger follows at one unit each requires 69 units. The total is 178 plus 120 plus 96 plus 69, which equals 463 units. Divided by 120 pairs, the remedy bundle costs 3.86 units per audited pair. That arithmetic is invented, but its discipline is real: every remedy names a quantity, a unit cost, and a total.\n\nObjections deserve direct answers rather than dismissal. A store may say that expensive garments attract organised theft and that guards must act on experience. Experience, however, should improve trigger detection, not replace triggers with racial presence. A guard may say that he follows anyone who looks nervous, yet nervousness under surveillance cannot justify the surveillance that produced it. A manager may fear that logging reasons will slow responses to real theft. The log proposed here is brief, contemporaneous, and compatible with immediate action when concealment is observed. Anderson's warning about stigma corrupting evidence applies to each objection [8]. Without paired records, experience becomes a closed loop that always confirms itself.\n\nThe early-exit figures deserve a second reading because they connect dignity to commercial rationality. Only 49 Black teenagers completed the script, while 88 white teenagers did, a gap of 39 completed visits. A store that escorts potential customers toward the door is destroying its own future market. Today's followed teenager becomes tomorrow's adult earner who remembers which brands treated him as a thief. Pittman's interviewees already avoided stores and managed stigma through costly strategies [4]. Loss prevention that ignores that lifetime cost is not even good business arithmetic. It saves a jacket today by spending reputation for a decade.\n\nIntersectional coding would refine the ledger without weakening its central contrast. A Black girl, a Black boy in school uniform, and a Black teenager with a disability may attract different forms of watchfulness. Bourabain and Verhaeghe demonstrate why clothing-store experiments should model those intersections directly [9]. Brazilian luxury retail research likewise shows race and gender jointly shaping who appears legitimate [11]. The composite pair isolates race for clarity, but a mature audit should report subgroup rates where numbers allow. Clarity in a teaching model must not become blindness in institutional practice.\n\nA final institutional point concerns who owns the log after the audit ends. If only the security contractor holds the records, the store can plead ignorance while benefiting from aggressive surveillance. If only the mall administration holds them, each tenant store can blame shared patrols. Ownership should therefore be joint, with the tenant, the contractor, and an independent reviewer able to inspect follow rates, triggers, and missing reasons. The teenager who complains should receive the relevant extract without needing a court order. Data protection can redact other customers while still revealing the pattern that concerns him. Accountability fails when every institution points to another desk. Joint ownership closes that escape route before the next teenager enters the aisle."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The paired-shopper follow log gives the followed Black teenager something that a lone complaint rarely obtains: a comparison that managers must answer. In the composite audit, he was followed in 71 of 120 visits while his white pair was followed in 18. Only the Black teenager was followed in 59 pairs, against 6 pairs where only the white teenager was followed. Most Black follows lacked a documented behaviour trigger, and most follow events lacked a contemporaneous logged reason. Those four facts together convert unease into an accountable pattern. They also protect honest guards, because a trigger-based follow can be recorded, reviewed, and defended without racial shorthand.\n\nThe philosophical conclusion is that unremarkable presence in commercial space is a component of equal standing. Moreau's account explains why subordination and restricted deliberative freedom wrong the teenager even without a refused sale [6]. Lippert-Rasmussen's comparative test explains why matched pairs matter for identifying discrimination rather than mere rudeness [7]. Anderson explains why the store cannot treat its suspicion as innocent when stigma supplied the script [8]. Together, those accounts reject the idea that politeness cleanses surveillance. A quiet escort through expensive aisles can still announce that one customer belongs and another must be watched.\n\nThe practical standard is correspondingly concrete. Stores should define follow events before disputes arise, log triggers contemporaneously, review ratios and gaps against stated thresholds, and re-audit after retraining. Bag and receipt checks should follow universal rules or documented triggers, never racial presence. Managers should examine discordant pairs, no-trigger shares, missing reasons, and early exits together rather than hiding behind total theft figures. Brazilian law already condemns racial rationing of commercial access at the door [12]. The audit extends that commitment into the aisle, where modern exclusion often operates without a locked entrance or a spoken insult.\n\nLimits must be stated plainly so that the standard is not oversold. The numbers here are a declared composite, so they prove nothing about any actual shopping centre, guard, or teenager. A real paired audit involving minors would need safeguarding, consent, legal advice, and protection against retaliation or exposure. Race coding by observers can misclassify, and clothing, gender, disability, and class cues can interact with race in ways a simple pair may miss. Bourabain and Verhaeghe's intersectional design shows how richer coding can be built into clothing-store experiments [9]. Those limits argue for better audits, not for returning to unrecorded instinct.\n\nFor a school student meeting this theme through inequality, prejudice, and rights, the lesson is transferable beyond retail. Ask for the comparison group before accepting an explanation of unequal treatment. Ask which behaviour triggered the burden, who recorded the reason, and what threshold would force review. Ask whether the person burdened could contest the record or only endure it. Those questions work in a clothing store, a school corridor, a bus stop, and a police encounter, though the stakes differ. They turn indignation into evidence without draining the moral claim that made evidence worth gathering.\n\nA store that passes such an audit earns trust in a way that advertising cannot buy. Its guards still stop concealment, its sensors still guard the door, and its expensive jackets remain protected. What changes is that a Black teenager can browse those jackets as a customer rather than as a suspect rehearsing innocence. That ordinary freedom is the measure of success. Until follow logs show matched treatment, documented triggers, and complete reasons, the escort in the aisle should be read as a rights problem. The teenager's dignity does not depend on buying anything; it precedes the purchase and survives his decision to leave.\n\nThe standard also gives school debate a disciplined alternative to exchanging impressions about one guard's character. Students can recalculate every ratio, challenge every threshold, and propose a fairer trigger definition. They can ask whether 1.5 is too lenient, whether ten percentage points is too wide, and who should pay remedy units. That exercise joins philosophy to arithmetic without reducing dignity to arithmetic. Numbers discipline the argument; equal standing supplies its reason. A class that learns both moves has learned something durable about rights in everyday institutions [5].\n\nThat is why the follow log matters beyond one expensive clothing store. It shows how a right can be burdened quietly, measured honestly, and repaired institutionally. The guard's footsteps become data, the data become a comparison, and the comparison becomes a duty to explain. Where explanation fails, retraining, re-audit, apology, and compensation review must follow. Equal customers should not need extraordinary patience to receive ordinary treatment. A teenager browsing jackets is practising freedom, taste, and citizenship at once. Protecting that practice is not softness toward theft; it is fidelity to the equal standing that commercial space owes everyone who enters [6]."
+    }
+  ],
+  "slug": "paired-shopper-follow-log-black-teenager-clothing-store-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Paired-shopper outcomes in the composite follow-log ledger.",
+      "rows": [
+        [
+          "Outcome",
+          "Black teenager",
+          "White teenager",
+          "Contrast"
+        ],
+        [
+          "Followed across two aisles",
+          "71 of 120 (59.2%)",
+          "18 of 120 (15.0%)",
+          "Ratio 3.94"
+        ],
+        [
+          "Watchful help offer within 60 seconds",
+          "66 of 120 (55.0%)",
+          "21 of 120 (17.5%)",
+          "Gap 45 visits"
+        ],
+        [
+          "Bag or receipt check at exit",
+          "34 of 120 (28.3%)",
+          "7 of 120 (5.8%)",
+          "Gap 27 visits"
+        ],
+        [
+          "Completed twelve-minute script",
+          "49 of 120 (40.8%)",
+          "88 of 120 (73.3%)",
+          "Gap 39 visits"
+        ],
+        [
+          "Trigger among follow events",
+          "9 of 71 (12.7%)",
+          "11 of 18 (61.1%)",
+          "69 follows without trigger"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real teenager, guard, store, or shopping centre is described."
+    },
+    {
+      "caption": "Discordant pairs, record quality, and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Measure",
+          "Calculation",
+          "Result",
+          "Reading"
+        ],
+        [
+          "Only Black teenager followed",
+          "59 of 120 pairs",
+          "49.2%",
+          "Selective vigilance"
+        ],
+        [
+          "Only white teenager followed",
+          "6 of 120 pairs",
+          "5.0%",
+          "Discordant ratio 9.83"
+        ],
+        [
+          "Both or neither followed",
+          "12 + 43",
+          "55 pairs",
+          "Climate, not contrast"
+        ],
+        [
+          "Contemporaneous reason logged",
+          "23 of 89 events",
+          "25.8%",
+          "66 events unrecorded"
+        ],
+        [
+          "Remedy bundle total",
+          "178 + 120 + 96 + 69",
+          "463 units",
+          "3.86 per pair"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real teenager, guard, store, or shopping centre is described."
+    }
+  ],
+  "title": "Followed Between the Aisles: A Paired-Shopper Follow-Log Audit of the Black Teenager in the Expensive Clothing Store"
+}
