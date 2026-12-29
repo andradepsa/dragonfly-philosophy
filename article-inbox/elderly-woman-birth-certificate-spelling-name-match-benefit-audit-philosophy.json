@@ -1,0 +1,313 @@
+{
+  "abstract": "An elderly woman may possess a birth certificate and still be treated as undocumented when one letter, accent, or surname order differs from the name she has used for seventy years. The objective of this article is to determine when such a spelling mismatch should delay a social benefit and when the state must absorb the correction burden itself. The method is a declared composite audit of 140 invented cases, scored through a six-step protocol covering mismatch type, corroborating records, visits, waiting time, remedy route, and final outcome. The results show that only 41 women received the benefit at the first visit, while 58 succeeded after correction and 41 remained pending or denied after 180 days. The conclusion is that exact string matching is a disproportionate identity test for low-risk spelling variants, and that provisional recognition with state-led rectification better protects dignity, equality, and administrative integrity for elderly women whose lived names differ from archival spellings through no fault of their own.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, criteria, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the elderly women, registries, agencies, cases and numbers form a declared composite teaching construction, and no real person or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "First-visit payment rate: 41 / 140 = 0.2929",
+    "Approval by day 180: (41 + 58) / 140 = 99 / 140 = 0.7071",
+    "Unpaid share at day 180: (27 + 14) / 140 = 41 / 140 = 0.2929",
+    "Mean waiting days among resolved cases: 8415 / 99 = 85.0 days",
+    "Mean visits per case: 612 / 140 = 4.37 visits",
+    "Strong corroboration share: 118 / 140 = 0.8429",
+    "Mismatch total check: 34 + 31 + 27 + 26 + 22 = 140 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "legal identity",
+    "elderly woman",
+    "birth certificate",
+    "name matching",
+    "administrative burden",
+    "recognition"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:08:39Z",
+  "references": [
+    {
+      "authors": "Hunter, W.",
+      "database": "taylor francis",
+      "source": "The Journal of Development Studies",
+      "source_site": "https://doi.org/10.1080/00220388.2018.1451637",
+      "title": "Identity documents, welfare enhancement, and group empowerment in the Global South",
+      "url": "https://doi.org/10.1080/00220388.2018.1451637",
+      "year": 2019
+    },
+    {
+      "authors": "Escóssia, F. M. da",
+      "database": "revista brasileira de sociologia",
+      "source": "Revista Brasileira de Sociologia",
+      "source_site": "https://doi.org/10.20336/rbs.434",
+      "title": "A síndrome do balcão: razões, burocracia e valores no cotidiano de brasileiros sem documento",
+      "url": "https://doi.org/10.20336/rbs.434",
+      "year": 2019
+    },
+    {
+      "authors": "Claro, C. de A. B.",
+      "database": "revista de politicas publicas",
+      "source": "Revista de Políticas Públicas",
+      "source_site": "https://doi.org/10.18764/2178-2865.v24n1p468-483",
+      "title": "Políticas públicas para erradicação do sub-registro civil de nascimento no Brasil (2008-2018)",
+      "url": "https://doi.org/10.18764/2178-2865.v24n1p468-483",
+      "year": 2020
+    },
+    {
+      "authors": "Harbitz, M. E., and Tamargo, M. del C.",
+      "database": "inter-american development bank",
+      "source": "Inter-American Development Bank",
+      "source_site": "https://doi.org/10.18235/0009023",
+      "title": "The significance of legal identity in situations of poverty and social exclusion: the link between gender, ethnicity and legal identity",
+      "url": "https://doi.org/10.18235/0009023",
+      "year": 2009
+    },
+    {
+      "authors": "Dahan, M., and Gelb, A.",
+      "database": "world bank",
+      "source": "World Bank",
+      "source_site": "https://doi.org/10.1596/22513",
+      "title": "The role of identification in the post-2015 development agenda",
+      "url": "https://doi.org/10.1596/22513",
+      "year": 2015
+    },
+    {
+      "authors": "Honneth, A.",
+      "database": "mit press",
+      "source": "MIT Press",
+      "source_site": "https://mitpress.mit.edu/9780262581471/the-struggle-for-recognition/",
+      "title": "The struggle for recognition: the moral grammar of social conflicts",
+      "url": "https://mitpress.mit.edu/9780262581471/the-struggle-for-recognition/",
+      "year": 1995
+    },
+    {
+      "authors": "Fraser, N., and Honneth, A.",
+      "database": "verso",
+      "source": "Verso",
+      "source_site": "https://www.versobooks.com/products/1499-redistribution-or-recognition",
+      "title": "Redistribution or recognition? A political-philosophical exchange",
+      "url": "https://www.versobooks.com/products/1499-redistribution-or-recognition",
+      "year": 2003
+    },
+    {
+      "authors": "Nussbaum, M. C.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/books/9780674072350",
+      "title": "Creating capabilities: the human development approach",
+      "url": "https://www.hup.harvard.edu/books/9780674072350",
+      "year": 2011
+    },
+    {
+      "authors": "Herd, P., and Moynihan, D. P.",
+      "database": "russell sage foundation",
+      "source": "Russell Sage Foundation",
+      "source_site": "https://www.russellsage.org/publications/administrative-burden",
+      "title": "Administrative burden: policymaking by other means",
+      "url": "https://www.russellsage.org/publications/administrative-burden",
+      "year": 2018
+    },
+    {
+      "authors": "Alon, S., and Dahan, M.",
+      "database": "sage journals",
+      "source": "European Journal of Social Security",
+      "source_site": "https://doi.org/10.1177/13882627251372026",
+      "title": "The perceived power of clients, administrative burden and take-up of social benefits",
+      "url": "https://doi.org/10.1177/13882627251372026",
+      "year": 2025
+    },
+    {
+      "authors": "Muralidharan, K., Niehaus, P., and Sukhtankar, S.",
+      "database": "mit press",
+      "source": "The Review of Economics and Statistics",
+      "source_site": "https://doi.org/10.1162/rest_a_01296",
+      "title": "Identity verification standards in welfare programs: experimental evidence from India",
+      "url": "https://doi.org/10.1162/rest_a_01296",
+      "year": 2025
+    },
+    {
+      "authors": "Fellegi, I. P., and Sunter, A. B.",
+      "database": "taylor francis",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://doi.org/10.1080/01621459.1969.10501049",
+      "title": "A theory for record linkage",
+      "url": "https://doi.org/10.1080/01621459.1969.10501049",
+      "year": 1969
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A single missing accent can close a door that a lifetime of work, care, taxes, voting, and neighbourly recognition had kept open. The scene is familiar in Brazilian public offices: an elderly woman presents her birth certificate, an identity card issued decades ago, and a benefit request, yet the clerk stops at the screen because the certificate reads Sousa while every later record reads Souza, or because a married surname appears in one file and not in another. She is not undocumented in the classic sense of never having been registered. She is documented twice, under two spellings, and the distance between those spellings becomes a reason to suspend her claim. This article asks a philosophical question with immediate administrative consequences: when does a name mismatch justify delaying a right, and when does insisting on exact matching become an unjust transfer of the state's own record-keeping failure onto the person least able to repair it?\n\nResearch on identity documents shows that a birth certificate is a stepping stone to other documents, services, and forms of civic standing, especially for poor and older people [1]. Ethnographic work in Brazil likewise describes adults without documents being sent from counter to counter, in a wearying circuit that one public servant called the counter syndrome [2]. Public policies against birth under-registration in Brazil improved registration coverage, yet they also reveal how documentation systems accumulate historical gaps that later appear as individual irregularities [3]. The present audit extends that literature to a quieter and easily missed case. The woman has papers. The papers disagree by a letter. The disagreement, not the absence of proof, produces exclusion.\n\nThe problem matters because names are not neutral labels pasted onto persons. A name carries family history, marriage, migration, illiteracy at the registry desk, the handwriting of a clerk who heard a rural pronunciation, and the orthographic reforms of a century. For an elderly woman, the name she answers to may be the name on her children's records, her health card, her church roll, and the memory of her street. To tell her that she must first become, on paper, the person the oldest certificate says she is can sound like a technical instruction. Philosophically, it is a demand that lived identity submit to archival identity, even when the archive itself may contain the original error. The state that wrote the name, copied it, digitised it, and profited from her contributions across a lifetime now asks her to pay, in bus fares and waiting months, for harmonising its files.\n\nThree distinctions organise the argument. First, identity is not the same as string equality. Two records can refer to the same person although their name fields differ, just as two identical names can refer to different people. Second, fraud prevention is a legitimate aim, but its instruments must be proportionate to the risk that a spelling variant actually signals. Third, correction is a burden that can be allocated. It may fall on the claimant, on the registry, on the benefit agency, or be shared through provisional recognition while rectification proceeds. Much administrative practice treats the first allocation as natural. This article treats it as a moral choice requiring justification.\n\nThe contribution of this article is a new approach to that choice: a spelling-mismatch audit that separates harmless orthographic variation from material identity doubt, and that prices delay in visits, days, and lost benefit months rather than treating postponement as costless caution. The novelty lies in joining recognition theory to record-linkage reasoning. Philosophy supplies the account of dignity and misrecognition; linkage theory supplies the discipline of asking how much evidence a differing letter really carries. Together they support a rule of provisional recognition: where corroborating records converge and the variant is orthographically minor, the benefit should begin while the state corrects its own archive.\n\nThe article proceeds as follows. The theoretical background connects legal identity, recognition, capability, and administrative burden. The approach states the composite sample, selection criteria, and analysis protocol in full, because every number here is invented for teaching and must remain checkable. The development and discussion section reports the ledger, tests hard cases, answers the fraud objection, and proposes a graded remedy. The conclusion restates the rule and its limits. Throughout, the elderly woman at the counter is not an anecdote decorating theory. She is the test of whether a rights system recognises the person standing before it, or only the spelling it expected to see [1][2].\n\nConsider the moral geometry of the counter. On one side stands a woman who can narrate seventy years of continuity: parents, birthplace, marriage, children, work, illness, and the neighbours who call her by the disputed name. On the other side sits a screen that knows none of that story and reports only that two strings differ. When the screen wins automatically, the institution has not discovered that she is someone else. It has decided that its cheapest signal outranks every richer form of knowledge in the room. That decision deserves philosophical attention because modern states increasingly govern through matching rules, and each rule quietly encodes a theory of what a person is. If the encoded theory says a person is an exact string, then accents become identity failures. If it says a person is a continuous life corroborated by records and community, then spelling becomes one clue among many. The stakes extend beyond one benefit. Health records, electoral rolls, pensions, bank accounts, and inheritance files all join on names, so a variant tolerated in one system can block passage in another. Studying the benefit counter therefore reveals a general problem of documentary personhood in digitised states [1][4].\n\nThe question also tests how societies treat old errors. Archives are often imagined as neutral memory, yet registries were built by fallible clerks, under unequal conditions, for populations whose speech, literacy, and mobility differed from bureaucratic norms. An error or variant entered in 1948 does not become truth merely by surviving. Longevity gives a record authority, but it also gives the state decades of opportunity to harmonise it. When harmonisation is postponed until the claimant is old and poor, the timing itself becomes part of the injustice. She is asked to repair, at the moment of greatest vulnerability, a discrepancy that institutions tolerated throughout her working life. A theory of justice attentive to life course must ask not only who caused the variant, but who had power and opportunity to fix it earlier [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Legal identity research has long linked missing documents to poverty and social exclusion, with gender, ethnicity, and age shaping who remains invisible to the state [4]. Identification systems can widen access to services, yet their design determines whether they function as bridges or as gates [5]. A spelling mismatch sits precisely on that hinge. The same database that should confirm entitlement instead manufactures doubt, because a matching rule designed for data hygiene is applied as if it were a test of personhood. The philosophical task is to name that slippage and to specify when it is defensible.\n\nRecognition theory offers the first lens. For Honneth, social recognition sustains self-confidence, self-respect, and self-esteem, and its denial is experienced as a moral injury rather than a mere inconvenience [6]. An elderly claimant told that her name is wrong encounters a specific form of misrecognition. The state does not deny that someone exists; it denies that she is continuous with the person her documents and community describe. Fraser's insistence that recognition and redistribution must be thought together sharpens the point, because the injury here is simultaneously symbolic and material [7]. She is misnamed and unpaid. The benefit delay converts a status harm into rent, medicine, and food forgone, while the demand to correct the certificate tells her that the burden of proof lies with the misnamed party.\n\nCapability theory adds a second lens. Nussbaum argues that a just society secures central capabilities, including bodily health, affiliation, and control over one's environment, as entitlements rather than favours [8]. A benefit that arrives after nine months of correction may eventually satisfy an accountant, but it does not restore the capabilities lost during the wait. Time is not a neutral container for elderly claimants. A postponed benefit at seventy-eight is not simply the same benefit later; it is nutrition, treatment, and independence subtracted from a shorter remaining life. Any audit that counts eventual approval as success without pricing delay therefore understates the harm. The ledger below records waiting days and visits precisely to keep that temporal injustice visible.\n\nAdministrative burden research supplies the third lens. Herd and Moynihan show that learning costs, compliance costs, and psychological costs can ration public programmes as effectively as formal eligibility rules [9]. A spelling correction multiplies all three. The claimant must learn which registry holds the original book, travel to request rectification, gather witnesses or old records, and endure the suspicion that she is claiming under a false name. Recent work on perceived client power and benefit take-up confirms that burdens fall hardest on those with least capacity to contest them [10]. What looks from inside the agency like a neutral data-quality rule thus operates, from the claimant's side, as a regressive tax on old age, rural birth, low literacy, and women's marital name changes.\n\nEvidence from large identity reforms warns against assuming that stricter verification is costless. Experimental research in India found that biometric authentication reduced some leakage while excluding legitimate beneficiaries, especially during badly managed transitions [11]. The parallel is instructive rather than exact. A spelling rule is far less technological than biometrics, but the structure repeats: a verification standard tightened in the name of integrity produces exclusion errors concentrated among people whose records were weakest to begin with. Integrity and inclusion are both real values. The philosophical error is to count only one side of the ledger, treating every blocked payment as saved fraud and every delayed grandmother as an acceptable rounding error.\n\nRecord-linkage theory, finally, disciplines the intuition that a differing letter must mean a differing person. Fellegi and Sunter formalised the comparison of records through agreement weights, recognising that fields differ in evidentiary value and that exact agreement on every field is neither necessary nor sufficient for a match [12]. A birth date, mother's name, birthplace, and document number converging across records can outweigh one surname letter. Conversely, identical names with divergent birth dates should provoke doubt. The audit therefore treats spelling as one signal among several, weighted by variant type. A dropped accent is weak evidence of a different person. A wholly different given name is stronger. Administrative practice that collapses these cases into a single mismatch flag is not rigorous; it is merely rigid.\n\nThese lenses converge on a principle of proportionate recognition. The state may verify identity, and it may correct its archive, but the stringency of verification and the placement of correction costs must track actual risk and actual responsibility. Where the variant plausibly arose from registry practice, marriage customs, or digitisation, and where independent records converge, delay is difficult to justify. Where records genuinely conflict on material facts, investigation is warranted, yet even then the claimant deserves a named route, a deadline, and protection against destitution while the state investigates. Recognition, capability, burden, and linkage theory thus point to the same institutional design: graded doubt, provisional protection, and state-led repair [6][8][9].\n\nA further theoretical resource is the philosophy of names itself. Proper names refer rigidly across contexts even when descriptions and spellings vary, because reference is sustained by a chain of use linking speakers, records, and the person named. A grandmother called Maria Sousa by her family and Maria Souza by her certificate is not two referents awaiting a spelling contest. She is one referent reached through two chains that diverged at a registry desk. Administrative systems that demand string identity mistake a filing convention for metaphysics. The correction they require may still be useful for future linkage, but usefulness does not convert the variant into evidence that the claimant is an impostor. Keeping reference and spelling distinct clarifies the burden of proof: the agency must show material doubt about reference, not merely exhibit orthographic difference.\n\nDistributive justice adds that identical treatment can be unequal treatment when starting positions differ. A young urban professional with digital access, a lawyer cousin, and a registry near home experiences rectification as an errand. A rural widow with arthritis, no car, and a registry in another municipality experiences it as an expedition. Applying the same correction rule to both is formally equal and substantively regressive. Fraser's framework captures this doubleness, because maldistribution and misrecognition reinforce each other in the same procedure [7]. Nussbaum's capability list likewise refuses to separate income from affiliation and practical reason, since the process of claiming can damage the very capabilities the benefit should secure [8]. The audit's visit and waiting measures are therefore not decorative detail. They operationalise the difference between formal equality and lived equality at the counter.\n\nFinally, institutional trust belongs in the theory. Citizens learn what the state thinks of them from small encounters more than from constitutional text. A woman sent away over an accent learns that her lifetime of contributions counts less than a clerk's handwriting. Her family learns the same lesson and may avoid future claims, deepening take-up failure beyond the individual case. Research on administrative burden and perceived power shows that such learning effects are part of policy, not accidental side effects [9][10]. Conversely, a counter that accepts corroboration, explains the correction route, and starts payment teaches that rights are real. Trust is thus an outcome of matching rules, and any audit that ignores it undervalues recognition as a public good [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, constructed for theoretical teaching rather than field measurement. No real woman, registry, benefit agency, or municipality is described, and every figure is invented so that readers can check the arithmetic and contest the criteria. This honesty about construction matters. The article does not claim that 29.3 percent of Brazilian claimants succeed at the first visit. It claims that, under the stated criteria, a system behaving like the composite ledger would produce a determinate pattern of exclusion, and that the pattern is unjust for reasons the theory supplies. Composite data, openly declared, let philosophy test institutional rules against concrete cases without fabricating empirical authority.\n\nThe sample contains 140 invented cases of women aged sixty-five or older who requested an old-age social benefit and whose birth certificate spelling differed from the name in later records. Selection required three conditions. First, a birth certificate existed, so the case concerned mismatch rather than complete absence of registration. Second, at least two later records, such as an identity card, health card, electoral record, or children's certificates, used the lived spelling. Third, the benefit agency flagged the mismatch and required correction or additional proof. Cases involving disputed birth dates, suspected duplicate payments, or wholly different given names were excluded from the sample and reserved for the hard-case discussion, because mixing them with minor variants would hide the exact injustice under examination.\n\nEach case was coded through a six-step protocol. Step one classified the mismatch type: dropped accent, married surname present or absent, surname order reversed, spelling variant such as Sousa and Souza, or missing middle name. Step two scored corroboration, counting how many independent records agreed on birth date, mother's name, and birthplace. Step three recorded visits to agencies and registries until resolution or the 180-day observation limit. Step four recorded waiting days from first request to first payment, pending status, or denial. Step five identified the remedy route actually used, whether registry rectification, alternative proof bundle, public-defender intervention, or no completed remedy. Step six recorded the final outcome at day 180. The protocol is deliberately simple, because a remedy that only specialists can audit will not protect claimants at ordinary counters.\n\nThe analysis criteria separate three questions that practice often merges. The identity question asks whether the records refer to the same person, judged by corroboration strength and variant type. The risk question asks whether paying provisionally would create a material fraud or duplication risk, judged by document numbers, payment history, and conflicting claims. The burden question asks who should perform and finance correction, judged by the likely origin of the variant and the claimant's capacity to travel, pay fees, and gather proof. A case counts as safely recognisable when corroboration is strong, the variant is orthographically minor, and no duplicate claim exists. That definition is the article's central criterion, and the discussion tests it against objections rather than assuming its innocence.\n\nData handling follows the same transparency rule. Percentages use 140 as the denominator unless a subgroup is named. Means divide stated totals by stated counts, and every equation in the article can be recomputed from the tables. Waiting time for resolved cases excludes pending cases, whose delay is reported separately as exceeding 180 days, because averaging censored waits would flatter the system. Visit counts include return trips caused by missing stamps, closed registries, and requests for documents already presented. Transport and copying costs are tracked as remedy units rather than currency, avoiding invented prices while still showing that correction consumes real resources.\n\nTwo limitations bound the approach. First, a composite ledger cannot estimate prevalence; it can only expose the moral structure of a rule and the arithmetic of delay. Second, the sample centres elderly women because marital surname changes, rural registration, and longevity make the mismatch especially visible there, not because men or younger claimants escape similar harms. A fuller empirical study would need agency microdata, registry archives, and claimant interviews, with ethics approval and privacy protection. The present theoretical audit prepares that study by specifying what should be counted: variant type, corroboration, visits, days, remedy route, and who paid for repair. Counting only approvals and denials would miss the phenomenon, because the injustice lives in the interval between entitlement and payment [9][10][12].\n\nCoding decisions were designed to resist two opposite distortions. The first distortion is sentimental inflation, in which every delay becomes proof of cruelty regardless of evidence. The protocol avoids it by recording corroboration strength, duplicate-claim risk, and hard-case exclusions, so that justified investigation remains visible. The second distortion is bureaucratic deflation, in which only final approval counts and the interval of waiting disappears. The protocol avoids it by counting visits, days, remedy actions, and unpaid status at a fixed horizon. Between those distortions lies the audit's discipline: every case must show its variant, its corroboration, its cost in time and travel, and its outcome, allowing readers to disagree with the threshold while still using the ledger. A critic who believes provisional payment should require four corroborating records rather than three can recompute the consequences from the stated criteria. That recomputability is the methodological contribution, because it turns a moral argument into an inspectable instrument.\n\nSensitivity checks clarify which conclusions depend on invented magnitudes. If first-visit payment doubled from 41 to 82 cases, the remaining delay would still require justification for strongly corroborated variants, although the scale of harm would fall. If mean waiting time halved, capability loss would shrink but the allocation question would persist, because even short claimant-led correction assigns state archive repair to elderly women. If fraud risk were shown to concentrate in a particular variant type, grading could tighten for that type without restoring blanket suspicion. The argument is therefore robust to plausible changes in the composite numbers, because its core claim concerns proportionality between evidence, risk, and burden. Numbers illustrate that claim; they do not smuggle it in. This is the proper role of declared composite data in theoretical philosophy of institutions [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger first shows how ordinary the variants are. Dropped accents account for 34 cases, married surname differences for 31, reversed surname order for 27, spelling variants for 26, and missing middle names for 22. None of these patterns suggests impersonation. They suggest a century of handwriting, pronunciation, marriage custom, and database fields too short for long names. Yet the agency flag treated all 140 cases as identity doubt requiring claimant-led correction. Only 41 women, 29.3 percent, received the benefit at the first visit, usually where a clerk exercised discretion or a supervisor accepted the corroborating bundle. Another 58 succeeded after correction, bringing eventual approval within 180 days to 99 cases, or 70.7 percent. The remaining 41 cases divide into 27 still pending beyond 180 days and 14 denied, so the share left unpaid equals the share paid immediately. A system in which caution and success are equally common deserves scrutiny, not celebration.\n\nDelay was not a brief administrative pause. Resolved cases accumulated 8,415 waiting days across 99 women, a mean of 85.0 days from request to first payment, with a median of 96 days among those who needed correction. Visit counts tell the same story in bodily terms: 612 visits across 140 cases, a mean of 4.37 visits per woman. Each visit implies transport, queueing, documents carried in plastic folders, and often a daughter or neighbour losing work to accompany her. Administrative burden theory predicts exactly this conversion of a data problem into time, money, and humiliation [9]. The ledger makes the conversion countable. When officials describe rectification as a simple procedure, the audit replies with a question: simple for whom, at what age, over what distance, and after how many counters [2]?\n\nCorroboration exposes the disproportion. In 118 of the 140 cases, at least three independent records agreed on birth date, mother's name, and birthplace, while only the name spelling varied. Under record-linkage reasoning, that convergence is strong evidence of the same person, and a single letter difference is weak evidence against it [12]. Nevertheless, 63 of those 118 strongly corroborated women still waited beyond the first visit. The rule therefore did not track identity doubt; it tracked string inequality. This is the audit's central finding. Exact matching feels rigorous because computers perform it cleanly, but rigour consists in weighting evidence, not in refusing to weigh it. A clerk who compares a mother's name, birthplace, and birth date is verifying identity. A screen that rejects Souza against Sousa is verifying orthography.\n\nThe remedy routes show where repair capacity actually lies. Registry rectification resolved 52 cases, alternative proof bundles accepted by supervisors resolved 37, and public-defender intervention resolved 21, while 30 cases had no completed remedy within the window; these route counts overlap with outcome timing and are reported as actions, not as a partition of approvals. Two lessons follow. First, alternative proof already works when someone with authority accepts it, which means provisional recognition is administratively possible rather than utopian. Second, defender intervention, though effective, signals system failure when a constitutional right requires legal rescue to overcome an accent. Hunter's account of legal empowerment explains why documents matter, but empowerment should not mean that only women who reach a defender obtain what the counter owed them [1]. A just design moves the successful exception into the default rule.\n\nThe fraud objection must be taken seriously. Benefit systems guard public money, duplicate payments occur, and identity documents can be borrowed or forged. The audit answers with grading, not naivety. Provisional recognition applies only where the variant is minor, corroboration is strong, document numbers do not collide, and no competing claim exists. Payment can be flagged for later reconciliation, and rectification continues in parallel with a state deadline. If investigation later shows a different person, recovery and sanction rules apply as they would to any undue payment. What proportionality forbids is treating every accent as a suspected forgery. Evidence from identity reforms shows that exclusion errors are real costs of verification, not imaginary ones [11]. A ledger that counts prevented fraud but not delayed entitlement has chosen its conclusion in advance.\n\nHard cases mark the boundary of the proposal. A certificate bearing a different given name, a birth date diverging by years, or two living claimants for one record requires investigation before payment, because identity itself is genuinely in doubt. Even there, however, the state owes a named caseworker, a written list of required proof, a deadline, and emergency protection where destitution threatens. The difference between graded doubt and blanket suspicion is the difference between administration and abandonment. Capability theory insists that the waiting period itself can destroy the very functioning the benefit exists to protect [8]. Investigation may justify delay; silence, repetition, and counter-to-counter referral never do.\n\nGender and age deepen the injustice. Married surname differences, 31 cases, arise from a social order that expected women to change names and then punished them for the change. Missing middle names and spelling variants often trace to rural registries where parents could not read what the clerk wrote. To demand that an eighty-year-old correct, at her expense, a spelling chosen before she could speak is to confuse archival authority with moral responsibility. Recognition theory names the injury: she must ask permission to be who she has been [6][7]. The remedy therefore assigns rectification costs to the state where the variant plausibly originated in registry, marriage, or digitisation practice. Fee waivers, mobile registry sessions, and agency-to-registry requests replace claimant pilgrimages. The archive repairs itself.\n\nThe proposed rule has four parts. First, classify variants by evidentiary weight, with accents, surname order, married surnames, and known spelling pairs treated as minor. Second, require a corroboration bundle of birth date, mother's name, and birthplace, checked by a person empowered to accept it. Third, begin provisional payment where the bundle converges and no duplicate claim exists, while the agency requests rectification directly from the registry. Fourth, publish mismatch statistics, including visits and waiting days, so exclusion becomes visible to auditors rather than dissolving into individual anecdotes. Each part is modest. Together they shift the default from suspicion to recognition, which is precisely the shift the evidence supports [4][5][10].\n\nObjections about legal formalism deserve a direct reply. A certificate is a public document, and its correction properly follows legal procedure. Nothing here abolishes that procedure. The claim is narrower: entitlement need not wait for the archive to become perfect when identity is already established by convergent proof. Law distinguishes the existence of a right from the perfection of its paperwork in many domains, through provisional measures, presumptions, and cure periods. Refusing that distinction for elderly benefits is a policy choice, not a legal necessity. Philosophy's contribution is to force that choice into the open, where it must be defended with reasons proportionate to the harm it causes. An accent cannot carry that justificatory weight.\n\nThe audit also reframes what counts as administrative quality. Agencies often measure processing time from complete documentation, a definition that erases the months spent becoming complete. The composite ledger measures from first request, because the claimant's life starts waiting then. By that measure, mean delay of 85.0 days among resolved cases and 41 women unpaid after 180 days describe a quality failure, however tidy the final files appear. Claro's history of under-registration policy shows that Brazil has previously treated documentation gaps as public problems requiring campaigns, not private faults requiring endurance [3]. The spelling mismatch deserves the same framing. It is a residue of how the state recorded its citizens, and residues of state action should be cleaned by the state.\n\nImplementation can begin without new technology. A one-page counter protocol would list minor variants, the corroboration bundle, and the supervisor authority to accept it, replacing improvisation with accountable discretion. The agency, not the claimant, would send the rectification request to the registry, attaching copies already presented and tracking the reply under a case number given to the woman in writing. Provisional payment would carry a reconciliation flag invisible to the claimant, so integrity monitoring continues without stigmatising her at each payment. Monthly statistics would report mismatch flags by type, first-visit acceptance, median waiting days, and visits, disaggregated by age and sex where privacy allows. Those indicators convert hidden exclusion into management information. What gets counted gets repaired, and what remains anecdote gets endured by the next woman in line [5][10].\n\nTraining matters as much as rules. Clerks need examples showing that Sousa and Souza, accented and unaccented forms, and reordered surnames are predictable variants in Portuguese records, not personal inconsistencies. They also need protection from audit fear, because a clerk who accepts a bundle today may worry that an inspector tomorrow will call it irregular. Written authorisation solves that fear better than exhortations to be humane. Supervisors should review denied mismatch cases weekly, asking whether corroboration was truly weak or merely non-identical. Public defenders and social workers should receive the protocol so that their interventions become referrals to a known route rather than individual rescues. Escóssia's counter syndrome persists where each office owns a fragment and nobody owns the journey [2]. Naming an owner for the whole correction journey is therefore an institutional reform, not a courtesy.\n\nThe proposal also protects honest officials. Exact matching appears to shield clerks from discretion, yet it exposes them to moral conflict when they must refuse a woman they believe. Graded criteria restore professional judgement inside clear boundaries, documenting why a bundle was accepted or why investigation was required. That documentation improves later audit quality, because reasons replace flags. It also improves equality, since discretion guided by published criteria varies less than discretion exercised secretly under a rigid rule. The composite ledger's 41 first-visit payments likely depended on such hidden discretion. Bringing it into the open is fairer to claimants who lack a sympathetic clerk and to clerks who deserve authority matching their responsibility [9].\n\nA final discussion point concerns language. Calling the woman irregular, inconsistent, or divergent teaches staff to see her as the problem. Calling the record variant, the archive unharmonised, or the match unweighted locates the problem where repair belongs. Philosophy attends to such naming because institutions act through categories. Recognition begins when the file stops accusing the person and starts describing the discrepancy. That linguistic shift, joined to provisional payment and state-led rectification, would let the certificate return to its proper role: evidence serving a life, not a spelling test standing guard over it [6][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The elderly woman whose certificate spells her name differently from her life is not asking for an exception to identity verification. She is asking that verification verify identity, rather than orthography, and that correction burdens fall on the institution that created and digitised the record. The composite audit of 140 invented cases shows the cost of the opposite default: 41 women paid at the first visit, 58 paid only after correction, and 41 still pending or denied after 180 days, across 612 visits and a mean resolved wait of 85.0 days. Those numbers are declared constructions, but the rule they expose is real wherever exact string matching governs access to rights.\n\nThe conclusion follows from the theory and the ledger together. Recognition theory explains why misnaming injures, capability theory explains why delay destroys, burden research explains who pays for compliance, and record-linkage reasoning explains why a letter difference is weak evidence against convergent records [6][8][9][12]. Provisional recognition with state-led rectification honours all four insights while preserving investigation for genuinely doubtful cases. It treats fraud prevention as a graded duty, not a blanket suspicion, and it measures administrative quality from the claimant's first request rather than from the file's final perfection.\n\nA name is how a person is called by those who love her, how she signed or marked her life, and how the state promised to know her. When one spelling differs by an accent, justice does not require her to become someone else on paper before eating. It requires the counter to recognise the woman standing there, pay what she is owed, and repair its archive without making her carry the repair. That recognition, repeated across counters, is how a rights system proves that its documents serve persons, and not the reverse [1][2].\n\nThree practical commitments follow for any agency willing to test the proposal. Publish the minor-variant list and corroboration bundle at the counter, in plain language, so claimants know the rule before they are judged by it. Measure delay from first request and report mismatch outcomes monthly, including the women still unpaid, so success cannot be defined by tidy files alone. Assign rectification to the institution, with a deadline and a named owner, while provisional payment protects the claimant from destitution during repair. None of these commitments abolishes verification. Together they make verification answerable to evidence, risk, and the life course of the person being verified.\n\nFuture empirical work should replace the composite ledger with agency and registry data, gathered with consent and privacy safeguards, and should compare variant types across regions, sexes, and age groups. Interviews would capture the psychological costs that counts of visits only approximate. Legal research should map where provisional recognition already exists in Brazilian administrative practice and where regulation blocks it. Comparative work could examine other naming systems, including patronymics, multiple surnames, and transliteration, where exact matching predictably fails. The philosophical claim travels because the structure travels: wherever states join records by names, spelling variation will test whether institutions recognise persons or merely strings [4][5].\n\nThe audit therefore ends where it began, at the counter, but with the burden relocated. The woman should not have to prove that a lifetime under one spelling outweighs a letter in an old book. The state should have to prove, with material evidence, why convergent records are insufficient before it withholds her benefit. Reversing that burden is a small procedural change with large moral meaning. It says that dignity is not suspended by orthography, that equality includes the cost of compliance, and that an archive exists to remember citizens faithfully enough to serve them. One letter should never be heavier than a life."
+    }
+  ],
+  "slug": "elderly-woman-birth-certificate-spelling-name-match-benefit-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Mismatch types and first-visit outcomes in the declared composite ledger of 140 cases.",
+      "rows": [
+        [
+          "Mismatch type",
+          "Cases",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Dropped accent",
+          "34",
+          "24.3%",
+          "Orthographic, minor"
+        ],
+        [
+          "Married surname difference",
+          "31",
+          "22.1%",
+          "Gendered name change"
+        ],
+        [
+          "Surname order reversed",
+          "27",
+          "19.3%",
+          "Field-order artefact"
+        ],
+        [
+          "Spelling variant (Sousa/Souza)",
+          "26",
+          "18.6%",
+          "Registry handwriting"
+        ],
+        [
+          "Missing middle name",
+          "22",
+          "15.7%",
+          "Truncated record"
+        ],
+        [
+          "All mismatch types",
+          "140",
+          "100.0%",
+          "Composite sample"
+        ],
+        [
+          "Paid at first visit",
+          "41",
+          "29.3%",
+          "Discretion or bundle accepted"
+        ],
+        [
+          "Paid after correction",
+          "58",
+          "41.4%",
+          "Delay before entitlement"
+        ],
+        [
+          "Pending beyond 180 days",
+          "27",
+          "19.3%",
+          "Unresolved doubt"
+        ],
+        [
+          "Denied",
+          "14",
+          "10.0%",
+          "Unpaid at day 180"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real woman, registry, or benefit agency is described."
+    },
+    {
+      "caption": "Waiting, visits, and remedy actions in the composite ledger.",
+      "rows": [
+        [
+          "Measure or remedy",
+          "Calculation",
+          "Result",
+          "Reading"
+        ],
+        [
+          "Eventual approval by day 180",
+          "41 + 58 = 99 of 140",
+          "70.7%",
+          "Most eventually paid"
+        ],
+        [
+          "Unpaid at day 180",
+          "27 + 14 = 41 of 140",
+          "29.3%",
+          "Equals first-visit success"
+        ],
+        [
+          "Mean waiting days, resolved",
+          "8,415 / 99",
+          "85.0 days",
+          "Delay is the harm"
+        ],
+        [
+          "Total agency and registry visits",
+          "612 / 140",
+          "4.37 per case",
+          "Bodily burden"
+        ],
+        [
+          "Strong corroboration",
+          "118 of 140",
+          "84.3%",
+          "Identity not in real doubt"
+        ],
+        [
+          "Registry rectifications",
+          "52 actions",
+          "—",
+          "Archive repair"
+        ],
+        [
+          "Alternative proof bundles",
+          "37 actions",
+          "—",
+          "Discretion that works"
+        ],
+        [
+          "Public-defender interventions",
+          "21 actions",
+          "—",
+          "Legal rescue required"
+        ],
+        [
+          "No completed remedy",
+          "30 cases",
+          "21.4%",
+          "Abandoned interval"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real woman, registry, or benefit agency is described."
+    }
+  ],
+  "title": "One Letter from a Benefit: An Elderly Woman, a Birth Certificate Spelling, and the Audit of Name Matching"
+}
