@@ -1,119 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "epistemic-injustice-testimonial-hermeneutical-credibility-silencing-philosophy",
-      "title": "Not believed, not understood: testimonial and hermeneutical epistemic injustice",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:15:00Z",
-      "published_long": "29 December 2026, 02:15 UTC (GMT)",
-      "abstract": "Objective: This article asks how epistemic injustice wrongs people as knowers through testimonial credibility deficits and hermeneutical gaps in shared understanding. The problem is that a speaker can be disbelieved because of prejudice, or lack concepts to make experience intelligible, without any single hearer intending harm. Method: The analysis compares testimonial injustice, hermeneutical injustice, silencing, willful ignorance, contributory injustice and institutional epistemic justice across clinic, courtroom, workplace, classroom and protest cases. Results: The findings show that credibility, interpretive resources, uptake, repair and institutional design must be audited together, because fixing belief alone leaves silencing and conceptual exclusion intact. A diagnostic framework separates speaker standing, hearer virtue, shared concepts, structural power and remedies. Conclusion: Epistemic injustice therefore contributes a novel audit of testimonial and hermeneutical wrongs rather than a simple plea to listen more. The original contribution is a five-part test for credibility, concepts, silencing, responsibility and institutional repair in knowledge practices.",
-      "keywords": [
-        "epistemic injustice",
-        "testimonial injustice",
-        "hermeneutical injustice",
-        "credibility",
-        "silencing",
-        "social epistemology"
-      ],
-      "code": "ykLuFZsQA3Wn"
-    },
-    {
-      "slug": "pain-testimony-clinical-credibility",
-      "title": "Pain Testimony in the Clinic: Believing Reports That Instruments Cannot Confirm",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this article is to examine pain testimony in the clinic and to ask what should clinicians do when a patient's pain report outruns every instrument reading? The approach compares requiring objective corroboration before belief with treating every report as a complete diagnosis across contrasting cases, including a woman reporting cardiac symptoms read as anxiety and a chronic back pain patient requesting review. The analysis separates pain experience from pain cause, and report from diagnosis, before weighing either side. The central result is that pain reports are presumptively authoritative about experience while remaining fallible about cause, and conflating those claims harms patients. Evidence from the cases shows that credibility deficit and diagnostic overshadowing do more damage than the familiar errors each side warns against. The article therefore contributes a novel framework, two-track assessment that credits experience while investigating aetiology separately, as an original advance over one-sided rules. That framework protects timely treatment without surrendering patient standing as knower, and it states its own failure conditions in advance. Readers concerned with pain, testimony, and epistemic injustice will find the distinctions usable in emergency departments and beyond. Therefore the epistemology of pain testimony should be judged by how it handles disagreement, correction, and unequal exposure to error.",
-      "keywords": [
-        "pain",
-        "testimony",
-        "epistemic injustice",
-        "clinical judgment",
-        "credibility"
-      ],
-      "code": "aLb12zV8RWBk"
-    },
-    {
-      "slug": "participatory-budgeting-neighborhood-assemblies-municipal-spending",
-      "title": "Participatory budgeting in neighborhood assemblies: who decides municipal spending priorities?",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this article is to examine participatory budgeting, municipal democracy, public spending and civic inclusion through one institutional problem. It asks whether neighborhood budget assemblies can pursue equal civic standing in decisions over shared money without producing the harm that organized minorities capture funds while poorer districts stay invisible. The approach combines conceptual analysis, comparison of named theoretical positions, and examination of documented institutional cases. It then applies a five-dimension audit rubric covering agenda control, representation, equity, completion and capture. The main result is conditional rather than abolitionist or permissive: participatory budgeting is legitimate only when assemblies control agendas, receive equal technical support, and publish reasons for every allocation. Three safeguards carry most of the justificatory weight: assembly control over proposal menus, deprivation-weighted district allocations and independent costing of every shortlisted project. Illustrative scoring under the rubric shows that design details, not abstract labels, determine whether the practice is defensible. Therefore, reform should target the rules governing neighborhood budget assemblies, measure outcomes publicly, and revise arrangements that fail the audit.",
-      "keywords": [
-        "participatory budgeting",
-        "municipal democracy",
-        "public spending",
-        "civic inclusion"
-      ],
-      "code": "VwlD3Ofk42Kv"
-    },
-    {
-      "slug": "partisan-gerrymandering-efficiency-gap-fair-districts",
-      "title": "Partisan gerrymandering and the efficiency gap: measuring unfair districts without partisan intent",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this article is to examine gerrymandering, efficiency gap, electoral fairness and representation through one institutional problem. It asks whether legislatures and commissions drawing electoral districts can pursue equal voting power regardless of party or address without producing the harm that elections ratify maps instead of choosing representatives. The approach combines conceptual analysis, comparison of named theoretical positions, and examination of documented institutional cases. It then applies a five-dimension audit rubric covering symmetry, competition, community, transparency and entrenchment. The main result is conditional rather than abolitionist or permissive: the efficiency gap, combined with neutral simulation baselines, gives courts a workable standard against durable partisan entrenchment. Three safeguards carry most of the justificatory weight: independent commissions with citizen membership, published efficiency-gap scores for proposed maps and neutral simulation ensembles as comparison baselines. Illustrative scoring under the rubric shows that design details, not abstract labels, determine whether the practice is defensible. Therefore, reform should target the rules governing legislatures and commissions drawing electoral districts, measure outcomes publicly, and revise arrangements that fail the audit.",
-      "keywords": [
-        "gerrymandering",
-        "efficiency gap",
-        "electoral fairness",
-        "representation"
-      ],
-      "code": "0tzEk7saraX3"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "experience-machine-hedonism-wellbeing-authenticity-reality-philosophy.json",
-      "reasons": [
-        "theme already published or too similar to published 'the-experience-machine-and-pleasures-we-refuse-to-plug-into' title 'The experience machine and pleasures we refuse to plug into' (title word overlap 43%/27%, must be under 40%; shared words: ['experience', 'machine', 'plug']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: experience-machine-hedonism-wellbeing-authenticity-reality-philosophy | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'the-experience-machine-and-pleasures-we-refuse-to-plug-into' title 'The experience machine and pleasures we refuse to plug into' (title word overlap 43%/27%, must be under 40%; shared words: ['experience', 'machine', 'plug']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "one-over-many-argument-universals-instantiation.json",
-      "reasons": [
-        "abstract too similar to published 'causal-overdetermination-firing-squad-systematic' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: one-over-many-argument-universals-instantiation | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'causal-overdetermination-firing-squad-systematic' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "orchestrated-objective-reduction-penrose-hameroff.json",
-      "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: orchestrated-objective-reduction-penrose-hameroff | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 322170,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ykLuFZsQA3Wn",
-    "Dragonfly-aLb12zV8RWBk",
-    "Dragonfly-VwlD3Ofk42Kv",
-    "Dragonfly-0tzEk7saraX3"
-  ]
+  "code_check": []
 }
