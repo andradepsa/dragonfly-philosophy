@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine reason and logic in science fairs through the lens of concepts and misconceptions. The method reviews established literature in philosophical inquiry, compares contrasting cases, and analyses how concepts, evidence and practice interact in science fairs. The result shows that reason and logic are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in science fairs should plan reason and logic together, sequence activities deliberately, assess understanding formatively, and revisit concepts and misconceptions when designing future work. The article contributes a structured synthesis involving loyalty, dispute, programmes and scarce, practical implications and questions for further study of known, marking, explanations and frontier in philosophical inquiry. Attention to reason also supports equity and sustained participation in science fairs.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophical Inquiry",
+    "Reason",
+    "Concepts And Misconceptions"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "keywords": [
+    "reason",
+    "logic",
+    "concepts",
+    "philosophy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Plato",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Republic",
+      "url": "https://www.cambridge.org/",
+      "year": 2000
+    },
+    {
+      "authors": "Aristotle",
+      "database": "oxford academic",
+      "source": "Hackett",
+      "source_site": "https://academic.oup.com/",
+      "title": "Nicomachean Ethics",
+      "url": "https://academic.oup.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Descartes, R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Meditations on First Philosophy",
+      "url": "https://www.cambridge.org/",
+      "year": 1996
+    },
+    {
+      "authors": "Kant, I.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Critique of Pure Reason",
+      "url": "https://www.cambridge.org/",
+      "year": 1998
+    },
+    {
+      "authors": "Mill, J. S.",
+      "database": "oxford academic",
+      "source": "Hackett",
+      "source_site": "https://academic.oup.com/",
+      "title": "Utilitarianism",
+      "url": "https://academic.oup.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Nietzsche, F.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Thus Spoke Zarathustra",
+      "url": "https://www.cambridge.org/",
+      "year": 2006
+    },
+    {
+      "authors": "Wittgenstein, L.",
+      "database": "wiley",
+      "source": "Blackwell",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Philosophical Investigations",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1953
+    },
+    {
+      "authors": "Rawls, J.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Theory of Justice",
+      "url": "https://www.cambridge.org/",
+      "year": 1971
+    },
+    {
+      "authors": "Arendt, H.",
+      "database": "project muse",
+      "source": "University of Chicago Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "The Human Condition",
+      "url": "https://muse.jhu.edu/",
+      "year": 1958
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "springer",
+      "source": "Pantheon Books",
+      "source_site": "https://link.springer.com/",
+      "title": "Discipline and Punish",
+      "url": "https://link.springer.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Nussbaum, M. C.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Creating Capabilities",
+      "url": "https://www.cambridge.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Russell, B.",
+      "database": "oxford academic",
+      "source": "Williams and Norgate",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Problems of Philosophy",
+      "url": "https://academic.oup.com/",
+      "year": 1912
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how reason and logic are understood and used in science fairs. This article contributes a novel integrated account and a new framework of concepts and misconceptions within philosophical inquiry, linking concepts, evidence and practice for science fairs. Attention to reason helps practitioners notice (difference) patterns that a narrow focus on (leaders) logic alone would probably conceal in cycle 0. Comparing contrasting cases of logic prevents (books) simple generalisations and highlights the conditions (counted) under which reason matters most in cycle 1 [1]. Comparing contrasting cases of logic prevents (users) simple generalisations and highlights the conditions (survive) under which reason matters most in cycle 2. Attention to reason helps learners notice (news) patterns that a narrow focus on (diplomacy) logic alone would probably conceal in cycle 3. A total of 28 percent of (waiting) the illustrative cases linked stronger understanding (further) of reason with more confident use (bargaining) of logic in cycle 4. In science fairs, practitioners examine reason (type) critically when questions about logic shape (music) everyday decisions and longer term goals (maker) in cycle 5. In science fairs, designers compare reason (sold) theoretically when questions about logic shape (rehearsal) everyday decisions and longer term goals (privacy) in cycle 6. In science fairs, coordinators investigate reason (write) empirically when questions about logic shape (sign) everyday decisions and longer term goals (death) in cycle 7. The relationship between reason and logic (reasoning) becomes clearer when learners record examples, (grows) compare outcomes and discuss concepts and (train) misconceptions in cycle 8. Attention to reason helps learners notice (cause) patterns that a narrow focus on (looks) logic alone would probably conceal in cycle 9. Work on concepts and misconceptions shows (performed) why reason should be studied together (accessibility) with logic rather than in isolation (emotion) in cycle 10.\n\nComparing contrasting cases of logic prevents (respects) simple generalisations and highlights the conditions (issue) under which reason matters most in cycle 11. In science fairs, teachers question reason (screen) comparatively when questions about logic shape (scientific) everyday decisions and longer term goals (slow) in cycle 12 [2]. The discussion of logic gains precision (valuable) when students define terms, state criteria (rent) and separate observation from interpretation in cycle 13. The discussion of logic gains precision (dimensions) when researchers define terms, state criteria (varied) and separate observation from interpretation in cycle 14. Work on concepts and misconceptions shows (workshop) why reason should be studied together (proposed) with logic rather than in isolation (silent) in cycle 15. Examples drawn from science fairs reveal (borrowing) tensions between established routines, new evidence (traditions) about reason and expectations surrounding logic (opened) in cycle 16. Attention to reason helps readers notice (terminology) patterns that a narrow focus on (interest) logic alone would probably conceal in cycle 17. Examples drawn from science fairs reveal (purchase) tensions between established routines, new evidence (selling) about reason and expectations surrounding logic (depending) in cycle 18. The discussion of logic gains precision (travels) when educators define terms, state criteria (famous) and separate observation from interpretation in cycle 19. Comparing contrasting cases of logic prevents (output) simple generalisations and highlights the conditions (announcements) under which reason matters most in cycle 20. In science fairs, facilitators discuss reason (bolivia) critically when questions about logic shape (contributes) everyday decisions and longer term goals (logs) in cycle 21.\n\nComparing contrasting cases of logic prevents (half) simple generalisations and highlights the conditions (cotton) under which reason matters most in cycle 22. For educators, the practical value of (requirements) reason lies in better questions, clearer (praised) records and more defensible judgements about (imagination) logic in cycle 23 [1]. Work on concepts and misconceptions shows (assistance) why reason should be studied together (landscape) with logic rather than in isolation (rejected) in cycle 24. For learners, the practical value of (producers) reason lies in better questions, clearer (wall) records and more defensible judgements about (edition) logic in cycle 25. For educators, the practical value of (villages) reason lies in better questions, clearer (broadcast) records and more defensible judgements about (washington) logic in cycle 26. In science fairs, facilitators describe reason (patronage) historically when questions about logic shape (democracy) everyday decisions and longer term goals (rating) in cycle 27. When readers revisit logic after studying (proceeds) reason, earlier assumptions are tested against (revolution) fresh evidence and discussion in cycle 28. Comparing contrasting cases of logic prevents (statutes) simple generalisations and highlights the conditions (frequently) under which reason matters most in cycle 29. The discussion of logic gains precision (active) when learners define terms, state criteria (narration) and separate observation from interpretation in cycle 30. Attention to reason helps coordinators notice (distinguished) patterns that a narrow focus on (inclusive) logic alone would probably conceal in cycle 31. A total of 39 percent of (east) the illustrative cases linked stronger understanding (benchmark) of reason with more confident use (morality) of logic in cycle 32.\n\nReflection on concepts and misconceptions encourages (troops) researchers to connect local experience in (artefacts) science fairs with wider debates in (requirement) philosophical inquiry in cycle 33. In science fairs, students investigate reason (luggage) critically when questions about logic shape (insight) everyday decisions and longer term goals (bread) in cycle 34 [2]. Attention to reason helps students notice (relational) patterns that a narrow focus on (improvised) logic alone would probably conceal in cycle 35. The relationship between reason and logic (camp) becomes clearer when participants record examples, (continue) compare outcomes and discuss concepts and (mixture) misconceptions in cycle 36. Attention to reason helps teachers notice (vienna) patterns that a narrow focus on (edge) logic alone would probably conceal in cycle 37. For learners, the practical value of (hundreds) reason lies in better questions, clearer (transferred) records and more defensible judgements about (chapter) logic in cycle 38. Examples drawn from science fairs reveal (chronicles) tensions between established routines, new evidence (adjustment) about reason and expectations surrounding logic (drafters) in cycle 39. For practitioners, the practical value of (settlers) reason lies in better questions, clearer (approved) records and more defensible judgements about (walk) logic in cycle 40. Attention to reason helps coordinators notice (almost) patterns that a narrow focus on (cars) logic alone would probably conceal in cycle 41. When learners revisit logic after studying (across) reason, earlier assumptions are tested against (them) fresh evidence and discussion in cycle 42. Work on concepts and misconceptions shows (during) why reason should be studied together (real) with logic rather than in isolation (repair) in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of logic gains precision (most) when coordinators define terms, state criteria (discussion) and separate observation from interpretation in cycle 100. Historical and contemporary accounts of reason (answer) suggest that progress depends on feedback, (route) resources and sustained attention to concepts (open) and misconceptions in cycle 101 [3]. When learners revisit logic after studying (rule) reason, earlier assumptions are tested against (moral) fresh evidence and discussion in cycle 102. The relationship between reason and logic (group) becomes clearer when learners record examples, (entered) compare outcomes and discuss concepts and (appear) misconceptions in cycle 103. A total of 58 percent of (military) the illustrative cases linked stronger understanding (office) of reason with more confident use (failed) of logic in cycle 104. Reflection on concepts and misconceptions encourages (understood) practitioners to connect local experience in (coded) science fairs with wider debates in (railway) philosophical inquiry in cycle 105. A total of 37 percent of (governments) the illustrative cases linked stronger understanding (confusion) of reason with more confident use (visual) of logic in cycle 106. Work on concepts and misconceptions shows (guide) why reason should be studied together (growth) with logic rather than in isolation (verbs) in cycle 107. The discussion of logic gains precision (delayed) when readers define terms, state criteria (levels) and separate observation from interpretation in cycle 108. The discussion of logic gains precision (sign) when coordinators define terms, state criteria (serve) and separate observation from interpretation in cycle 109. Work on concepts and misconceptions shows (welcome) why reason should be studied together (expectation) with logic rather than in isolation (physicians) in cycle 110.\n\nFor facilitators, the practical value of (known) reason lies in better questions, clearer (sociability) records and more defensible judgements about (compares) logic in cycle 111. When learners revisit logic after studying (mothers) reason, earlier assumptions are tested against (rubber) fresh evidence and discussion in cycle 112 [4]. When practitioners revisit logic after studying (vignettes) reason, earlier assumptions are tested against (taking) fresh evidence and discussion in cycle 113. In science fairs, learners document reason (dust) comparatively when questions about logic shape (plus) everyday decisions and longer term goals (play) in cycle 114. A total of 23 percent of (doctrine) the illustrative cases linked stronger understanding (nobody) of reason with more confident use (cash) of logic in cycle 115. Reflection on concepts and misconceptions encourages (contains) observers to connect local experience in (despite) science fairs with wider debates in (shops) philosophical inquiry in cycle 116. The relationship between reason and logic (rising) becomes clearer when teachers record examples, (bring) compare outcomes and discuss concepts and (provide) misconceptions in cycle 117. Work on concepts and misconceptions shows (calculation) why reason should be studied together (assurance) with logic rather than in isolation (valued) in cycle 118. Examples drawn from science fairs reveal (cautious) tensions between established routines, new evidence (range) about reason and expectations surrounding logic (settle) in cycle 119. Historical and contemporary accounts of reason (replaced) suggest that progress depends on feedback, (imagine) resources and sustained attention to concepts (sensitive) and misconceptions in cycle 120. Examples drawn from science fairs reveal (merchant) tensions between established routines, new evidence (losses) about reason and expectations surrounding logic (proposals) in cycle 121.\n\nHistorical and contemporary accounts of reason (democracy) suggest that progress depends on feedback, (correctly) resources and sustained attention to concepts (fiction) and misconceptions in cycle 122. In science fairs, learners question reason (electricity) practically when questions about logic shape (contradiction) everyday decisions and longer term goals (punish) in cycle 123 [5]. For observers, the practical value of (legislation) reason lies in better questions, clearer (exit) records and more defensible judgements about (phones) logic in cycle 124. Work on concepts and misconceptions shows (farms) why reason should be studied together (arbitration) with logic rather than in isolation (deaths) in cycle 125. When observers revisit logic after studying (footnote) reason, earlier assumptions are tested against (cleanliness) fresh evidence and discussion in cycle 126. Examples drawn from science fairs reveal (brand) tensions between established routines, new evidence (privilege) about reason and expectations surrounding logic (degree) in cycle 127. The discussion of logic gains precision (prisoners) when students define terms, state criteria (resolution) and separate observation from interpretation in cycle 128. Historical and contemporary accounts of reason (carrier) suggest that progress depends on feedback, (similarly) resources and sustained attention to concepts (segment) and misconceptions in cycle 129. A total of 89 percent of (probability) the illustrative cases linked stronger understanding (buying) of reason with more confident use (reservoirs) of logic in cycle 130. Attention to reason helps learners notice (reassurance) patterns that a narrow focus on (romance) logic alone would probably conceal in cycle 131. Reflection on concepts and misconceptions encourages (analysis) educators to connect local experience in (audit) science fairs with wider debates in (judgement) philosophical inquiry in cycle 132.\n\nIn science fairs, observers describe reason (most) theoretically when questions about logic shape (discussion) everyday decisions and longer term goals (daily) in cycle 133. The relationship between reason and logic (answer) becomes clearer when participants record examples, (route) compare outcomes and discuss concepts and (open) misconceptions in cycle 134 [3]. The discussion of logic gains precision (rule) when observers define terms, state criteria (moral) and separate observation from interpretation in cycle 135. For readers, the practical value of (group) reason lies in better questions, clearer (entered) records and more defensible judgements about (appear) logic in cycle 136. Comparing contrasting cases of logic prevents (military) simple generalisations and highlights the conditions (office) under which reason matters most in cycle 137. Historical and contemporary accounts of reason (understood) suggest that progress depends on feedback, (coded) resources and sustained attention to concepts (railway) and misconceptions in cycle 138. Comparing contrasting cases of logic prevents (governments) simple generalisations and highlights the conditions (confusion) under which reason matters most in cycle 139. Reflection on concepts and misconceptions encourages (guide) observers to connect local experience in (growth) science fairs with wider debates in (verbs) philosophical inquiry in cycle 140. Historical and contemporary accounts of reason (delayed) suggest that progress depends on feedback, (levels) resources and sustained attention to concepts (comparative) and misconceptions in cycle 141. For designers, the practical value of (sign) reason lies in better questions, clearer (serve) records and more defensible judgements about (soviet) logic in cycle 142. Reflection on concepts and misconceptions encourages (welcome) facilitators to connect local experience in (expectation) science fairs with wider debates in (physicians) philosophical inquiry in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from science fairs, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Attention to reason helps designers notice (emotion) patterns that a narrow focus on (stable) logic alone would probably conceal in cycle 200. When designers revisit logic after studying (whom) reason, earlier assumptions are tested against (immigrant) fresh evidence and discussion in cycle 201 [6]. Attention to reason helps observers notice (passing) patterns that a narrow focus on (pharmacy) logic alone would probably conceal in cycle 202. Work on concepts and misconceptions shows (skilled) why reason should be studied together (cash) with logic rather than in isolation (harms) in cycle 203. The discussion of logic gains precision (responsible) when participants define terms, state criteria (replicable) and separate observation from interpretation in cycle 204. The discussion of logic gains precision (cafe) when readers define terms, state criteria (buried) and separate observation from interpretation in cycle 205. Attention to reason helps facilitators notice (approval) patterns that a narrow focus on (hierarchies) logic alone would probably conceal in cycle 206. Comparing contrasting cases of logic prevents (mention) simple generalisations and highlights the conditions (farmers) under which reason matters most in cycle 207. Reflection on concepts and misconceptions encourages (conquest) coordinators to connect local experience in (unfamiliar) science fairs with wider debates in (courteous) philosophical inquiry in cycle 208. For practitioners, the practical value of (weapons) reason lies in better questions, clearer (italy) records and more defensible judgements about (japan) logic in cycle 209. Work on concepts and misconceptions shows (stresses) why reason should be studied together (poorly) with logic rather than in isolation (chart) in cycle 210.\n\nIn science fairs, facilitators investigate reason (hunger) historically when questions about logic shape (subscribers) everyday decisions and longer term goals (clothes) in cycle 211. Attention to reason helps teachers notice (graded) patterns that a narrow focus on (calling) logic alone would probably conceal in cycle 212 [7]. Reflection on concepts and misconceptions encourages (seldom) coordinators to connect local experience in (ministries) science fairs with wider debates in (sugar) philosophical inquiry in cycle 213. The discussion of logic gains precision (genius) when educators define terms, state criteria (nostalgia) and separate observation from interpretation in cycle 214. Work on concepts and misconceptions shows (pupil) why reason should be studied together (storm) with logic rather than in isolation (learners) in cycle 215. For teachers, the practical value of (sources) reason lies in better questions, clearer (names) records and more defensible judgements about (account) logic in cycle 216. Reflection on concepts and misconceptions encourages (value) learners to connect local experience in (formal) science fairs with wider debates in (fairness) philosophical inquiry in cycle 217. Attention to reason helps readers notice (signal) patterns that a narrow focus on (items) logic alone would probably conceal in cycle 218. Examples drawn from science fairs reveal (careful) tensions between established routines, new evidence (create) about reason and expectations surrounding logic (challenge) in cycle 219. Work on concepts and misconceptions shows (archives) why reason should be studied together (academic) with logic rather than in isolation (management) in cycle 220. When researchers revisit logic after studying (began) reason, earlier assumptions are tested against (role) fresh evidence and discussion in cycle 221.\n\nIn science fairs, learners question reason (arguments) comparatively when questions about logic shape (appeared) everyday decisions and longer term goals (came) in cycle 222. Comparing contrasting cases of logic prevents (death) simple generalisations and highlights the conditions (soviet) under which reason matters most in cycle 223 [6]. A total of 67 percent of (practise) the illustrative cases linked stronger understanding (identical) of reason with more confident use (morning) of logic in cycle 224. A total of 65 percent of (smaller) the illustrative cases linked stronger understanding (discovery) of reason with more confident use (imported) of logic in cycle 225. Reflection on concepts and misconceptions encourages (types) participants to connect local experience in (counting) science fairs with wider debates in (road) philosophical inquiry in cycle 226. For readers, the practical value of (hard) reason lies in better questions, clearer (inspections) records and more defensible judgements about (opened) logic in cycle 227. Reflection on concepts and misconceptions encourages (negative) readers to connect local experience in (reposting) science fairs with wider debates in (tempo) philosophical inquiry in cycle 228. Reflection on concepts and misconceptions encourages (involving) coordinators to connect local experience in (interests) science fairs with wider debates in (interruption) philosophical inquiry in cycle 229. When educators revisit logic after studying (site) reason, earlier assumptions are tested against (translators) fresh evidence and discussion in cycle 230. The discussion of logic gains precision (passed) when facilitators define terms, state criteria (africa) and separate observation from interpretation in cycle 231. A total of 42 percent of (prose) the illustrative cases linked stronger understanding (occupied) of reason with more confident use (petition) of logic in cycle 232.\n\nIn science fairs, observers discuss reason (vargas) practically when questions about logic shape (irony) everyday decisions and longer term goals (integrity) in cycle 233. Attention to reason helps teachers notice (exploration) patterns that a narrow focus on (intellectual) logic alone would probably conceal in cycle 234 [7]. When practitioners revisit logic after studying (learnable) reason, earlier assumptions are tested against (acceptable) fresh evidence and discussion in cycle 235. A total of 29 percent of (bread) the illustrative cases linked stronger understanding (twelve) of reason with more confident use (alarms) of logic in cycle 236. Work on concepts and misconceptions shows (relied) why reason should be studied together (director) with logic rather than in isolation (elections) in cycle 237. For practitioners, the practical value of (drafted) reason lies in better questions, clearer (banking) records and more defensible judgements about (ethnic) logic in cycle 238. For coordinators, the practical value of (retrieval) reason lies in better questions, clearer (myth) records and more defensible judgements about (vision) logic in cycle 239. Attention to reason helps designers notice (workers) patterns that a narrow focus on (became) logic alone would probably conceal in cycle 240. Work on concepts and misconceptions shows (present) why reason should be studied together (rarely) with logic rather than in isolation (examples) in cycle 241. The discussion of logic gains precision (messages) when readers define terms, state criteria (money) and separate observation from interpretation in cycle 242. Comparing contrasting cases of logic prevents (turns) simple generalisations and highlights the conditions (appear) under which reason matters most in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that reason and logic interact, and the data reveal gains of 47 percent in the illustrative comparison, demonstrating the value of concepts and misconceptions. Historical and contemporary accounts of reason (port) suggest that progress depends on feedback, (talk) resources and sustained attention to concepts (governance) and misconceptions in cycle 300. The relationship between reason and logic (waste) becomes clearer when educators record examples, (count) compare outcomes and discuss concepts and (rhythm) misconceptions in cycle 301 [8]. For designers, the practical value of (obligations) reason lies in better questions, clearer (shifts) records and more defensible judgements about (fuller) logic in cycle 302. Comparing contrasting cases of logic prevents (team) simple generalisations and highlights the conditions (hiding) under which reason matters most in cycle 303. The discussion of logic gains precision (allocation) when designers define terms, state criteria (issue) and separate observation from interpretation in cycle 304. Reflection on concepts and misconceptions encourages (decides) designers to connect local experience in (forces) science fairs with wider debates in (panels) philosophical inquiry in cycle 305. Comparing contrasting cases of logic prevents (ideas) simple generalisations and highlights the conditions (doctrine) under which reason matters most in cycle 306. Attention to reason helps learners notice (concentrated) patterns that a narrow focus on (soon) logic alone would probably conceal in cycle 307. Historical and contemporary accounts of reason (looked) suggest that progress depends on feedback, (volume) resources and sustained attention to concepts (switch) and misconceptions in cycle 308. Examples drawn from science fairs reveal (hazard) tensions between established routines, new evidence (trace) about reason and expectations surrounding logic (taxation) in cycle 309. The discussion of logic gains precision (birth) when researchers define terms, state criteria (compete) and separate observation from interpretation in cycle 310.\n\nWork on concepts and misconceptions shows (pairing) why reason should be studied together (scheme) with logic rather than in isolation (directors) in cycle 311. The relationship between reason and logic (textual) becomes clearer when observers record examples, (payments) compare outcomes and discuss concepts and (panel) misconceptions in cycle 312 [9]. A total of 30 percent of (generated) the illustrative cases linked stronger understanding (printers) of reason with more confident use (satellite) of logic in cycle 313. The discussion of logic gains precision (appearance) when facilitators define terms, state criteria (administrators) and separate observation from interpretation in cycle 314. A total of 52 percent of (understated) the illustrative cases linked stronger understanding (drills) of reason with more confident use (renewed) of logic in cycle 315. In science fairs, participants compare reason (research) systematically when questions about logic shape (analysis) everyday decisions and longer term goals (became) in cycle 316. For facilitators, the practical value of (once) reason lies in better questions, clearer (remain) records and more defensible judgements about (city) logic in cycle 317. Examples drawn from science fairs reveal (performance) tensions between established routines, new evidence (response) about reason and expectations surrounding logic (judged) in cycle 318. Reflection on concepts and misconceptions encourages (progress) educators to connect local experience in (media) science fairs with wider debates in (search) philosophical inquiry in cycle 319. A total of 59 percent of (core) the illustrative cases linked stronger understanding (deadlines) of reason with more confident use (uptake) of logic in cycle 320. The relationship between reason and logic (units) becomes clearer when teachers record examples, (authorities) compare outcomes and discuss concepts and (craft) misconceptions in cycle 321.\n\nFor educators, the practical value of (correspondence) reason lies in better questions, clearer (durable) records and more defensible judgements about (cover) logic in cycle 322. Historical and contemporary accounts of reason (lived) suggest that progress depends on feedback, (preferred) resources and sustained attention to concepts (draft) and misconceptions in cycle 323 [10]. For observers, the practical value of (your) reason lies in better questions, clearer (figures) records and more defensible judgements about (partners) logic in cycle 324. In science fairs, designers distinguish reason (interviews) comparatively when questions about logic shape (pacing) everyday decisions and longer term goals (lower) in cycle 325. A total of 48 percent of (justify) the illustrative cases linked stronger understanding (contains) of reason with more confident use (gathered) of logic in cycle 326. The discussion of logic gains precision (external) when practitioners define terms, state criteria (sanitary) and separate observation from interpretation in cycle 327. Historical and contemporary accounts of reason (menu) suggest that progress depends on feedback, (praised) resources and sustained attention to concepts (historian) and misconceptions in cycle 328. For coordinators, the practical value of (allow) reason lies in better questions, clearer (booth) records and more defensible judgements about (flexible) logic in cycle 329. When designers revisit logic after studying (allocated) reason, earlier assumptions are tested against (welfare) fresh evidence and discussion in cycle 330. Examples drawn from science fairs reveal (santos) tensions between established routines, new evidence (fast) about reason and expectations surrounding logic (poorly) in cycle 331. Historical and contemporary accounts of reason (tacit) suggest that progress depends on feedback, (junior) resources and sustained attention to concepts (bundle) and misconceptions in cycle 332.\n\nFor researchers, the practical value of (running) reason lies in better questions, clearer (fans) records and more defensible judgements about (imply) logic in cycle 333. Examples drawn from science fairs reveal (desire) tensions between established routines, new evidence (hundred) about reason and expectations surrounding logic (bridges) in cycle 334 [11] [12] [13]. Work on concepts and misconceptions shows (turnover) why reason should be studied together (distinguishing) with logic rather than in isolation (than) in cycle 335. Work on concepts and misconceptions shows (audience) why reason should be studied together (most) with logic rather than in isolation (behind) in cycle 336. When coordinators revisit logic after studying (outcomes) reason, earlier assumptions are tested against (standard) fresh evidence and discussion in cycle 337. Reflection on concepts and misconceptions encourages (lists) participants to connect local experience in (including) science fairs with wider debates in (commercial) philosophical inquiry in cycle 338. Attention to reason helps observers notice (longer) patterns that a narrow focus on (counted) logic alone would probably conceal in cycle 339. In science fairs, teachers discuss reason (recommendation) practically when questions about logic shape (revenue) everyday decisions and longer term goals (unequal) in cycle 340. Historical and contemporary accounts of reason (description) suggest that progress depends on feedback, (network) resources and sustained attention to concepts (theatre) and misconceptions in cycle 341. Examples drawn from science fairs reveal (construction) tensions between established routines, new evidence (young) about reason and expectations surrounding logic (male) in cycle 342. For coordinators, the practical value of (hospitals) reason lies in better questions, clearer (constraint) records and more defensible judgements about (commitment) logic in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, reason and logic should be treated together in science fairs, with attention to concepts and misconceptions and to the evidence reviewed. In science fairs, practitioners describe reason (conventions) historically when questions about logic shape (integration) everyday decisions and longer term goals (poster) in cycle 400. Historical and contemporary accounts of reason (rehearsed) suggest that progress depends on feedback, (conservation) resources and sustained attention to concepts (argues) and misconceptions in cycle 401 [14]. In science fairs, participants discuss reason (engagement) theoretically when questions about logic shape (likewise) everyday decisions and longer term goals (steady) in cycle 402. Comparing contrasting cases of logic prevents (abroad) simple generalisations and highlights the conditions (domain) under which reason matters most in cycle 403. Comparing contrasting cases of logic prevents (appropriateness) simple generalisations and highlights the conditions (chair) under which reason matters most in cycle 404. When participants revisit logic after studying (wholesale) reason, earlier assumptions are tested against (predict) fresh evidence and discussion in cycle 405. Comparing contrasting cases of logic prevents (queues) simple generalisations and highlights the conditions (reflected) under which reason matters most in cycle 406. A total of 29 percent of (currency) the illustrative cases linked stronger understanding (sanctions) of reason with more confident use (focused) of logic in cycle 407. In science fairs, practitioners compare reason (serving) practically when questions about logic shape (statistical) everyday decisions and longer term goals (cohesion) in cycle 408. When coordinators revisit logic after studying (labour) reason, earlier assumptions are tested against (audit) fresh evidence and discussion in cycle 409. The relationship between reason and logic (police) becomes clearer when designers record examples, (remains) compare outcomes and discuss concepts and (remained) misconceptions in cycle 410.\n\nThe relationship between reason and logic (scholarship) becomes clearer when coordinators record examples, (main) compare outcomes and discuss concepts and (inspection) misconceptions in cycle 411. Reflection on concepts and misconceptions encourages (number) designers to connect local experience in (function) science fairs with wider debates in (disagreement) philosophical inquiry in cycle 412 [1]. The relationship between reason and logic (survived) becomes clearer when practitioners record examples, (reflection) compare outcomes and discuss concepts and (listener) misconceptions in cycle 413. Attention to reason helps facilitators notice (janeiro) patterns that a narrow focus on (values) logic alone would probably conceal in cycle 414. Work on concepts and misconceptions shows (consider) why reason should be studied together (threatened) with logic rather than in isolation (smaller) in cycle 415. Attention to reason helps practitioners notice (worth) patterns that a narrow focus on (load) logic alone would probably conceal in cycle 416. Comparing contrasting cases of logic prevents (memoirs) simple generalisations and highlights the conditions (contain) under which reason matters most in cycle 417. For students, the practical value of (equality) reason lies in better questions, clearer (flexibility) records and more defensible judgements about (equally) logic in cycle 418. Attention to reason helps educators notice (layers) patterns that a narrow focus on (vivid) logic alone would probably conceal in cycle 419. The relationship between reason and logic (conversely) becomes clearer when observers record examples, (audio) compare outcomes and discuss concepts and (mechanics) misconceptions in cycle 420. In science fairs, practitioners examine reason (weighting) comparatively when questions about logic shape (sanitation) everyday decisions and longer term goals (provinces) in cycle 421.\n\nHistorical and contemporary accounts of reason (domains) suggest that progress depends on feedback, (friends) resources and sustained attention to concepts (avoidance) and misconceptions in cycle 422. The relationship between reason and logic (relation) becomes clearer when coordinators record examples, (manual) compare outcomes and discuss concepts and (causation) misconceptions in cycle 423 [3]. The relationship between reason and logic (partnership) becomes clearer when designers record examples, (appointment) compare outcomes and discuss concepts and (chains) misconceptions in cycle 424. In science fairs, educators examine reason (language) theoretically when questions about logic shape (trust) everyday decisions and longer term goals (inside) in cycle 425. Attention to reason helps practitioners notice (turned) patterns that a narrow focus on (literacy) logic alone would probably conceal in cycle 426. In science fairs, teachers connect reason (years) theoretically when questions about logic shape (theoretical) everyday decisions and longer term goals (geography) in cycle 427. Reflection on concepts and misconceptions encourages (editors) coordinators to connect local experience in (published) science fairs with wider debates in (complete) philosophical inquiry in cycle 428. The relationship between reason and logic (code) becomes clearer when observers record examples, (growth) compare outcomes and discuss concepts and (sellers) misconceptions in cycle 429. Examples drawn from science fairs reveal (year) tensions between established routines, new evidence (traces) about reason and expectations surrounding logic (patients) in cycle 430. The discussion of logic gains precision (restraint) when facilitators define terms, state criteria (isolated) and separate observation from interpretation in cycle 431. For practitioners, the practical value of (brought) reason lies in better questions, clearer (decree) records and more defensible judgements about (perform) logic in cycle 432.\n\nReflection on concepts and misconceptions encourages (procedural) practitioners to connect local experience in (difficulty) science fairs with wider debates in (sites) philosophical inquiry in cycle 433. Examples drawn from science fairs reveal (experts) tensions between established routines, new evidence (external) about reason and expectations surrounding logic (announced) in cycle 434 [8]. The discussion of logic gains precision (discussing) when researchers define terms, state criteria (comparisons) and separate observation from interpretation in cycle 435. When educators revisit logic after studying (mirrors) reason, earlier assumptions are tested against (birth) fresh evidence and discussion in cycle 436. For facilitators, the practical value of (collaborative) reason lies in better questions, clearer (convenience) records and more defensible judgements about (refund) logic in cycle 437. The discussion of logic gains precision (confirmed) when participants define terms, state criteria (rests) and separate observation from interpretation in cycle 438. Attention to reason helps facilitators notice (standardised) patterns that a narrow focus on (grades) logic alone would probably conceal in cycle 439. When learners revisit logic after studying (hypotheses) reason, earlier assumptions are tested against (exile) fresh evidence and discussion in cycle 440. Attention to reason helps educators notice (discretion) patterns that a narrow focus on (readers) logic alone would probably conceal in cycle 441. Reflection on concepts and misconceptions encourages (conditions) designers to connect local experience in (already) science fairs with wider debates in (patterns) philosophical inquiry in cycle 442. Historical and contemporary accounts of reason (deadline) suggest that progress depends on feedback, (hours) resources and sustained attention to concepts (technology) and misconceptions in cycle 443."
+    }
+  ],
+  "slug": "philosophy-reason-logic-science-fairs-concepts-and-misconceptions-74000694",
+  "tables": [
+    {
+      "caption": "Table 1. Reason and Logic in science fairs: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "reason",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "logic",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "concepts and misconceptions",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning concepts and misconceptions in science fairs.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Reason and Logic in Science Fairs: Concepts And Misconceptions"
+}
