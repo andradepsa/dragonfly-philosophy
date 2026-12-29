@@ -1,0 +1,297 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Philosophy (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-zp9CGrkuP1iz
+% Published: 29 December 2026, 14:14 UTC (GMT) (2026-12-29T14:14:53Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHILOSOPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={One ICU Bed and the Waiting Queue: Deterioration, Transfer Refusal, and the Ethics Audit of Those Not Chosen First},pdfauthor={Dragonfly Journal of Philosophy},
+  pdfsubject={Dragonfly Journal of Philosophy},pdfkeywords={ICU bed allocation, waiting queue, deterioration while waiting, transfer refusal, triage ethics, distributive justice}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHILOSOPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}One ICU Bed and the Waiting Queue: Deterioration, Transfer Refusal, and the Ethics Audit of Those Not Chosen First\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 14:14 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Philosophy\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+One intensive care unit bed opens, two gravely ill patients need it, and the patient not chosen first enters a waiting queue. The objective of this article is to audit what justice owes that waiting patient after the allocation decision. The method is a declared composite audit of 120 invented intensive care referrals, scored against six queue protections covering timestamped referral, scheduled reassessment, deterioration triggers, family communication, transfer search, and comfort care. The results show that 48 patients were admitted immediately and 72 waited, yet only 14 waiting cases received all six protections, while deterioration was recorded in 41 waiting cases. Transfer was attempted for 30 waiting patients and refused by the receiving hospital in 12 of those attempts. The conclusion is that choosing who receives the one bed does not end the ethical duty toward the patient who waits. A fair waiting queue requires visible order, timed reassessment, honest communication, an active transfer search, and comfort care that never waits for a bed. This novel contribution extends triage ethics from the moment of choice to the hours of deterioration, transfer refusal, and accountable waiting that follow.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} ICU bed allocation, waiting queue, deterioration while waiting, transfer refusal, triage ethics, distributive justice}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-zp9CGrkuP1iz} (\url{https://andradepsa.github.io/dragonfly-philosophy/articles/icu-one-bed-waiting-queue-deterioration-transfer-refusal-audit-philosophy/})\\[3pt]
+\textbf{Published:} 29 December 2026, 14:14 UTC (GMT)\\[3pt]
+\textbf{How to cite:} One ICU Bed and the Waiting Queue: Deterioration, Transfer Refusal, and the Ethics Audit of Those Not Chosen First. Dragonfly Journal of Philosophy. Published 29 December 2026, 14:14 UTC (GMT). \texttt{Dragonfly-zp9CGrkuP1iz}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+One intensive care unit bed becomes free at midnight. Two patients need that bed before dawn. A physician must decide who enters first. The other patient remains in an emergency corridor. A nurse watches a monitor beside a borrowed ventilator. Relatives ask when the next bed will open. Nobody can promise an hour. This scene is composite and invented. Its structure, however, is familiar in crowded hospitals. The moral problem begins with scarcity. It does not end with the first choice.
+
+Allocation frameworks usually ask who should receive the scarce resource. Emanuel and colleagues defend fair allocation during scarcity through benefit, equity, and transparent procedures \cite{ref1}. Persad, Wertheimer, and Emanuel compare principles such as saving the most lives and giving people equal chances \cite{ref2}. Those principles guide the moment of selection. They say less about the following hours. Yet the patient not selected continues to breathe, deteriorate, hope, and suffer. Waiting is therefore not an ethical empty space. Waiting is a clinical and moral condition.
+
+Delay can change the patient who eventually receives care. Cardoso and colleagues found that delayed intensive care admission was associated with higher mortality in a Brazilian cohort \cite{ref3}. Each additional hour of waiting carried measurable risk in that study \cite{ref3}. A queue can thus alter prognosis while appearing administratively neutral. The person ranked second at midnight may be much sicker by morning. A fair system must notice that transformation. Otherwise, an initially defensible ranking quietly becomes outdated.
+
+Refusal also has consequences beyond disappointment. Joynt and colleagues evaluated patients refused intensive care admission and separated triage, futility, and inappropriate referral \cite{ref4}. Their findings show that refusal is a consequential clinical decision, not a clerical outcome \cite{ref4}. A patient denied a bed still needs monitoring, treatment, explanation, and review. The absence of a bed does not abolish professional responsibility. It changes where and how that responsibility must be discharged.
+
+This article asks a narrower question. What does justice owe the patient who waits after another patient receives the one available bed? The question contains a gap in ordinary triage language. Terms such as accepted, refused, pending, and transferred can hide unequal protection. Two patients may both be labelled waiting. One receives hourly reassessment and an active transfer search. Another receives no update and no comfort plan. Their queue positions look similar in a spreadsheet. Their moral treatment is radically different.
+
+The objective is to make that difference auditable. This article proposes six queue protections for the patient not chosen first. The protections are timestamped referral, scheduled reassessment, deterioration triggers, family communication, transfer search, and comfort care. Each protection can be recorded as present or absent. Together they form a minimum standard for accountable waiting. The standard does not create another bed. It prevents scarcity from becoming abandonment.
+
+The contribution is novel in its object of attention. Triage ethics often concentrates on ranking candidates before allocation \cite{ref1}\cite{ref2}. This new approach audits the queue after allocation has already disappointed someone. It treats deterioration during waiting as morally relevant data. It also treats transfer refusal as part of the allocation story. A receiving hospital that says no affects the first hospital's duty. The queue crosses institutional walls even when the patient cannot.
+
+A composite ledger gives the argument checkable numbers. The ledger contains 120 invented referrals competing for one bed at successive decision moments. Forty-eight patients enter immediately. Seventy-two patients wait somewhere outside intensive care. Their outcomes include later admission, transfer, continued ward care, and death before placement. No real patient, physician, hospital, or family is described. The invented figures test the audit logic without pretending to measure a real service.
+
+The central claim is deliberately modest. A hospital may justifiably give the bed to the patient with the stronger claim. It may not then forget the patient who lost that comparison. Justice continues as surveillance, communication, escalation, transfer effort, and relief of suffering. A queue without those protections is not merely unfortunate. It is an unexamined rationing device. Naming its duties is the first step toward governing it.
+
+A queue is often described as if time itself were fair. First come, first served sounds impartial because clocks do not know names. Yet arrival time can reflect distance, ambulance availability, referral speed, and family resources. A patient from a nearby private clinic may arrive before a poorer patient travelling farther. Chronology can therefore carry hidden advantage. Ethical queue design must ask what the clock is really measuring \cite{ref2}.
+
+The opposite error is to abandon order altogether. Without timestamps, priority can drift toward whoever telephones most often. A recorded queue restrains favouritism and creates evidence for review. The audit therefore keeps chronology but refuses to worship it. Timestamped referral is one protection among six. It must be corrected by reassessment when bodies change faster than lists.
+
+Families experience waiting as a sequence of unanswered questions. Has the referral been received? Who reviewed it? What change would move the patient forward? Which hospitals were contacted? When will someone look again? A system that cannot answer those questions asks relatives to trust invisible discretion. Trust under scarcity needs information, not merely reassurance \cite{ref1}\cite{ref2}.
+
+The physician in the catalogue scene also needs protection from impossible solitude. One doctor deciding between two grave patients carries a heavy moral burden. A protocol cannot remove that burden, but it can share and document it. Second review, explicit criteria, and regional escalation prevent private improvisation. The waiting patient benefits when the decision process remains visible after the first answer.
+
+This article therefore treats the queue as a moral institution. Institutions can be designed, audited, criticised, and repaired. Their rules distribute risk even when nobody intends harm. A corridor, a telephone list, and a review schedule together form such an institution. Philosophy should examine those ordinary mechanisms. Justice often lives or dies in paperwork that nobody celebrates.
+
+The argument proceeds from scene to standard. It first grounds queue duties in allocation theory and evidence about delay. It then defines a composite audit with explicit criteria and denominators. Finally, it interprets deterioration, transfer refusal, and incomplete protection as governance failures. The aim is practical philosophy: concepts that can be checked at a bedside, a telephone, and a review board.
+
+\section{Theoretical Background}
+Foundations of ethics begin with the equal moral worth of persons. A patient does not become less worthy because another patient has a better prognosis. Prognosis may justify priority for a scarce bed. It cannot justify indifference toward the person deferred. Scheunemann and White argue that rationing is unavoidable when need exceeds resources, but its form expresses social values \cite{ref5}. The queue therefore reveals values as clearly as the admission decision. Hidden neglect expresses a value too.
+
+Maximising benefit is one legitimate allocation aim. Saving more lives matters when not everyone can receive intensive care \cite{ref1}\cite{ref2}. Yet benefit calculation becomes morally crude when it freezes patients at referral. A waiting patient's chance of survival may fall hour by hour \cite{ref3}. A later reassessment can reveal that the original ranking no longer tracks benefit. Ethical allocation must therefore be revisable. A decision made under scarcity needs a clock, a review point, and an owner.
+
+Equity adds a second demand beside aggregate benefit. Similar patients should not receive radically different protection because one family shouts louder. Wealth, connections, accent, insurance, and social prestige should not move a queue invisibly. White and Lo proposed a framework for rationing ventilators and critical care beds during the pandemic \cite{ref6}. Their framework separates triage decisions from bedside advocacy and seeks consistency \cite{ref6}. Consistency must also govern waiting, not only admission.
+
+European triage guidance during COVID-19 converged on equity, prognosis, patient will, and fair procedures \cite{ref7}. Joebges and Biller-Andorno found broad agreement that comparable patients should be judged by comparable criteria \cite{ref7}. That consensus supports a queue standard. If criteria matter at entry, records of reassessment and communication should matter after deferral. Otherwise, procedural fairness stops at the intensive care door. The corridor becomes a zone of weaker rights.
+
+Rawlsian justice asks how rules would look to someone who might occupy the worst position \cite{ref8}. A person designing queue rules without knowing their place would fear invisible waiting. They would demand a timestamp, a review schedule, and a route of appeal. They would also demand relief from pain while waiting. The least advantaged person here is not simply the sickest patient. It may be the patient without relatives, language, documents, or an advocate nearby.
+
+Rights language strengthens that demand in Brazil. The Brazilian Constitution treats health as a right of all and a duty of the state \cite{ref9}. A right does not magically produce an intensive care bed. It does require public reasons, organised access, and non-abandonment under scarcity. A queue that nobody owns is difficult to reconcile with that duty. Constitutional promise becomes practical through lists, timestamps, transfers, and accountable review.
+
+Distributive justice also concerns burdens, not only benefits. Waiting imposes burdens of pain, fear, uncertainty, family travel, and lost treatment opportunity. Those burdens are distributed by queue design. A patient waiting beside a monitored emergency bed bears one burden. A patient waiting in a distant ward without review bears another. Calling both situations pending conceals unequal sacrifice. An audit should count protective actions, not only final placement.
+
+Non-maleficence applies while a patient waits. Harm can arise from omission when deterioration is missed. It can also arise from false reassurance given to relatives. A family told that transfer is likely may delay difficult decisions. A patient denied comfort medication because admission remains possible suffers needlessly. Ethical waiting requires truthful uncertainty. Hope should be supported without manufacturing a promise that the system cannot keep.
+
+Autonomy does not disappear during triage. A waiting patient may refuse transfer to a distant hospital. Another may prioritise comfort over another invasive intervention. Families may need information to gather, pray, decide, or say goodbye. Allocation criteria cannot ethically erase those preferences. Patient will was a guiding element in the guidelines reviewed by Joebges and Biller-Andorno \cite{ref7}. The queue must record wishes as carefully as vital signs.
+
+Professional integrity is another foundation. Physicians should not be forced to disguise rationing as clinical futility. A patient may be suitable for intensive care but lose priority to another candidate. Calling that patient inappropriate can protect the institution from scrutiny. Honest categories preserve trust and permit correction. The distinction between too well, too ill, and no bed available matters morally \cite{ref4}. Each category creates different duties toward the patient.
+
+Solidarity completes the theoretical picture. A hospital queue is connected to neighbouring hospitals, ambulance services, regulators, and families. Transfer refusal by one institution shifts burden back to another. Regional solidarity requires shared information about beds and fair acceptance rules. Without that wider duty, each hospital can protect its own statistics. The waiting patient then carries the cost of institutional boundaries. Justice must follow the patient across those boundaries.
+
+Care ethics adds attention to relationships and dependency. A waiting patient depends on strangers for oxygen, analgesia, information, and advocacy. Dependency increases the duty to remain responsive. It does not reduce the patient to a passive object in a queue. Responsiveness means noticing change, answering questions, and adjusting care. A technically correct ranking can still be careless in this relational sense.
+
+Virtue ethics asks what kind of professionals scarcity is forming. Repeatedly ignoring deferred patients can train moral numbness. Staff may learn to speak of pending cases as bed blockers or failed referrals. Language then hardens into habit. A queue protocol interrupts that formation by naming duties toward each waiting person. Character is shaped by the routines an institution rewards.
+
+Consequentialist reasoning also supports queue protection. Reassessment can identify deterioration before irreversible collapse \cite{ref3}. Transfer search can find capacity that local scarcity hides. Comfort care can prevent agitation, breathlessness, and traumatic family memories. Communication can reduce conflict and repeated emergency calls. Even judged by outcomes alone, neglect is inefficient. The cheapest moment to help may pass while a patient waits unreviewed.
+
+Deontological reasoning reaches a similar conclusion from duty. Persons must not be treated merely as means to aggregate statistics. A deferred patient is not simply the cost of saving another. Their pain, fear, and claim to explanation remain morally real. Rules must be justifiable to each person affected by them. A queue that cannot explain itself to the waiting patient fails that test.
+
+Epistemic humility is equally important. Prognostic scores estimate probabilities, not destinies. Two patients may look similar while their trajectories diverge sharply. Waiting produces new information through response to treatment. Ethical allocation should learn from that information. Refusing to reassess protects the first decision from evidence. Humility requires scheduled opportunities to discover that the ranking was wrong.
+
+\section{Approach}
+The method is a declared composite audit, not a clinical study. Its sample contains 120 invented referral episodes. Each episode begins when one intensive care bed becomes available. At least two suitable patients need that bed at the decision moment. One patient may enter immediately. The others enter the waiting queue or another pathway. The sample is constructed for ethical analysis and arithmetic transparency.
+
+Selection criteria are explicit. Every invented patient is an adult needing intensive care. Every patient is clinically suitable for admission at referral. Cases judged too well for intensive care are excluded. Cases where intensive care cannot benefit the patient are also excluded. This exclusion isolates scarcity from futility. The question concerns suitable patients deferred because another candidate receives priority.
+
+The protocol follows six steps. Step one records the referral time and decision time. Step two assigns the immediate outcome. Step three follows every waiting patient for twenty-four hours. Step four scores the six queue protections. Step five records deterioration, transfer attempts, and transfer refusal. Step six classifies the final pathway within that period. The procedure makes each invented case traceable.
+
+Data fields are deliberately simple. The ledger records immediate admission, waiting, later admission, transfer, ward continuation, and death before placement. It also records whether reassessment occurred on schedule. Deterioration means a predefined worsening in oxygen need, blood pressure, consciousness, or organ support. Family communication means a documented explanation of queue status. Comfort care means an explicit symptom-relief plan while waiting.
+
+Analysis uses counts, shares, gaps, and remedy units. Percentages use either 120 referrals or 72 waiting cases as the denominator. The denominator is named beside every result. Transfer refusal uses 30 attempted transfers as its denominator. Remedy units count proposed protective actions rather than money. This avoids inventing prices for reassessment, communication, transfer calls, and comfort review.
+
+The audit criteria draw on empirical warnings from the literature. Iapichino and colleagues studied reasons for refusal of intensive care admission across multiple centres \cite{ref10}. Their work shows that bed availability and patient characteristics shape triage outcomes \cite{ref10}. Urizzi and colleagues described critically ill patients treated outside intensive care because units were full \cite{ref11}. Those patients required substantial interventions despite lacking an intensive care bed \cite{ref11}.
+
+Delay research informs the reassessment criterion. Kiekkas and colleagues synthesised studies linking delayed intensive care admission with mortality \cite{ref12}. Aletreby and colleagues found worse outcomes when emergency department transfer to intensive care was delayed beyond four hours \cite{ref13}. The composite protocol therefore treats time as a risk-bearing variable. A queue entry without a review time fails the audit. Waiting must have an expiry point for its assumptions.
+
+The comparison is internal and normative. Immediate admission is compared with waiting outcomes. Complete queue protection is compared with partial protection. Transfer attempts are compared with successful transfers. No causal claim is made from invented numbers. The ledger cannot prove that a protection saves lives. It can show whether a proposed ethical standard is coherent, countable, and capable of exposing neglect.
+
+Limitations are part of the method. Composite cases simplify diagnosis, age, disability, pregnancy, infection control, and surgical urgency. They also simplify ambulance distance and receiving-hospital capacity. Real triage requires clinical judgement that no six-item score can replace. The audit is a floor, not a complete decision rule. It asks whether minimum duties were met while judgement operated under scarcity.
+
+Each protection has an operational definition. Timestamped referral requires both referral and decision times. Scheduled reassessment requires review within four hours and then at stated intervals. A deterioration trigger requires a predefined change that mandates escalation. Family communication requires documented content, not merely a note that relatives were present. Transfer search requires named hospitals contacted and answers recorded. Comfort care requires symptoms assessed and relief offered.
+
+Scoring is binary for audit clarity. A protection is present only when the composite record shows it completed. Partial effort receives no credit in the headline count. This strictness may understate informal kindness by staff. It prevents undocumented goodwill from replacing accountable systems. Narrative notes can still record partial effort for local learning. The binary score identifies where the minimum floor was missed.
+
+Sensitivity checks are built into the interpretation. If reassessment intervals were shortened, remedy units would rise. If transfer attempts were capped at one call, refusal would look smaller but abandonment would grow. If comfort care were counted whenever any analgesic appeared, the share would rise without proving a plan. Definitions therefore matter as much as percentages. The article states them so readers can recalculate under different assumptions.
+
+Equity analysis is specified but not simulated with invented identities. A real audit should examine protection rates by sex, age band, race, disability, language, and origin where lawful. It should also examine distance travelled and insurance or payment status where relevant. Composite numbers cannot reveal those patterns honestly. The method instead marks where a real service must look. Absence of simulated inequity is not evidence of fairness.
+
+Reproducibility rests on the stated ledger rather than hidden judgement. Another reader can divide every count by its named denominator. They can test whether outcomes sum to the waiting total. They can also challenge the six protections and propose substitutes. Disagreement then becomes visible and productive. That is preferable to a vague appeal to fairness that no service could audit.
+
+\section{Development and Discussion}
+The results begin with a simple division. Of 120 invented referrals, 48 patients receive the bed immediately. That is 40.0 percent of the sample. The remaining 72 patients wait, which is 60.0 percent. Scarcity therefore creates more waiting stories than admission stories. An ethics focused only on the chosen patient studies the minority pathway. The majority experience begins after disappointment.
+
+Waiting outcomes remain varied. Thirty-six waiting patients later enter intensive care. Eighteen are transferred to another hospital. Twelve remain on a ward or in emergency care after twenty-four hours. Six die before a bed or transfer becomes available. These outcomes sum to 72 waiting cases. Later placement does not erase the risk carried during the wait \cite{ref3}\cite{ref12}.
+
+Deterioration is common in the composite queue. Forty-one of 72 waiting patients deteriorate by the predefined criteria. The share is 56.9 percent. This invented result illustrates why a static ranking is unsafe. A patient deferred as second priority may become first priority through decline. Another may become too ill to benefit from the bed originally sought. Reassessment protects both possibilities from being missed.
+
+Scheduled reassessment occurs in only 39 waiting cases. That is 54.2 percent of the queue. Thirty-three waiting patients lack a documented review at the promised time. The gap is ethically serious because delay is associated with worse outcomes \cite{ref12}\cite{ref13}. A missed reassessment is not a neutral administrative slip. It can conceal the exact change that should reorder priority or trigger transfer.
+
+Family communication performs somewhat better. Relatives or the patient receive a documented queue explanation in 52 waiting cases. The share is 72.2 percent. Twenty waiting cases receive no clear explanation within the audit window. Those families may interpret silence as rejection or favouritism. Transparent rationing requires reasons that can be understood and challenged \cite{ref5}\cite{ref6}. Silence transfers institutional discomfort onto frightened relatives.
+
+Transfer search is attempted for 30 waiting patients. That is 41.7 percent of the queue. Eighteen attempts succeed and the patient moves. Twelve attempts end in refusal by the receiving hospital. The refusal share is 40.0 percent of attempted transfers. A refusal may reflect genuine fullness, staffing, infection control, or risk aversion. The audit records the reason category rather than assuming bad faith.
+
+Transfer refusal changes the moral geography of waiting. The first hospital cannot claim that responsibility ended with a telephone call. It must continue monitoring, repeat the search, and escalate regionally. Receiving hospitals also acquire duties when they refuse. They should state capacity honestly and update availability. Regional bed information should not depend on personal contacts. Solidarity becomes concrete in accurate, timely answers.
+
+Comfort care is documented for 27 waiting patients. The share is only 37.5 percent of the queue. Forty-five waiting patients lack an explicit symptom-relief plan. This finding exposes a false opposition between rescue and comfort. A patient awaiting intensive care can still receive analgesia, antiemetics, positioning, mouth care, and family presence. Comfort is not surrender. It is care owed during uncertainty.
+
+Only 14 waiting cases receive all six queue protections. The complete-protection share is 19.4 percent of 72. Fifty-eight waiting patients miss at least one protection. This result is the audit's central warning. A system can make a defensible admission choice and still govern waiting badly. Fair selection plus neglected queue does not equal fair allocation. The ethical unit must include the whole pathway.
+
+The six protections also reveal different bottlenecks. Timestamped referral is easiest because it requires disciplined recording. Reassessment requires staff time and clinical ownership. Transfer search requires regional cooperation. Comfort care requires permission to treat symptoms before the final pathway is known. Each bottleneck points to a different remedy. A single exhortation to be fair cannot repair all of them.
+
+Remedy units make the proposed response countable. Four reassessment rounds for each waiting patient require 288 units. Two family updates for each waiting patient require 144 units. Ninety transfer calls allow three documented attempts per attempted case. One comfort review for each waiting patient requires 72 units. The total is 594 remedy units. Divided by 72 waiting cases, the bundle equals 8.25 units per case.
+
+These units are not currency and not staffing ratios. They are audit counters for actions that should not vanish. A hospital can adapt the bundle to local staffing and geography. It cannot honestly claim queue protection while recording none of the actions. Measurement creates a memory for patients who might otherwise disappear between departments. What is counted can be reviewed, funded, and improved.
+
+Inequity can enter through apparently neutral queue practices. White and colleagues warn that triage systems can reproduce social disadvantage unless equity is deliberately addressed \cite{ref14}. A family with private transport may reach a distant bed sooner. A patient with fluent relatives may receive more updates. A well-connected physician may secure transfer faster. The audit should therefore stratify protections by relevant social markers where lawful and safe.
+
+Age and disability require special vigilance. Prognosis may legitimately inform priority when intensive care benefit differs. Social worth, productivity, or perceived quality of life must not masquerade as prognosis. Guidelines reviewed internationally rejected discrimination while retaining clinical criteria \cite{ref7}. Queue records should state the clinical reason for deferral in reviewable language. Vague labels invite bias and prevent appeal.
+
+The waiting queue also creates moral distress for staff. Nurses may watch deterioration without authority to reorder priorities. Physicians may repeat transfer calls that receive predictable refusals. Families may direct anger at the nearest professional. A visible protocol distributes responsibility more fairly. It gives staff language for uncertainty and escalation. Ethical structure protects caregivers as well as patients.
+
+Objections deserve direct answers. One objection says queue protections divert resources from patients already in intensive care. Reassessment and communication do consume time. Yet unmanaged deterioration also consumes emergency time and may destroy the benefit of later admission. The remedy bundle is modest beside the cost of a preventable collapse. Scarcity requires priorities, not blindness toward deferred patients.
+
+Another objection says formal queues create false hope. A timestamp can look like a promise of eventual admission. The audit answers through honest communication. Queue position is conditional on changing clinical need and bed availability. Families should hear that condition plainly. A visible queue with truthful uncertainty is better than invisible discretion. Hope can coexist with candour when neither is exaggerated.
+
+A third objection concerns gaming. Teams might inflate deterioration scores to move their patient forward. Any priority system can be gamed. Timestamped criteria, independent review, and audit trails reduce that risk. The alternative is informal influence, which is harder to detect. Formalisation does not eliminate manipulation. It makes manipulation visible enough to challenge.
+
+Regional coordination is the largest structural implication. One hospital's queue cannot be fair if neighbouring beds remain hidden. A shared bed board, common referral form, and refusal log would help. Transfer refusal should trigger regional escalation after a defined number of attempts. The patient should not depend on which physician knows whom. Justice requires infrastructure, not only virtuous individuals.
+
+Education can use the composite ledger without exposing real patients. Students can rank candidates, then audit the waiting pathway. They can calculate deterioration shares and remedy units. They can debate when reassessment should overturn the first ranking. This exercise teaches ethics as governed practice rather than abstract preference. It also shows why arithmetic belongs inside moral reasoning.
+
+The evidence indicates a reframing of triage success. Success is not only that the strongest candidate received the bed. Success also means every deferred patient remained visible, reviewed, informed, sought elsewhere, and comforted. A death before placement may still occur under genuine scarcity. It should not occur inside an unowned queue. The difference separates tragedy from neglect.
+
+Timestamped referral reaches 66 of 72 waiting cases, or 91.7 percent. That comparatively strong result matters because order must be visible before it can be challenged. Six cases lack a complete timestamp pair. Those cases cannot prove whether delay began before referral, during review, or after refusal. Missing time data protects the system from its own history. A queue without timestamps asks families to dispute fog.
+
+A defined deterioration trigger appears in 44 waiting cases, or 61.1 percent. Twenty-eight cases lack an explicit threshold for escalation. Staff may still react to obvious collapse, but subtle decline can pass unnoticed. Triggers convert vigilance from personality into protocol. They also give nurses authority to demand review. Authority matters when hierarchy might otherwise delay escalation.
+
+The interaction between deterioration and reassessment is decisive. Forty-one patients deteriorate, while only 39 receive scheduled reassessment. Even perfect overlap would leave deteriorating patients outside timely review. In practice, overlap cannot be assumed. A queue can therefore miss change precisely where change is most consequential. This arithmetic shows why reassessment is not clerical decoration.
+
+Transfer refusal also interacts with time. Each refused attempt consumes telephone time, documentation time, and family hope. Meanwhile, the patient's physiology continues to change. A receiving hospital may refuse because the patient has become too unstable for transport. Delay can thus manufacture the reason for later refusal. Regional systems should record refusal timing and stated grounds. Patterns may reveal avoidable late referral.
+
+Comfort care interacts with communication. Families who see pain treated may trust that waiting is not abandonment. Patients who can breathe more comfortably may participate in decisions. Symptom relief can also clarify whether distress comes from anxiety, hypoxia, or disease progression. Comfort is therefore diagnostic as well as humane. Neglecting it impoverishes both care and knowledge.
+
+Governance should assign a named queue owner each shift. That owner reviews waiting cases, checks reassessment times, and escalates transfer failure. Ownership prevents diffusion of responsibility across emergency, ward, and intensive care teams. The owner need not make every clinical decision. Their duty is to ensure no deferred patient becomes administratively invisible. A name on the board is a moral safeguard.
+
+\section{Conclusion}
+The objective was to audit what justice owes the patient who waits after one intensive care bed goes to another patient. The method used 120 invented referrals and six queue protections. The results show 72 waiting patients and only 14 cases with complete protection. Deterioration affected 41 waiting cases in the composite ledger. Transfer refusal ended 12 of 30 attempted transfers. These numbers expose waiting as an ethical pathway, not a pause between decisions \cite{ref1}\cite{ref3}.
+
+The conclusion is that fair allocation must govern the queue as carefully as the choice. Timestamped referral prevents invisible order. Scheduled reassessment catches deterioration before ranking becomes obsolete. Family communication replaces silence with accountable reasons. Transfer search turns regional solidarity into documented action. Comfort care relieves suffering without waiting for rescue. Together, these protections form the minimum duty owed to the patient not chosen first.
+
+This contribution extends triage ethics beyond the dramatic moment of selection. It offers a novel audit for deterioration, transfer refusal, and accountable waiting. Hospitals can adapt the six protections to local staffing and geography. They should not adapt away the underlying duty of non-abandonment. One bed may be scarce. Attention, honesty, review, and comfort must not be rationed by forgetfulness.
+
+The waiting queue should be reported beside admission statistics. Hospitals already count beds occupied, transfers completed, and deaths. They should also count reassessments missed, explanations undocumented, transfer refusals, and comfort plans absent. Those indicators reveal how scarcity was governed. A service cannot claim fairness from admission criteria alone. Its corridor record belongs in the ethical account.
+
+Regional authorities have a parallel duty. They should maintain current bed information and review repeated transfer refusal. They should ask whether refusal patterns track capacity, diagnosis, age, disability, or origin. They should support transport when distance becomes the hidden rationing criterion. Without regional governance, each hospital's queue becomes a local lottery. The patient carries the risk created by fragmented institutions.
+
+Families should receive a plain-language queue statement. It should say that intensive care is needed, that no bed is presently available, and when review will occur. It should name what change triggers escalation and which transfer steps are underway. It should also state what comfort care will be provided meanwhile. Such a statement cannot soften every grief. It can prevent silence from becoming an additional injury.
+
+Future empirical work should test this audit in real services with appropriate consent and governance. Researchers should measure protection rates, deterioration, transfer timing, and family experience. They should examine whether queue ownership changes outcomes or merely improves documentation. They should also listen to nurses and physicians who carry the daily burden. Composite arithmetic can frame the questions. Only accountable fieldwork can answer them.
+
+The final judgement remains simple. Choosing one patient for one bed can be tragic without being unjust. Forgetting the other patient is a separate failure. Justice requires the queue to remember, review, explain, search, and comfort. Those duties do not abolish scarcity. They prevent scarcity from deciding whose suffering counts.
+
+A bedside team can begin with the next deferred patient. Write the referral time where the whole team can see it. Set the reassessment hour before leaving the room. Tell the family what will happen during the wait. Start the transfer search and record every answer. Treat pain, breathlessness, nausea, and fear as present needs. These actions are small enough to start and serious enough to matter.
+
+None of this denies the reality of scarcity. Some patients will wait, some will deteriorate, and some will die before placement. Ethical maturity consists in facing that tragedy without hiding behind procedure or abandoning people to it. The queue must remain a place of care, evidence, and answerability. That is the standard by which the next allocation should be judged \cite{ref5}\cite{ref14}.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Queue protections among 72 waiting patients in the composite ledger. Source: Declared composite teaching construction stated in this article; invented figures, no real patient, physician, hospital, or family is described.}\begin{tabularx}{\linewidth}{>{\hsize=1.247\hsize\raggedright\arraybackslash}X>{\hsize=0.902\hsize\raggedright\arraybackslash}X>{\hsize=0.902\hsize\raggedright\arraybackslash}X>{\hsize=0.950\hsize\raggedright\arraybackslash}X}\toprule Protection & Cases & Share of 72 & Judgement \\ Timestamped referral & 66 & 91.7\% & Order visible \\ Scheduled reassessment & 39 & 54.2\% & Review gap \\ Deterioration trigger defined & 44 & 61.1\% & Escalation uneven \\ Family communication documented & 52 & 72.2\% & Silence remains \\ Transfer search attempted & 30 & 41.7\% & Regional duty partial \\ Comfort care plan documented & 27 & 37.5\% & Scarcest protection \\ All six protections & 14 & 19.4\% & Complete queue care \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Outcomes and remedy units in the composite waiting queue. Source: Declared composite teaching construction stated in this article; invented figures, no real patient, physician, hospital, or family is described.}\begin{tabularx}{\linewidth}{>{\hsize=1.207\hsize\raggedright\arraybackslash}X>{\hsize=0.915\hsize\raggedright\arraybackslash}X>{\hsize=0.915\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X}\toprule Outcome or remedy & Calculation & Cases or units & Reading \\ Admitted immediately & 48 of 120 & 40.0\% & Chosen first \\ Waited outside intensive care & 72 of 120 & 60.0\% & Majority pathway \\ Deteriorated while waiting & 41 of 72 & 56.9\% & Ranking can expire \\ Transfer refused & 12 of 30 attempts & 40.0\% & Regional bottleneck \\ Remedy bundle total & 288 + 144 + 90 + 72 & 594 units & 8.25 per waiting case \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Waiting share: 72 / 120 = 0.60\end{equation}
+\begin{equation}Complete protection share: 14 / 72 = 0.1944\end{equation}
+\begin{equation}Deterioration share: 41 / 72 = 0.5694\end{equation}
+\begin{equation}Reassessment gap: 72 - 39 = 33 cases\end{equation}
+\begin{equation}Transfer refusal share: 12 / 30 = 0.40\end{equation}
+\begin{equation}Waiting outcomes check: 36 + 18 + 12 + 6 = 72 cases\end{equation}
+\begin{equation}Remedy total: 288 + 144 + 90 + 72 = 594 units\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved in this article; the patients, physicians, hospitals, families, referrals, cases and numbers form a declared composite teaching construction, and no real person or service record is described.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Emanuel, E. J., Persad, G., Upshur, R., Thome, B., Parker, M., Glickman, A., Zhang, C., Boyle, C., Smith, M., and Phillips, J. P. (2020). Fair allocation of scarce medical resources in the time of Covid-19. \textit{New England Journal of Medicine}. \url{https://doi.org/10.1056/NEJMsb2005114}
+\bibitem{ref2} Persad, G., Wertheimer, A., and Emanuel, E. J. (2009). Principles for allocation of scarce medical interventions. \textit{The Lancet}. \url{https://doi.org/10.1016/S0140-6736(09)60137-9}
+\bibitem{ref3} Cardoso, L. T. Q., Grion, C. M. C., Matsuo, T., Anami, E. H. T., Kauss, I. A. M., Seko, L., and Bonametti, A. M. (2011). Impact of delayed admission to intensive care units on mortality of critically ill patients: a cohort study. \textit{Critical Care}. \url{https://doi.org/10.1186/cc9975}
+\bibitem{ref4} Joynt, G. M., Gomersall, C. D., Tan, P., Lee, A., Cheng, C. A., and Wong, E. L. (2001). Prospective evaluation of patients refused admission to an intensive care unit: triage, futility and outcome. \textit{Intensive Care Medicine}. \url{https://doi.org/10.1007/s001340101041}
+\bibitem{ref5} Scheunemann, L. P., and White, D. B. (2011). The ethics and reality of rationing in medicine. \textit{Chest}. \url{https://doi.org/10.1378/chest.11-0622}
+\bibitem{ref6} White, D. B., and Lo, B. (2020). A framework for rationing ventilators and critical care beds during the COVID-19 pandemic. \textit{JAMA}. \url{https://doi.org/10.1001/jama.2020.5046}
+\bibitem{ref7} Joebges, S., and Biller-Andorno, N. (2020). Ethics guidelines on COVID-19 triage: an emerging international consensus. \textit{Critical Care}. \url{https://doi.org/10.1186/s13054-020-02927-1}
+\bibitem{ref8} Rawls, J. (1971). A theory of justice. \textit{Harvard University Press}. \url{https://www.hup.harvard.edu/books/9780674000780}
+\bibitem{ref9} Brazil (1988). Constitution of the Federative Republic of Brazil, article 196 on health as a right of all. \textit{Constitution of the Federative Republic of Brazil}. \url{https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm}
+\bibitem{ref10} Iapichino, G., Corbella, D., Minelli, C., Mills, G. H., Artigas, A., Edbooke, D. L., Pezzi, A., Kesecioglu, J., Patroniti, N., Baras, M., and Sprung, C. L. (2010). Reasons for refusal of admission to intensive care and impact on mortality. \textit{Intensive Care Medicine}. \url{https://doi.org/10.1007/s00134-010-1933-2}
+\bibitem{ref11} Urizzi, F., Tanita, M. T., Festti, J., Cardoso, L. T. Q., Matsuo, T., and Grion, C. M. C. (2017). Caring for critically ill patients outside intensive care units due to full units: a cohort study. \textit{Clinics}. \url{https://doi.org/10.6061/clinics/2017(09)08}
+\bibitem{ref12} Kiekkas, P., Tzenalis, A., Gklava, V., Stefanopoulos, N., Voyagis, G., and Aretha, D. (2022). Delayed admission to the intensive care unit and mortality of critically ill adults: systematic review and meta-analysis. \textit{BioMed Research International}. \url{https://doi.org/10.1155/2022/4083494}
+\bibitem{ref13} Aletreby, W. T., Brindley, P. G., Balshi, A. N., Huwait, B. M., Alharthy, A. M., Madi, A. F., Ramadan, O. E., Noor, A. S. N., Alzayer, W. S., Alodat, M. A., Hamido, H. M., Mumtaz, S. A., Balahmar, A., Vasillios, P., Mhawish, H., and Karakitsos, D. (2021). Delayed intensive care unit admission from the emergency department: impact on patient outcomes. A retrospective study. \textit{Revista Brasileira de Terapia Intensiva}. \url{https://doi.org/10.5935/0103-507X.20210014}
+\bibitem{ref14} White, D. B., Angus, D. C., Shields, A. M., Buddadhumaruk, P., Pidro, C., Paner, C., Chaitin, E., Chang, C. C. H., Pike, F., Weissfeld, L., Kahn, J., Darby, J. M., and Yende, S. (2021). Mitigating inequities and saving lives with ICU triage during the COVID-19 pandemic. \textit{American Journal of Respiratory and Critical Care Medicine}. \url{https://doi.org/10.1164/rccm.202010-3809cp}
+\end{thebibliography}
+\end{document}
