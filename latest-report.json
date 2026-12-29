@@ -1,12 +1,85 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "isocrates-paideia-rhetoric-civic-education-athens",
+      "title": "Isocrates, Paideia, and Rhetoric as Civic Education in Athens",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:14:48Z",
+      "published_long": "23 December 2026, 14:14 UTC (GMT)",
+      "abstract": "The objective of this article is to examine rhetorical paideia in the work of Isocrates, centred on the Antidosis. The method combines close reading, source criticism, and comparison with rival interpretations of logos and rhetoric. The result shows that Isocrates made speech training a civic philosophy, joining eloquence to judgement, character, and Panhellenic politics. Evidence from the Antidosis as fictional courtroom defence and the Antidosis as fictional courtroom defence demonstrates how the position works under practical pressure rather than only in abstraction. The conclusion therefore defends a disciplined recovery of rhetorical paideia, separating philosophy from sophistry with criteria readers can apply. This contribution offers a new framework for teaching and debating ancient rhetoric and education, while marking where the surviving evidence remains uncertain or contested. It also explains why later receptions, including debates on rhetoric and democracy, transformed the doctrine even when they claimed merely to preserve it faithfully. Keywords and cases are chosen to connect historical scholarship with present questions about paideia, logos, and the institutions that sustain them. Attention to civic education prevents the argument from collapsing into a slogan detached from discipline, habit, and communal judgement in everyday life.",
+      "keywords": [
+        "Isocrates",
+        "paideia",
+        "rhetoric",
+        "civic education",
+        "Athens"
+      ],
+      "code": "Fp1oyPha56HH"
+    },
+    {
+      "slug": "jayatirtha-nyaya-sudha-madhva-defence-dualism",
+      "title": "Jayatirtha and the Nyaya Sudha: Defending Madhva Dualism",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:16:51Z",
+      "published_long": "23 December 2026, 14:16 UTC (GMT)",
+      "abstract": "The objective of this article is to examine real difference between God, souls, and matter in the work of Jayatirtha, centred on the Nyaya Sudha. The method combines close reading, source criticism, and comparison with rival interpretations of Dvaita and Nyaya Sudha. The result shows that Jayatirtha systematised Madhva dualism through relentless commentary, defending eternal difference and graded liberation against Advaita monism. Evidence from souls graded by innate capacity and liberation preserving individual devotion demonstrates how the position works under practical pressure rather than only in abstraction. The conclusion therefore defends a disciplined recovery of real difference between God, souls, and matter, separating graded liberation from uniform bliss with criteria readers can apply. This contribution offers a new framework for teaching and debating Indian philosophy, while marking where the surviving evidence remains uncertain or contested. It also explains why later receptions, including realism in Indian philosophy, transformed the doctrine even when they claimed merely to preserve it faithfully. Keywords and cases are chosen to connect historical scholarship with present questions about realism, scriptural authority, and the institutions that sustain them. Attention to scriptural authority prevents the argument from collapsing into a slogan detached from discipline, habit, and communal judgement in everyday life.",
+      "keywords": [
+        "Jayatirtha",
+        "Nyaya Sudha",
+        "Dvaita",
+        "Madhva",
+        "difference"
+      ],
+      "code": "PIavwLpcm7AB"
+    },
+    {
+      "slug": "job-guarantee-full-employment-public-work",
+      "title": "A Job Guarantee: Public Work, Dignity, and the Right to Contribute",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:25:21Z",
+      "published_long": "23 December 2026, 14:25 UTC (GMT)",
+      "abstract": "The objective of this article is to examine a public job guarantee and to ask should government guarantee useful work at a living wage to everyone unable to find employment? The approach compares accepting unemployment as necessary labour discipline with guaranteeing any job regardless of usefulness or cost across contrasting cases, including a former miner restoring wetlands on a guarantee job and a care assistant employed through a municipal programme. The analysis separates income support from work guarantee, and make-work from public goods, before weighing either side. The central result is that a job guarantee can secure income, dignity, and public goods when jobs are useful and wages set a floor. Evidence from the cases indicates that job guarantee and full employment shape outcomes more than formal rules alone suggest. The article therefore proposes locally designed public jobs, living wages, training pathways, and countercyclical funding, with monitoring, appeal routes, and published indicators. Objections concerning cost, freedom, and feasibility are answered through proportionate design rather than dismissal. The conclusion is that reform of a public job guarantee should protect public work while preserving legitimate choices and public goods. Keywords such as job guarantee, full employment, and public work frame a contribution intended for scholars, policy makers, and affected communities.",
+      "keywords": [
+        "job guarantee",
+        "full employment",
+        "public work",
+        "dignity",
+        "wage floor"
+      ],
+      "code": "YmeuDHajltEN"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "jose-rizal-noli-colonial-critique-enlightenment-philippines.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jose-rizal-noli-colonial-critique-enlightenment-philippines | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 188476,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Fp1oyPha56HH",
+    "Dragonfly-PIavwLpcm7AB",
+    "Dragonfly-YmeuDHajltEN"
+  ]
 }
