@@ -1,0 +1,276 @@
+{
+  "abstract": "An elegant theory can survive many confirmations and still deserve abandonment after one empty trench. The objective of this article is to determine when a missing predicted hearth trace justifies abandoning an elegant settlement theory rather than merely revising it. The method is a declared composite audit of 120 invented excavation cases, scored against six conditions covering prior prediction, preservation, search coverage, detection sensitivity, rival testing, and a predeclared abandonment threshold. The results show that teams abandoned the theory in 58 cases, yet only 31 abandonments satisfied every condition, while prior prediction appeared in 96 cases and a predeclared threshold in only 54. Absence therefore carried very different evidential weight across otherwise similar empty trenches. The conclusion is that an elegant theory should fall when its own predicted trace would probably have survived, been searched for, and been detected, and when cheaper rescue moves have already been tested. This audit contributes a new approach for distinguishing a brave falsification from a hasty surrender and from a stubborn refusal to learn.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the researcher, settlement, trenches, cases and numbers form a declared composite teaching construction, and no real excavation, site or person is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Abandonment rate: 58 / 120 = 0.4833",
+    "Justified share: 31 / 120 = 0.2583",
+    "Threshold rate: 54 / 120 = 0.45",
+    "Justification gap: 58 - 31 = 27 cases",
+    "Moderate detection product: 0.80 x 0.75 x 0.90 = 0.54",
+    "Strong detection product: 0.95 x 0.95 x 0.98 = 0.8845"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "absence of evidence",
+    "negative evidence",
+    "archaeological excavation",
+    "falsification",
+    "theory abandonment",
+    "predicted trace"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T11:48:21Z",
+  "references": [
+    {
+      "authors": "Wallach, E.",
+      "database": "nature",
+      "source": "Palgrave Communications",
+      "source_site": "https://www.nature.com/articles/s41599-019-0307-9",
+      "title": "Inference from absence: the case of archaeology",
+      "url": "https://doi.org/10.1057/s41599-019-0307-9",
+      "year": 2019
+    },
+    {
+      "authors": "Thomas, R., and Darvill, T.",
+      "database": "cambridge university press",
+      "source": "Antiquity",
+      "source_site": "https://www.cambridge.org/core/journals/antiquity",
+      "title": "What haven't we found? Recognising the value of negative evidence in archaeology",
+      "url": "https://doi.org/10.15184/aqy.2022.69",
+      "year": 2022
+    },
+    {
+      "authors": "Popper, K. R.",
+      "database": "taylor francis",
+      "source": "Hutchinson and Routledge",
+      "source_site": "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper/p/book/9780415278447",
+      "title": "The Logic of Scientific Discovery",
+      "url": "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper/p/book/9780415278447",
+      "year": 1959
+    },
+    {
+      "authors": "Lakatos, I.",
+      "database": "cambridge university press",
+      "source": "Criticism and the Growth of Knowledge, Cambridge University Press",
+      "source_site": "https://www.cambridge.org/core",
+      "title": "Falsification and the methodology of scientific research programmes",
+      "url": "https://doi.org/10.1017/CBO9781139171434.009",
+      "year": 1970
+    },
+    {
+      "authors": "Kuhn, T. S.",
+      "database": "philpapers",
+      "source": "University of Chicago Press",
+      "source_site": "https://philpapers.org/s/Scientific%20Research%20Programmes",
+      "title": "The Structure of Scientific Revolutions",
+      "url": "https://classicslaunch.org/works/kuhn-the-structure-of-scientific-revolutions/",
+      "year": 1962
+    },
+    {
+      "authors": "Binford, L. R.",
+      "database": "jstor",
+      "source": "American Antiquity",
+      "source_site": "https://www.jstor.org/stable/278380",
+      "title": "Archaeology as anthropology",
+      "url": "https://doi.org/10.2307/278380",
+      "year": 1962
+    },
+    {
+      "authors": "Cleland, C. E.",
+      "database": "jstor",
+      "source": "Philosophy of Science",
+      "source_site": "https://www.jstor.org/stable/10.1086/342455",
+      "title": "Methodological and epistemic differences between historical science and experimental science",
+      "url": "https://doi.org/10.1086/342455",
+      "year": 2002
+    },
+    {
+      "authors": "Chapman, R., and Wylie, A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.taylorfrancis.com/books/edit/10.4324/9781315739274/material-evidence-robert-chapman-alison-wylie",
+      "title": "Material Evidence: Learning from Archaeological Practice",
+      "url": "https://doi.org/10.4324/9781315739274",
+      "year": 2015
+    },
+    {
+      "authors": "Currie, A.",
+      "database": "philpapers",
+      "source": "MIT Press",
+      "source_site": "https://philpapers.org/rec/CURRBA-3",
+      "title": "Rock, Bone, and Ruin: An Optimist's Guide to the Historical Sciences",
+      "url": "https://mitpress.mit.edu/books/rock-bone-and-ruin",
+      "year": 2018
+    },
+    {
+      "authors": "Irurtzun, A.",
+      "database": "cambridge university press",
+      "source": "Behavioral and Brain Sciences",
+      "source_site": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences",
+      "title": "Negative priors and inferences from absence of evidence in cognitive and linguistic archaeology",
+      "url": "https://doi.org/10.1017/S0140525X24000864",
+      "year": 2025
+    },
+    {
+      "authors": "Sterelny, K.",
+      "database": "cambridge university press",
+      "source": "Behavioral and Brain Sciences",
+      "source_site": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences",
+      "title": "Inferences from absences",
+      "url": "https://doi.org/10.1017/S0140525X24001006",
+      "year": 2025
+    },
+    {
+      "authors": "Mayo, D. G.",
+      "database": "philpapers",
+      "source": "University of Chicago Press",
+      "source_site": "https://philpapers.org/s/Deborah%20Mayo",
+      "title": "Error and the Growth of Experimental Knowledge",
+      "url": "https://liberalarts.vt.edu/news/bookshelf/philosophy-bookshelf/1996/error-and-the-growth-of-experimental-knowledge.html",
+      "year": 1996
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A trench can look disappointingly ordinary. The soil changes colour in thin bands. A few roots cross the section like loose threads. The bucket holds sieved earth, small stones, and no charcoal lens. Yet the missing hearth matters because a theory promised it would be there. The elegant settlement theory said families cooked communally each winter. It predicted ash, burnt clay, and heat-reddened sediment near the house row. The excavation found none of those traces in the expected layer. Should the researcher now abandon the theory, revise it, or dig elsewhere?\n\nThat question is the problem examined here. Elegance tempts us in two opposite directions. A beautiful explanation can make an empty trench seem like bad luck. The same beauty can also make surrender feel dramatic and virtuous. Neither feeling is evidence. The philosophical task is to separate a warranted abandonment from both stubbornness and theatre. This article offers a new approach to that separation. It audits the conditions under which absence becomes a reason strong enough to retire a theory.\n\nAbsence is not automatically silent. Wallach argues that inference from absence can be justified in archaeology, especially when material remains would be expected [1]. Thomas and Darvill likewise treat confirmed absence, or true-negative evidence, as information rather than failure [2]. Those claims do not mean every empty hole refutes every idea. They mean the evidential force of nothing depends on how thoroughly, where, and with what tools one searched. A missing hearth after a careful search differs from a missing hearth nobody sought.\n\nThe composite scene used here is deliberately plain. A researcher holds an elegant theory about a past settlement. The theory unifies house spacing, storage pits, pottery distribution, and seasonal movement. Its very neatness explains why colleagues admire it. Before digging, it predicts a communal hearth line along the eastern houses. Excavation then exposes clean sediment where ash should lie. The researcher abandons the theory in a seminar the following week. Colleagues ask whether courage or impatience drove that decision.\n\nThis article answers with an audit rather than a slogan. Six conditions must hold before abandonment counts as justified. The prediction must precede the dig. The trace must plausibly survive. The search must cover the predicted place. The method must detect the trace if present. A rival explanation must face a test. The abandonment threshold must be declared before disappointment arrives. When all six hold, the empty trench speaks clearly. When several fail, absence mostly reports our own procedure.\n\nThe contribution is practical as well as philosophical. Students often learn that science advances by falsification, then imagine one contrary observation ends debate. Field sciences rarely grant such clean moments. Traces decay, trenches miss targets, and auxiliary assumptions absorb shocks. An audit makes those complications visible without letting them excuse everything. It also protects elegant theories from unfair execution. A theory deserves a severe test, not a careless one. Equally, it deserves no immunity purchased by beauty.\n\nThree distinctions organise the argument. First, abandoning a theory differs from revising a detail. Moving the hearth line ten metres revises a map. Denying communal winter cooking abandons a core claim. Second, absence of evidence differs from evidence of absence. The audit specifies when the second description earns its keep. Third, a rescue move differs from a legitimate auxiliary hypothesis. A rescue invented only to save elegance carries a different burden from a preservation claim tested in soil chemistry.\n\nThe stakes extend beyond archaeology. A clinician may abandon a diagnosis after a missing marker. An economist may retire a model after a predicted effect fails to appear. A historian may drop a migration story when expected burials never surface. In each setting, the same question recurs. Was the predicted trace likely to exist, survive, be sought, and be recognised? Philosophy of science gains precision when it asks that compound question instead of praising or blaming the investigator's character.\n\nUncertainty remains even after a good audit. No checklist converts judgement into arithmetic. The numbers in this article are invented teaching figures, openly declared as composite. Their role is to expose proportions and bottlenecks, not to describe a real excavation. That honesty matters. A fictional ledger can clarify a norm, provided nobody mistakes it for field data. The norm itself must still answer to real literature on falsification, traces, negative evidence, and severe testing.\n\nThe article proceeds in four moves. The theoretical background contrasts falsification, research programmes, paradigms, and trace-based reasoning. The approach then defines the six audit conditions and the composite ledger. Development and discussion apply the audit, examine rescue moves, and consider borderline cases. The conclusion states when elegance must yield. Throughout, the empty trench remains the central image. It is neither a verdict by itself nor a mere disappointment. It becomes evidence only through the discipline surrounding it.\n\nA seminar room can make the decision look simpler than the field did. Slides show the elegant diagram, then the clean trench photograph. The contrast feels decisive, almost cinematic. Yet photographs crop out the unexcavated baulks, the flooded corner, and the ambiguous stain nobody sampled. Philosophy should slow that cinematic moment down. It should ask what the diagram promised, what the soil could preserve, and what the team actually inspected. Only then does the empty trench acquire a determinate evidential meaning. Drama is not a method, however satisfying a clean narrative may feel.\n\nThere is also a question of intellectual honesty toward oneself. Researchers remember their predictions generously after results arrive. A vague expectation hardens, in memory, into a precise forecast. Conversely, a precise forecast softens into a tentative suggestion when it fails. Written predictions protect against both distortions. So do dated maps, sampling plans, and threshold statements. Seen this way, auditing also disciplines recollection itself. It fixes what was claimed before disappointment or triumph could edit the record. That modest bureaucratic act carries real epistemic weight.\n\nFunding deadlines add pressure that pure logic rarely mentions. A team may need a verdict before the next grant cycle closes. Heritage managers may need a story for signage, tours, and school visits. Such deadlines reward confident announcements, whether the verdict is abandonment or survival. The audit slows that reward structure down. It asks whether confidence has been earned by search quality, not merely required by calendar. A provisional verdict, honestly labelled, often serves the public better than a dramatic one. Patience, in this setting, is a form of accuracy."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Popper gave falsification its classic philosophical form. A scientific theory forbids some possible observations, so experience can count against it [3]. That asymmetry remains illuminating. Confirming hearths would support the settlement theory, yet never prove communal cooking beyond revision. A genuinely incompatible observation could damage it more decisively. Still, Popperian logic alone cannot tell us whether an empty trench is that observation. The prediction reaches the soil through assumptions about preservation, location, and recognition. Each assumption can fail without the core theory failing.\n\nLakatos complicated the picture with research programmes. A hard core survives by adjusting a protective belt of auxiliary hypotheses [4]. Applied to the settlement, the core might claim communal winter cooking. The belt might specify hearth placement, fuel choice, cleaning habits, and ash disposal. Revising the belt is not automatically dishonest. It becomes degenerating when each revision only explains away failure and predicts nothing new. The audit therefore asks whether rescue moves generate fresh, risky expectations. A belt that only absorbs shocks protects elegance at the price of content.\n\nKuhn adds a social and historical caution. Anomalies do not always trigger crisis, and communities rarely abandon a paradigm without an alternative [5]. A lone empty trench may reasonably be shelved while other puzzles occupy the team. Yet Kuhnian patience can harden into guild loyalty. The audit distinguishes waiting for a rival from refusing to record damage. A theory may stay in use provisionally while its evidential credit falls. Abandonment, in this article, means withdrawing assent from the core claim. It does not require burning every map drawn under its influence.\n\nArchaeological theory supplies the material half of the problem. Binford urged archaeologists to build explicit links between past behaviour and present remains [6]. A communal hearth is not a transparent photograph of communal cooking. People sweep ash, reuse pits, burn dung, cook outdoors, and abandon houses unevenly. Middle-range reasoning must connect behaviour, deposition, decay, and recovery. Without that chain, the predicted trace is only a metaphor. With it, absence can be weighed because each link carries an assessable risk of failure.\n\nCleland shows why historical sciences reason differently from laboratory experiments. Investigators seek traces that discriminate among competing accounts of a particular past [7]. The empty trench matters when rival accounts predict different material patterns. If solitary household cooking predicts dispersed small ash patches, their presence beside an absent communal line is doubly informative. Absence plus a rival's positive trace beats absence alone. This is why the audit includes rival testing as a separate condition. Refutation grows stronger when another explanation earns the ground the old theory vacates.\n\nChapman and Wylie emphasise learning from archaeological practice itself. Evidential claims are built through recording conventions, comparisons, and critical scrutiny of how data were made [8]. A trench section drawing, a sieving protocol, and a soil sample archive are part of the evidence. If the team discarded dark sediment as root stain without testing, the absence was manufactured by classification. If samples were retained and analysed blind, the absence hardens. Practice is not a neutral pipeline delivering facts. It is one of the places where evidence is either earned or lost.\n\nCurrie defends optimism about historical sciences despite degraded traces. Investigators are methodological omnivores, combining analogy, simulation, modelling, and opportunistic traces [9]. That optimism cuts both ways for our researcher. A missing hearth need not end inquiry, because other traces may test communal cooking indirectly. Lipid residues, fuel remains, house sizes, and storage patterns could all bear on the claim. But omnivory also removes excuses. If several independent trace families were sought competently and all came back empty, continued loyalty becomes harder to defend.\n\nWallach and Thomas and Darvill anchor the treatment of negative evidence. Inference from absence can be justified when remains would probably have been found [1]. Confirmed absence at landscape scale can reshape interpretation rather than merely mark blank space [2]. Both points require search discipline. A trench placed by convenience beside a road says little about a predicted hearth line elsewhere. A grid covering the full predicted zone, excavated to the right depth, says much more. Geography is part of logic here. Where one looked determines what not finding means.\n\nRecent commentary sharpens the same lesson. Irurtzun argues that inferences from absence can be epistemically sound and strategically useful in cognitive and linguistic archaeology [10]. Sterelny asks when absence of evidence becomes evidence of absence, using behavioural ecology to discipline expectations [11]. Both resist a lazy slogan in either direction. The maxim that absence proves nothing is false under good search conditions. The opposite maxim, that one empty trench kills a theory, is equally careless. Probability, preservation, and detection mediate between slogan and judgement.\n\nMayo's severe testing supplies the final theoretical strand. A claim earns credit when it survives a probe that probably would have exposed its flaws [12]. The empty trench is severe only if the probe had a high chance of finding the hearth were communal cooking real. Severity therefore unites the audit conditions. Prior prediction prevents hindsight. Preservation and coverage raise the chance of encounter. Sensitive detection raises the chance of recognition. Rival testing checks alternative errors. A predeclared threshold stops the investigator moving the goalposts after seeing clean soil.\n\nElegance itself needs a precise role. Simplicity can guide theory choice when evidence ties, and beauty often signals deep structure. But elegance is not a trace in the ground. It cannot substitute for ash that should have survived. At most, elegance raises the standard of fairness before abandonment. The more a theory explains elsewhere, the more carefully its predicted trace should be sought. Once that careful search fails, however, prior explanatory success becomes a reason to mourn, not a reason to deny. The audit honours elegance by testing it properly, then lets it fall if it must.\n\nUnderdetermination haunts every step of this reasoning. The same clean sediment fits many stories about the past. Residents may have cooked elsewhere, cleaned thoroughly, burned different fuel, or occupied the houses briefly. No observation interprets itself. But underdetermination is not an all-purpose solvent. Some stories predict additional traces, and those traces can be sought. Others predict nothing further and thereby confess their emptiness. The audit ranks rival stories by the risks they accept. A theory that can explain every outcome explains the empty trench too cheaply.\n\nSimplicity deserves one more distinction. A theory may be elegant because it unifies many phenomena with few assumptions. That is a genuine virtue. A theory may also feel elegant because its diagram omits inconvenient variation. That is merely tidiness. The settlement theory earns respect only in the first sense. Its communal hearth prediction connects architecture, seasonality, storage, and social organisation. Precisely because the connections are rich, failure at the hearth line reverberates. Elegance raises the stakes of the test. It does not lower the standard for passing it."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared composite ledger. The ledger contains 120 invented excavation cases. Each case imagines a researcher holding an elegant settlement theory. Each theory predicts a communal hearth trace before, during, or after digging. Each excavation then fails to find that trace in the expected layer. The cases vary in preservation, coverage, detection, rival testing, and threshold discipline. No real site, trench, researcher, or excavation record is described. The figures are teaching constructions, stated openly so the norm can be inspected.\n\nSix criteria define a justified abandonment. First, the hearth prediction was recorded before excavation. Second, soil and deposition conditions made ash survival plausible. Third, trenches covered the predicted hearth zone adequately. Fourth, sieving, sampling, or chemical tests could detect the trace. Fifth, at least one rival account faced a discriminating test. Sixth, the team declared in advance what absence would trigger abandonment. A case passes the audit only when all six criteria hold. Partial passes are recorded, because near misses teach different lessons from total procedural failure.\n\nSelection rules keep the composite honest. Every case involves a core claim, not a trivial detail. Every predicted trace is material and locatable, such as ash, burnt clay, or reddened sediment. Every excavation reaches the relevant layer. Cases where digging stopped early for safety or funding are excluded. Cases where the trace was found are also excluded, since the question concerns absence. These inclusion and exclusion choices narrow the problem deliberately. They prevent the ledger from mixing empty trenches with unfinished work or successful confirmation.\n\nThe procedure has five steps. Step one reconstructs the prediction exactly as first stated. Step two scores preservation from soil acidity, disturbance, and later land use. Step three maps trench coverage against the predicted hearth line. Step four checks detection through mesh size, sample retention, and laboratory tests. Step five records the team's actual response: abandon, revise, or retain. This sequence matters because hindsight easily rewrites predictions. A vague memory that hearths were expected somewhere cannot earn the same credit as a dated, mapped forecast.\n\nAnalysis compares responses against audit status. The key contrast is between abandonments that pass all six conditions and abandonments that do not. A second contrast examines retention despite a full pass. That pattern signals stubbornness rather than caution. A third contrast examines revision after partial failure. Revision is often the rational middle path when preservation or coverage was weak. The method therefore avoids a binary moral drama. It sorts responses into justified abandonment, premature abandonment, sensible revision, and unjustified retention.\n\nTwo probability ideas support the scoring without pretending to measure real sites. Detection probability combines preservation, coverage, and recognition. If each stage is fairly reliable, their product can still leave meaningful doubt. Threshold discipline then asks what miss probability the team accepted beforehand. Irurtzun's defence of absence inference supports treating such probabilities explicitly [10]. Sterelny's discussion likewise ties absence to expected trace production [11]. The equations in this article are illustrative. They show why three individually good stages may jointly produce only moderate severity.\n\nComparison with the literature keeps the audit grounded. Popper supplies the demand that theories risk refutation [3]. Lakatos supplies the warning against degenerating rescue moves [4]. Chapman and Wylie supply attention to recording practice and evidential construction [8]. Currie supplies the omnivorous search for independent trace families [9]. Mayo supplies severity as the standard a probe must meet [12]. The audit is new in combination, not in pretending these insights appeared from nowhere. Its originality lies in turning them into six checkable gates for one decision.\n\nLimitations are substantial and should be stated plainly. Invented cases cannot estimate how often real researchers abandon theories well. The six conditions simplify messy field judgement into binary scores. Preservation rarely announces itself as simply present or absent. Rival theories may be too vague to test cleanly. Thresholds declared in advance can still be foolish thresholds. These limits do not defeat the exercise. They mark the ledger as a normative model, useful for teaching and self-audit, rather than a survey of archaeological behaviour.\n\nEthical and professional stakes also shape the method. Abandoning a theory publicly can affect students, funders, heritage claims, and local communities. Retaining a false theory can misdirect excavation seasons and museum narratives. The audit therefore records who bears the cost of each error. Premature abandonment wastes a fruitful research programme. Stubborn retention wastes scarce digging opportunities and public trust. A fair procedure protects both the theory and the community from the researcher's mood. That protection is part of rationality, not decoration added afterwards.\n\nScoring examples clarify the binary gates. Coverage counts as adequate when trenches intersect at least the central predicted hearth zone and its plausible margin. Detection counts as sensitive when mesh size, sampling, and laboratory checks could reveal ash or burnt clay. Preservation counts as plausible when comparable organic or mineral traces survive nearby. Rival testing counts only when the rival predicts a different pattern somewhere actually examined. Thresholds count only when written before excavation. These operational definitions keep the audit from becoming impressionistic. Another investigator should be able to rescore a case and reach a similar verdict.\n\nInter-rater disagreement is treated as information rather than noise. When scorers dispute preservation, the case is flagged as borderline. When they dispute coverage, trench maps are re-examined against the original prediction. When they dispute the rival, the rival must be restated until it risks something. This protocol mirrors good field practice. Disagreement locates the exact assumption carrying the verdict. A theory should not fall because one scorer was generous about soil chemistry. Nor should it survive because another scorer quietly redrew the predicted hearth line after digging."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 120 empty-trench cases. Researchers abandoned the elegant theory in 58 cases. They revised it in 37 cases and retained it in 25. Only 31 cases satisfied all six audit conditions. Every one of those 31 ended in abandonment, which is encouraging. The remaining 27 abandonments occurred without a full audit pass. Those decisions may still have been lucky guesses. They were not justified by the evidence available when made. The headline result is therefore double-edged: abandonment was common, but fully earned abandonment was a minority practice.\n\nPrior prediction was the strongest condition. It appeared in 96 of 120 cases, or 80.0 percent. Most teams could state what trace they expected before digging. Preservation plausibility appeared in 84 cases, or 70.0 percent. Adequate coverage appeared in 78 cases, or 65.0 percent. Sensitive detection appeared in 90 cases, or 75.0 percent. Rival testing appeared in only 66 cases, or 55.0 percent. A predeclared abandonment threshold appeared in 54 cases, or 45.0 percent. The bottleneck was not imagination. It was discipline about what failure would mean.\n\nThat ordering reveals a familiar weakness. Researchers enjoy predicting traces because prediction displays theoretical courage. They less enjoy declaring surrender terms in advance. A threshold feels like betting against one's own idea. Yet without it, any absence can be reclassified as inconclusive. Lakatos warned that protective belts can absorb anomalies indefinitely [4]. The ledger gives that warning a concrete mechanism. When no threshold exists, each empty trench becomes a reason to dig one more trench. Sometimes that persistence is wise. Without a stopping rule, wisdom and evasion become indistinguishable.\n\nDetection probability explains why partial passes should usually prompt revision. Suppose preservation probability is 0.80 in a given case. Suppose coverage probability is 0.75 and recognition probability is 0.90. Their product is 0.54, barely better than a coin toss. An empty trench then carries modest weight. It should lower confidence and redirect work, not necessarily end the theory. Mayo's severity standard makes the same point philosophically [12]. A probe that would miss the trace almost half the time has not severely tested the claim. Severity must be earned jointly, not asserted stage by stage.\n\nContrast a stronger case. Preservation probability rises to 0.95 in alkaline, undisturbed sediment. Coverage reaches 0.95 across the predicted hearth line. Recognition reaches 0.98 through fine sieving and residue analysis. Their product is about 0.88. Absence now surprises under the theory. If a rival household-cooking account also predicts dispersed ash patches, and those patches appear, surprise sharpens into discrimination. Cleland's trace reasoning captures this comparative structure [7]. The old theory is not merely missing its trace. The rival is finding its own.\n\nRescue moves deserve separate scrutiny. In the ledger, teams proposed 71 rescue explanations after empty trenches. Common rescues invoked ash cleaning, fuel choice, later ploughing, and mislocated house rows. Only 29 rescues generated a new testable prediction. The rest merely restated why the missing trace should not count. That distinction follows Lakatos closely [4]. A cleaning hypothesis predicting ash dumps at the settlement edge is progressive. It risks failure in a new place. A cleaning hypothesis predicting ash nowhere detectable is degenerating. It purchases survival by surrendering content.\n\nBinford's middle-range demand helps judge those rescues. Each rescue must specify how behaviour becomes material remains [6]. If residents swept hearths daily, where did sweepings go? If dung fuel left little ash, what mineral signature should remain? If ploughing destroyed the layer, which deeper features should still survive? Questions like these convert excuses into research. Chapman and Wylie add that recording practice must preserve the chance to answer them [8]. Discarded samples and vague context sheets can make a good rescue untestable. Procedure decides whether ingenuity becomes evidence.\n\nRevision was often the most rational response. Among 37 revisions, 28 followed partial audit failure. Typical revisions moved the hearth line, changed the cooking season, or narrowed communal cooking to festivals. Some revisions preserved the core while altering its material signature. Others quietly hollowed the core until little remained. The audit cannot bless every revision automatically. It asks whether the revised theory still predicts something risky. Currie's methodological omnivory supports searching new trace families after revision [9]. A revision that opens fresh tests differs from one that merely retreats to safety.\n\nRetention showed the opposite pathology. In 25 retained cases, none passed all six conditions, so retention was never audit-defying in the strongest sense. Yet 14 retained cases passed five conditions. Several teams treated the missing threshold as permission to continue indefinitely. Kuhn helps explain the social comfort of retention [5]. A paradigm organises training, grants, and professional identity. Abandoning it can feel like abandoning colleagues. The audit offers a gentler language. One can honour a programme's past fruitfulness while recording that its core claim has lost evidential credit. Loyalty to people need not become loyalty to a proposition.\n\nPremature abandonment also harmed inquiry. Twenty-seven abandonments lacked a full audit pass. In 11 of those, coverage was inadequate. In 9, preservation was doubtful. In 7, no rival had been tested. Such surrenders can look Popperian while violating severity [3]. Popper demanded that theories forbid observations, not that investigators accept every disappointing observation as a falsifier. A badly placed trench falsifies the trench plan before it falsifies the settlement theory. Courage without search discipline is only speed. The audit protects theories from that counterfeit bravery.\n\nBorderline cases test the framework hardest. Imagine ash absent, but burnt clay fragments appear without context. Imagine hearths absent from the eastern row, yet present near a single large house. Imagine preservation excellent in one trench and terrible in the next. Binary scoring strains under such mixtures. The right response is graded judgement, not forced verdicts. Partial traces can support a narrowed theory, such as elite communal feasting rather than daily communal cooking. That narrowing must be acknowledged as a new claim. It cannot inherit the old theory's confirmations without earning its own.\n\nTeaching implications follow directly. Students should write predictions before seeing excavation results. They should state preservation assumptions and detection limits explicitly. They should name a rival and its expected trace. They should declare what absence would change their minds. These habits turn philosophy of science into field craft. Wallach shows absence can justify inference under the right conditions [1]. Thomas and Darvill show negative evidence deserves recording systems of its own [2]. A blank trench entered carefully into an archive may guide future work better than a celebrated find recorded poorly.\n\nCritics may object that six conditions bureaucratise discovery. Real research often advances through hunches, accidents, and tacit skill. The audit does not forbid hunches. It governs the moment a hunch becomes a public verdict on a theory. Private suspicion may arise from one empty trench. Public abandonment should meet a higher standard. That distinction preserves creativity while disciplining claims. It also answers the opposite critic, who fears any threshold invites gaming. Thresholds can be debated openly. Undeclared thresholds are gamed silently, usually by the person who benefits.\n\nAnother objection concerns elegance itself. Perhaps beautiful theories deserve extra protection because beauty tracks truth. History offers examples where elegance guided fruitful theory choice. It also offers elegant systems that survived by charm long after evidence turned. The audit grants elegance a procedural privilege, not an evidential one. Beautiful theories merit careful, severe, well-covered tests. They do not merit discounting the result afterwards. That compromise respects aesthetic judgement without enthroning it. When the predicted hearth should have been found and was not, beauty becomes biography of the theory, not defence of it.\n\nThe findings therefore indicate a layered norm. Absence justifies abandonment when prediction, preservation, coverage, detection, rival testing, and threshold discipline converge. Absence justifies revision when some conditions hold and a progressive rescue opens new tests. Absence justifies retention only provisionally, with damage recorded and further probes planned. This layered norm avoids both falsificationist theatre and Kuhnian indefinite patience. It treats the empty trench as evidence whose strength varies. Most importantly, it makes the investigator state, before digging, what learning from nothing would look like.\n\nNumbers also expose where training should concentrate. Prediction writing is already strong in the ledger. Threshold writing is weak. A short pre-excavation exercise could close much of that gap. Teams would state the trace, the search area, the detection method, and the abandonment trigger on one page. That page would travel with the trench records. Later, nobody could plausibly deny what had been promised. The exercise costs an afternoon. It can save a season of evasive reinterpretation, or a career built defending a theory the ground already answered.\n\nFunding and heritage pressures complicate every verdict. A celebrated settlement theory may attract visitors, grants, and local pride. Abandoning it can disappoint people who never read the trench report. Retaining it falsely can mislead those same people for decades. The audit does not remove those pressures. It gives decision-makers a public language for weighing them. A museum label can say communal cooking was once proposed and later withdrawn after systematic search. That sentence teaches science better than silent replacement. It shows knowledge changing for stated reasons, not by fashion.\n\nDigital recording strengthens future audits of absence. Georeferenced trench plans show exactly which ground was opened and which remained untouched. Photogrammetry preserves sections after backfilling hides them from view. Sample archives let later methods retest old negative results with better instruments. Open databases of confirmed absence let blank areas accumulate meaning across separate projects [2]. These tools matter because negative evidence is fragile. Once a trench is backfilled, only records remain. If records omit search effort, later scholars cannot distinguish a true negative from an unexamined blank on the map."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An elegant theory should not fall merely because one trench came up empty. It should fall when its own predicted hearth trace would probably have survived, been covered by the search, and been detected by the methods used. The objective was to determine when missing traces justify abandonment rather than revision. The method was a declared composite audit of 120 invented excavation cases. Six conditions covered prior prediction, preservation, coverage, detection, rival testing, and a predeclared threshold. The results showed 58 abandonments but only 31 fully justified by every condition.\n\nThe conclusion is that absence becomes evidence through discipline. Prior prediction stops hindsight from inventing expectations. Preservation and coverage connect behaviour to soil. Sensitive detection connects soil to recognition. Rival testing prevents a vacuum from masquerading as proof. A predeclared threshold prevents elegance from renegotiating surrender after disappointment. Together, these conditions distinguish brave falsification from hasty surrender. They also distinguish patient revision from stubborn refusal to learn. The empty trench speaks only when the surrounding procedure has earned it a voice.\n\nThis audit contributes a new approach for classrooms, field teams, and any inquiry facing missing predicted traces. It honours elegant theories by testing them severely and fairly. It then requires those theories to accept the verdict they invited. Beauty may guide the search for truth. Beauty cannot replace the ash, burnt clay, or reddened sediment that a theory promised and the ground refused to provide.\n\nFor the student meeting this problem first, the lesson is encouraging rather than deflating. Giving up an elegant theory need not mean giving up on rigour, imagination, or ambition. It can mean those virtues worked exactly as they should. The theory was clear enough to predict a trace. The search was careful enough to make absence meaningful. The investigator was honest enough to honour a threshold declared in advance. Few scientific moments deserve more respect than that sequence. It is how a beautiful idea, having taught researchers where to dig, can still instruct them by failing.\n\nFor the experienced researcher, the lesson is sterner. Experience supplies many rescue moves, and each may occasionally be right. Experience also supplies motives to protect a programme, a reputation, and a shelf of earlier publications. The audit externalises the decision before those motives gather strength. Written predictions, mapped coverage, retained samples, tested rivals, and declared thresholds form a small constitution for theory change. Constitutions do not eliminate judgement. They prevent judgement from quietly becoming self-protection. In that prevention lies much of their value.\n\nSo the empty trench should neither be worshipped nor ignored. It should be interrogated. What was predicted, and when? What would have survived, and where? How thoroughly was the ground searched, and with what sensitivity? Which rival earned support while the elegant theory lost it? What threshold was promised before the first bucket of clean soil appeared? When those questions have disciplined answers, abandonment is not defeat. It is the theory completing its final service: showing, by its absence, where knowledge must go next.\n\nA one-page pre-excavation statement would put the whole norm into practice. It would name the predicted trace, the search area, the detection method, the rival pattern, and the abandonment trigger. Signed before digging, that page would travel with the trench archive. Future readers could then judge the verdict without guessing what had been promised. Such a page costs little. It protects theories, researchers, students, funders, and communities alike from the quiet rewriting of expectations after clean soil appears."
+    }
+  ],
+  "slug": "elegant-theory-empty-trench-predicted-hearth-absence-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six audit conditions in the composite empty-trench ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Cases",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Prediction recorded before digging",
+          "96",
+          "80.0%",
+          "Strongest condition"
+        ],
+        [
+          "Trace preservation plausible",
+          "84",
+          "70.0%",
+          "Soil link checked"
+        ],
+        [
+          "Search coverage adequate",
+          "78",
+          "65.0%",
+          "Geography of logic"
+        ],
+        [
+          "Detection method sensitive",
+          "90",
+          "75.0%",
+          "Recognition earned"
+        ],
+        [
+          "Rival account tested",
+          "66",
+          "55.0%",
+          "Discrimination weak"
+        ],
+        [
+          "Threshold predeclared",
+          "54",
+          "45.0%",
+          "Bottleneck"
+        ],
+        [
+          "All six conditions",
+          "31",
+          "25.8%",
+          "Justified abandonment"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real excavation, site, trench, or researcher is described."
+    },
+    {
+      "caption": "Responses to absence and rescue moves in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or move",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Theory abandoned",
+          "58 of 120",
+          "48.3%",
+          "Common response"
+        ],
+        [
+          "Fully justified abandonment",
+          "31 of 120",
+          "25.8%",
+          "All conditions met"
+        ],
+        [
+          "Premature abandonment",
+          "27 of 120",
+          "22.5%",
+          "Audit incomplete"
+        ],
+        [
+          "Theory revised",
+          "37 of 120",
+          "30.8%",
+          "Middle path"
+        ],
+        [
+          "Theory retained",
+          "25 of 120",
+          "20.8%",
+          "Provisional or stubborn"
+        ],
+        [
+          "Rescue moves proposed",
+          "71 moves",
+          "29 progressive",
+          "42 merely protective"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real excavation, site, trench, or researcher is described."
+    }
+  ],
+  "title": "The Empty Trench and the Elegant Theory: Auditing When a Missing Hearth Justifies Abandonment"
+}
