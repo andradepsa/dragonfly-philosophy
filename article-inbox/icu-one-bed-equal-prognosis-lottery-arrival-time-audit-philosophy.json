@@ -1,0 +1,296 @@
+{
+  "abstract": "Two gravely ill patients need one intensive care bed. Their prognosis bands and urgency are equal. One patient arrived earlier from nearer the hospital. The objective of this article is to audit whether arrival time should break that tie. The method uses a declared composite ledger of 120 invented tie episodes. Each episode pairs one nearer patient with one farther patient. First-come allocation is compared with an equal-chance lottery. Published allocation ethics supplies the theoretical frame. The results show nearer patients receiving 84 beds under first-come order. Farther patients receive 36 beds. The shares are 70.0 percent and 30.0 percent. A fair lottery expects 60 beds for each group. The nearer excess is therefore 24 beds. System and geography factors dominate most arrival advantages. The conclusion is conditional and bounded. Material prognosis differences should still rank patients. Regional transfer and reassessment should precede rationing. When claims remain equal, a transparent witnessed lottery protects equal moral status better than the clock.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the patients, doctors, hospitals, ambulance services, episodes, tables and numbers form a declared composite teaching construction, and no real person or admission record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Nearer first-come share: 84 / 120 = 0.70",
+    "Farther first-come share: 36 / 120 = 0.30",
+    "Lottery expectation per group: 120 x 0.5 = 60 beds",
+    "Nearer excess over expectation: 84 - 60 = 24 beds",
+    "Advantage ratio: 84 / 36 = 2.33",
+    "System and geography main factors: 39 + 27 + 24 = 90 episodes",
+    "Remedy bundle total: 120 + 240 + 60 + 36 = 456 units",
+    "Remedy units per episode: 456 / 120 = 3.8"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "intensive care triage",
+    "equal prognosis",
+    "fair lottery",
+    "first-come priority",
+    "arrival time",
+    "allocation ethics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T03:51:40Z",
+  "references": [
+    {
+      "authors": "Persad, G., Wertheimer, A., and Emanuel, E. J.",
+      "database": "pubmed",
+      "source": "The Lancet",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/19186274/",
+      "title": "Principles for allocation of scarce medical interventions",
+      "url": "https://doi.org/10.1016/S0140-6736(09)60137-9",
+      "year": 2009
+    },
+    {
+      "authors": "Emanuel, E. J., Persad, G., Upshur, R., Thome, B., Parker, M., Glickman, A., et al.",
+      "database": "new england journal of medicine",
+      "source": "New England Journal of Medicine",
+      "source_site": "https://doi.org/10.1056/NEJMsb2005114",
+      "title": "Fair allocation of scarce medical resources in the time of Covid-19",
+      "url": "https://doi.org/10.1056/NEJMsb2005114",
+      "year": 2020
+    },
+    {
+      "authors": "White, D. B., and Lo, B.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32219367/",
+      "title": "A framework for rationing ventilators and critical care beds during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1001/jama.2020.5046",
+      "year": 2020
+    },
+    {
+      "authors": "Truog, R. D., Mitchell, C., and Daley, G. Q.",
+      "database": "pubmed",
+      "source": "New England Journal of Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32202721/",
+      "title": "The toughest triage: allocating ventilators in a pandemic",
+      "url": "https://doi.org/10.1056/NEJMp2005689",
+      "year": 2020
+    },
+    {
+      "authors": "White, D. B., and Lo, B.",
+      "database": "pubmed",
+      "source": "American Journal of Respiratory and Critical Care Medicine",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7874325/",
+      "title": "Mitigating inequities and saving lives with ICU triage during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1164/rccm.202010-3809CP",
+      "year": 2021
+    },
+    {
+      "authors": "Maves, R. C., Downar, J., Dichter, J. R., Hick, J. L., Devereaux, A., Geiling, J. A., et al.",
+      "database": "elsevier",
+      "source": "Chest",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32289312/",
+      "title": "Triage of scarce critical care resources in COVID-19: an implementation guide for regional allocation",
+      "url": "https://doi.org/10.1016/j.chest.2020.03.063",
+      "year": 2020
+    },
+    {
+      "authors": "Sprung, C. L., Danis, M., Iapichino, G., Artigas, A., Kesecioglu, J., Moreno, R., et al.",
+      "database": "springer",
+      "source": "Intensive Care Medicine",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549951/",
+      "title": "Triage of intensive care patients: identifying agreement and controversy",
+      "url": "https://doi.org/10.1007/s00134-013-3033-6",
+      "year": 2013
+    },
+    {
+      "authors": "Antommaria, A. H. M., Gibb, T. S., McGuire, A. L., Wolpe, P. R., Wynia, M. K., Applewhite, M. K., et al.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32330224/",
+      "title": "Ventilator triage policies during the COVID-19 pandemic at U.S. hospitals associated with members of the Association of Bioethics Program Directors",
+      "url": "https://doi.org/10.7326/M20-1738",
+      "year": 2020
+    },
+    {
+      "authors": "Broome, J.",
+      "database": "ethics",
+      "source": "Ethics",
+      "source_site": "https://doi.org/10.1086/292553",
+      "title": "Selecting people randomly",
+      "url": "https://doi.org/10.1086/292553",
+      "year": 1984
+    },
+    {
+      "authors": "Stone, P.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://www.oup.com.au/books/higher-education/politics/9780199756100",
+      "title": "The luck of the draw: the role of lotteries in decision making",
+      "url": "https://www.oup.com.au/books/higher-education/politics/9780199756100",
+      "year": 2011
+    },
+    {
+      "authors": "Elster, J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://staging.cambridge.org/gb/universitypress/subjects/philosophy/political-philosophy/solomonic-judgements-studies-limitation-rationality?format=PB&isbn=9780521376082",
+      "title": "Solomonic judgements: studies in the limitations of rationality",
+      "url": "https://staging.cambridge.org/gb/universitypress/subjects/philosophy/political-philosophy/solomonic-judgements-studies-limitation-rationality?format=PB&isbn=9780521376082",
+      "year": 1989
+    },
+    {
+      "authors": "Daniels, N.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/11090498/",
+      "title": "Accountability for reasonableness",
+      "url": "https://doi.org/10.1136/bmj.321.7272.1300",
+      "year": 2000
+    },
+    {
+      "authors": "Ramos, J. G. R., and Forte, D. N.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Terapia Intensiva",
+      "source_site": "https://doi.org/10.5935/0103-507X.20210004",
+      "title": "Accountability for reasonableness and criteria for admission, triage and discharge in intensive care units: an analysis of current ethical recommendations",
+      "url": "https://doi.org/10.5935/0103-507X.20210004",
+      "year": 2021
+    },
+    {
+      "authors": "Kanter, R. K.",
+      "database": "elsevier",
+      "source": "Chest",
+      "source_site": "https://doi.org/10.1378/chest.14-0564",
+      "title": "Would triage predictors perform better than first-come, first-served in pandemic ventilator allocation?",
+      "url": "https://doi.org/10.1378/chest.14-0564",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "One intensive care bed becomes free at 03:40. Two patients need it before dawn. Their prognosis bands are equal. Their charts show the same priority score. One ambulance arrived twenty minutes earlier. The other crossed the city through rain. A nurse asks who should receive the bed. The clock offers an answer. Philosophy asks whether that answer is just.\n\nThis article examines that narrow moment. It does not ask who deserves intensive care in general. It asks what may break a tie. The tie is exact within the declared prognosis band. Need is urgent in both cases. Expected benefit is materially indistinguishable. Neither patient has a stronger clinical claim. Yet one patient reached the hospital first. Arrival order then becomes the silent criterion.\n\nFirst-come, first-served feels neutral. It avoids favouritism by staff. It requires little information. It can be explained quickly to families. Those virtues explain its persistence. Persad, Wertheimer and Emanuel nevertheless classify it as flawed. They argue that arrival can favour the wealthy and well connected [1]. Emanuel and colleagues later rejected first-come allocation during COVID-19. They warned that proximity to facilities would decide access [2].\n\nThe present audit tests that warning in a composite ledger. Every patient, hospital and number here is invented. The construction is declared openly. It describes no real admission decision. Its purpose is conceptual measurement. It shows how a neutral-looking timestamp can carry geography. It also shows how a lottery changes the distribution. The question is not whether randomness feels comforting. The question is whether equal claims deserve equal chances.\n\nThe catalogue theme is a doctor choosing between two gravely ill patients. Only one intensive care bed is available. That scene belongs to the foundations of ethics. It joins liberty, cooperation, autonomy and democratic coexistence. A fair tie-break protects equal moral status. It also protects trust in public institutions. Families may accept scarcity more readily than hidden privilege. A visible rule can be challenged and revised. A silent advantage often escapes review.\n\nThree distinctions organise the argument. First, equality of prognosis is not identity of persons. Patients differ in age, biography and family hopes. Those differences may matter under other principles. They do not automatically defeat a defined tie. Second, equality of chance is not equality of outcome. One patient still receives the bed. The other still faces grave risk. A lottery equalises ex ante standing, not fate. Third, randomness is not abdication. A governed lottery is a deliberate institutional choice. It refuses to convert irrelevant advantages into priority.\n\nThe central claim is conditional. When prognosis, urgency and expected benefit are equal within measurement error, arrival time should not decide alone. A transparent lottery should break the tie. The lottery must be bounded by clinical reassessment. It must exclude patients whose condition changes materially. It must record eligibility before the draw. It must communicate honestly with both families. It must never delay stabilising treatment. Under those conditions, chance protects equality better than the clock.\n\nCritics may object that the earlier patient waited longer. Waiting can create a legitimate expectation. It can also reflect earlier recognition of illness. In ordinary queues, waiting time often grounds fairness. Intensive care scarcity differs from a bakery queue. Minutes may track ambulance availability rather than desert. They may track distance, traffic, referral habits or private transport. They may also track how quickly relatives recognised danger. None of those factors is a clinical claim. Treating them as priority requires justification.\n\nOther critics prefer age as a tie-breaker. White and Lo use life-cycle considerations after priority scores [3]. That approach gives younger patients precedence in ties. It rests on opportunity to live through life stages. The present article does not dismiss that view. It isolates a prior question. If a system has already defined equal priority, may arrival decide? Age would be an explicit moral criterion. Arrival is often only an administrative residue. Explicit criteria can be debated publicly. Administrative residues rarely receive that scrutiny.\n\nThe audit therefore compares two rules. Rule one awards the bed to the earlier arrival. Rule two draws lots between equal candidates. Both rules use the same eligibility screen. Both preserve urgent treatment outside the bed. Both allow reassessment when physiology changes. The difference lies only in tie-breaking. That narrow comparison prevents rhetorical inflation. It does not prove that lotteries should govern all triage. It tests one decision point where reasons run out.\n\nA composite ledger of 120 tie episodes supports the analysis. Each episode contains two eligible patients. Each pair includes one nearer patient and one farther patient. Nearer means residence or referral origin within ten kilometres. Farther means origin beyond that threshold. The threshold is invented for teaching. It makes the geography effect countable. It does not describe any actual catchment area.\n\nUnder first-come allocation, the nearer patient receives 84 beds. The farther patient receives 36 beds. The shares are 70.0 percent and 30.0 percent. A fair lottery has an expectation of 60 beds each. The nearer group gains 24 beds above that expectation. Its advantage ratio is 84 divided by 36, or 2.33. Those figures are arithmetic consequences of the ledger. They are not epidemiological findings. Their value lies in exposing the mechanism clearly.\n\nThe article proceeds in four steps. The theoretical background reviews allocation principles. The approach defines the composite audit and its safeguards. The development section interprets the ledger and objections. The conclusion states a bounded institutional recommendation. Throughout, citations anchor claims in published scholarship [4][5][6]. Invented numbers remain labelled as invented. That separation matters ethically and scientifically. A teaching model must never masquerade as hospital evidence.\n\nThe contribution of this article is deliberately narrow. It offers a new approach to auditing tie-breakers. It separates eligibility, prognosis and arrival into distinct stages. It then measures what arrival adds after equality is established. That separation is the original move. Many debates compare whole allocation systems. Whole-system comparison hides the exact decision point. A hospital may endorse prognosis and still mishandle ties. It may reject social-worth ranking and still reward proximity. The audit catches that residual injustice. It gives ethics committees a checkable question. After equal claims are certified, what else is deciding? If the answer is distance, the rule needs defence. If no defence survives, equal chance should replace it. This framing also helps students. It turns an abstract principle into arithmetic. Students can recompute every share in the ledger. They can challenge the ten-kilometre threshold. They can test other thresholds and arrival counts. The moral structure remains visible throughout."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Allocation principles answer different moral questions. Some maximise total benefit. Some favour the worst-off patient. Some treat people as equals. Some reward social usefulness. Persad, Wertheimer and Emanuel map eight simple principles [1]. No single principle allocates scarce interventions justly. A defensible system therefore combines several values. It must also state which value governs each stage.\n\nPrognosis belongs near the centre of intensive care triage. A bed should go where it can plausibly help. Sprung and colleagues emphasise expected benefit and transparency [7]. Maves and colleagues describe tertiary triage as a last resort [6]. Their guidance stresses coordination and public trust. Prognosis is thus a legitimate first filter. It is not a complete theory of fairness.\n\nScores translate prognosis into comparable bands. White and Lo assign priority from survival likelihood and comorbidity [3]. Their scale runs from one to eight. Lower scores indicate greater expected benefit. Ties then require another principle. They propose life-cycle priority for younger patients [3]. Other frameworks use lottery or first-come order. Antommaria and colleagues found both criteria in United States policies [8]. Lottery appeared in nine of twenty-six policies. First-come order appeared in six policies. Neither criterion stood alone in those policies [8].\n\nThe presence of a criterion does not prove its justice. Policies may inherit habits from ordinary admission. They may also reflect legal caution. Ethical analysis must inspect the reason behind the rule. First-come order protects existing clinician relationships. It also needs little information. Persad and colleagues acknowledge those practical attractions [1]. Their objection concerns what arrival represents. Wealth, power and connections can speed arrival. So can living near the hospital. A rule can be simple and still be biased.\n\nEmanuel and colleagues make the proximity objection explicit. First-come allocation would benefit patients near health facilities [2]. It would also benefit those who seek care earlier. Their recommended alternative includes random allocation among similar prognoses. Randomness there is not moral indifference. It is a refusal to reward accidental position. Truog, Mitchell and Daley discuss the institutional burden of triage [4]. Committees can separate allocation from bedside advocacy. That separation also makes a lottery administrable. The treating team continues to advocate for each patient.\n\nBroome gives the philosophical core of the lottery argument. Equal claims to an indivisible good cannot both be satisfied. Giving each claimant an equal chance partially honours both claims [9]. Fairness concerns the strength of claims. It is not identical to maximising total good. When claims are exactly equal, equal chances express equal respect. When claims differ slightly, proportional chances may be fairer. Broome therefore resists a cliff edge. A tiny difference should not erase every chance [9].\n\nThat insight matters for prognosis bands. Scores contain measurement error. Laboratory timing can shift a point. A borderline oxygen value can change category. Treating one point as moral certainty may overstate knowledge. A tie band acknowledges epistemic humility. It says the institution cannot justify ranking these patients. The lottery then operates inside justified uncertainty. It does not ignore large prognostic differences. It prevents false precision from deciding life chances.\n\nStone describes another function of lotteries. They sanitise decisions by excluding bad reasons [10]. A lottery prevents irrelevant distinctions from infecting allocation. It also excludes some good reasons. Its use is justified when excluded bad reasons matter more. Arrival order may carry distance, wealth and referral access. Those are bad reasons at the tie stage. Clinical benefit has already been screened. The sanitising effect therefore fits this narrow case [10].\n\nElster examines decisions where reason becomes indeterminate. Rational agents may still need a procedure. Chance can resolve indeterminacy without pretending to know more [11]. That argument differs from Broome's fairness claim. Broome asks what equal claimants are owed. Elster asks how institutions should act under indeterminacy. Stone asks which reasons should be blocked. Together, the three arguments converge. A bounded lottery can be fair, rational and protective.\n\nEquity adds a further concern. White and Lo argue that triage can compound structural inequity [5]. Baseline disadvantage shapes both illness and access. A purely prognostic system may reproduce that disadvantage. They propose corrections and procedural safeguards [5]. Arrival time is one pathway for structural advantage. Transport, referral networks and hospital proximity are unevenly distributed. A lottery does not repair those structures. It does stop one decision from amplifying them. That limited effect should not be oversold.\n\nAccountability for reasonableness supplies procedural conditions. Daniels requires transparency about decision grounds [12]. Rationales must be relevant to fair health provision. Decisions must be revisable after challenge. A lottery without records would fail that standard. Eligibility, timing and draw results need documentation. Families need an intelligible explanation. Clinicians need an appeal route for changed physiology. Randomness must sit inside accountable governance [12].\n\nBrazilian intensive care ethics reaches a similar procedural concern. Ramos and Forte analyse admission, triage and discharge criteria [13]. They discuss accountability for reasonableness in intensive care. Their work connects ethical recommendations with fair process. That connection matters in a Brazilian educational setting. The BNCC theme concerns ethical foundations across cultures. Ubuntu, Confucian filial piety and Aristotelian habit offer other lenses. The intensive care case tests those lenses under scarcity. Solidarity cannot create a second bed instantly. It can govern how the single bed is shared.\n\nKanter asks whether triage predictors outperform first-come allocation [14]. That question warns against romanticising scores. Prediction is imperfect and context dependent. A tie band should therefore be clinically validated. It should not be widened merely to make lotteries common. Nor should it be narrowed to hide uncertainty. The ethical quality of the draw depends on the screen. Bad eligibility criteria produce a fair draw among wrongly selected patients. Procedural fairness cannot redeem substantive exclusion.\n\nMaves and colleagues place allocation inside regional systems [6]. Their guidance combines survival prospects with coordination and transparency. It shows that tie-breakers sit inside larger systems. Regional coordination can move patients or resources. A local lottery should not replace transfer efforts. The bed decision arises only after alternatives fail. That ordering protects both efficiency and fairness. Scarcity must be real, not administratively manufactured.\n\nThe theory therefore yields a conditional proposition. Prognosis may rank patients when differences are material. Equality governs when claims remain indistinguishable. Arrival requires independent moral justification. A lottery supplies equal chances under accountable rules. The next section turns that proposition into an audit. It defines episodes, variables, equations and safeguards. It also states what the composite numbers cannot prove.\n\nUbuntu adds a relational test to the analysis. A person is a person through other persons. Scarcity decisions therefore shape communal trust. A hidden proximity advantage corrodes that trust. A public lottery acknowledges shared vulnerability. Confucian filial piety adds another pressure. Families may plead duty toward an elder parent. That duty is real within family life. It does not create a public priority over strangers. Aristotelian habit adds an institutional warning. Repeated small decisions form organisational character. If arrival quietly wins every tie, staff learn that lesson. If equality is practised visibly, another habit forms. Ethical foundations thus converge on procedure. Character, relationship and duty all need fair rules."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit. It invents 120 tie episodes for teaching. No patient record was consulted. No hospital supplied data. No clinician was interviewed. The ledger is a model, not a sample. Its numbers test arithmetic and moral mechanisms. They cannot estimate real admission patterns.\n\nEach episode contains exactly two patients. Both need one intensive care bed. Both pass the same eligibility screen. Both fall inside one prognosis band. Urgency is materially equal. Expected benefit is materially equal. No categorical exclusion applies. Neither patient is already occupying the bed. Reassessment has not separated their claims. The decision concerns initial allocation only.\n\nScore difference is recorded in two groups. In 74 episodes, both scores are identical. In 46 episodes, scores differ by one point. The one-point gap lies inside the declared error band. The groups sum to 120 episodes. This design reflects measurement uncertainty. It avoids pretending that every tie is numerically identical. It also prevents large differences from entering the draw. A two-point gap would exit the tie protocol. That threshold is illustrative, not clinical guidance.\n\nGeography is simplified into two origins. One patient comes from within ten kilometres. The other comes from beyond ten kilometres. The nearer patient is not assumed wealthier. The farther patient is not assumed poorer. Distance is only a proxy for arrival advantage. Referral delay and ambulance access also matter. The model separates those mechanisms in secondary counts. It does not assign social worth to either origin.\n\nArrival order is the first rule tested. The earlier patient receives the bed. Arrival gaps fall into three bands. Forty-two episodes have gaps up to fifteen minutes. Forty-eight episodes have gaps from sixteen to sixty minutes. Thirty episodes have gaps above sixty minutes. The bands sum to 120. Small gaps are especially hard to justify morally. A seven-minute difference may reflect traffic lights. It should not outweigh equal clinical claims.\n\nThe nearer patient arrives first in 84 episodes. The farther patient arrives first in 36 episodes. Those counts define the first-come outcome. The nearer share equals 84 divided by 120. That quotient is 0.70, or 70.0 percent. The farther share equals 36 divided by 120. That quotient is 0.30, or 30.0 percent. The excess over lottery expectation is 84 minus 60. That difference equals 24 beds. The advantage ratio is 84 divided by 36. That ratio is approximately 2.33.\n\nThe lottery rule uses equal probability. Each patient has one chance in two. Expected allocation is 60 beds per origin group. Expectation is not a guaranteed realised count. A fair sequence of draws can produce 57 and 63. It can also produce 64 and 56. Fairness lies in equal ex ante probability. Auditors should not demand exact equality after every small run. They should test the procedure and cumulative pattern. They should also inspect eligibility before each draw.\n\nDelay mechanisms are coded without double counting. Transport distance is the main coded factor in 39 episodes. Referral paperwork is main factor in 27 episodes. Ambulance availability is main factor in 24 episodes. Family recognition time is main factor in 18 episodes. Traffic or weather is main factor in 12 episodes. The counts sum to 120. These labels are invented for the model. They show that arrival is a bundle of causes. Only some causes could plausibly ground priority.\n\nSafeguards are part of the intervention. A triage officer confirms eligibility independently. The treating clinicians do not run the draw. Names are replaced by episode codes. The draw uses a witnessed random device. The result is timestamped and stored. Both families receive the same explanation script. The patient not selected remains under active care. Transfer search continues immediately. Reassessment occurs at defined intervals. A material clinical change triggers review [6][12].\n\nThe remedy bundle is counted in abstract units. It includes 120 witnessed draws. It includes 240 family notifications. It includes 60 eligibility audits. It includes 36 transport-delay reviews. The total is 456 units. Dividing by 120 episodes gives 3.8 units each. Units are not money or staff hours. They make administrative burden visible. A fair procedure still costs attention. That cost must be planned before crisis.\n\nThree comparisons structure the interpretation. The first compares origin shares under both rules. The second compares arrival gaps with moral relevance. The third compares procedural burden with fairness gain. No survival outcome is invented. The model does not claim that lottery saves more lives. Equal prognosis makes expected clinical benefit equal by construction. The gain is distributive and procedural. That restraint keeps the conclusion honest.\n\nLimitations are explicit. Real prognosis is multidimensional. Real arrival may signal deterioration speed. Real families may experience lottery as abandonment. Real hospitals face legal and cultural constraints. Real transfer networks may dissolve many ties. The composite ledger cannot settle those issues. It can clarify one mechanism with checkable arithmetic. Published scholarship supplies the ethical frame [1][2][5][9]. The model supplies a transparent numerical example.\n\nSensitivity checks keep the model honest. If nearer patients arrived first in 60 episodes, shares would equalise. If they arrived first in 72 episodes, the share would be 60.0 percent. The excess would then be 12 beds. If they arrived first in 96 episodes, the share would be 80.0 percent. The excess would then be 36 beds. These alternatives are arithmetic, not predictions. They show how the conclusion scales with arrival bias. A small bias still needs justification. A large bias becomes a structural pattern. Auditors in real hospitals could adapt the same table. They would replace invented counts with governed local data. Privacy review would precede any such use. Small groups would need suppression rules. The teaching model avoids those risks by inventing every count."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger shows a strong geography effect. Nearer patients receive 84 of 120 beds under first-come order. Farther patients receive only 36 beds. The gap is 48 beds between groups. The nearer share exceeds the farther share by 40 percentage points. That result follows directly from arrival counts. No clinical difference explains it. Prognosis was equal by construction. The clock converted location into priority.\n\nA lottery changes the expected distribution. Each origin group expects 60 beds. The nearer group loses its 24-bed excess. The farther group gains 24 expected beds. Total beds remain 120. Expected clinical benefit remains unchanged. The reform is therefore redistributive, not expansionary. It does not create capacity. It changes who bears scarcity. That honesty matters for public communication.\n\nSmall arrival gaps sharpen the objection. Forty-two episodes differ by fifteen minutes or less. In those cases, first-come order magnifies tiny contingencies. A delayed elevator can decide the bed. A red light can decide the bed. A faster referral form can decide the bed. None of those events tracks moral claim. Broome's equal-chance argument applies with special force [9]. Equal claims should not be separated by noise.\n\nLarger gaps require more care. Thirty episodes differ by more than sixty minutes. The earlier patient may have waited in distress. Staff may have formed a relationship with that family. Persad and colleagues note that first-come order protects such relationships [1]. Yet waiting time is not automatically desert. It may reflect earlier access rather than greater need. The ethical question remains what waiting represents. If waiting caused clinical deterioration, prognosis should capture it. If prognosis remains equal, waiting alone is weaker.\n\nThe delay coding exposes that weakness. Transport distance dominates 39 episodes. Referral paperwork dominates 27 episodes. Ambulance availability dominates 24 episodes. Together, those system factors account for 90 episodes. That is 75.0 percent of the ledger. Family recognition accounts for 18 episodes. Traffic or weather accounts for 12 episodes. Most arrival advantage is therefore institutional or geographic. It is not a patient virtue. Rewarding it would confuse system position with moral priority.\n\nWhite and Lo warn that triage can compound inequity [5]. The ledger illustrates one compounding pathway. Farther patients already face longer journeys. First-come order then penalises the same distance again. The penalty appears neutral because timestamps look objective. Objectivity of measurement is not fairness of criterion. A scale can measure an irrelevant difference precisely. Ethical audit must ask whether the difference should count.\n\nEmanuel and colleagues reject first-come allocation for similar reasons [2]. Their argument concerns pandemic scarcity. The present case is narrower and non-pandemic. The mechanism nevertheless travels. Proximity and early presentation remain accidental advantages. Random allocation among similar prognoses blocks them. The narrower case also avoids emergency exceptionalism. Fairness should not begin only during declared crises. Ordinary scarcity also needs defensible rules.\n\nStone's sanitising effect explains the institutional benefit [10]. The lottery blocks distance, connections and referral speed. It also blocks bedside favouritism. It prevents staff from ranking social worth informally. Those exclusions protect equal status. The cost is exclusion of some contextual knowledge. A clinician might know that one family cannot travel again. Such knowledge may matter for discharge planning. It should not silently override equal priority. If it matters, policy must name and justify it.\n\nElster's indeterminacy argument addresses decision paralysis [11]. Committees cannot deliberate forever beside an empty bed. Delay itself harms both patients. A pre-authorised lottery gives a timely procedure. It acknowledges that reasons have run out. It avoids inventing a spurious clinical difference. That candour can protect professional integrity. Staff need not pretend that seven minutes revealed desert.\n\nAge remains the strongest alternative tie-breaker. White and Lo defend life-cycle priority after scores [3]. A younger patient has had less opportunity to live. That reason is morally intelligible. It is also publicly contestable. Some citizens may reject age ranking. Others may accept it as fair innings. The present audit does not refute that position. It shows that arrival is weaker than either age or lottery. Age at least names a value. Arrival often names only logistics.\n\nA hybrid system could combine principles. Prognosis bands would rank material differences first. Age could break some ties if publicly authorised. Lottery could break remaining ties within age bands. That structure would reduce pure randomness. It would also multiply boundary disputes. Each added criterion needs justification and audit. Simplicity has ethical value during crisis. Antommaria and colleagues show that real policies combine criteria [8]. Combination alone does not guarantee coherence.\n\nFamily experience deserves serious attention. A lottery may sound like gambling with life. The phrase itself can wound. Staff should avoid casino language. They should explain equal priority and equal chance. They should state that both patients remain under care. They should describe transfer and reassessment efforts. Daniels requires reasons that affected people can examine [12]. A hidden draw would violate that requirement. A witnessed and recorded draw can meet it.\n\nClinician moral distress also matters. Bedside teams advocate for their own patients. Allocation by the same team creates conflict. Truog and colleagues support separating triage decisions [4]. A triage officer can apply the protocol. The lottery further separates outcome from personal choice. That separation may reduce blame. It must not reduce responsibility for eligibility. Someone remains accountable for the screen and safeguards.\n\nThe remedy bundle totals 456 abstract units. Witnessed draws contribute 120 units. Family notifications contribute 240 units. Eligibility audits contribute 60 units. Transport reviews contribute 36 units. The average burden is 3.8 units per episode. That burden is modest beside the stakes. It still requires staffing and training. A hospital cannot improvise fairness at 03:40. Protocol, scripts and audit forms must exist beforehand.\n\nTransport reviews have a second purpose. They identify delays that policy can reduce. Referral paperwork caused 27 main-factor delays. Ambulance availability caused 24 main-factor delays. Those counts are invented, but the audit logic is real. A lottery should not excuse system repair. Equal chances at the bedside complement transport reform. Fair allocation and capacity improvement are allies. Neither should be used to postpone the other.\n\nReassessment protects against stale equality. Physiology can change during the draw. A patient may deteriorate or improve materially. Maves and colleagues stress repeated evaluation [6]. The protocol should define a short validity window. If reassessment separates prognosis, the tie ends. If both remain equal, the draw proceeds. The patient not selected needs scheduled review. A later bed should trigger a new comparison. Losing one draw must not create permanent disadvantage.\n\nThat last point requires memory across episodes. Suppose the farther patient loses a draw. A second bed opens two hours later. Another equal patient has just arrived. Should the earlier loser receive priority? Pure lottery would draw again. Cumulative fairness might favour the previous loser. Waiting time then re-enters as a secondary claim. The difference is that waiting followed an equal-chance loss. It no longer merely tracks geography. A policy could grant priority after one loss. That rule would need explicit public justification.\n\nBroome's proportional fairness could inform that design [9]. Claims may strengthen after repeated disappointment. Equal chance in each isolated draw may still produce unequal sequences. Institutions should audit cumulative outcomes by origin. They should not manipulate individual draws secretly. A declared compensatory rule is preferable. Transparency preserves trust while addressing sequence fairness.\n\nLegal risk cannot be ignored. Rules vary across jurisdictions and institutions. A lottery may conflict with existing admission duties. It may also protect against discrimination claims. This article offers ethical analysis, not legal advice. Hospitals need counsel and ethics review. Public engagement should precede implementation. Antommaria and colleagues show how policy values vary across hospitals [8]. Legitimacy grows when citizens help choose tie-breakers.\n\nThe composite model has clear limits. It assumes one nearer and one farther patient. Real pairs may share the same origin. It assumes equal prognosis bands are reliable. Real scores may encode disability or racial bias. White and Lo identify that danger in triage design [5]. A lottery among biased bands would launder earlier injustice. Eligibility audit must therefore examine score construction. Fair tie-breaking is necessary but insufficient.\n\nIt also assumes no transfer option. Regional coordination might find another bed. Maves and colleagues place triage inside regional systems [6]. A local draw should occur only after transfer search. Otherwise, fairness theatre could hide unused capacity. The ethical unit is the network, not one doorway. Arrival at one hospital should not trap a patient. Systems owe patients coordinated search before rationing.\n\nThe result is nevertheless robust within its assumptions. When claims are equal, arrival order needs justification. The ledger shows arrival tracking geography and systems. A lottery removes that tracking in expectation. It gives each equal claimant an equal chance. It can be governed transparently. It can coexist with prognosis, reassessment and transfer. Those features make it the better tie-breaker here."
+    },
+    {
+      "title": "Conclusion",
+      "text": "One bed cannot serve two patients. Scarcity forces a loss. Justice governs how that loss is assigned. Equal prognosis creates equal claims. Arrival time does not automatically strengthen a claim. In the composite ledger, it mainly tracks distance and systems. Nearer patients receive 70.0 percent of beds. Farther patients receive 30.0 percent. A fair lottery expects 50.0 percent for each group. The difference is the audit's central finding.\n\nThe recommendation is bounded. Use prognosis to identify material differences. Use reassessment to detect change. Search regionally for another bed. Only then break a genuine tie by lottery. Record eligibility before the draw. Witness and timestamp the result. Explain equal chance honestly to families. Continue active care for the patient not selected. Audit cumulative outcomes for hidden bias [5][12].\n\nThis procedure respects equal moral status. It follows Broome's defence of equal chances [9]. It uses Stone's sanitising effect against bad reasons [10]. It answers Elster's problem of indeterminacy [11]. It also meets Daniels's demand for accountable reasons [12]. Randomness is not the absence of ethics. Properly governed, it is an ethical instrument.\n\nThe clock still matters clinically. Minutes matter for antibiotics, ventilation and resuscitation. They matter for reassessment and transfer. They should not become moral rank without argument. A patient who arrives later may live farther away. That patient may depend on a slower referral chain. Neither fact makes the patient's life worth less. Equal claims deserve equal chances. When reasons run out, fairness should draw lots.\n\nA hospital adopting this rule should pilot it carefully. Ethics review should approve the tie band first. Clinicians should validate score error locally. Lawyers should check admission duties. Community representatives should review family scripts. Staff should rehearse the draw before crisis. The first audits should examine eligibility, not only outcomes. Origin, language and disability should be monitored lawfully. Any pattern of exclusion should trigger revision. Daniels's accountability standard requires that openness [12]. White and Lo likewise demand attention to structural inequity [5]. A lottery that cannot be audited should not be trusted.\n\nStudents can use the case without specialist training. They can debate whether age should outrank chance. They can ask whether waiting creates a claim. They can examine Ubuntu, filial piety and habit. They can recompute the 70.0 and 30.0 percent shares. They can propose a different tie band. Each exercise joins calculation with moral judgement. That union fits the foundations of ethics. Numbers do not replace values. Values do not excuse unchecked numbers. The bed, the clock and the draw make both visible.\n\nThe final judgement remains modest. Lotteries should not govern unequal prognosis. They should not replace transfer, treatment or capacity planning. They should govern only certified equality. Within that boundary, they protect patients from accidental advantage. They also protect clinicians from inventing differences. They protect families from hidden privilege. They protect institutions from a rule they cannot defend. Equal prognosis deserves equal chance. That sentence is the article's contribution. It extends allocation ethics to the last administrative minute. It offers a new framework for that minute. The framework is simple enough to audit. It is also strict enough to matter."
+    }
+  ],
+  "slug": "icu-one-bed-equal-prognosis-lottery-arrival-time-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Composite tie ledger: arrival order and origin in 120 invented episodes.",
+      "rows": [
+        [
+          "Measure",
+          "Count",
+          "Share",
+          "Judgement"
+        ],
+        [
+          "Identical prognosis scores",
+          "74",
+          "61.7%",
+          "Exact tie"
+        ],
+        [
+          "One-point score gap in error band",
+          "46",
+          "38.3%",
+          "Tie by declared band"
+        ],
+        [
+          "Arrival gap up to 15 minutes",
+          "42",
+          "35.0%",
+          "Noise can decide"
+        ],
+        [
+          "Arrival gap 16 to 60 minutes",
+          "48",
+          "40.0%",
+          "Logistics can decide"
+        ],
+        [
+          "Arrival gap above 60 minutes",
+          "30",
+          "25.0%",
+          "Waiting needs justification"
+        ],
+        [
+          "Nearer patient arrives first",
+          "84",
+          "70.0%",
+          "Geography advantage"
+        ],
+        [
+          "Farther patient arrives first",
+          "36",
+          "30.0%",
+          "Geography penalty"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real patient, doctor, hospital, ambulance service, or admission record is described."
+    },
+    {
+      "caption": "First-come outcome, lottery expectation, and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Nearer beds, first-come",
+          "84 of 120",
+          "70.0%",
+          "Excess over equality"
+        ],
+        [
+          "Farther beds, first-come",
+          "36 of 120",
+          "30.0%",
+          "Penalty for distance"
+        ],
+        [
+          "Expected beds, fair lottery",
+          "120 x 0.5",
+          "60 each",
+          "Equal chance"
+        ],
+        [
+          "Nearer excess",
+          "84 - 60",
+          "24 beds",
+          "Removed in expectation"
+        ],
+        [
+          "Advantage ratio",
+          "84 / 36",
+          "2.33",
+          "Near over far"
+        ],
+        [
+          "Remedy bundle total",
+          "120 + 240 + 60 + 36",
+          "456 units",
+          "3.8 per episode"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real patient, doctor, hospital, ambulance service, or admission record is described."
+    }
+  ],
+  "title": "Equal Prognosis, Unequal Arrival: One ICU Bed, a Fair Lottery, and the Audit of First-Come Priority"
+}
