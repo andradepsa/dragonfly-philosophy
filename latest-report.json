@@ -1,12 +1,109 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "cause-effect-explanation-laws-mechanisms-and-evidence",
+      "title": "Cause and effect: explanation, laws, mechanisms and evidence in inquiry",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:06:00Z",
+      "published_long": "21 December 2026, 13:06 UTC (GMT)",
+      "abstract": "The objective of this article is to clarify how cause and effect should be judged when explanation, laws, mechanisms and evidence point in different directions. The approach is conceptual analysis joined to methodological comparison across medicine, social policy, climate attribution, education and everyday reasoning. The findings show that strong causal claims combine four supports: a specified contrast between alternatives, difference-making evidence, a traced mechanism and explicit scope conditions. Regularity alone confuses prediction with production, mechanism alone invites storytelling, and laws alone ignore the contexts in which capacities manifest. A simple diagnostic score is proposed to locate weak components and guide further study. The conclusion is that causation is a disciplined relation between alternatives, evidence and process, and that naming gaps improves both science and public decisions. This contribution offers a new framework that teachers, clinicians, policy makers and readers can apply without specialized software. It also shows why expert disagreement becomes productive once the weak component of a claim is located precisely. Readers gain five diagnostic questions for testing promises about interventions before acting on them in practice.",
+      "keywords": [
+        "causation",
+        "explanation",
+        "mechanisms",
+        "counterfactuals",
+        "evidence"
+      ],
+      "code": "9LRSxwJyHkjg",
+      "republished": true
+    },
+    {
+      "slug": "hume-induction-flood-forecast-philosophy-review",
+      "title": "Will the river rise again: Hume, induction, and trust in flood forecasts",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:00:00Z",
+      "published_long": "21 December 2026, 16:00 UTC (GMT)",
+      "abstract": "This review aims to analyse the river that may rise again, focusing on induction, Hume, prediction, and flood forecast. At the centre stands a moment with the resident deciding whether to evacuate and the hydrologist issuing the forecast, raising issues of life safety beneath uncertainty and confidence in warnings. The leading problem asks how inductive inference can justify costly action whenever no deductive guarantee connects previous floods to the next one. A structured survey of philosophical analyses of induction and hydrological forecast verification provides the approach. Competing readings are weighed, demanding instances probe every claim, and expenses are followed to those who carry them. The main finding is that induction is rationally indispensable and practically justified by convergent evidence, whilst remaining fallible and revisable. Design, funding, and representation shape results, helping the mayor ordering road closures defend equitable insurance pricing or leaving the insurer pricing flood hazard exposed. The review therefore sets aside both sweeping approval and sweeping condemnation, supporting a provisional position responsive to adaptation to climate change. In conclusion, the river that may rise again should be organised so that life safety beneath uncertainty is defended without giving up confidence in warnings, and this contribution expands debate on induction by linking problem of induction with false alarm and precaution.",
+      "keywords": [
+        "induction",
+        "Hume",
+        "prediction",
+        "flood forecast",
+        "evidence",
+        "uncertainty"
+      ],
+      "code": "ALCUbi27L9zV",
+      "republished": true
+    },
+    {
+      "slug": "neighbourhood-mutual-aid-rebuilding-neighbour-house-philosophy-review",
+      "title": "Neighbours Rebuilding a House Through Mutual Aid and Care",
+      "discipline": "Philosophy",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:07:00Z",
+      "published_long": "21 December 2026, 13:07 UTC (GMT)",
+      "abstract": "The objective of this theoretical article is to examine a neighbourhood mutual-aid effort that rebuilds a neighbour's house after a fire without waiting for public authorities. Its approach combines the anthropology of the gift, social-network research, ethics of care, and theories of common-pool governance. The analysis shows that shared labour can restore shelter, dignity, and belonging faster than distant procedures, while also creating obligations that may burden the poorest helpers. Evidence from Brazilian studies of reciprocity indicates that help outside markets depends on trust, tie strength, and the cost of giving. The article proposes conditions under which mutual aid remains liberating rather than exploitative: voluntary participation, transparent decisions, shared risk, and public responsibility that is not abandoned. Therefore, its conclusion is that rebuilding together is an ethical practice of recognition, not a substitute for rights. This contribution reframes solidarity as organised care with justice safeguards. It speaks to communities, educators, and public officials who must act quickly without turning emergency generosity into a permanent substitute for justice.",
+      "keywords": [
+        "mutual aid",
+        "reciprocity",
+        "ethics of care",
+        "solidarity",
+        "neighbourhood",
+        "gift"
+      ],
+      "code": "PWKicHNm4Jj6",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "midgley-prioritarianism-in-plural-societies.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'nagarjuna-social-epistemology-through-work-and-labour' title 'Nagarjuna on Social Epistemology Through Work and Labour: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'bennett-aesthetic-judgment-at-life-transitions' title 'Bennett on Aesthetic Judgment At Life Transitions: Concepts, Cases and Consequences' (title word overlap 43%/25%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'gadamer-secular-ethics-across-class-divisions' title 'Gadamer on Secular Ethics Across Class Divisions: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: midgley-prioritarianism-in-plural-societies | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'nagarjuna-social-epistemology-through-work-and-labour' title 'Nagarjuna on Social Epistemology Through Work and Labour: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. theme already published or too similar to published 'bennett-aesthetic-judgment-at-life-transitions' title 'Bennett on Aesthetic Judgment At Life Transitions: Concepts, Cases and Consequences' (title word overlap 43%/25%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n5. theme already published or too similar to published 'gadamer-secular-ethics-across-class-divisions' title 'Gadamer on Secular Ethics Across Class Divisions: Concepts, Cases and Consequences' (title word overlap 43%/23%, must be under 40%; shared words: ['cases', 'concepts', 'consequences']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "povinelli-persistence-through-time-at-the-social-margins.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 0, synonym/acronym 3, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'dilthey-moral-testimony-through-family-routines' title 'Dilthey on Moral Testimony Through Family Routines: Mechanisms, Meanings and Outcomes' (title word overlap 44%/29%, must be under 40%; shared words: ['meanings', 'mechanisms', 'outcomes', 'through']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: povinelli-persistence-through-time-at-the-social-margins | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 0, synonym/acronym 3, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'dilthey-moral-testimony-through-family-routines' title 'Dilthey on Moral Testimony Through Family Routines: Mechanisms, Meanings and Outcomes' (title word overlap 44%/29%, must be under 40%; shared words: ['meanings', 'mechanisms', 'outcomes', 'through']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "watsuji-sublime-landscapes-at-life-transitions.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: watsuji-sublime-landscapes-at-life-transitions | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 285852,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-9LRSxwJyHkjg",
+    "Dragonfly-ALCUbi27L9zV",
+    "Dragonfly-PWKicHNm4Jj6"
+  ]
 }
