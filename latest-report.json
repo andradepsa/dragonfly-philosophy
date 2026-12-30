@@ -1,83 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "camus-sisyphus-repetitive-work-philosophy-review",
-      "title": "Sisyphus at the conveyor of days: Camus, absurdity, and repetitive work",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:00:00Z",
-      "published_long": "21 December 2026, 16:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Sisyphus at the conveyor of days through Camus, absurd, Sisyphus, and repetitive work. It begins from a commonplace episode concerning the night shift parcel worker and the manager setting the pace, where dignity in repetitive work and inner freedom below constraint come into opposition. The leading problem asks whether Camus absurd revolt dignifies repetitive work or excuses the circumstances that render it degrading. A methodical integration of Camus and existential philosophy and sociology of repetitive and platform work provides the approach. Competing interpretations are weighed, doubts are examined against contrary cases, and organisational setups are traced to the people who shoulder their costs. The main finding is that absurd revolt can sustain inner freedom, but it must not displace collective demands for humane work. Results vary with organisational design and resources; contestability for the union organiser on the floor underpins collective reform of circumstances, whilst obstructed challenge alters pressures toward the reader meeting Sisyphus. Neither wholesale praise nor wholesale fault endures scrutiny; a qualified stance centred on significance without consolation is defended alternatively. In conclusion, Sisyphus at the conveyor of days ought to be regulated so that dignity in repetitive work is protected without sacrificing inner freedom below constraint, and this contribution broadens debate on Camus by joining the absurd with dignity of labour and consolation.",
-      "keywords": [
-        "Camus",
-        "absurd",
-        "Sisyphus",
-        "repetitive work",
-        "meaning",
-        "revolt"
-      ],
-      "code": "42DH5wXZpWH9",
-      "republished": true
-    },
-    {
-      "slug": "phenomenal-conservatism-appearances",
-      "title": "Phenomenal Conservatism: Appearances as Prima Facie Justification",
-      "discipline": "Philosophy",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:02:00Z",
-      "published_long": "21 December 2026, 16:02 UTC (GMT)",
-      "abstract": "The objective of this article is to examine phenomenal conservatism through phenomenal conservatism, seemings, and appearances. The problem is that things seeming a certain way can justify believing they are so, which strains ordinary standards of responsibility. The method is a structured analysis comparing seeming with believing across contrasting cases. Cases include a stick looking bent in clear water and a moral intuition that cruelty for fun is wrong. The analysis tests rival criteria against seemings, defeaters, and basing, varying stakes, evidence quality, independence, and reversibility. The result shows that one-sided criteria misclassify both cases, while the combined criterion discriminates better. Evidence from the objection that seemings are too cheap to confer justification is answered by showing that defeasible justification from appearances explains starting points. Findings also indicate that justification and defeaters must be weighed together in perception, intuition, and memory. The conclusion is that responsible practice states criteria, decides proportionately, and remains open to correction. Therefore, the article contributes a novel framework for phenomenal conservatism that practitioners can audit and revise. Its limits are explicit, since cognitive penetration can manufacture seemings, and future work should test the framework in further domains.",
-      "keywords": [
-        "phenomenal conservatism",
-        "seemings",
-        "appearances",
-        "justification",
-        "defeaters"
-      ],
-      "code": "Jl6CO5mtVZz5",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "canguilhem-hope-and-despair-through-everyday-practice.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'james-standpoint-theory-in-educational-settings' title 'James on Standpoint Theory In Educational Settings: Theory, Practice and Everyday Life' (title word overlap 50%/33%, must be under 40%; shared words: ['everyday', 'life', 'practice', 'theory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: canguilhem-hope-and-despair-through-everyday-practice | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'james-standpoint-theory-in-educational-settings' title 'James on Standpoint Theory In Educational Settings: Theory, Practice and Everyday Life' (title word overlap 50%/33%, must be under 40%; shared words: ['everyday', 'life', 'practice', 'theory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "strong-objectivity-standpoint-methodology.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0x98 in position 23603: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: strong-objectivity-standpoint-methodology | discipline: Philosophy | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0x98 in position 23603: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "talisse-truth-under-policy-reform.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 50%/31%, must be under 40%; shared words: ['cases', 'concepts', 'consequences', 'under']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: talisse-truth-under-policy-reform | discipline: Philosophy | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'badiou-philosophy-of-history-under-conditions-of-scarcity' title 'Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences' (title word overlap 50%/31%, must be under 40%; shared words: ['cases', 'concepts', 'consequences', 'under']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 237718,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-42DH5wXZpWH9",
-    "Dragonfly-Jl6CO5mtVZz5"
-  ]
+  "code_check": []
 }
