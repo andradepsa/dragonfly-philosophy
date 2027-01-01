@@ -1,0 +1,277 @@
+{
+  "abstract": "Removing the words 'good appearance' from a job advertisement does not remove appearance from the hiring decision if the application portal then demands a photograph before anyone reads a qualification. The objective of this article is to specify when an early photograph can be justified in recruitment and when a formally neutral upload field quietly restores the coded exclusion that the cleaned advertisement claims to have abandoned. The method is a theoretical audit of a declared composite register of 120 invented vacancy-application flows, scored against seven conditions covering coded wording, the timing of the photograph, an equal no-photo route, a stated job-relevant purpose, restricted viewing, deletion for rejected candidates, and a usable challenge with independent review. The result is that only 9 of the 120 flows meet all seven conditions, although 94 describe themselves as inclusive, merit-based, or open to everyone. This article makes an original contribution by treating sequence, rather than wording alone, as the moral object: who is seen, at what stage, by whom, and for how long. It offers a new framework that separates a photograph used for identification after selection from a photograph allowed to sort people before their skills are considered. The conclusion is that a mandatory early image without delay, containment, deletion, and review is not administrative decoration; it is the old appearance test returning through the form.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS502",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the vacancy-application flows, register and numbers form a declared composite teaching construction, and no real person, employer, platform or municipality is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Fully justified share: 9 / 120 = 0.075",
+    "Assertion-to-warrant gap: 94 - 9 = 85 flows",
+    "Missing conditions total: 32 + 86 + 79 + 91 + 82 + 94 + 98 = 562 units",
+    "Missing conditions per flow: 562 / 120 = 4.6833",
+    "Outcome check: 9 + 18 + 37 + 56 = 120 flows",
+    "Inclusive assertion share: 94 / 120 = 0.7833"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "good appearance",
+    "hiring discrimination",
+    "photograph upload",
+    "résumé screening",
+    "lookism",
+    "Brazil labour market"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:53:30Z",
+  "references": [
+    {
+      "authors": "Rezende, A. F., and Andrade, L. F. S.",
+      "database": "crossref",
+      "source": "Cadernos EBAPE.BR",
+      "source_site": "https://doi.org/10.1590/1679-395120220036",
+      "title": "Racism, sexism, and remnants of slavery in job advertisements",
+      "url": "https://doi.org/10.1590/1679-395120220036",
+      "year": 2023
+    },
+    {
+      "authors": "Paim, A. S., and Pereira, M. E.",
+      "database": "crossref",
+      "source": "Organizações & Sociedade",
+      "source_site": "https://doi.org/10.1590/1984-9250876",
+      "title": "Judging good appearance in personnel selection",
+      "url": "https://doi.org/10.1590/1984-9250876",
+      "year": 2018
+    },
+    {
+      "authors": "Mason, A., and Minerva, F.",
+      "database": "crossref",
+      "source": "Political Studies",
+      "source_site": "https://doi.org/10.1177/0032321720966480",
+      "title": "Should the Equality Act 2010 be extended to prohibit appearance discrimination?",
+      "url": "https://doi.org/10.1177/0032321720966480",
+      "year": 2022
+    },
+    {
+      "authors": "Minerva, F.",
+      "database": "crossref",
+      "source": "Bioethics",
+      "source_site": "https://doi.org/10.1111/bioe.12327",
+      "title": "The invisible discrimination before our eyes: a bioethical analysis",
+      "url": "https://doi.org/10.1111/bioe.12327",
+      "year": 2017
+    },
+    {
+      "authors": "Ruffle, B. J., and Shtudiner, Z.",
+      "database": "crossref",
+      "source": "Management Science",
+      "source_site": "https://doi.org/10.1287/mnsc.2014.1927",
+      "title": "Are good-looking people more employable?",
+      "url": "https://doi.org/10.1287/mnsc.2014.1927",
+      "year": 2015
+    },
+    {
+      "authors": "Rich, J.",
+      "database": "crossref",
+      "source": "International Journal of Manpower",
+      "source_site": "https://doi.org/10.1108/IJM-09-2017-0242",
+      "title": "Do photos help or hinder field experiments of discrimination?",
+      "url": "https://doi.org/10.1108/IJM-09-2017-0242",
+      "year": 2018
+    },
+    {
+      "authors": "Fernández-Reino, M., and Rovira, M.",
+      "database": "crossref",
+      "source": "Oxford Review of Economic Policy",
+      "source_site": "https://doi.org/10.1093/oxrep/grae032",
+      "title": "Do ethnic minorities have incentives to omit photographs from résumés? Experimental evidence from Germany and the Netherlands",
+      "url": "https://doi.org/10.1093/oxrep/grae032",
+      "year": 2024
+    },
+    {
+      "authors": "Kang, S. K., DeCelles, K. A., Tilcsik, A., and Jun, S.",
+      "database": "crossref",
+      "source": "Administrative Science Quarterly",
+      "source_site": "https://doi.org/10.1177/0001839216639577",
+      "title": "Whitened résumés: race and self-presentation in the labor market",
+      "url": "https://doi.org/10.1177/0001839216639577",
+      "year": 2016
+    },
+    {
+      "authors": "Bertrand, M., and Mullainathan, S.",
+      "database": "crossref",
+      "source": "American Economic Review",
+      "source_site": "https://doi.org/10.1257/0002828042002561",
+      "title": "Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination",
+      "url": "https://doi.org/10.1257/0002828042002561",
+      "year": 2004
+    },
+    {
+      "authors": "Quillian, L., Pager, D., Hexel, O., and Midtbøen, A. H.",
+      "database": "crossref",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://doi.org/10.1073/pnas.1706255114",
+      "title": "Meta-analysis of field experiments shows no change in racial discrimination in hiring over time",
+      "url": "https://doi.org/10.1073/pnas.1706255114",
+      "year": 2017
+    },
+    {
+      "authors": "Behaghel, L., Crépon, B., and Le Barbanchon, T.",
+      "database": "crossref",
+      "source": "American Economic Journal: Applied Economics",
+      "source_site": "https://doi.org/10.1257/app.20140185",
+      "title": "Unintended effects of anonymous résumés",
+      "url": "https://doi.org/10.1257/app.20140185",
+      "year": 2015
+    },
+    {
+      "authors": "Gerard, F., Lagos, L., Severnini, E., and Card, D.",
+      "database": "crossref",
+      "source": "American Economic Review",
+      "source_site": "https://doi.org/10.1257/aer.20181596",
+      "title": "Assortative matching or exclusionary hiring? The impact of employment and pay policies on racial wage differences in Brazil",
+      "url": "https://doi.org/10.1257/aer.20181596",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine two candidates opening the same vacancy page on their phones at a bus stop. The scene is invented for this article, and no real employer, platform, candidate, or municipality is described. The advertisement has been carefully cleaned. It does not ask for 'good appearance', the Brazilian expression boa aparência whose history in job advertisements is inseparable from racial and gendered expectations about who looks employable [1][2]. It promises a merit-based process, lists three practical skills, and invites everyone qualified to apply. Then the form reaches its fourth field. Before the candidate can describe experience, attach a certificate, or answer a work-sample question, the portal requires a recent photograph, front-facing, well lit, without sunglasses, and it refuses to advance until the upload succeeds. Nothing in the wording says that skin colour, hair, age, disability, religious dress, weight, or facial difference will count. Everything in the sequence gives those features the first opportunity to count.\n\nThat gap between cleaned language and unchanged sequence is the problem examined here. Brazilian research on job advertisements shows that expressions such as 'good looks' and 'good hygiene' can operate as euphemisms that perpetuate an ideal of the white worker, particularly where domestic and customer-facing work is concerned [1]. A personnel-selection study in Brazil likewise found that judgements of good appearance were entangled with a preference for white candidates and for fairer complexion, even when hygiene was named as the respectable reason [2]. Those findings concern words and judgements. The present question begins after the words have been removed. If the phrase disappears from the advertisement but a compulsory photograph moves to the front of the application, has exclusion been reduced, merely relocated, or made harder to name and therefore harder to challenge?\n\nThe question matters because a photograph is not a single piece of information. It is a bundle delivered at once. A name may signal ethnicity, and a curriculum vitae may signal neighbourhood, school, age, or gaps in employment, but a face presents several socially read characteristics simultaneously and invites an immediate judgement of familiarity, attractiveness, respectability, and fit. Field experiments have repeatedly shown that small cues at the callback stage can change who is invited to continue, even when qualifications are held constant [1][2]. Photograph experiments make the point more directly: attaching pictures to otherwise comparable curricula vitae altered employer callbacks, and the direction of the effect depended on gender and perceived attractiveness rather than on any stated occupational requirement [1]. A review of discrimination field experiments warns that photographs convey more than the characteristic a researcher intends to test, because a face carries attractiveness, phenotype, religion, age, and expression together [2]. An employer who asks for that bundle before assessing skill therefore cannot credibly claim that only identity, neatness, or professionalism has been requested.\n\nA defender of the upload field usually offers three replies. The first is identification: the photograph will later help security staff recognise the person who arrives for an interview. The second is presentation: customer-facing work requires someone who looks right for the brand. The third is choice: candidates who dislike the field can apply elsewhere, and in some portals the photograph is described as optional. Each reply contains a fragment of a possible justification, and each becomes weaker when timing is examined. Identification is needed, if at all, after a shortlist exists, not before a skill has been read. Presentation may justify a uniform, a hygiene rule, or a safety requirement, but it does not follow that a selector may sort faces in advance according to an unspoken ideal. Choice is not equal when the optional photograph raises a completeness score, when profiles without images sink in a ranking, or when every comparable vacancy uses the same compulsory field. The philosophical issue is therefore not whether a face may ever be seen during hiring. Interviews eventually make faces visible. The issue is whether an institution may demand visual exposure at the point where the candidate has the least power, the selector has the least job-relevant information, and the rejected person receives the least explanation.\n\nThis article audits that narrower question. It asks what would have to be true for an early photograph to be justified, and tests a declared composite register of 120 invented vacancy-application flows against seven conditions. The register is a teaching construction, not a survey of Brazilian employers, and its numbers are not prevalence estimates. Its purpose is diagnostic: to separate removal of coded wording, timing of visual exposure, containment of the image, and possibility of contesting the outcome.\n\nThe original contribution is to treat sequence as a moral and institutional fact in its own right. Discrimination is often analysed as a property of a decision, a motive, or a rule. Those analyses remain necessary, but a hiring platform also discriminates through order: what is requested first, what can be skipped without penalty, what is visible on the selector's first screen, what is retained after rejection, and what record survives for review. A new framework built around sequence can explain why two employers using identical inclusive language may not be running equally just processes. One reads a work sample, shortlists on stated criteria, and only then asks the shortlisted candidate for an identification image that is deleted if the candidacy ends. The other requires a portrait before the work sample and leaves it in a searchable pool for future vacancies. The difference is not cosmetic. It determines whether appearance is allowed to act as a gatekeeper to evidence of ability.\n\nThree research questions organise the argument. First, which conditions must hold before a photograph requested during application can be justified rather than merely explained? Second, how often do those conditions coincide in the composite register, and how large is the gap between that coincidence and the register's inclusive self-description? Third, what redesign follows if the photograph is treated as sensitive sorting information instead of as a routine attachment? The answers are developed through the literature on coded advertisements, lookism, correspondence audits, résumé whitening, and anonymous recruitment [1][2]. The conclusion will be restrictive but not absolutist. A photograph can have a legitimate place after selection for identification, access, or a genuinely appearance-specific performance role that is openly justified. What cannot be justified is the routine demand for a face before skill, defended by neutral language, while the image remains visible, reusable, and practically unchallengeable."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Four literatures frame the audit: Brazilian studies of coded job advertisements, philosophical work on lookism, experimental evidence on hiring cues, and research on anonymised recruitment. The Brazilian work prevents 'good appearance' from sounding like harmless neatness [1][2]. Philosophy prevents the search for a racist motive from becoming the whole test [3][4]. Experiments show that small cues at the first screen can redirect opportunity. Anonymity research warns that removing cues is not automatically fairness.\n\nRezende and her co-author analysed 285 job advertisements and black employability initiatives and argued that 'good looks' and 'good hygiene' can mask racism and sexism in recruitment, preserving an ideal of the white worker while presenting exclusion as a neutral standard of presentation [1]. The importance of that finding for the present audit is not that every later photograph is secretly the same advertisement. It is that respectability language has a known capacity to carry racial meaning without naming race. Once that capacity is recognised, an institution cannot settle the matter by pointing to the absence of a prohibited phrase. It must show that the replacement procedure does not give the same judgement an earlier and less visible place to operate. Paim and Pereira add a complementary warning from personnel selection: participants showed a preference for white candidates and a tendency to choose fairer complexion, while hygiene emerged as the acceptable vocabulary through which appearance could be discussed [2]. A form that asks for a bright, front-facing portrait and then lets a selector reject without reasons recreates the conditions for that vocabulary to do its work silently.\n\nPhilosophical work on lookism explains why the wrong does not depend on proving hatred. Mason and Minerva argue that appearance discrimination in employment can be systematic and consequential, and that it conflicts with a meritocratic principle when qualifications are discounted because of a characteristic irrelevant to doing the job competently or well [3]. Minerva describes lookism as an invisible discrimination before our eyes, affecting professional and personal life while receiving less moral and legal attention than more familiar forms of unequal treatment [4]. Those arguments matter here because a photograph does not merely reveal one irrelevant trait. It makes a cluster of traits available for a global impression of suitability. The candidate is not rejected for a stated reason that can be answered, such as lacking a licence or failing a task. The candidate disappears after being seen. Where the trait is race, religion, disability, or sex, the case also falls under familiar anti-discrimination concerns. Where the trait is attractiveness, age presentation, hair texture, or facial difference, lookism names the additional wrong that a narrow list of protected characteristics may miss [3][4].\n\nPhotograph-specific evidence is more mixed in direction and therefore more instructive about design. Ruffle and Shtudiner sent paired curricula vitae to advertised openings, varying whether a picture was included and whether the pictured person was attractive or plain-looking; attractive men received significantly more callbacks than men without a picture and nearly double the callbacks of plain-looking men, while women without a picture did better than attractive or plain-looking women [5]. The lesson is not a universal beauty premium with a fixed sign. It is that the image changes the decision environment in ways unrelated to a declared skill criterion, and that omitting the image can itself become a signal when the local norm expects one. Rich's review of field experiments using photographs reaches a related methodological conclusion: a picture intended to signal one characteristic also conveys others, so responses may be driven by unintended features of the face [6]. For an employer, that bundle problem is an ethical problem. The organisation cannot specify which part of the face the selector used, and the candidate cannot know which part to contest.\n\nResearch on omitting photographs shows why individual choice is an inadequate remedy. Fernández-Reino and Rovira studied ethnic-minority jobseekers in Germany and the Netherlands and found that incentives to omit a résumé photograph depended on national norms, phenotype, gender, and religious attire; in some settings a picture helped, in others it exposed the candidate to a penalty, and blind recruitment was therefore not a simple universal instruction to hide [7]. Kang and colleagues similarly showed that racial-minority applicants engage in résumé whitening by concealing or downplaying racial cues, and that whitened résumés could receive substantially more callbacks, including from employers presenting themselves as diversity-friendly [8]. These findings expose a burden that inclusive language can conceal. If safety requires the candidate to anticipate which part of herself will be penalised and to edit her self-presentation accordingly, the institution has transferred the cost of its own sorting environment to the person with least power. A compulsory upload removes even that costly strategy. An optional upload with a completeness penalty preserves the appearance of strategy while charging for it.\n\nExperimental hiring research gives that philosophical concern a mechanism. Bertrand and Mullainathan randomly assigned African-American-sounding and white-sounding names to fictitious résumés and found that white names received about fifty percent more callbacks for interviews [9]. A later meta-analysis of United States field experiments found that, since 1989, white applicants received on average thirty-six percent more callbacks than African Americans and twenty-four percent more than Latinos, with no clear decline in discrimination against African Americans over the period studied [10]. Those studies used names rather than portraits, so they do not measure the effect of a photograph directly. They establish the prior point that the first screen is not a neutral administrative moment. Small identity cues can redirect opportunity before a human being has demonstrated ability in an interview. It would be perverse to accept that lesson for names and then treat a compulsory face as though it were only a file-format requirement.\n\nAnonymous recruitment is the obvious institutional alternative, but the evidence requires care. Behaghel, Crépon, and Le Barbanchon evaluated a French programme in which firms received anonymous or name-bearing résumés and found unintended effects: participating firms became less likely to interview and hire minority candidates when résumés were anonymised [11]. That result does not vindicate early photographs. It shows that removing cues inside a voluntary programme, where participating firms and candidate pools may differ, can interact with prior information and expectations in unexpected ways. The correct inference is narrower and more demanding. Delaying identity cues must be joined to structured criteria, a sufficiently broad pool, monitoring by stage, and review of who disappears at each transition. Anonymity as a slogan is not enough, just as inclusion as a slogan is not enough. The audit conditions below therefore combine delayed exposure with equal routes, restricted access, deletion, and independent checking rather than treating blindness as a magical state.\n\nThe Brazilian labour-market context raises the stakes of that design choice. Gerard, Lagos, Severnini, and Card found that non-white workers in Brazil were less likely to be hired by high-wage firms, that this sorting explained about twenty percent of the racial wage gap for both genders, and that firm-specific pay premiums for non-white workers were compressed relative to white workers [12]. Their study does not examine application photographs, and it must not be stretched into a claim about any particular portal. It does show that access to better firms is already racially patterned before wages are set. A procedure that lets appearance act at the entrance to desirable vacancies therefore operates on unequal ground. Even a small additional filter at that gate can have cumulative significance because it affects not only whether a person works, but which tier of employer ever sees evidence of that person's ability [12].\n\nSeven warrant conditions follow. The advertisement and form must contain no coded appearance requirement. The photograph must not be required or visible before a skills-based shortlist, absent a specific openly justified exception. A no-photo route must be genuinely equal, without completeness or ranking penalties. Any later image needs a stated job-relevant purpose. Viewing must be restricted and logged. Rejected candidates' images must be deleted by a stated deadline. The candidate needs a usable challenge route, and the organisation must audit transitions by stage. These conditions are conjunctive for routine hiring: meeting six while failing timing still leaves appearance in front of skill, and delaying exposure while retaining every rejected face still creates a searchable visual pool."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite register containing 120 invented vacancy-application flows. A flow is the complete path from advertisement to the first rejection or shortlist decision. It includes the wording of the vacancy and the order of form fields. It also records whether a photograph is compulsory or optional, when selectors can see it, and what purpose is stated. Finally, it records who may view or download the image, how long rejected images are kept, and whether a candidate can challenge the outcome. The flows are composite teaching constructions assembled to vary those features in plausible combinations. They are not observations of named companies, not a sample from a job board, and not evidence about the frequency of any practice in Brazil. Every number in the results describes the register only. That limitation is deliberate: the article tests the coherence of justification under controlled variation before any empirical prevalence claim could responsibly be made.\n\nThe sample was constructed in four strata of thirty flows each. The first contains customer-facing retail, reception, hospitality, and domestic-service vacancies, where presentation language is most likely to be defended as brand fit [1][2]. The second contains office, logistics, health-support, and education-support roles, where identification is commonly invoked. The third contains technical, warehouse, maintenance, and back-office roles with no routine public contact. The fourth contains platform-mediated or agency vacancies, where a profile image may be reused across employers. Within each stratum, flows vary by whether the photograph is compulsory, optional with a penalty, optional without a penalty, sealed until shortlist, or requested only after an offer.\n\nEach flow was scored against the seven warrant conditions derived in the theoretical background. Condition one, clean wording, fails if the advertisement or form asks for good appearance, good hygiene as a personal trait, a youthful profile, or an equivalent coded phrase. Condition two, delayed exposure, fails if a photograph is required or visible to selectors before a skills-based shortlist. Condition three, equal no-photo route, fails if skipping the image lowers completeness, ranking, eligibility, or the candidate's chance of being read. Condition four, stated purpose, fails if no specific job-relevant reason is given or if the reason is a generic appeal to culture, energy, or brand. Condition five, restricted viewing, fails if the image is visible in a general candidate list, downloadable without a log, or shareable across unrelated vacancies. Condition six, deletion, fails if rejected candidates' images are kept indefinitely, kept for unspecified future opportunities without separate consent, or deleted only on request through an obscure route. Condition seven, challenge and audit, fails if there is no usable complaint channel, no record of stage transitions, or no independent review of who is removed after visual exposure.\n\nScoring followed three rules. First, a condition was counted as met only when the flow stated the protection in a way a candidate could rely on before applying; an internal intention not visible in the process did not count. Second, ambiguity was scored against the institution, because the candidate must decide whether to expose a face under uncertainty and because the literature shows that apparently neutral cues can carry racial meaning [1][6]. Third, a flow was classified as fully justified only if all seven conditions were met. That conjunctive rule is the analytical centre of the article. Averages would allow excellent deletion practice to compensate for appearance-first sorting, or clean wording to compensate for indefinite retention. Rights-respecting design does not work by compensation across unlike failures. A candidate rejected after being seen is not helped by the fact that the advertisement was polite, and a candidate whose image is retained for years is not helped by the fact that the first screen was structured.\n\nFour outcome classes were then assigned. A flow is fully justified when it meets all seven conditions. It is remediable when it delays exposure and provides an equal route but fails one containment or review condition that can be repaired without changing the order of selection. It is appearance-first but contained when the photograph precedes skill assessment yet viewing, deletion, and challenge are comparatively controlled. It is appearance-first and uncontained when early exposure combines with penalised omission, broad visibility, indefinite retention, or no usable challenge. The classification distinguishes the central wrong of sequence from the additional wrongs of circulation and unaccountability. It also avoids treating every imperfect process as identical, which matters for redesign: a contained appearance-first flow needs its field moved, whereas an uncontained flow needs its data practice rebuilt as well.\n\nThe analysis compares three quantities: the share of flows meeting each condition, the assertion-to-warrant gap between inclusive self-description and full justification, and the missing-conditions burden per flow. These quantities are descriptive, not inferential. No significance test is reported, because the register is invented and a p-value would manufacture empirical authority the design does not possess. Readers who reject a condition can recalculate under their preferred rule; the discussion identifies which conclusions survive weaker rules.\n\nTwo safeguards limit overclaiming. The audit does not infer a selector's motive from a failed condition, and it does not claim that every early photograph causes a discriminatory rejection. Experimental evidence shows that cues can alter callbacks [5][9][10], but an individual flow may still shortlist fairly. The claim is about justified institutional design under known risk, not about reading minds. Conversely, the audit does not treat a passed condition as proof that no discrimination occurred later at interview. Delaying the photograph protects the first gate; it does not purify the whole labour market. That boundary keeps the framework honest and makes it usable: it governs the stage where a form can be redesigned immediately, while leaving later stages to structured interviews, documented criteria, and outcome monitoring."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is stark within the composite register. Only 9 of the 120 flows meet all seven warrant conditions, a fully justified share of 7.5 percent. By contrast, 94 flows describe themselves as inclusive, merit-based, or open to everyone. The assertion-to-warrant gap is therefore 85 flows. That gap is the article's central finding, and it should be read precisely. It does not say that 85 real employers lied. It says that, in a controlled set of plausible designs, inclusive self-description is a very weak predictor of a process in which appearance is prevented from sorting candidates before skill. The words can be repaired while the sequence remains intact. Indeed, the most common pattern in the register is not an advertisement openly demanding boa aparência. It is a clean advertisement attached to a compulsory portrait field.\n\nCondition-level counts show where the break occurs. Clean wording is met by 88 flows, so 32 still contain a coded appearance phrase or an equivalent. Delayed exposure is met by only 34 flows, meaning that 86 require or display the photograph before a skills-based shortlist. An equal no-photo route is met by 41 flows, while 79 either compel the image or penalise its omission through completeness, ranking, or reduced visibility. A stated job-relevant purpose is present in 29 flows and absent or generic in 91. Restricted viewing is met by 38 flows. Deletion for rejected candidates by a stated deadline is met by 26. A usable challenge with independent stage audit is met by 22. The missing-conditions total is 562 failed conditions across 120 flows, or 4.6833 missing conditions per flow. A process that fails nearly five of seven necessary protections is not suffering from a small documentation defect. It is asking for visual trust while supplying almost none of the institutional reasons that would make that trust reasonable.\n\nThe outcome classification sharpens the picture. Nine flows are fully justified. Eighteen are remediable: they delay exposure and preserve an equal route but fail a containment or review condition. Thirty-seven are appearance-first but contained, and fifty-six are appearance-first and uncontained. The four classes sum to 120. Two implications follow. First, the register contains a feasible alternative, because the nine fully justified and eighteen remediable flows show that skills can be read before a face without making recruitment impossible. Second, feasibility is not the dominant design. Ninety-three flows place the photograph before skill assessment in some form, and in fifty-six of those the early image is also broadly visible, retained, penalised if omitted, or practically unchallengeable. The problem is therefore not a rare abuse by a selector who dislikes a face. It is an architecture that normalises exposure and then asks candidates to trust that exposure will be ignored.\n\nConsider the customer-facing defence in its strongest form. A hotel, clinic reception, or clothing shop may reasonably require punctuality, intelligible communication, a uniform, and compliance with hygiene rules that apply to everyone in the role. None of those requirements entails sorting portraits before a work sample. The Brazilian literature warns that presentation language in precisely these settings can encode an ideal worker who is white, young, and gender-conforming [1][2]. If the genuine requirement is that an employee wear a uniform and tie back hair near food or machinery, the advertisement can state that conduct rule and apply it after hiring. If the genuine requirement is communication, a structured task or interview can assess it. If the hidden requirement is that customers prefer a certain face, the institution is asking the candidate to absorb customer prejudice as a condition of access. Philosophical work on lookism helps name why that transfer is wrongful even when no manager feels animus: the candidate's opportunity is reduced by a trait irrelevant to competent performance, and the reduction is systematic rather than accidental [3][4].\n\nThe identification defence fails for a different reason: it proves too much at the wrong time. A photograph may help confirm that the person arriving for a final interview is the person who completed an assessment, and an access badge after an offer may need an image. Those uses arise after the pool has narrowed and after skill evidence exists. They do not justify collecting portraits from every applicant, including the large majority who will be rejected without being met. In the register, only 29 flows state a specific job-relevant purpose, and many of those still collect the image at the first field. A purpose that becomes relevant later cannot retroactively justify exposure now. Data minimisation is sometimes treated as a privacy slogan, but here it has an equality function. Every unnecessary early image is an unnecessary opportunity for phenotype, religion, disability, age, and attractiveness to enter a decision that purports to be about skill [5][6][7].\n\nOptional photographs require particular scrutiny because they convert a structural demand into an apparent personal choice. In the register, the equal-route condition fails in 79 flows, including cases where the field is labelled optional but the profile is marked incomplete, sorted below photographed profiles, or described as less trustworthy. Ruffle and Shtudiner's experiment shows why candidates cannot treat that choice as neutral: including or omitting a picture changed callbacks, and the effect differed for men and women [5]. Fernández-Reino and Rovira show that the incentive to omit depends on phenotype, religious attire, and national norms, so the candidate must gamble on how a selector will read both the face and its absence [7]. Kang and colleagues show that minority applicants already perform costly résumé whitening to avoid anticipated discrimination [8]. An optional-but-penalised field therefore does not respect autonomy. It charges the candidate for refusing exposure and then interprets payment as enthusiasm.\n\nRetention is the quiet second decision. Only 26 flows delete rejected candidates' images by a stated deadline. The rest keep them for future vacancies, talent pools, fraud prevention, or unspecified administrative reasons. A rejected candidate thus remains visually available to an institution that has already decided not to employ her. That retention changes the moral character of the original upload. Consent to be considered for one vacancy is stretched into consent to be browsed for others, often without a fresh statement of purpose or a practical deletion route. The risk is not only embarrassment or data breach, although both matter. A searchable pool allows future selectors to begin with faces rather than skills, reproducing the original sequence at a later date and across roles the candidate never chose. Containment conditions are therefore not bureaucratic additions to an equality argument. They prevent one unjustified exposure from becoming a durable visual file.\n\nThe challenge condition is the least satisfied after deletion and purpose, with only 22 flows providing a usable route and independent stage audit. That absence matters because appearance-based rejection is exceptionally hard for an individual to prove. The candidate receives a generic message, if any, and cannot know whether the decisive moment was the photograph, the school name, the neighbourhood, or a genuine skills gap. Correspondence experiments solve that epistemic problem by holding qualifications constant across many applications [9][10]. An individual applicant cannot run such an experiment on her own rejection. Institutions that create the risk must therefore keep the records that make review possible: when the image became visible, who opened it, what criteria were scored before and after exposure, and how transition rates differ by stage. Without those records, the organisation benefits from an evidential asymmetry of its own making. It demands the face, gives no reason, and then asks the rejected person to prove that the face mattered.\n\nA possible objection is that delaying photographs merely postpones discrimination to the interview. The objection identifies a real limit but draws the wrong conclusion. Behaghel and colleagues found unintended effects from anonymous résumés in a particular French programme, warning against naive faith in cue removal [11]. Yet postponement is not worthless. A candidate who reaches interview has at least had skill evidence read, may have a documented score, and can sometimes demonstrate competence in interaction. A candidate removed at the portrait field has none of those protections. Moreover, the framework does not recommend blindness as a complete theory of justice. It recommends sequence plus structure: stated criteria, work samples where feasible, scored shortlisting before exposure, restricted later use, deletion, and audit of transitions. If discrimination moves to the interview, stage records make that movement visible instead of letting the first gate absorb it silently.\n\nA second objection appeals to candidate self-expression. Some applicants may want to include a photograph to present identity proudly or counter a stereotype. The framework does not forbid a candidate from being seen. It forbids the institution from making early visibility compulsory, penalising refusal, or using the image before skill criteria are scored. A sealed attachment that selectors cannot open until after shortlisting respects expression without converting it into a sorting cue. Autonomy is protected by an equal route, not by a field everyone must complete while being told that completion is empowerment [7][8].\n\nAdministrative convenience explains the design without justifying its distributive cost. Portals standardise fields because standardisation is cheap, and a photograph makes a candidate list feel human to a busy recruiter. Yet moving one field after shortlisting, suppressing completeness penalties, and setting a deletion deadline are modest changes compared with the stakes for candidates filtered before skill. Evidence on racial sorting into high-wage firms in Brazil underlines those stakes: the gate to a better employer is not a trivial threshold [12].\n\nSensitivity checks show that the conclusion does not depend on accepting all seven conditions at full strength. Dropping clean wording would not rescue the appearance-first majority. Treating deletion and challenge as merely desirable would let more flows pass, yet 86 flows would still expose the photograph before a skills shortlist. The exact count of nine depends on the conjunctive rule. The qualitative result does not: wording reform without sequence reform leaves the old test available in a new place.\n\nRedesign follows directly. Remove coded appearance language and audit synonyms, not only the exact phrase boa aparência [1]. Move any photograph field after a documented skills shortlist, or seal it so selectors cannot open it earlier. Abolish completeness scores and ranking penalties for missing images. State the later purpose in plain language before upload. Restrict viewing to named roles, log access, and prohibit downloading into private folders or messaging applications. Delete rejected images by a short stated deadline and confirm deletion on request without requiring the candidate to create an account. Publish stage-transition monitoring in aggregate and provide a challenge route that can inspect logs. For genuinely appearance-specific work, such as acting or modelling for a defined role, state the requirement openly, narrow it to the performance need, and review whether the same result can be assessed through a portfolio the candidate controls. Routine retail, office, logistics, care, and technical hiring should not borrow the exception."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to determine when a photograph requested during job application can be justified and when a neutral upload field restores the coded exclusion associated with 'good appearance'. The method was a theoretical audit of 120 invented vacancy-application flows against seven conditions: clean wording, delayed exposure, an equal no-photo route, a stated job-relevant purpose, restricted viewing, deletion for rejected candidates, and usable challenge with independent review. The result was that only 9 flows met all seven conditions, while 94 described themselves as inclusive, merit-based, or open to everyone, leaving an assertion-to-warrant gap of 85 flows. The conclusion is that sequence is a moral fact. A face demanded before skill, visible to selectors, retained after rejection, and insulated from challenge is not a harmless attachment. It is an appearance test that has changed its location.\n\nThat conclusion is restrictive without being absolutist. A photograph may be justified after shortlisting for identification, after an offer for access, or in a narrowly defined performance role where appearance is openly part of the work and the requirement can be defended. Routine hiring is different. Brazilian evidence on coded advertisements shows why presentation language cannot be trusted as neutral [1][2]. Philosophy shows why irrelevant appearance traits can wrong candidates even without proven animus [3][4]. Experiments show that identity cues and photographs can alter callbacks before ability is demonstrated [5][9][10]. Research on omission and résumé whitening shows why optional exposure can burden the very candidates most at risk [7][8]. Anonymous-recruitment evidence warns that delay must be joined to structure and monitoring rather than treated as magic [11]. Brazilian labour-market evidence reminds us that the gate to better firms is already unequal [12].\n\nThe practical test is short enough to apply to the next vacancy form. Can a candidate be shortlisted on skill before any selector sees a face? Can the photograph be skipped without penalty? Is the later purpose stated, the audience restricted, the rejected image deleted, and the stage record open to challenge? If the answer to those questions is no, inclusive wording should not be believed as a description of the process. Remove the phrase by all means, but move the photograph as well. Justice in hiring begins not only with what an advertisement says, but with the order in which a person is allowed to become evidence of her own ability.\n\nThe limits of the argument should be stated plainly. The composite register cannot show how many real portals demand a photograph before skill, how often selectors act on what they see, or whether a particular rejected candidate was wronged. Those questions require field observation of live forms, stage-transition data held by employers, and correspondence designs that vary photograph timing while holding qualifications constant [5][9][10]. The present framework tells such empirical work where to look. It also tells candidates and advisers which questions expose a process quickly: whether the image can be skipped, when it becomes visible, who can download it, when it is deleted, and what record survives a complaint. A future audit of real vacancies could apply the same seven conditions without changing their meaning, and could then replace the invented counts used here with observed frequencies. Until that evidence exists, the justified claim is conditional but firm. If appearance is allowed to arrive before skill, and if the image then circulates without containment or review, inclusive language has not removed the appearance test. It has only made the test harder to see. One final distinction deserves emphasis. Delaying the photograph does not ask selectors to pretend that people have no faces, histories, or identities. It asks the institution to earn the right to see those things by first reading evidence that the candidate can do the work. That order expresses respect in a practical form. The candidate is met first as a bearer of abilities and only later as a visible person entering a workplace. Reversing the order may look efficient, friendly, or modern. In a labour market already marked by coded appearance language and racial sorting, it is none of those things. It is a decision about whose face must pass before whose skill may speak."
+    }
+  ],
+  "slug": "good-appearance-photo-upload-before-skills-screening-retention-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven warrant conditions in the composite photograph-upload audit.",
+      "rows": [
+        [
+          "Condition",
+          "Protection required",
+          "Flows meeting it",
+          "Flows failing it"
+        ],
+        [
+          "1. Clean wording",
+          "No coded appearance phrase in advertisement or form",
+          "88",
+          "32"
+        ],
+        [
+          "2. Delayed exposure",
+          "Photograph not required or visible before skills shortlist",
+          "34",
+          "86"
+        ],
+        [
+          "3. Equal no-photo route",
+          "Skipping image causes no completeness or ranking penalty",
+          "41",
+          "79"
+        ],
+        [
+          "4. Stated purpose",
+          "Specific job-relevant reason given before upload",
+          "29",
+          "91"
+        ],
+        [
+          "5. Restricted viewing",
+          "Named viewers only, logged access, no general browsing",
+          "38",
+          "82"
+        ],
+        [
+          "6. Deletion",
+          "Rejected images deleted by a stated deadline",
+          "26",
+          "94"
+        ],
+        [
+          "7. Challenge and audit",
+          "Usable complaint route and independent stage review",
+          "22",
+          "98"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real employer, platform, candidate, or municipality is described."
+    },
+    {
+      "caption": "Outcome classification and assertion gap in the composite register.",
+      "rows": [
+        [
+          "Outcome class",
+          "Meaning",
+          "Flows",
+          "Share of 120"
+        ],
+        [
+          "Fully justified",
+          "All seven warrant conditions met",
+          "9",
+          "7.5%"
+        ],
+        [
+          "Remediable",
+          "Exposure delayed and route equal, one containment or review failure",
+          "18",
+          "15.0%"
+        ],
+        [
+          "Appearance-first but contained",
+          "Photograph before skill, comparatively controlled afterwards",
+          "37",
+          "30.8%"
+        ],
+        [
+          "Appearance-first and uncontained",
+          "Early exposure with penalty, broad visibility, retention, or no challenge",
+          "56",
+          "46.7%"
+        ],
+        [
+          "Inclusive self-description",
+          "Advertisement claims inclusion, merit, or openness",
+          "94",
+          "78.3%"
+        ],
+        [
+          "Assertion-to-warrant gap",
+          "Inclusive claim minus fully justified flows",
+          "85",
+          "70.8%"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real employer, platform, candidate, or municipality is described."
+    }
+  ],
+  "title": "The Photograph Arrives Before the Skill: 'Good Appearance', Mandatory Photo Uploads and the Timing of Exclusion in Hiring"
+}
