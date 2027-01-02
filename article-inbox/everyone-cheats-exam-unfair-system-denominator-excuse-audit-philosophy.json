@@ -1,0 +1,271 @@
+{
+  "abstract": "A student caught cheating on an exam often answers with two claims at once. Everyone cheats, the student says, and the system is unfair anyway. The objective of this article is to determine what those two claims would need to show before either could excuse the act. The method is a declared composite audit of 120 invented exam cases, scored against six conditions covering denominator, behaviour definition, time window, specified unfairness, remedy sought, and honest alternative tried. The results show that 58 cases defined the behaviour, yet only 41 named a denominator and only 11 satisfied every condition. The conclusion is therefore that prevalence and unfairness must be audited separately, because each claim fails in a different way. The contribution is a new denominator-and-remedy framework that separates a counted norm from a vague atmosphere of cheating. It also separates a specified injustice, which deserves repair, from a general complaint used after detection. Schools should therefore publish honest prevalence data, repair unfair assessment, and still refuse the excuse when no remedy was sought.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, criteria, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the student, classmates, teachers, exams, cases and numbers form a declared composite teaching construction, and no real person, class, school or exam record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Denominator rate: 41 / 120 = 0.3417",
+    "Fully auditable share: 11 / 120 = 0.0917",
+    "Behaviour-denominator gap: 58 - 41 = 17 cases",
+    "Excuse class total: 11 + 38 + 31 + 40 = 120 cases",
+    "Missing remedy-seeking: 120 - 29 = 91 cases",
+    "Remedy total: 79 + 84 + 91 + 87 = 341 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "exam cheating",
+    "academic dishonesty",
+    "neutralization",
+    "peer norms",
+    "unfair assessment",
+    "denominator audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:05:56Z",
+  "references": [
+    {
+      "authors": "McCabe, D. L., Treviño, L. K., and Butterfield, K. D.",
+      "database": "taylor francis",
+      "source": "Ethics & Behavior",
+      "source_site": "https://doi.org/10.1207/S15327019EB1103_2",
+      "title": "Cheating in academic institutions: a decade of research",
+      "url": "https://doi.org/10.1207/S15327019EB1103_2",
+      "year": 2001
+    },
+    {
+      "authors": "Genereux, R. L., and McLeod, B. A.",
+      "database": "springer",
+      "source": "Research in Higher Education",
+      "source_site": "https://doi.org/10.1007/BF02208251",
+      "title": "Circumstances surrounding cheating: a questionnaire study of college students",
+      "url": "https://doi.org/10.1007/BF02208251",
+      "year": 1995
+    },
+    {
+      "authors": "Sykes, G. M., and Matza, D.",
+      "database": "sage journals",
+      "source": "American Sociological Review",
+      "source_site": "https://doi.org/10.2307/2089195",
+      "title": "Techniques of neutralization: a theory of delinquency",
+      "url": "https://doi.org/10.2307/2089195",
+      "year": 1957
+    },
+    {
+      "authors": "Bandura, A.",
+      "database": "sage journals",
+      "source": "Personality and Social Psychology Review",
+      "source_site": "https://doi.org/10.1207/s15327957pspr0303_3",
+      "title": "Moral disengagement in the perpetration of inhumanities",
+      "url": "https://doi.org/10.1207/s15327957pspr0303_3",
+      "year": 1999
+    },
+    {
+      "authors": "Brent, E., and Atkisson, C.",
+      "database": "springer",
+      "source": "Research in Higher Education",
+      "source_site": "https://doi.org/10.1007/s11162-010-9212-1",
+      "title": "Accounting for cheating: an evolving theory and emergent themes",
+      "url": "https://doi.org/10.1007/s11162-010-9212-1",
+      "year": 2011
+    },
+    {
+      "authors": "MacGregor, J., and Stuebs, M.",
+      "database": "taylor francis",
+      "source": "Accounting Education",
+      "source_site": "https://doi.org/10.1080/09639284.2011.617174",
+      "title": "To cheat or not to cheat: rationalizing academic impropriety",
+      "url": "https://doi.org/10.1080/09639284.2011.617174",
+      "year": 2012
+    },
+    {
+      "authors": "Kraut, R.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/archives/fall2026/entries/aristotle-ethics/",
+      "title": "Aristotle's ethics",
+      "url": "https://plato.stanford.edu/archives/fall2026/entries/aristotle-ethics/",
+      "year": 2026
+    },
+    {
+      "authors": "Engler, J. N., Landau, J. D., and Epstein, M.",
+      "database": "taylor francis",
+      "source": "Teaching of Psychology",
+      "source_site": "https://doi.org/10.1080/00986280801978418",
+      "title": "Keeping up with the Joneses: students' perceptions of academically dishonest behavior",
+      "url": "https://doi.org/10.1080/00986280801978418",
+      "year": 2008
+    },
+    {
+      "authors": "Isakov, M., and Tripathy, A.",
+      "database": "plos",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0186054",
+      "title": "Behavioral correlates of cheating: environmental specificity and reward expectation",
+      "url": "https://doi.org/10.1371/journal.pone.0186054",
+      "year": 2017
+    },
+    {
+      "authors": "Sabbagh, C.",
+      "database": "wiley",
+      "source": "British Journal of Educational Psychology",
+      "source_site": "https://doi.org/10.1111/bjep.12433",
+      "title": "Self-reported academic performance and academic cheating: exploring the role of the perceived classroom (in)justice mediators",
+      "url": "https://doi.org/10.1111/bjep.12433",
+      "year": 2021
+    },
+    {
+      "authors": "Zhao, L., Peng, J., Ke, S., and Lee, K.",
+      "database": "springer",
+      "source": "Educational Psychology Review",
+      "source_site": "https://doi.org/10.1007/s10648-024-09965-z",
+      "title": "Effectiveness of unproctored vs. teacher-proctored exams in reducing students' cheating: a double-blind randomized controlled field experimental study",
+      "url": "https://doi.org/10.1007/s10648-024-09965-z",
+      "year": 2024
+    },
+    {
+      "authors": "Flutti, E., Travaini, G., Roma, P., and Ongis, M.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2026.1766612",
+      "title": "Neutralization techniques and academic dishonesty among Italian university students",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1766612",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The invigilator stops beside a desk. A phone glows beneath the exam paper. The student does not deny the answers on the screen. Instead, the student offers a sociology of the room. Everyone cheats, the student says. The system is unfair anyway. Two sentences carry the whole defence. Neither sentence names a person. Neither sentence names a rule that was broken by the school. The grade, meanwhile, was about to be claimed as personal work.\n\nThis scene is composite and invented. Its structure, however, is familiar in research on academic dishonesty. Reviews of cheating in academic institutions find that perceived peer behaviour strongly influences students, alongside individual motives and institutional culture [1]. Circumstances surrounding cheating also matter, since students rate unfair exams among the conditions likely to increase cheating [2]. Those findings explain pressure. They do not yet settle justification. A cause of an act and an excuse for an act are different things.\n\nThe problem examined here is therefore precise. What would the claim that everyone cheats need to show before it could excuse one student's cheating? What would the claim that the system is unfair need to show before it could excuse the same act? The question matters because both claims can contain a fragment of truth. Some classmates may indeed cheat. Some exams may indeed be badly designed. A fragment of truth can still fail as a justification. Philosophy begins by refusing to let a true premise smuggle in an unearned conclusion.\n\nConsider the first claim in its strongest form. Suppose most students in a class copied answers during one term. Suppose the honest student then received a lower rank. Suppose places in a desired course depended on that rank. The pressure would be real, and the injury would be real too. Even then, copying would add another false record to the ranking. It would also harm classmates who remained honest. The prevalence of a wrong can change the cost of honesty. It cannot by itself turn dishonesty into honesty.\n\nConsider the second claim in its strongest form. Suppose an exam tested material never taught. Suppose instructions changed midway without notice. Suppose marking rewarded guessing the teacher's habits rather than knowing the subject. Such an exam would deserve criticism and repair. Yet copying a neighbour's answers would not repair the syllabus. It would certify learning that may not exist. It would also hide the defect from anyone reviewing results. An unfair instrument calls for a remedy aimed at the instrument. Cheating aims only at the score.\n\nThe two claims often protect each other from scrutiny. When prevalence is challenged, the student points to unfairness. When unfairness is challenged, the student points to prevalence. The defence becomes a revolving door. Each claim borrows credibility from the other. Neither claim is counted, dated, or specified. The audit proposed here stops the door. It asks each claim to stand alone, with its own evidence and its own remedy.\n\nA denominator is the first missing piece. Everyone might mean three friends at lunch. It might mean half of one class during one exam. It might mean most students in a school across several years. These meanings carry very different moral weight. A claim without a denominator is an atmosphere, not a measurement. Atmospheres can frighten honest students into joining the behaviour they fear. They can also make a minority practice look like a universal norm.\n\nSpecification is the missing piece in the unfairness claim. Unfair might mean an exam was harder than expected. It might mean content was never taught. It might mean one group received extra time without justification. It might mean marking criteria were secret. Each version points to a different repair. A complaint that cannot name the defect cannot guide reform. It can only decorate a decision already taken.\n\nTiming also matters for both claims. A student who protested before the exam stands differently from one who complained after detection. A student who asked for a retest sought a public remedy. A student who silently copied sought a private advantage. The same words about unfairness therefore change meaning with their timing. Said before the act, they may begin a legitimate challenge. Said only after capture, they may function as a shield.\n\nThe contribution of this article is a novel audit for excuse claims made after exam cheating. It treats everyone cheats as a prevalence claim needing a denominator, a defined behaviour, and a time window. It treats the system is unfair as an injustice claim needing a specified defect and a remedy sought. It then asks whether an honest alternative was tried before the dishonest act. This new framework neither dismisses student grievances nor accepts them as automatic absolution.\n\nThe stakes extend beyond one classroom. Grades allocate places, scholarships, and trust. False grades mislead families and employers. They also punish students whose honest work looks weaker by comparison. At the same time, schools that ignore unfair assessment teach cynicism. Students learn that rules protect institutions rather than learning. A serious answer must therefore hold two duties together. The school must make assessment fair and visibly fair. The student must not convert a grievance into a false credential.\n\nA further distinction concerns explanation, mitigation, and justification. An explanation tells how pressure built before the act. Mitigation reduces blame because circumstances genuinely constrained choice. Justification claims the act itself was permissible. The student's two sentences blur all three categories. Prevalence may explain temptation and sometimes mitigate blame. Unfairness may explain anger and sometimes mitigate blame. Neither automatically justifies a false grade. Keeping the categories apart is the philosophical core of the audit. It allows compassion without surrendering the norm.\n\nThis article proceeds through theory, method, and a declared composite audit. The theoretical background distinguishes neutralization, moral disengagement, peer norms, and character formed by habit. The approach defines six auditable conditions and applies them to 120 invented cases. The discussion separates counted prevalence from imagined prevalence. It also separates specified injustice from retrospective complaint. The conclusion returns to the desk where the phone glowed. It asks what the student, the teacher, and the school each owe next."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Neutralization theory offers the oldest lens for the student's two sentences. Sykes and Matza argued that offenders learn techniques that loosen social controls before deviant acts [3]. Denial of responsibility presents the actor as pushed by forces beyond control. Denial of injury presents the act as harmless. Denial of the victim presents the injured party as deserving the outcome. Condemnation of the condemners shifts attention to the accusers. Appeal to higher loyalties subordinates the rule to a smaller group's demands.\n\nThe exam excuse maps neatly onto several of those techniques. Everyone cheats denies responsibility by dissolving agency into the crowd. The system is unfair condemns the condemners, namely teachers and examiners. Nobody lost anything denies injury to honest classmates. My friends shared the answers appeals to loyalty within a peer group. The mapping does not prove that every grievance is false. It shows how a grievance can be recruited to neutralize a norm the student still recognises.\n\nThat recognition matters philosophically. A student who truly rejected the honesty norm would not need an excuse. The excuse itself acknowledges that cheating requires justification. Neutralization therefore preserves the norm in words while suspending it in action. The student can remain, in self-image, a decent person trapped by circumstances. The audit asks whether the circumstances were examined or merely invoked. Invocation is cheap. Examination leaves traces, such as a counted denominator or a filed complaint.\n\nMoral disengagement theory deepens the same point from social cognition. Bandura described mechanisms by which moral self-sanctions are selectively disconnected from conduct [4]. Moral justification recasts a harmful act as serving a worthy end. Euphemistic labelling softens copying into helping or sharing. Advantageous comparison contrasts one copied exam with larger corruption elsewhere. Diffusion of responsibility spreads agency across the whole class. Displacement of responsibility assigns the decision to the teacher who set an unfair paper.\n\nEach mechanism can operate without conscious deceit. A student may sincerely feel that resistance was pointless. Sincerity, however, is not the same as accuracy. Feelings of inevitability often grow after a tempting opportunity appears. They can also shrink when an honest alternative becomes visible. The audit therefore treats sincere belief as a datum, not as a verdict. It asks what evidence supported the belief before the act. It also asks what alternatives were visible at that moment.\n\nResearch on students' own accounts supports this caution. Brent and Atkisson found that justifications for cheating fit neutralization categories while also revealing an implicit contract with instructors [5]. Students expected clear expectations and courses that honoured the instructor's side of the bargain. That expectation is morally intelligible. Teaching creates obligations for the teacher as well as the student. A broken contract can justify complaint, appeal, or refusal to accept a result. It does not automatically justify falsifying the result.\n\nRationalization research adds a further distinction about ambiguity. MacGregor and Stuebs showed that rationalizations influenced acceptability most when permission was ambiguous [6]. Believing that peers held an unfair advantage also helped students justify impropriety. Ambiguity is therefore a design variable, not only a character trait. Clear rules about collaboration reduce the space where excuses grow. Vague rules invite each student to invent a private permission. Schools share responsibility for that invitation.\n\nAristotle supplies the longer view of character behind these mechanisms. In the account summarised by Kraut, ethical virtue is a disposition formed through habit and guided by practical wisdom [7]. We become just by doing just acts, and unjust by doing unjust acts. A single copied exam does not fix a character. Repeated copying, defended each time by the same sentences, trains a disposition. The excuse becomes part of the habit. It teaches the student to reach for the crowd and the system whenever honesty becomes costly.\n\nHabit also explains why prevalence claims feel so powerful. A student who repeatedly hears that everyone cheats begins to perceive honesty as naivety. Perception then guides conduct before any counting occurs. The norm appears descriptive, although it may rest on a few visible offenders. Visible offenders are easier to remember than quiet honest classmates. Memory therefore overcounts the dramatic and undercounts the ordinary. A denominator audit corrects that salience bias with arithmetic.\n\nJustice theory separates the unfairness claim into kinds. Procedural injustice concerns how decisions are made, such as secret criteria or inconsistent invigilation. Distributive injustice concerns who receives grades, places, or burdens. Interactional injustice concerns disrespect in how students are treated. Each kind can be real without licensing the same response. Secret criteria call for publication and remarking. Inconsistent invigilation calls for a fair retest. Disrespect calls for apology and changed conduct. Copying answers repairs none of these defects directly.\n\nProportionality adds another test for any claimed excuse. Even a genuine injustice must be weighed against the harm of the response. Copying may secure a grade while injuring honest classmates. It may also mislead a future teacher about needed support. The student gains a credential without the learning it certifies. That gap can later harm patients, clients, or the student personally. A remedy that creates new victims needs stronger justification than a remedy that targets the defect.\n\nNecessity adds a final test. An excuse grows stronger when no honest alternative existed. It grows weaker when complaint, appeal, tutoring, or a retest was available. Availability must be real rather than merely formal. A complaint box nobody reads is not a genuine alternative. A teacher who punishes questions also weakens the alternative. The audit therefore examines the school's remedies as carefully as the student's claims. Both sides can fail the same examination.\n\nSocial norms research adds the descriptive and injunctive distinction. A descriptive norm reports what people actually do. An injunctive norm reports what people approve or disapprove. Students may believe classmates cheat while also believing classmates disapprove of cheating. That combination creates a fragile equilibrium. Each student hides misconduct while imagining others accept it. Public correction of the descriptive belief can strengthen the injunctive norm. Honest students then discover they are not isolated. The denominator audit performs that correction in miniature. It replaces imagined universality with a bounded count and a visible majority.\n\nFairness also has a temporal dimension that excuses often erase. A defect discovered during an exam calls for immediate clarification. A defect discovered during marking calls for remarking or annulment. A defect alleged only after a cheating sanction calls for verification. Verification should still occur, since late claims can be true. Timing affects credibility, not the duty to check. The audit records timing so that neither side wins by assertion. Institutions must check late claims, and students must accept checked answers.\n\nTogether, these theories predict a pattern. Excuse claims will often sound plausible while lacking countable or specified content. Prevalence will be asserted through visible peers rather than denominators. Unfairness will be asserted through difficulty rather than named defects. Remedies will be mentioned after detection more often than sought before the act. The composite audit tests whether that pattern can be made visible and countable. Visibility is the first step toward fairer assessment and firmer honesty."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field study. Every case, student, exam, and number in the audit is invented for teaching. No real student was observed, interviewed, or sanctioned. The construction exists so that excuse claims can be scored transparently. Readers can check every count and every division. Nothing in the results estimates prevalence in any actual school.\n\nThe sample contains 120 invented exam cases. Each case begins with a student detected cheating or admitting it afterwards. Each case includes the student's stated excuse in summary form. Each case also records what evidence accompanied the excuse. Selection deliberately mixes strong, weak, and mixed claims. This mixture prevents the audit from becoming a straw man. Some invented students counted carefully and complained early. Others offered only atmosphere and retrospective anger.\n\nThe procedure follows six steps in fixed order. Step one extracts the prevalence claim from the excuse. Step two extracts the unfairness claim from the same excuse. Step three scores each claim against its own criteria. Step four records whether a remedy was sought before cheating. Step five records whether an honest alternative was tried. Step six classifies the whole excuse by completeness. The protocol separates claims before judging the student.\n\nThe first criterion asks whether a denominator was named. A passing case states how many students form the whole group. It might name 30 classmates, 240 candidates, or one named cohort. Vague phrases such as everyone, people, or the whole school fail this criterion. The second criterion asks whether the behaviour was defined. Copying answers, using a phone, and sharing questions are distinct behaviours. A passing case names the behaviour counted. The third criterion asks whether a time window was stated. One exam, one term, and three years support different conclusions.\n\nThe fourth criterion asks whether unfairness was specified. A passing case names a defect that another person could verify. Examples include untaught content, changed instructions, or secret marking criteria. Saying an exam was hard does not pass. Saying a teacher dislikes the class does not pass without evidence. The fifth criterion asks whether a remedy was sought before cheating. A complaint, appeal, or retest request counts when dated before the act. The sixth criterion asks whether an honest alternative was tried. Tutoring, revision planning, asking for clarification, or accepting a lower grade can count.\n\nInclusion required a cheating act plus at least one excuse claim. Exclusion removed cases with no excuse, since silence raises different questions. Exclusion also removed accidental rule breaches without intent. The analysis compares claim completeness across the six criteria. It also compares four excuse classes formed by prevalence and unfairness completeness. Source material for the criteria comes from the cited literature on neutralization and peer perception. Engler and colleagues showed that students judge average peers as more likely to cheat than friends or themselves [8]. That gradient motivates the denominator criterion directly.\n\nBehavioural research also motivates the design of the audit. Isakov and Tripathy found that school norms and reminders of average scores could dampen dishonesty [9]. Context therefore changes conduct without changing the rule. The audit mirrors that insight by scoring context claims explicitly. A norm reminder works partly by correcting imagined prevalence. A denominator audit performs the same correction after an excuse is offered.\n\nData handling is deliberately simple and reproducible. Counts are integers out of 120 cases. Shares are counts divided by 120 and rounded to one decimal place. Remedy units count missing conditions that a school or student could still supply. Equations state each division in full. Tables report the same numbers as the text. Any reader with a pencil can compare the tables against the equations. Disagreement can then focus on criteria rather than arithmetic.\n\nThree safeguards limit overclaiming from invented data. First, the composite status is declared in the abstract, method, tables, and declarations. Second, conclusions concern the structure of excuses, not real prevalence. Third, strong cases are included so that justified grievances remain visible. The review of criteria also guards against blaming students alone. Missing remedies may reflect a school that never provided a usable channel. The audit therefore assigns repair duties to institutions as well as individuals.\n\nScoring rules were fixed before the invented cases were classified. A condition either appeared explicitly or counted as absent. Generous inference was disallowed, since excuses often invite it. For example, naming three friends did not count as a denominator. Mentioning a hard question did not count as specified unfairness. Promising to complain later did not count as remedy sought. These strict rules may understate a student's real grievance. They nevertheless make the audit repeatable by another reader. Repeatability matters more here than charitable guessing.\n\nThe method has clear limits. Invented cases cannot show how often real students meet each criterion. Scoring an excuse cannot read a student's conscience. A complete excuse still may not justify cheating, since completeness is not permission. Conversely, an incomplete excuse may hide a genuine injustice poorly expressed. The audit is a triage instrument, not a moral machine. It tells investigators where to look next. It does not replace hearing the student or inspecting the exam."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a consistent gap between naming a behaviour and counting a crowd. In the composite ledger, 58 of 120 cases defined the cheating behaviour. That share equals 48.3 percent of cases. Only 41 cases named a denominator, or 34.2 percent. Only 36 cases stated a time window, or 30.0 percent. Students in the construction could say what cheating meant more easily than they could say how many people did it. The prevalence claim therefore rested mostly on atmosphere.\n\nSpecified unfairness appeared in 47 cases, or 39.2 percent. A remedy sought before cheating appeared in only 29 cases, or 24.2 percent. An honest alternative tried appeared in 33 cases, or 27.5 percent. All six conditions were satisfied in 11 cases, or 9.2 percent. The scarcest elements were not grievances but prior actions. Complaint after detection was common in the construction. Complaint before the act was rare. That timing gap is the audit's central finding.\n\nFour excuse classes make the pattern clearer. Fully auditable excuses numbered 11 cases. Prevalence-only excuses, with a counted norm but unspecified unfairness, numbered 38 cases. Unfairness-only excuses, with a specified defect but no denominator, numbered 31 cases. Vague excuses on both claims numbered 40 cases. The four classes sum to 120 cases exactly. One third of the construction therefore offered neither a counted crowd nor a named defect. Those excuses asked for absolution without supplying evidence.\n\nThe denominator gap deserves separate attention. A claim that everyone cheats implies a share near 100 percent. The invented cases rarely supported anything near that share. Even strong cases usually named a minority of classmates. A minority can still create pressure, especially when it gains top ranks. Pressure, however, is a reason for institutional action. It is not a licence to join the minority. Counting converts a frightening atmosphere into a bounded problem. Bounded problems can be invigilated, redesigned, or sanctioned fairly.\n\nImagined prevalence can also become self-fulfilling. Honest students who believe cheating is universal may cheat defensively. Their defensive cheating then raises actual prevalence. The belief manufactures the evidence later cited to defend it. Publishing honest prevalence data interrupts that cycle. Schools can report anonymised integrity statistics after each exam period. Such reporting must avoid shaming identifiable groups. It should state denominators, behaviours, and time windows plainly. The same discipline demanded of students should govern institutional speech.\n\nClassroom justice research strengthens the unfairness side of the audit. Sabbagh found that perceived procedural and distributive injustice mediated links between performance and cheating among school students [10]. Perceived injustice is therefore not mere decoration on misconduct. It can be part of the causal pathway. Schools that dismiss every fairness complaint will miss a real driver. The audit protects genuine complaints by distinguishing them from vague ones. A specified defect can be investigated and repaired. A vague complaint can be invited to become specific.\n\nAssessment design offers further remedies that do not depend on catching students. Zhao and colleagues found that integrity reminders before exams reduced cheating in field studies [11]. Reminders work best when they state the norm clearly and early. They also work when students believe the institution itself is fair. A reminder printed above an exam with secret criteria rings hollow. Fair design and clear norms must arrive together. Either one alone leaves an excuse standing.\n\nRecent neutralization research confirms that rationalization remains measurable and consequential. Flutti and colleagues reported a strong association between neutralization techniques and academic dishonesty among university students [12]. Denial of responsibility and condemnation of condemners were especially prominent. Those are precisely the student's two sentences in this article. Everyone cheats denies personal responsibility through the crowd. The system is unfair condemns the condemners through the institution. The audit gives teachers a way to answer both moves without mocking the student.\n\nAnswering well requires separating three conversations. The first conversation concerns the act and its consequence. The second concerns the prevalence claim and its denominator. The third concerns the unfairness claim and its remedy. Collapsing them produces either harshness or permissiveness. Harshness punishes the act while ignoring a real defect. Permissiveness forgives the act because a defect might exist. Separation allows a sanction and a repair to proceed together. A student can retake a fair exam while still facing a consequence for copying.\n\nRemedy units quantify the repair burden in the construction. Missing denominators total 79 cases, from 120 minus 41. Missing time windows total 84 cases, from 120 minus 36. Missing prior remedy-seeking totals 91 cases, from 120 minus 29. Missing honest alternatives total 87 cases, from 120 minus 33. Their sum is 341 remedy units across the cohort. The average is 2.84 missing elements per case on these four items. Repair is therefore substantial but countable.\n\nEach remedy unit suggests a concrete institutional task. Missing denominators suggest publishing integrity statistics with clear bases. Missing time windows suggest reporting by exam period rather than by rumour. Missing remedy-seeking suggests creating a visible pre-exam complaint channel. Missing honest alternatives suggest tutoring, clarification sessions, and fair retest routes. None of these tasks requires believing every excuse. All of them reduce the credibility of future excuses. Prevention and accountability reinforce each other.\n\nObjections should be heard before the framework hardens into policy. One objection says that students cannot count cheating classmates accurately. That is true, and the audit does not demand surveillance by students. It demands honesty about uncertainty. A student may say that cheating seemed common among friends. That bounded claim invites investigation without pretending to universality. Precision about ignorance is itself a moral achievement. It refuses to borrow authority from an invented crowd.\n\nAnother objection says that unfairness is felt before it can be specified. That is also true, especially for younger students. Feelings can signal a defect before language catches up. The audit should therefore prompt specification rather than punish inarticulateness. A teacher can ask which question, instruction, or criterion seemed unfair. The answer may reveal untaught content or a marking error. It may also reveal disappointment at a difficult but fair paper. Either outcome improves the conversation.\n\nA third objection concerns power. Students may fear complaining before an exam. Retaliation, ridicule, or disbelief can make formal channels unusable. In such settings, missing remedy-seeking reflects institutional failure. The audit must then assign the missing unit to the school. Anonymous channels and student representatives can lower the cost of complaint. Response deadlines can show that complaints matter. Without those safeguards, demanding prior complaint becomes another unfairness.\n\nA fourth objection warns against turning ethics into bookkeeping. Counting denominators cannot capture loyalty, fear, or shame. That warning is sound. The audit is a floor for evidence, not a ceiling for moral attention. It prevents vague claims from ending discussion. It does not prevent richer discussion from beginning. Numbers here serve judgement rather than replacing it. Aristotle's practical wisdom still decides what fairness requires in the particular case.\n\nThe strongest invented cases show what a serious grievance looks like. A student counts 18 copiers among 60 candidates in one exam. The student names untaught content in two questions. The student complained before the exam and requested a retest. The student attended tutoring and still faced a distorted ranking. Such a case deserves institutional repair and mitigation. It still does not make copying honest. It makes the school's debt visible alongside the student's act.\n\nThe weakest invented cases show the opposite pattern. A student cites everyone without a group, behaviour, or period. Unfairness means only that the exam was hard. No complaint preceded detection. No honest alternative was attempted. Forgiving that excuse would teach that volume replaces evidence. It would also insult classmates who prepared honestly under the same paper. Firmness in such a case protects fairness rather than opposing it.\n\nPolicy translation should begin with the cheapest repairs. Publish marking criteria before the exam period begins. State collaboration rules in plain language on the paper itself. Open a dated channel for fairness complaints before results appear. Report integrity statistics with denominators after each period. Offer a fair retest when a defect is confirmed. Each step costs less than a surveillance arms race. Each step also removes one plank from the excuse. Students then face a clearer choice between protest and dishonesty.\n\nSanctions should likewise distinguish the act from the grievance. A copied answer deserves a consequence even when the exam was flawed. A confirmed flaw deserves repair even when the complainant copied. Mitigation can reflect prior complaint and honest alternatives tried. Aggravation can reflect organised answer selling or coercion of classmates. Such proportionality teaches that institutions can hold two truths. It also prevents the loudest excuse from purchasing the largest discount. Fairness must govern punishment as strictly as assessment.\n\nParents and families enter the same moral economy. Pressure for rank can make a false grade feel like protection. Families may praise results while ignoring methods. That praise quietly rewards concealment. A healthier message honours honest effort and open protest. It treats a lower true grade as information rather than disgrace. Schools can support that message in reports and meetings. Character formation rarely happens inside one exam hall alone. It grows wherever adults decide which truths they reward.\n\nDigital exams sharpen every element of the problem. Answer sharing can cross classrooms in seconds. Screenshots can manufacture a visible crowd from a small group. Proctoring software can create new unfairness through false flags. Students may then cite both universal cheating and biased surveillance. The audit answers with the same separation of claims. Count the sharing network before calling it universal. Specify the false flag before calling the system rigged. Seek review before falsifying the record. Technology changes speed, not the logic of justification.\n\nGenerative tools add a further ambiguity about authorship. A student may call generated answers assistance rather than copying. Euphemistic labelling thrives where rules lag behind tools. Schools must state which assistance is permitted for each task. Students must ask when permission is unclear. Ambiguity shared by both sides should mitigate blame. Ambiguity exploited in silence should not. The denominator framework extends naturally to this new excuse. Count the users, name the defect, and show the remedy sought.\n\nBetween those poles lies most educational work. Teachers can teach students to state claims with denominators. They can teach the difference between difficulty and injustice. They can model remedy-seeking before resentment becomes misconduct. Schools can publish criteria, sample answers, and appeal routes. Each practice shrinks the space where neutralization grows. Each practice also honours the implicit contract students expect. Honesty then becomes a shared institutional achievement, not only a private virtue."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine what two familiar claims must show before excusing exam cheating. The method audited 120 invented cases against six conditions. Those conditions covered denominator, behaviour definition, time window, specified unfairness, remedy sought, and honest alternative tried. The results show behaviour defined in 58 cases but denominators named in only 41. Only 11 cases satisfied every condition. The conclusion is therefore that prevalence and unfairness must be audited separately. Each claim fails in a different way, and each deserves a different repair.\n\nThe contribution is a new denominator-and-remedy framework for cheating excuses. It separates a counted norm from a vague atmosphere of cheating. It also separates a specified injustice from a general complaint used after detection. That separation protects honest classmates from false records. It also protects genuine grievances from being dismissed with vague ones. A school can sanction copying and still repair an unfair exam. A student can protest injustice without falsifying a credential.\n\nThe audit can travel beyond exams without losing its shape. Workplace fraud often cites universal corner-cutting and unfair targets. Tax evasion often cites corrupt officials and burdensome rules. Sporting doping often cites rival teams and biased federations. Each defence joins an uncounted crowd to an unspecified system. Each therefore needs a denominator, a defect, and a remedy sought. The framework's value lies in that portability. It asks the same sober questions wherever prevalence and unfairness are invoked together.\n\nNo audit can make honesty costless. Honest students may still lose rank to undetected cheaters. Fair exams may still disappoint students who prepared badly. Complaint channels may still answer slowly or imperfectly. The demand is not perfection from either side. The demand is that claims become countable, defects become nameable, and remedies become real. Under those conditions, courage has somewhere to go. A student can protest without copying. A school can repair without surrendering standards.\n\nFuture work could apply the audit to real, anonymised excuse statements. Such work would need consent, privacy protection, and independent scoring. It could compare excuse completeness across subjects and age groups. It could also test whether publishing denominators reduces defensive cheating. Those empirical questions exceed the present theoretical construction. They nevertheless show where the framework can be tested. A good audit invites its own verification.\n\nEveryone cheats is the beginning of an investigation, not the end of one. The system is unfair is the beginning of a repair, not a permission slip. Students owe evidence, timing, and honest alternatives. Schools owe fair assessment, clear norms, and usable complaint channels. When both sides meet those duties, excuses lose their shelter. What remains is the older and simpler demand. Do the work, tell the truth about the work, and challenge unfair rules in the open [1][7][12]."
+    }
+  ],
+  "slug": "everyone-cheats-exam-unfair-system-denominator-excuse-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six excuse conditions in the composite cheating ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Cases",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Denominator named",
+          "41",
+          "34.2%",
+          "Crowd counted"
+        ],
+        [
+          "Behaviour defined",
+          "58",
+          "48.3%",
+          "Act specified"
+        ],
+        [
+          "Time window stated",
+          "36",
+          "30.0%",
+          "Period bounded"
+        ],
+        [
+          "Unfairness specified",
+          "47",
+          "39.2%",
+          "Defect named"
+        ],
+        [
+          "Remedy sought before cheating",
+          "29",
+          "24.2%",
+          "Prior action"
+        ],
+        [
+          "Honest alternative tried",
+          "33",
+          "27.5%",
+          "Other route used"
+        ],
+        [
+          "All six conditions",
+          "11",
+          "9.2%",
+          "Fully auditable"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, class, school, or exam is described."
+    },
+    {
+      "caption": "Excuse classes and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Class or remedy",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Fully auditable excuse",
+          "11 of 120",
+          "9.2%",
+          "Both claims complete"
+        ],
+        [
+          "Prevalence-only excuse",
+          "38 of 120",
+          "31.7%",
+          "Unfairness vague"
+        ],
+        [
+          "Unfairness-only excuse",
+          "31 of 120",
+          "25.8%",
+          "Crowd uncounted"
+        ],
+        [
+          "Vague on both claims",
+          "40 of 120",
+          "33.3%",
+          "Atmosphere only"
+        ],
+        [
+          "Remedy bundle total",
+          "79 + 84 + 91 + 87",
+          "341 units",
+          "2.84 per case"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, class, school, or exam is described."
+    }
+  ],
+  "title": "Everyone Cheats, Said the Student: The Denominator, the Unfair Exam, and an Audit of the Excuse"
+}
