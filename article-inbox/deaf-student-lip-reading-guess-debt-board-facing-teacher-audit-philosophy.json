@@ -1,0 +1,267 @@
+{
+  "abstract": "A deaf student seated in the front row may still miss most of a lesson. When no interpreter is present, lip-reading becomes the only channel, and it fails whenever the teacher turns to the board. The objective of this article is to determine what a school owes such a student before it may call attendance access. The method is a theoretical analysis joined to a declared composite audit of 120 invented lesson episodes. Seven access conditions were defined in advance and applied to every episode. The result is stark: only 14 of 120 episodes met all seven conditions. In 83 episodes, adults nevertheless recorded that the student had coped well. The conclusion is that unrepaired guessing creates a guess debt owed by the institution, not a deficit owned by the student. Access must therefore be repaired, rechecked, and excluded from fair assessment until the debt is cleared. The framework gives schools a practical ledger for preventing, detecting, and repaying that debt before grades harden into false records of ability.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS502",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the student, teachers, lessons and numbers form a declared composite teaching construction, and no real person or school is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Clean compliance share: 14 / 120 = 0.1167",
+    "Assurance language share: 83 / 120 = 0.6917",
+    "Assertion-to-warrant gap: 83 - 14 = 69 episodes",
+    "Conditions met total: 31 + 44 + 18 + 27 + 9 + 36 + 22 = 187 checks",
+    "Missing conditions total: 89 + 76 + 102 + 93 + 111 + 84 + 98 = 653 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 187 + 653 = 840 checks",
+    "Outcome check: 14 + 58 + 31 + 17 = 120 episodes"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "deaf student",
+    "lip-reading",
+    "guess debt",
+    "sign language interpreter",
+    "classroom access",
+    "epistemic injustice"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:11:17Z",
+  "references": [
+    {
+      "authors": "Arnold, P.",
+      "database": "europe pmc",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/oxfordjournals.deafed.a014326",
+      "title": "The structure and optimization of speechreading",
+      "url": "https://doi.org/10.1093/oxfordjournals.deafed.a014326",
+      "year": 1997
+    },
+    {
+      "authors": "Elphick, R.",
+      "database": "europe pmc",
+      "source": "British Journal of Educational Psychology",
+      "source_site": "https://doi.org/10.1111/j.2044-8279.1996.tb01202.x",
+      "title": "Issues in comparing the speechreading abilities of hearing-impaired and hearing 15 to 16 year-old pupils",
+      "url": "https://doi.org/10.1111/j.2044-8279.1996.tb01202.x",
+      "year": 1996
+    },
+    {
+      "authors": "IJsseldijk, F. J.",
+      "database": "europe pmc",
+      "source": "Journal of Speech and Hearing Research",
+      "source_site": "https://doi.org/10.1044/jshr.3502.466",
+      "title": "Speechreading performance under different conditions of video image, repetition, and speech rate",
+      "url": "https://doi.org/10.1044/jshr.3502.466",
+      "year": 1992
+    },
+    {
+      "authors": "Marschark, M., Leigh, G., Sapere, P., Burnham, D., Convertino, C., Stinson, M., Knoors, H., Vervloed, M. P., & Noble, W.",
+      "database": "europe pmc",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/deafed/enl013",
+      "title": "Benefits of sign language interpreting and text alternatives for deaf students' classroom learning",
+      "url": "https://doi.org/10.1093/deafed/enl013",
+      "year": 2006
+    },
+    {
+      "authors": "Bowman-Smart, H., Gyngell, C., Morgan, A., & Savulescu, J.",
+      "database": "europe pmc",
+      "source": "Monash Bioethics Review",
+      "source_site": "https://doi.org/10.1007/s40592-019-00101-0",
+      "title": "The moral case for sign language education",
+      "url": "https://doi.org/10.1007/s40592-019-00101-0",
+      "year": 2019
+    },
+    {
+      "authors": "Scully, J. L.",
+      "database": "crossref",
+      "source": "The Oxford Handbook of Philosophy and Disability",
+      "source_site": "https://doi.org/10.1093/oxfordhb/9780190622879.013.8",
+      "title": "Epistemic Exclusion, Injustice, and Disability",
+      "url": "https://doi.org/10.1093/oxfordhb/9780190622879.013.8",
+      "year": 2019
+    },
+    {
+      "authors": "Nightingale, R., Hollyer, A., & Mahon, M.",
+      "database": "europe pmc",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/jdsade/enaf035",
+      "title": "Deaf children's experiences of hearing in everyday life: a systematic review",
+      "url": "https://doi.org/10.1093/jdsade/enaf035",
+      "year": 2025
+    },
+    {
+      "authors": "Zhang, F., Lei, J., Gong, H., Ji, Z., Wang, H., Zhou, Q., Wu, X., & Chen, L.",
+      "database": "europe pmc",
+      "source": "Clinical Linguistics & Phonetics",
+      "source_site": "https://doi.org/10.1080/02699206.2024.2437441",
+      "title": "Choice of communication mode at home and speechreading performance of adolescents with hearing impairment in China",
+      "url": "https://doi.org/10.1080/02699206.2024.2437441",
+      "year": 2025
+    },
+    {
+      "authors": "Marschark, M., Sapere, P., Convertino, C., & Seewagen, R.",
+      "database": "europe pmc",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/deafed/eni002",
+      "title": "Access to postsecondary education through sign language interpreting",
+      "url": "https://doi.org/10.1093/deafed/eni002",
+      "year": 2005
+    },
+    {
+      "authors": "Fitzmaurice, S. B., & Kurz, K.",
+      "database": "europe pmc",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/jdsade/enag075",
+      "title": "Does automatic captioning provide the same access as an interpreter?",
+      "url": "https://doi.org/10.1093/jdsade/enag075",
+      "year": 2026
+    },
+    {
+      "authors": "Pavani, F., & Leonetti, V.",
+      "database": "europe pmc",
+      "source": "Audiology Research",
+      "source_site": "https://doi.org/10.3390/audiolres16010020",
+      "title": "On the Coexistence of Captions and Sign Language as Accessibility Solutions in Educational Settings",
+      "url": "https://doi.org/10.3390/audiolres16010020",
+      "year": 2026
+    },
+    {
+      "authors": "Chiarella, G., Burdo, S., & Asprella Libonati, G.",
+      "database": "europe pmc",
+      "source": "Audiology Research",
+      "source_site": "https://doi.org/10.3390/audiolres16050148",
+      "title": "Breaking Down Listening Barriers in Education: From Hearing Access to Inclusive Communication",
+      "url": "https://doi.org/10.3390/audiolres16050148",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The lesson begins with a sentence spoken to the whiteboard. The teacher writes a key term while explaining it, back turned, voice aimed at the wall. Hearing students receive words and writing together. The deaf student in the front row receives only the writing, arriving after the explanation that gave it meaning. Nothing dramatic has happened. No one has refused anything. Yet the lesson has already split into two unequal lessons inside one room.\n\nThis article examines that quiet split. Its scene is a deaf secondary student without a sign language interpreter, expected to follow spoken teaching by watching lips. The arrangement is often described as inclusion because the student is physically present. Presence, however, is a weak measure of access. A student can be present for every minute and still be absent from the reasoning that connects those minutes.\n\nSpeechreading is real skill, and it should not be belittled. Research on its structure shows that visible speech carries genuine information about spoken words [1]. But visible speech is also partial information. Many sounds look alike on the lips, and context must supply what the eye cannot separate [1]. Comparing deaf and hearing pupils fairly therefore requires care about what each group was actually given [2]. A test of comprehension can quietly become a test of guessing under unequal conditions.\n\nConditions change performance. Speechreading varies with image quality, repetition, and speech rate [3]. A classroom multiplies those variables without announcing them. The teacher turns away, walks, covers the mouth, or speaks over noise. Classmates answer from behind the student. Each event is small. Together they decide whether a sentence is received, reconstructed, or lost.\n\nThe central concept of this article is guess debt. Guess debt accumulates when a student must repeatedly infer missing content that hearing peers received directly. The debt is not the occasional inference every learner makes. It is forced inference caused by an inaccessible channel, repeated until effort replaces learning. Like a financial debt, it compounds. A missed definition makes the next explanation harder, and the harder explanation demands still more guessing.\n\nCalling this a debt changes who owes what. A deficit model locates the problem inside the student. A debt model locates the obligation in the institution that designed the channel. The student did not choose the missing interpreter, the board-facing explanation, or the unrepeated peer answer. The school controls those conditions. Fairness therefore asks what the school must repair, not how heroically the student must cope.\n\nThe stakes become sharper at assessment. If a quiz tests content delivered only through inaccessible speech, the grade measures access failure disguised as knowledge failure. Evidence on interpreting and text alternatives shows that access routes change classroom learning for deaf students [4]. That finding matters ethically as well as pedagogically. A school cannot first withhold the route and then treat the resulting score as a neutral fact about ability.\n\nThis article makes a novel contribution by joining three usually separate questions. First, what does lip-reading actually deliver in a moving classroom? Second, what moral claim follows when delivery repeatedly fails? Third, what repair rule should govern teaching and grading until access is restored? The proposed framework answers with seven auditable conditions and a simple rule. Content that was not accessibly delivered may not be fairly assessed until it has been repaired.\n\nThe argument is theoretical, and its classroom numbers are invented. A declared composite audit of 120 lesson episodes illustrates the framework without describing any real student or school. Invented figures cannot prove how common the problem is. They can, however, expose the logic of assurance. They show how easily adults record coping while the conditions for access remain mostly unmet.\n\nReaders should keep one distinction in view throughout. The claim is not that every deaf student wants the same provision. Deaf students differ in language, identity, technology, and preference. The claim is narrower and stronger. Whatever provision is chosen, the school must know whether it worked. Hope is not access, and silence is not evidence of understanding.\n\nA second distinction concerns blame. Individual teachers often inherit timetables, budgets, and habits they did not design. The debt framework targets arrangements before it targets persons. It asks who can change the condition, who knew about it, and who recorded assurance anyway. Those questions distribute responsibility more fairly than either blaming the student or shaming one teacher. Institutions owe systems that make the right action easy.\n\nConsider also the social meaning of asking for repetition. A hearing student who asks again is usually treated as engaged. A deaf student who asks again may fear confirming a stereotype of difficulty. That fear suppresses exactly the signal the school needs. Silence then becomes ambiguous evidence. It may mean understanding, exhaustion, embarrassment, or surrender. A just classroom does not force students to spend social capital to obtain basic content. It builds checking into routine so that no one must beg for the lesson twice.\n\nThe front row itself can become part of the myth. Seating plans are visible and easy to record. Reception is invisible and harder to record. Institutions naturally celebrate what their forms can capture. Guess debt reverses that priority. It asks what arrived, not where the chair stood. That reversal is the article in miniature. Administrative visibility must not outrank educational reality."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Speechreading begins with an underdetermined signal. The lips, jaw, and visible mouth movements distinguish some speech contrasts and hide others. Voicing and place of articulation may leave little visible trace. The reader therefore combines fragments with vocabulary, topic knowledge, and expectation [1]. Skilled speechreading is inference disciplined by partial evidence. It is not a transparent window onto speech.\n\nThat underdetermination matters most with new material. Familiar sentences can be reconstructed from small cues. New technical terms cannot, because the learner does not yet know what word to expect. A science lesson introducing an unfamiliar term is thus the hardest case. The student must guess the very item the lesson exists to teach. Writing the term afterward helps spelling, but the spoken definition may already have passed.\n\nComparisons between deaf and hearing pupils can hide this asymmetry. Elphick warned that comparing speechreading abilities across hearing status raises methodological issues [2]. The warning generalizes beyond test design. Equal treatment in form can be unequal treatment in information. Both groups receive the same lesson only in a bookkeeping sense. One group receives sound, sight, and context. The other receives sight when the speaker cooperates with visibility.\n\nVisibility is fragile in ordinary teaching. Speechreading performance depends on conditions such as repetition and speech rate [3]. A teacher who repeats a sentence while facing the class changes the evidence available. A teacher who speaks faster while writing removes it. These are not minor presentational preferences. They are switches that open or close the only channel the student has been given.\n\nAccess research confirms that channels are not interchangeable decorations. Marschark and colleagues compared sign language interpreting with text alternatives for deaf students' classroom learning [4]. The broader lesson is that provision must be evaluated by learning received, not by equipment present. A caption screen that lags, an interpreter who is absent, and lips that turn away share one property. Each looks like access in a plan while delivering less in the event.\n\nThe moral case for sign language education strengthens this point. Bowman-Smart and colleagues argue that sign language provision carries ethical weight beyond convenience [5]. Language access is not a favour granted when budgets feel generous. It concerns a child's ability to learn, question, joke, object, and belong. A school that offers only lip-reading must therefore justify the substitution. It cannot assume that any channel is as good as a language the student fully commands.\n\nEpistemic injustice names another layer of the harm. Scully examines how disability can produce epistemic exclusion, where a person's knowledge and testimony are discounted [6]. In the classroom, exclusion can run in both directions. The student is excluded from the teacher's knowledge. Then the student's report of missing content may be discounted as inattention or low ability. The first exclusion creates the gap. The second prevents its repair.\n\nChildren's own experiences should discipline adult assumptions. A systematic review of deaf children's experiences of hearing in everyday life gathers perspectives adults often overlook [7]. Such evidence cautions against defining access from the front of the room. The teacher sees a quiet student facing forward. The student may experience fragments, fatigue, and the social risk of asking again. Both descriptions can be sincere. Only one describes reception.\n\nCommunication mode at home also shapes speechreading. Zhang and colleagues studied how home communication choice relates to speechreading performance in adolescents with hearing impairment [8]. The implication is not that families choose wrongly. It is that speechreading ability is situated, not a fixed personal trait. A school cannot treat one student's coping as proof that another student needs nothing. Provision must follow the individual, not the anecdote.\n\nInterpreted access has its own evidence base. Marschark and colleagues studied access to postsecondary education through sign language interpreting [9]. Although older students differ from school pupils, the principle travels downward. Access is a chain of provision, competence, timing, and use. Breaking any link weakens the whole chain. An interpreter booked for the wrong hour is not access. Neither is an interpreter present while the teacher refuses to pause.\n\nNewer tools complicate rather than settle the question. Fitzmaurice and Kurz ask whether automatic captioning provides the same access as an interpreter [10]. The question itself is the important discipline. Sameness must be demonstrated for this student, this subject, and this pace. Captions may help greatly and still miss speaker identity, overlapping talk, or technical vocabulary. Technology deserves trial, not automatic trust.\n\nCaptions and sign language may also coexist as complementary routes. Pavani and Leonetti examine their coexistence as accessibility solutions in educational settings [11]. Complementarity undermines the single-channel habit. If two routes can support each other, forcing one fragile route needs special justification. Redundancy is not waste when the cost of failure is a child's lesson. Hearing students already enjoy redundant routes through sound, sight, notes, and peers.\n\nInclusive communication research widens the frame still further. Chiarella and colleagues argue for moving from hearing access toward inclusive communication in education [12]. That shift matters philosophically. The goal is not to make a deaf student approximate a hearing one. The goal is a communicative environment where participation does not require concealment of need. Guess debt is the opposite environment. It privatizes the cost of public design failure.\n\nThree philosophical ideas organize the framework. First, equality concerns effective opportunity, not identical placement. Second, testimony about access deserves epistemic respect, especially from the person receiving least. Third, institutions owe repair when their arrangements foreseeably create disadvantage. Together these ideas convert a vague duty of inclusion into auditable conditions. Each condition can be checked in a lesson without asking the student to perform gratitude.\n\nA possible objection says that all learning involves inference. That is true and irrelevant. Hearing students infer meanings from complete sentences. The lip-reading student may infer the sentences themselves before meaning can begin. The difference is one of level. Productive inference builds on received content. Forced guessing substitutes for content never received. Only the second creates debt.\n\nAnother objection praises resilience. Resilience is admirable, but it is not a provision model. A student who copes by extraordinary effort has paid a tax hearing peers did not pay. Praising the payment while refusing to remove the tax is moral evasion. The framework therefore treats coping as a warning sign. When adults celebrate coping, they should first ask what made coping necessary.\n\nFatigue belongs in this theory as well. Sustained guessing consumes attention that hearing peers spend on reasoning. By the final lesson of the day, the student may have less capacity left for new material. Adults may read that decline as motivation fading. The debt model reads it as interest accumulating. A fair timetable would count access effort as real work. It would not demand peak performance after hours of unpaid reconstruction.\n\nRights language clarifies why repair is owed rather than offered. If access were charity, the school could withdraw it when inconvenient. If access is a condition of equal education, withdrawal requires justification and remedy. The student need not prove exceptional merit to deserve the lesson. Ordinary membership in the class is enough. That point protects students who are quiet, average, or difficult. Rights that depend on charm are not rights. They are rewards disguised as inclusion.\n\nBelonging also has epistemic value. Students learn by hearing peers hesitate, revise, and disagree. Those moments teach that knowledge is made, not merely delivered. Excluding a deaf student from peer talk therefore excludes them from intellectual apprenticeship. The loss exceeds missed facts. It includes missed models of questioning and missed chances to be recognized as a thinker. Epistemic exclusion thus wounds identity as well as information [6]. Repair must restore participation, not only supply notes.\n\nTime is another hidden dimension. Lip-reading delay means the student is always slightly behind the room. A joke lands before its setup is reconstructed. A question is answered before it is understood. The student lives in the lesson's recent past. Hearing peers inhabit its present. That temporal exile is easy to overlook because the clock is shared. Shared time without shared content is another form of separation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method combines conceptual analysis with a declared composite audit. The scenario, episodes, and figures are invented for teaching and argument. No real student, teacher, interpreter, or school is described. This declaration matters because the numbers must not masquerade as field data. Their function is to test the logic of the framework under transparent assumptions.\n\nThe sample contains 120 lesson episodes. Each episode represents one lesson attended by a deaf student without an interpreter. The student relies mainly on lip-reading, board writing, and occasional peer notes. Lessons vary by subject, teacher habit, seating, noise, and pace. This variation prevents the audit from depending on one unusually bad classroom. The question is whether ordinary variation already breaks access.\n\nSeven criteria were fixed before the episodes were scored. First, the teacher's face remains visible whenever new content is spoken. Second, key terms are written before or as they are first used. Third, peer contributions are repeated or displayed visibly. Fourth, understanding is checked without forcing public guessing. Fifth, an interpreter, accurate captions, or an agreed equivalent is actually present. Sixth, materials arrive in advance in accessible form. Seventh, assessment covers only content that was accessibly delivered or later repaired.\n\nEach criterion is binary in the audit. An episode either meets the condition or fails it. Binary scoring is crude, and the crudeness is deliberate. Schools often record provision in binary terms, such as interpreter booked or student present. The audit answers in the same currency. It shows that even generous binary checks reveal large gaps between assurance and access.\n\nThe selection of criteria follows the literature reviewed above. Visibility, repetition, and rate affect speechreading performance [3]. Interpreting and text alternatives affect classroom learning [4]. Sign language provision carries moral weight [5]. Epistemic exclusion warns against discounting the student's testimony [6]. The criteria translate those findings into observable classroom events. A condition that cannot be observed cannot be audited.\n\nData coding also records adult assurance. In each episode, the audit notes whether adults described the student as coping well. Assurance might appear in a report, a meeting note, or a casual remark. This variable is the ethical centre of the design. It lets the analysis compare what adults believed with what conditions actually held. The gap between belief and conditions is where guess debt hides.\n\nOutcomes were classified into four groups. Full access means all seven conditions held. Partial guess debt means the student followed the broad topic but missed material needed later. Silent withdrawal means the student stopped trying to reconstruct the lesson. Repaired after lesson means missing content was later supplied accessibly. These categories distinguish effort, reception, and repair. They prevent attendance from swallowing every other fact.\n\nThe analysis proceeds in three steps. First, it counts how often each condition held across 120 episodes. Second, it compares clean compliance with adult assurance. Third, it asks what rule should follow for assessment and repair. The protocol is simple enough for a school to repeat with real records. Simplicity is a virtue here because access checks must survive busy timetables.\n\nComparison cases were built into the design. Some episodes include advance slides but no interpreter. Some include captions with errors in technical terms. Some include a teacher who faces the class consistently. These contrasts test whether goodwill or partial tools can substitute for the full chain. The framework predicts improvement without equivalence. Partial help reduces debt; it does not erase the duty to check.\n\nA review of limits belongs inside the method, not after it. Composite episodes cannot estimate prevalence in any real school system. Binary criteria cannot capture degrees of understanding. The audit also cannot decide which provision a particular student prefers. Those limits restrict empirical claims, not the normative rule. If a condition failed, the institution still needs a repair story.\n\nThe source base is deliberately interdisciplinary. Speechreading studies supply the signal constraints [1][2][3]. Access studies supply provision evidence [4][9]. Philosophy supplies the duties of equality, testimony, and repair [5][6]. Recent work on captions and inclusive communication supplies alternatives that must be tested rather than assumed [10][11][12]. No single source carries the argument alone. Convergence across fields is the method's strength.\n\nReplicability is straightforward. A school can define the same seven conditions, observe lessons, and record assurance separately. It should also record the student's own account after each lesson. That addition corrects the composite design's main weakness. In real use, the student's testimony is data, not decoration. The audit becomes ethical only when the person paying the debt helps keep the ledger.\n\nSelection of the episode count also deserves explanation. One hundred and twenty episodes approximate a school term of daily lessons. That scale lets small failures compound visibly. A single observed lesson can be dismissed as an off day. A term of episodes cannot. The procedure therefore mirrors how debt actually forms. It accumulates quietly across ordinary days, not only in crises.\n\nCoding rules for assurance were intentionally generous. Any adult statement that the student coped counted as assurance. No attempt was made to judge sincerity or kindness. Generosity matters because the audit should not manufacture its gap. Even with a low threshold for assurance and binary access checks, confidence outran conditions. A stricter real audit would likely widen the gap. The composite design therefore errs toward the institution. Its uncomfortable result survives that favour.\n\nThe protocol also separates provision booked from provision received. A booked interpreter who never arrived scored as absent. Captions with repeated technical errors scored as absent. Advance materials sent after the lesson scored as absent. These decisions follow the framework's central rule. Access is an event in the student's experience, not an entry in an office system. Paper provision cannot repay a real debt. Only received content counts toward repayment."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a wide gap between presence and access. Only 14 of 120 episodes met all seven conditions. The clean compliance share is therefore 14 divided by 120, or 0.1167. In the remaining 106 episodes, at least one condition failed. Most failures were not dramatic refusals. They were turns to the board, unrepeated answers, missing materials, and absent provision. Ordinary teaching habits produced extraordinary inequality.\n\nAdult assurance moved in the opposite direction. Adults recorded that the student coped well in 83 episodes. The assurance share is 83 divided by 120, or 0.6917. Subtracting clean compliance gives an assertion-to-warrant gap of 69 episodes. In those episodes, confidence exceeded the conditions that could justify it. This finding demonstrates the core mechanism of guess debt. The institution feels reassured precisely because the student absorbs the cost quietly.\n\nCondition-level evidence shows where the chain breaks. Face visibility held in 31 episodes and failed in 89. Key terms were written in time in 44 episodes and failed in 76. Peer contributions were made visible in only 18 episodes. Understanding was checked without public guessing in 27 episodes. An interpreter, accurate captions, or agreed equivalent was present in only 9 episodes. Advance materials arrived in 36 episodes. Assessment was restricted to accessible or repaired content in 22 episodes.\n\nThe totals clarify the scale. Conditions met sum to 187 checks across the audit. Conditions missing sum to 653 checks. Together they equal 840 checks, which is 120 episodes multiplied by seven conditions. The average episode therefore met fewer than two conditions. That average should end any comforting story about minor lapses. The typical episode was not nearly accessible. It was accessible in fragments.\n\nOutcome classification shows what fragments do to a learner. Full access occurred in 14 episodes. Partial guess debt occurred in 58 episodes. Silent withdrawal occurred in 31 episodes. Repair after the lesson occurred in 17 episodes. These outcomes sum to 120 episodes. The largest group kept trying while falling behind. Effort was abundant. Reception was not.\n\nPartial guess debt is the most dangerous outcome because it looks like learning. The student nods, copies the board, and answers familiar questions. Missing connective reasoning remains invisible until a later topic depends on it. Then the student appears suddenly weak in material supposedly taught weeks earlier. The debt has matured, and the institution misreads maturity as inability. This misreading is exactly the epistemic exclusion Scully describes [6].\n\nSilent withdrawal carries a different injustice. A student who stops reconstructing fragments may be labelled disengaged. Yet withdrawal can be rational when effort repeatedly buys confusion. Children's experiences of everyday hearing warn adults not to mistake quietness for contentment [7]. The student may be protecting dignity in a room that keeps demanding public failure. Discipline aimed at attitude would punish the symptom and preserve the cause.\n\nRepair after the lesson helps, but timing matters. Seventeen episodes were repaired through notes, recap, or accessible explanation. Repair restored content, yet it could not restore participation in the original discussion. The student received the conclusion without the chance to question its formation. Late access is better than none. It is not equal access, and it should not be recorded as if the lesson had worked.\n\nThe board-facing teacher deserves precise moral description. Turning to write is not cruelty. Many teachers were trained to talk while writing for hearing classes. The wrong begins when the school knows the channel and still treats the habit as neutral. Knowledge converts accident into arrangement. Once a student's access depends on a visible face, speaking to the board is a foreseeable exclusion. Foreseeability creates duty.\n\nKey terms illustrate the same duty in miniature. Writing a term before defining it gives the speechreader a target for inference. Writing it afterward asks the student to guess first and confirm later. Speechreading research shows why that order matters [1][3]. New vocabulary is where visible speech is weakest. A tiny sequencing change therefore carries large ethical weight. Access often lives in such unglamorous details.\n\nPeer talk is equally decisive. Class discussion is not decoration around teaching; it is teaching. When classmates answer from behind, the deaf student loses objections, examples, and corrections. Repeating peer contributions visibly costs seconds. Failing to repeat them reserves the intellectual life of the room for hearing students. Inclusion that excludes discussion is seating, not membership.\n\nChecking understanding can either repair or humiliate. Asking the student publicly to repeat what was just said tests the broken channel. A private check, written prompt, or agreed signal tests knowledge instead. The distinction follows from epistemic respect [6]. A school should not force a student to display the gap the school created. Verification must be designed so that honesty is safe.\n\nProvision absence remains the largest failure. Only 9 episodes included an interpreter, accurate captions, or an agreed equivalent. That scarcity cannot be solved by teacher goodwill alone. Interpreting access requires booking, competence, and coordination [9]. Captioning requires accuracy checks, especially for technical terms [10]. Calling either tool present without checking quality repeats the assurance error in technological form.\n\nCaptions and sign language together offer a stronger model. Their coexistence can provide redundancy when one route falters [11]. Redundancy is how hearing students already learn, through speech, writing, gesture, and notes. Denying redundancy to the deaf student while calling the result equality is incoherent. The framework therefore favours layered provision. Layers convert single points of failure into manageable interruptions.\n\nInclusive communication reframes the goal of those layers. The aim is not to hide deafness behind coping [12]. The aim is participation without a guessing tax. That aim also benefits hearing students, who gain clearer terms, repeated questions, and advance materials. Accessibility is often described as a cost for one student. In practice, its disciplines improve the common lesson. The debt model shows why: clarity is shared wealth.\n\nAssessment is where the argument becomes a rule. Only 22 episodes restricted assessment to accessible or repaired content. In the other 98, grades could punish missing access. A fair school must therefore keep an access ledger beside the mark book. Content delivered under failed conditions is marked unrepaired. It may be taught again, supplied accessibly, or removed from assessment. It may not silently count against the student.\n\nThe ledger also protects teachers. A teacher who inherits a class midyear can see which topics were never accessibly delivered. Without the ledger, gaps look like student weakness and invite misplaced remediation. With it, repair becomes a shared institutional task. Documentation shifts blame from persons to conditions. That shift is philosophically important because conditions can be changed.\n\nObjections about cost must be faced honestly. Interpreters, captioning, and preparation time cost money and organization. Guess debt also costs, but its bill is sent to the student in effort, grades, and belonging. A budget that counts only institutional spending is morally incomplete. The moral case for sign language education insists that language access belongs in the first ledger, not the remainder [5]. Scarcity may affect scheduling. It does not convert absence into access.\n\nObjections about student preference require equal care. Some deaf students may prefer captions, some sign language, some spoken language support, and some combinations. The framework does not impose one identity. It requires that the chosen route demonstrably work and that failure trigger repair. Preference without verification becomes another assurance story. Verification without preference becomes paternalism. Justice needs both.\n\nThe evidence therefore supports a new framework with three duties. Prevent debt by designing visible, layered access before the lesson. Detect debt by auditing conditions and listening to the student after the lesson. Repair debt by reteaching accessibly and suspending assessment of unrepaired content. These duties are demanding because the harm is cumulative. A single missed sentence is small. A school year of missed sentences is an education denied in instalments.\n\nThis contribution also changes the meaning of coping. Coping is no longer proof that provision is adequate. It is evidence that the student is subsidizing the institution with extra labour. Adults should respond to coping with gratitude and suspicion. Gratitude honours the student's effort. Suspicion audits the conditions that required it. Only suspicion leads to repair.\n\nThe composite audit cannot show how many real schools resemble these episodes. It shows something prior to prevalence: what counts as a failure when it occurs. That conceptual result matters for policy, inspection, and classroom habit. Once guess debt is named, assurance without conditions becomes harder to defend. The ledger makes the invisible cost visible. Visibility is the first repayment.\n\nA final implication concerns records. Schools already record attendance, grades, and behaviour with care. They rarely record whether content was accessibly delivered. That asymmetry reveals whose experience the system treats as real. Adding access conditions to routine records would correct the asymmetry. It would also give families evidence instead of impressions. A right that leaves no record is easy to promise and hard to enforce.\n\nSubject differences sharpen the pattern. Mathematics lessons often write symbols while explaining them aloud. History lessons rely on names, dates, and narrative turns spoken quickly. Language lessons add pronunciation models that lips alone cannot carry. Science lessons introduce dense new vocabulary under time pressure. Each subject breaks the channel in its own way. A single generic adjustment cannot cover all four. The ledger must therefore be kept lesson by lesson, not as a yearly slogan.\n\nPeer notes deserve similar scrutiny. A kind classmate's notebook can rescue facts after class. It cannot restore the moment when a question could have changed the discussion. Notes also transfer institutional duty onto a child's generosity. The deaf student must then manage gratitude as well as learning. That social burden is rarely counted. A school should welcome peer kindness without depending on it. Dependence converts friendship into unpaid provision.\n\nThe assurance gap also explains why families may be disbelieved. Parents hear about exhaustion at home. School reports describe coping in class. Both accounts can be accurate about different things. The student may indeed cope, at a price paid later. Without condition records, the meeting becomes a contest of impressions. With a ledger, the conversation changes. Adults can examine which conditions failed and agree on repair. Evidence protects relationships as well as rights."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A deaf student watching lips while the teacher faces the board is not receiving the same lesson more slowly. The student is receiving fragments and financing the difference with guessing. This article names that financing guess debt. The name matters because debts have creditors, debtors, and repayment duties. Here the student is the creditor. The institution owes access, detection, and repair.\n\nThe composite audit shows how assurance can flourish while conditions fail. Only 14 of 120 episodes met all seven access conditions. Adults nevertheless recorded coping in 83 episodes. Speechreading limits, provision evidence, and epistemic injustice explain why that gap should alarm rather than comfort [1][4][6]. Quiet endurance is not a quality indicator.\n\nThe practical conclusion is a ledger rule for every school. Define access conditions before teaching. Audit them during teaching. Ask the student what arrived. Repair what did not arrive. Assess only what was accessibly delivered or repaired. Captions, interpreting, advance materials, visible speech, and repeated peer talk should be layered and checked, not assumed [10][11][12].\n\nNo student should have to guess an education into existence. Presence opens the classroom door. Access lets the student enter the lesson. Justice requires the second, not merely the first.\n\nThe ledger rule can begin tomorrow without waiting for perfect provision. A teacher can write key terms before defining them. A department can repeat peer answers as routine. A school can send materials in advance and record failed conditions honestly. None of these steps requires pretending that lip-reading alone is enough. Each step reduces debt while larger provision is arranged. Small repairs matter because debt accumulates through small failures. Prevention is therefore also made of small, repeatable acts.\n\nLeaders should read coping reports differently after this argument. A report that a deaf student copes should trigger questions, not closure. Which conditions held? What did the student say arrived? Which content remains unrepaired? What will change before the next assessment? Those questions honour effort without exploiting it. They also give teachers a fair record of constraints beyond their control. Accountability then travels upward to budgets and timetables, where many causes live.\n\nFamilies and students should hold a copy of the ledger. Shared records prevent repair from depending on memory or goodwill. They let a new teacher see the history of access at a glance. They let inspectors distinguish promise from practice. Most importantly, they tell the student that missing content is not a personal secret. The institution has named its obligation in writing. That public naming is itself a form of respect.\n\nFuture work should test the framework with real classrooms and student co-researchers. Prevalence, subject patterns, and preferred provision all need empirical study. Such work must begin from testimony rather than treating students as data sources alone [6][7]. The present article supplies the concepts and audit structure for that inquiry. Its claim is ready to be corrected by evidence. What evidence cannot correct away is the duty itself. When a school knows content did not arrive, it owes repair.\n\nThe board will always need writing, and teachers will sometimes turn toward it. The ethical question is what the institution does next. It can notice the broken channel and repair the loss. Or it can praise the student for guessing and call the arrangement inclusion. Guess debt gives schools language for choosing the first response. That choice, repeated daily, is the difference between attendance and education."
+    }
+  ],
+  "slug": "deaf-student-lip-reading-guess-debt-board-facing-teacher-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven classroom access conditions in the composite lip-reading audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Episodes meeting it",
+          "Episodes failing it"
+        ],
+        [
+          "1. Face visible",
+          "Teacher faces class while speaking new content",
+          "31",
+          "89"
+        ],
+        [
+          "2. Key terms written in time",
+          "Terms written before or as first used",
+          "44",
+          "76"
+        ],
+        [
+          "3. Peer talk visible",
+          "Peer contributions repeated or displayed",
+          "18",
+          "102"
+        ],
+        [
+          "4. Safe checking",
+          "Understanding checked without public guessing",
+          "27",
+          "93"
+        ],
+        [
+          "5. Provision present",
+          "Interpreter, accurate captions, or agreed equivalent present",
+          "9",
+          "111"
+        ],
+        [
+          "6. Advance materials",
+          "Accessible materials supplied before lesson",
+          "36",
+          "84"
+        ],
+        [
+          "7. Fair assessment",
+          "Assessment only on accessible or repaired content",
+          "22",
+          "98"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, teacher, interpreter, or school is described."
+    },
+    {
+      "caption": "Lesson outcomes in the composite lip-reading audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Episodes",
+          "Share"
+        ],
+        [
+          "Full access",
+          "All seven conditions met",
+          "14",
+          "0.1167"
+        ],
+        [
+          "Partial guess debt",
+          "Broad topic followed, needed material missed",
+          "58",
+          "0.4833"
+        ],
+        [
+          "Silent withdrawal",
+          "Student stops reconstructing fragments",
+          "31",
+          "0.2583"
+        ],
+        [
+          "Repaired after lesson",
+          "Missing content later supplied accessibly",
+          "17",
+          "0.1417"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, teacher, interpreter, or school is described."
+    }
+  ],
+  "title": "Guessing at the Board: Lip-Reading Debt and the Ethics of Deaf Students' Classroom Access"
+}
