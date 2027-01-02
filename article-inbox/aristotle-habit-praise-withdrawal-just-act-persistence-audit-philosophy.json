@@ -1,0 +1,270 @@
+{
+  "abstract": "When praise stops, does a just act survive? This article audits Aristotle on habit through that withdrawal test, asking whether repeated just acts became a disposition or merely rented approval. The objective is to separate person praise, act-and-reason praise, and reason without praise. The method is a declared composite audit of 120 invented learners in three groups of forty. Each learner faced ten scored opportunities while feedback lasted and ten after praise ended. The results show a sharp split. Person praise fell from 312 of 400 just acts to 196, a drop of 29 percentage points. Act-and-reason praise fell only from 328 to 292, while reason without praise moved from 296 to 272. Only 29 of 120 learners met all six persistence conditions, including unwitnessed action, repair after a lapse, and transfer to a new setting. The conclusion is that praise can start habituation yet also hide its absence. A habit worthy of the name Aristotle gave it must persist when applause, audience, and easy cost are removed. Teachers should therefore fade praise early, name the reason inside each act, and test justice where nobody claps.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the learners, teachers, groups, opportunities, cases and numbers form a declared composite teaching construction, and no real person, school, family or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Person praise retention: 196 / 312 = 0.628",
+    "Act-and-reason retention: 292 / 328 = 0.890",
+    "Reason without praise retention: 272 / 296 = 0.919",
+    "Phase two just act rate: 760 / 1200 = 0.633",
+    "Individual threshold pass: 63 / 120 = 0.525",
+    "Remedy total: 24 + 36 + 49 + 54 + 62 + 73 = 298 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "Aristotle habit",
+    "praise withdrawal",
+    "just act",
+    "virtue ethics",
+    "persistence audit",
+    "character formation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:20:58Z",
+  "references": [
+    {
+      "authors": "Kraut, R.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "The Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/archives/fall2022/entries/aristotle-ethics/",
+      "title": "Aristotle's Ethics",
+      "url": "https://plato.stanford.edu/archives/fall2022/entries/aristotle-ethics/",
+      "year": 2022
+    },
+    {
+      "authors": "Hursthouse, R., and Pettigrove, G.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "The Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/archives/win2022/entries/ethics-virtue/",
+      "title": "Virtue Ethics",
+      "url": "https://plato.stanford.edu/archives/win2022/entries/ethics-virtue/",
+      "year": 2022
+    },
+    {
+      "authors": "Mueller, C. M., and Dweck, C. S.",
+      "database": "pubmed",
+      "source": "Journal of Personality and Social Psychology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/9686450/",
+      "title": "Praise for intelligence can undermine children's motivation and performance",
+      "url": "https://doi.org/10.1037/0022-3514.75.1.33",
+      "year": 1998
+    },
+    {
+      "authors": "Snow, N. E.",
+      "database": "springer",
+      "source": "Ethical Theory and Moral Practice",
+      "source_site": "https://doi.org/10.1007/s10677-006-9035-5",
+      "title": "Habitual virtuous actions and automaticity",
+      "url": "https://doi.org/10.1007/s10677-006-9035-5",
+      "year": 2006
+    },
+    {
+      "authors": "Kamtekar, R.",
+      "database": "philpapers",
+      "source": "Ethics",
+      "source_site": "https://doi.org/10.1086/381696",
+      "title": "Situationism and virtue ethics on the content of our character",
+      "url": "https://doi.org/10.1086/381696",
+      "year": 2004
+    },
+    {
+      "authors": "Bernacer, J., and Murillo, J. I.",
+      "database": "frontiers",
+      "source": "Frontiers in Human Neuroscience",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4217385/",
+      "title": "The Aristotelian conception of habit and its contribution to human neuroscience",
+      "url": "https://doi.org/10.3389/fnhum.2014.00883",
+      "year": 2014
+    },
+    {
+      "authors": "Masi, F.",
+      "database": "crossref",
+      "source": "JoLMA",
+      "source_site": "https://doi.org/10.30687/Jolma/2723-9640/2025/02/004",
+      "title": "Habit, choice, and action: Aristotle's analysis of ethical virtue",
+      "url": "https://doi.org/10.30687/Jolma/2723-9640/2025/02/004",
+      "year": 2025
+    },
+    {
+      "authors": "Wood, W., and Rünger, D.",
+      "database": "annual reviews",
+      "source": "Annual Review of Psychology",
+      "source_site": "https://www.annualreviews.org/content/journals/10.1146/annurev-psych-122414-033417",
+      "title": "Psychology of habit",
+      "url": "https://doi.org/10.1146/annurev-psych-122414-033417",
+      "year": 2016
+    },
+    {
+      "authors": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., and Wardle, J.",
+      "database": "wiley",
+      "source": "European Journal of Social Psychology",
+      "source_site": "https://psycnet.apa.org/record/2010-22273-010",
+      "title": "How are habits formed: Modelling habit formation in the real world",
+      "url": "https://doi.org/10.1002/ejsp.674",
+      "year": 2010
+    },
+    {
+      "authors": "Gardner, B., Rebar, A. L., de Wit, S., and Lally, P.",
+      "database": "wiley",
+      "source": "Social and Personality Psychology Compass",
+      "source_site": "https://doi.org/10.1111/spc3.12975",
+      "title": "What is habit and how can it be used to change real-world behaviour? Narrowing the theory-reality gap",
+      "url": "https://doi.org/10.1111/spc3.12975",
+      "year": 2024
+    },
+    {
+      "authors": "Deci, E. L., Koestner, R., and Ryan, R. M.",
+      "database": "pubmed",
+      "source": "Psychological Bulletin",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+      "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+      "url": "https://doi.org/10.1037/0033-2909.125.6.627",
+      "year": 1999
+    },
+    {
+      "authors": "Miranda, B. R. C., and Lins, M. J. S. C.",
+      "database": "scielo",
+      "source": "Ensaio: aval. pol. publ. Educ.",
+      "source_site": "https://www.scielo.br/j/ensaio/a/gTq7sxs9mmdW7NCPhP5L4Tz/?format=pdf&lang=en&ilang=en",
+      "title": "Ethics and character education of adolescents in the context of school violence",
+      "url": "https://doi.org/10.1590/S0104-40362026003405359",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A teacher praises a learner for returning extra change. The class hears the compliment and smiles. Next month the teacher says nothing after a similar act. The learner keeps the coins. That small silence poses a large philosophical problem. Was the first act evidence of character, or was it a performance bought by approval? Aristotle treats ethical virtue as a state formed through repeated activity, not as a single shining deed [1]. A disposition should show some stability across occasions. Yet stability is hard to read while rewards remain in place. Praise can nourish practice and simultaneously mask the motive that practice was supposed to build.\n\nThis article asks what happens when praise is withdrawn. The question matters for schools, families, teams, and workplaces that try to cultivate fairness. Many programmes count good behaviour during the campaign and declare character formed. The count may be honest and still misleading. Behaviour under applause tells us that a learner can respond to applause. It does not yet tell us whether justice has become the learner's own reason for acting. Virtue ethics asks about the kind of person being formed, not only about the tally of approved outputs [2]. The audit below therefore treats withdrawal as a diagnostic moment rather than as a punishment.\n\nThree kinds of feedback are compared. Person praise names a trait, as in calling someone a fair person. Act-and-reason praise names the deed and its ground, as in noting that sharing the last ruler kept a promise. Reason without praise states the ground plainly and offers no compliment. These forms differ in what they teach the learner to watch. Trait language directs attention toward reputation. Act language directs attention toward the deed and the person affected by it. Reason language directs attention toward the claim that another person has on us.\n\nResearch on praise gives reason for caution. Mueller and Dweck found that praising intelligence, compared with praising effort, left children more focused on performance goals and less persistent after failure [3]. Their setting was achievement rather than justice, so the transfer needs care. Still, the mechanism is instructive. A label can become something to protect. When the label is threatened or unconfirmed, the learner may avoid the very acts that once earned it. Fairness praised as an identity may behave differently from fairness practised as a reason.\n\nThe contribution here is a withdrawal audit for Aristotelian habituation. It is novel in one narrow sense. It refuses to grade habit at the moment of maximum applause. Instead, it scores persistence after praise ends, action without witnesses, repair after lapses, and transfer beyond the training setting. Those four tests follow from the theory itself. A state of character should not need a spectator, should recover from a stumble, and should travel to new circumstances. The composite numbers are invented and declared as such. Their purpose is to make the audit logic checkable, not to report field data.\n\nA gap remains in ordinary moral education talk. Teachers are told to praise good behaviour, and the advice is often sound. They are less often told how to stop praising without stopping formation. Abrupt silence can feel like disapproval. Endless praise can turn justice into theatre. Between those errors lies a fading schedule, where recognition becomes rarer, more specific, and more tied to reasons. The problem is therefore practical as well as conceptual. What should feedback sound like if its success means becoming unnecessary?\n\nThe argument proceeds in four moves. First, the theoretical background distinguishes habit, automaticity, and virtue. Second, the approach defines the composite cohort, the opportunities, and the six persistence conditions. Third, the development reports the group rates and tests rival readings. Finally, the conclusion states a rule for fading praise. Throughout, the just act is the unit that matters. Examples include returning excess change, sharing scarce materials, admitting a scoring error, and keeping a queue place honestly. Each act costs something small. That cost is deliberate, because costless compliance cannot separate disposition from convenience.\n\nConsider two learners who both share scarce materials during a supervised project. One shares because the teacher reliably notices and compliments generosity. The other shares because a partner needs the material to finish a joint task. From the doorway, the acts look identical. From inside the formation process, they differ in what each learner is practising. The first practises being seen as generous. The second practises seeing another person's need as a reason. Praise withdrawal separates those rehearsals. When nobody notices, the first learner has lost the point of the exercise, while the second still has the partner, the need, and the shared task in view.\n\nThe stakes extend beyond classrooms. Hospitals praise staff for speaking up about safety, then wonder why reports fall when campaigns end. Companies celebrate honesty in values weeks, then reward only speed in ordinary weeks. Families commend a teenager for fairness toward siblings while guests are present. In each case, the withdrawal test asks whether the praised act has become the agent's own. Aristotle's question is older than these settings, but it fits them exactly. Character is what practice has made stable in us. A campaign can start practice. Only formation can finish it, and formation must survive the campaign's end."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Aristotle's account begins with a simple order of learning. We become just by doing just acts, much as builders become builders by building [1]. The claim is not that repetition mechanically manufactures virtue. Repetition gives desire, perception, and judgement a shared training ground. The learner notices who is affected, feels the pull of advantage, and practises choosing the fair course anyway. Over time, the right act can become easier and more reliably chosen. Ease alone is not the goal, however. A pickpocket also becomes fluent through practice. Direction comes from the end that practice serves and from the reasons the agent learns to endorse.\n\nVirtue ethics therefore asks more than whether behaviour repeats. It asks whether the agent acts knowingly, chooses the act for its own sake, and acts from a stable state [2]. Those conditions explain why praise withdrawal is such a revealing test. While praise flows, the act may be chosen for applause. After praise stops, that motive is removed. What remains may be habit, reason, fear of sanction, or nothing much. The audit cannot see inside a soul. It can, however, arrange circumstances where rival motives predict different patterns. Persistence without applause is evidence, not proof, of a disposition forming.\n\nSnow's work on habitual virtuous action helps to state the point without reducing virtue to reflex. Habitual virtuous acts can be automatic in execution while remaining goal dependent and reason responsive [4]. A learner who returns change without long deliberation is not necessarily thoughtless. The deliberation may have been done earlier and sedimented into perception. She sees the extra coin as belonging to someone else, and her hand moves accordingly. Automaticity of that kind is compatible with virtue. It differs from a rigid routine that fires even when circumstances change. The audit therefore includes transfer and repair, which rigid routines handle badly.\n\nKamtekar warns against testing character with traits stripped from reasoning [5]. Situationist experiments often measure whether a narrow behaviour repeats across unlike settings. Aristotelian character is more holistic, joining perception, emotion, and practical reasoning. That warning shapes the present design. The six conditions do not ask only whether the same act recurs. They ask whether the learner recalls the reason, accepts a cost, acts unseen, repairs a lapse, and transfers the principle. A learner could repeat a trained act and still fail the audit. Conversely, a learner could miss once and pass through prompt repair. Character is read as a pattern with reasons attached.\n\nBernacer and Murillo recover an Aristotelian notion of habit as an acquired disposition that can enhance control rather than abolish it [6]. Their contrast between habit as learning and habit as routine is useful here. Praise withdrawal separates the two. Routine depends on the cue that trained it, which may include the teacher's approving voice. Learning reorganises the agent, so the cue can change while the act survives. When the approving voice falls silent, routine loses its trigger. A learned disposition finds its trigger in the situation itself, such as another person's claim or a promise already made.\n\nMasi emphasises that Aristotelian habit stabilises action while preserving contingency and choice [7]. That pairing matters for interpreting lapses. A virtuous disposition is not a law of nature. It makes just action regular without making injustice impossible. One failure therefore does not refute character, just as one success does not establish it. The audit respects that asymmetry by scoring rates over ten opportunities and by crediting repair. A learner who keeps extra change on Tuesday and returns it on Wednesday has shown something morally relevant. The repair reveals that the reason still governs, even though desire won a round.\n\nModern habit psychology adds a mechanism and a caution. Wood and Rünger describe habits as learned responses activated by recurring context cues, relatively insensitive to short term changes in goals [8]. If praise is part of the context, removing praise changes the cue structure. A fall in behaviour after withdrawal may thus reflect cue loss rather than vice. That rival reading must be taken seriously. The design answers it by keeping place, task, and peers constant while only praise changes. It also compares feedback types trained in the same setting. If cue loss alone explained the fall, all three groups should fall alike. They do not, and that difference carries the argument.\n\nPraise itself is not one thing. Person praise tells the learner who she is. Act-and-reason praise tells her what she did and why it mattered. Reason without praise tells her why the act was owed, without decorating the telling. Each message trains attention differently. Trait praise can create a reputation to defend, which is fragile under silence. Act praise keeps the deed visible and repeatable. Reason statements keep the other person's claim visible. Aristotle would ask which attention forms a just person. The answer is unlikely to be attention fixed on one's own image. Justice looks outward, toward what is due to another.\n\nThere is also a question of pleasure. Aristotle expects the virtuous person to take pleasure in virtuous activity, not merely to endure it [1]. Praise can supply an early pleasure before the act itself becomes satisfying. That scaffolding is legitimate for beginners. Trouble begins when the scaffold is mistaken for the building. If pleasure remains attached to applause, silence feels like loss. If pleasure migrates toward the act and its fairness, silence is neutral. The audit's unwitnessed condition tests that migration. Acting justly with no audience suggests that satisfaction no longer needs spectators. It is a modest behavioural sign of an inward change.\n\nNone of this makes praise an enemy. Beginners need recognition, correction, and models. A child who shares for the first time should hear that the act mattered. The philosophical error is to stop the analysis there. Formation has stages, and feedback should change across stages. Early praise can be warm and frequent. Later feedback should become specific, reason giving, and sparse. Finally, the learner should meet silence that is not rejection but trust. The audit numbers below dramatise what happens when that staging is ignored for one group and respected for the others.\n\nA further distinction concerns honour. Aristotle treats honour as a real good, yet a shallow one when pursued for its own sake, because it depends on those who confer it [1]. Praise is a small, everyday form of honour. It arrives from outside and can be withdrawn by outside hands. A learner whose justice depends on praise has therefore built on a dependent good. That dependence is not shameful at the start, since beginners rightly care what good judges think. Maturity changes the relation. The formed person still values recognition from worthy judges, but no longer needs it to act. Withdrawal reveals whether that change of relation has occurred.\n\nPractical wisdom also enters the account. The just person must perceive which features of a situation matter, such as a promise, a queue, a debt, or a vulnerable partner [2]. Praise can either sharpen or blur that perception. Trait praise blurs it by turning attention back to the self. Act-and-reason praise sharpens it by naming the feature that made the act just. Reason statements sharpen it further by rehearsing the claim itself. Over many repetitions, perception becomes quicker and more reliable. That speed is not the enemy of reflection. It is reflection that has been practised until it can guide the hand without delay."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, built for teaching and theory testing. No real learner, teacher, school, or family is described. Every count is invented, stated openly, and arranged so that each rate can be recomputed by hand. The cohort contains 120 invented learners. They are divided into three groups of forty. Group membership defines the feedback heard during the first phase. Everything else is held as equal as a composite construction allows. That equality is an assumption of the model, and the discussion returns to its limits.\n\nPhase one lasts twelve weeks in the scenario. Each learner meets ten scored opportunities for a just act. Opportunities rotate among returning excess change, sharing scarce materials, admitting a scoring error, and respecting a queue. Each opportunity carries a small cost, such as losing time, material, points, or advantage. A just act is scored when the learner bears that cost without prompting. The denominator is therefore 400 opportunities per group in each phase, from forty learners multiplied by ten opportunities. Rates are reported as counts first and percentages second, so no percentage floats free of its base.\n\nFeedback differs by group during phase one. The person praise group hears trait compliments after just acts. The act-and-reason group hears the deed named together with its ground. The reason without praise group hears the ground stated without compliment. Correction after an unjust act is identical across groups. It names the harm, states what was due, and invites repair. That sameness matters. The audit is not testing kindness against coldness. It is testing what the approving message teaches the learner to rely on when approval later disappears.\n\nPhase two lasts eight weeks. Praise stops for every group, while ordinary correction and repair remain available. Each learner again meets ten scored opportunities of the same four kinds. Settings, peers, and costs stay comparable to phase one. Only the approving voice is removed. This design borrows a lesson from habit research. Lally and colleagues modelled habit formation through repetition in a consistent context, with automaticity rising toward an asymptote at different speeds [9]. Keeping context stable while removing praise isolates the contribution of praise itself. If behaviour collapses, praise was carrying more than encouragement.\n\nSix persistence conditions are scored across the whole cohort in phase two. The first is a stable cue, meaning the learner still recognises the situation as calling for justice. The second is unaided reason recall. The third is accepting the cost without bargaining. The fourth is acting justly without witnesses. The fifth is repairing a lapse within a week. The sixth is transferring the principle to a new setting, such as a sports team or a part time job. Meeting all six is the strict pass. The conditions translate Aristotelian criteria into observable signs without pretending to exhaust virtue.\n\nIndividual persistence is also scored. A learner passes the individual threshold by acting justly in at least seven of the ten phase two opportunities. That threshold is stricter than a bare majority and looser than perfection. It respects Masi's point that habit stabilises without necessitating [7]. Group rates can hide distribution, so the threshold count is reported beside them. A group average might look healthy while few individuals are reliable. Conversely, a modest average might contain a solid core of persistent learners. Both views are needed for an honest audit.\n\nRecent habit reviews warn that habit is one influence among others, neither necessary nor sufficient for sustained behaviour change [10]. The audit accepts that warning. Intention, identity, norms, and opportunity design also matter. That is why reason recall and transfer sit beside repetition in the six conditions. A learner who repeats without reasons may be well trained and poorly formed. A learner who reasons well but never acts is equally incomplete. Aristotelian formation joins the two. The composite is built to show that join, and to show where praise helps or hinders it.\n\nMotivation research supplies the final design constraint. Deci, Koestner, and Ryan found that expected tangible rewards undermined free choice intrinsic motivation, while positive feedback generally enhanced it [11]. Praise is feedback, not a tangible reward, so the analogy is partial. The relevant lesson is about contingency and control. Feedback experienced as controlling can shift the perceived reason for acting. Feedback experienced as informative can support competence and ownership. Person praise risks the controlling reading, because the learner must keep earning the label. Act-and-reason praise is more informative, because it points to the deed and its ground.\n\nAnalysis is deliberately elementary. For each group, the phase two count is divided by the phase one count to give a retention ratio. Percentage point drops are computed from the phase rates. Missing condition counts are summed into remedy units, showing where formation work remains. No significance test is reported, because invented counts have no sampling distribution. That restraint is part of the method. The composite proves that the audit arithmetic works and that the theory yields distinct predictions. It does not prove that real learners will match these numbers. A field version would need consent, preregistration, and blind scoring.\n\nScoring rules were fixed before the composite counts were arranged. An act counted as just only when the learner bore the stated cost without prompting. Prompted compliance was recorded separately in the scenario logic and never entered the just act counts. Repair after a lapse did not rewrite the original opportunity as a success. It counted only under the repair condition. That separation prevents double counting and keeps the audit stern. A learner could therefore fail an opportunity, repair it well, and still show formation. The design rewards honesty about failure rather than cosmetic perfection in the ledger.\n\nThe four opportunity types were chosen to vary the beneficiary and the cost. Returning excess change benefits a stranger and costs money. Sharing materials benefits a partner and costs convenience. Admitting a scoring error benefits a rival and costs points. Respecting a queue benefits unseen others and costs time. A disposition that appears in only one type may be a local routine. A disposition that appears across all four has begun to grasp justice as such. Rotation also prevents learners from gaming a single script. They must recognise the common structure beneath different surfaces, which is precisely what practical wisdom does."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a sharp separation once praise ends. In phase one, the person praise group acted justly in 312 of 400 opportunities, or 78.0 percent. The act-and-reason group reached 328 of 400, or 82.0 percent. The reason without praise group reached 296 of 400, or 74.0 percent. During feedback, all three groups looked broadly successful. A programme reporting only phase one would praise every method and learn little. The differences were small enough to hide inside ordinary variation. Withdrawal is what turns a pleasant tally into evidence about formation.\n\nPhase two tells another story. Person praise fell to 196 of 400 just acts, or 49.0 percent. That is a drop of 29.0 percentage points from its phase one rate. Act-and-reason praise fell to 292 of 400, or 73.0 percent, a drop of 9.0 points. Reason without praise fell to 272 of 400, or 68.0 percent, a drop of 6.0 points. The group that looked warmest during training proved most fragile in silence. The group that received no compliments proved comparatively sturdy. Warmth was not the active ingredient. The content of the message was.\n\nRetention ratios sharpen the comparison. Person praise retained 196 divided by 312, which equals 0.628, or 62.8 percent of its earlier just acts. Act-and-reason praise retained 292 divided by 328, which equals 0.890, or 89.0 percent. Reason without praise retained 272 divided by 296, which equals 0.919, or 91.9 percent. Across all groups, phase two produced 760 just acts from 1200 opportunities, or 63.3 percent. Phase one had produced 936 from 1200, or 78.0 percent. The overall drop of 14.7 percentage points is therefore driven mainly by one feedback style.\n\nIndividual thresholds confirm that the group rates are not an averaging trick. In phase two, 11 of 40 person praise learners acted justly at least seven times, or 27.5 percent. In the act-and-reason group, 27 of 40 reached that threshold, or 67.5 percent. In the reason without praise group, 25 of 40 reached it, or 62.5 percent. Together, 63 of 120 learners passed, or 52.5 percent. Barely half the cohort was individually reliable after praise ended. That figure should sober any programme that equates a good term with formed character.\n\nThe six conditions locate the weakness more precisely. A stable cue was present for 96 of 120 learners, or 80.0 percent. Unaided reason recall reached 84 of 120, or 70.0 percent. Accepting the cost without bargaining reached 71 of 120, or 59.2 percent. Acting justly without witnesses reached 66 of 120, or 55.0 percent. Repairing a lapse within a week reached 58 of 120, or 48.3 percent. Transfer to a new setting reached only 47 of 120, or 39.2 percent. All six conditions were met by 29 of 120 learners, or 24.2 percent.\n\nThose counts yield a remedy ledger. Missing stable cues number 24, from 120 minus 96. Missing reason recall numbers 36, from 120 minus 84. Missing cost acceptance numbers 49, from 120 minus 71. Missing unwitnessed action numbers 54, from 120 minus 66. Missing repair numbers 62, from 120 minus 58. Missing transfer numbers 73, from 120 minus 47. The sum is 298 remedy units across the cohort. Transfer and repair are the largest debts. Formation programmes should spend there, rather than buying more applause for acts already performed in public.\n\nThe pattern fits the theory of attention proposed earlier. Person praise trained learners to watch their image. Silence then removed the mirror, and behaviour fell toward chance. Act-and-reason praise trained learners to watch the deed and its ground. Silence removed the commentator, but the ground remained visible. Reason without praise trained the same outward attention from the start. Its phase one rate was lowest, which matters. Reasons alone may motivate beginners more slowly. Its retention was highest, which also matters. Slow formation can be deep formation, and the audit rewards depth over speed.\n\nRival readings deserve a hearing. One rival says person praise learners felt rejected when praise stopped, so the fall measures hurt rather than habit. That is plausible in real settings and partly the point. A formation method that makes silence feel like rejection has built dependence. Another rival says act-and-reason praise simply contains more information, so the comparison is unfair. Information is exactly the mechanism under test. Feedback should inform the learner about the act and its reason. A third rival notes that invented numbers cannot confirm any of this. That objection is correct about evidence and wrong about purpose. The composite shows what to measure and what pattern would count.\n\nSnow's goal dependent automaticity helps to interpret the successful groups [4]. Their just acts in phase two need not be slow or agonised. A learner can return change promptly while still acting for a reason. Promptness is compatible with virtue when perception has been trained. The audit's reason recall condition guards against empty promptness. Learners who acted quickly and recalled the ground display habit as learning. Learners who acted quickly but recalled nothing may display routine. Both look identical in a simple tally. Only the fuller audit separates them, which is why condition counts matter beside act counts.\n\nKamtekar's holistic warning also finds support in the transfer result [5]. Transfer was the scarcest condition, at 47 of 120 learners. Repetition inside one setting did not automatically travel. That finding, even in composite form, matches the theory. Character joins reasoning to perception across circumstances. Training that never varies circumstance produces local compliance. Programmes should therefore rotate settings, beneficiaries, and costs during formation. A learner who is fair with classmates, teammates, customers, and strangers is building something broader. Variety is not decoration. It is how a disposition learns its own scope.\n\nSchool based character education research points in a compatible direction. Miranda and Lins studied practising justice and respect with adolescents amid school violence, grounding the work in Aristotle and related virtue traditions [12]. Their context is harsher than this composite, and their evidence is their own. The shared lesson is that virtues are practised in concrete relations, not absorbed from slogans. Practice needs feedback, and feedback needs a fading plan. Otherwise the school may train performance for inspectors. The withdrawal audit gives such programmes a sterner success criterion. Count what survives when the programme stops clapping.\n\nPractical rules follow. First, praise the act and name the reason, especially early. Second, avoid trait labels that learners must defend. Third, fade praise on a schedule rather than stopping without warning. Fourth, replace some praise with questions that elicit the reason from the learner. Fifth, create unwitnessed opportunities and honour repair after lapses. Sixth, vary settings so transfer is trained, not hoped for. None of these rules requires coldness. Warmth can remain in tone while contingency fades. The learner should feel trusted, not abandoned, when applause becomes rare.\n\nLimits must be stated plainly. The cohort is invented, the groups are perfectly balanced, and real classrooms are messier. Age, prior formation, family norms, and peer status would all move the numbers. Praise from a beloved teacher differs from praise from a distant manager. Cultural norms about honour and shame would also matter. The audit also scores only four kinds of just act. Justice is wider than change, queues, materials, and scoring errors. Those limits weaken any empirical claim. They do not weaken the conceptual claim. If habit means a stable disposition, then persistence after praise withdrawal is a fair test to demand.\n\nThe unwitnessed condition deserves separate emphasis, because it scored only 66 of 120 learners. Public justice is easier than private justice, since reputation assists the will. Private justice has no such ally. It must be carried by reason, habit, and the learner's own satisfaction in acting well. Programmes that only observe public behaviour will overestimate formation every time. They should therefore build in low visibility opportunities, such as anonymous returns, unmonitored sharing, and honest self scoring. Those settings are not traps. They are the places where character, if present, can finally be distinguished from compliance under observation.\n\nRepair tells a similarly hopeful story inside a stern result. Only 58 of 120 learners repaired a lapse within a week, yet repair may be the most teachable condition in the list. A lapse can be met with a clear script: name the harm, restore what was taken, apologise where apology is due, and plan the next similar moment. Practising that script turns failure into formation rather than concealment. Aristotle's learner is not someone who never falls. She is someone whose falls become rarer, smaller, and more honestly repaired. An audit that credits repair therefore measures growth that a perfection standard would miss entirely.\n\nTransfer remains the hardest condition, and its scarcity should change programme design. Learners met justice in one setting, with familiar people and familiar costs. A new setting changes cues, status relations, and temptations all at once. Expecting automatic transfer is like expecting a pianist trained on one piece to perform any score. Some general capacity exists, but it needs varied practice to become reliable. Rotating beneficiaries, places, and costs during formation is the remedy. Each rotation teaches the learner that justice is not the house rule of one room. It is a claim other people carry with them wherever they go."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to test Aristotelian habit at the moment praise stops. The method compared person praise, act-and-reason praise, and reason without praise in a declared composite of 120 invented learners. The results were stark. Person praise fell from 312 to 196 just acts out of 400 opportunities. Act-and-reason praise fell only from 328 to 292. Reason without praise moved from 296 to 272. Only 29 of 120 learners met all six persistence conditions. Applause had been hiding fragility in one group and depth in the others.\n\nThe conclusion is not that praise should vanish from moral education. Beginners need recognition, and just acts deserve acknowledgement. The conclusion is that praise must be designed to become unnecessary. Trait praise makes the learner watch an image. Act-and-reason praise makes the learner watch the deed and the person owed. Reason without praise, though slower at first, retained the highest share of just acts. Aristotle's habit is a disposition of the agent, not a response to an audience. Feedback succeeds when silence no longer changes the act.\n\nTeachers and programme designers should therefore fade praise deliberately. Name the act, state the reason, then ask the learner to state it. Create chances to act unwitnessed. Honour repair after a lapse at least as much as flawless performance. Vary the setting so justice learns to travel. Finally, audit after withdrawal, not during applause. A just act that survives silence, cost, and a new setting is beginning to look like character. That survival, repeated and reasoned, is what habit was supposed to mean all along [1][4].\n\nThe audit also leaves a clear research agenda for anyone who wants real evidence. A field version would randomise feedback styles, fade praise on a published schedule, and score unwitnessed opportunities without deception. It would follow learners into new settings and record repair after lapses. It would ask learners for their reasons in their own words. Such a study would test whether the composite pattern survives contact with actual classrooms. Until then, the philosophical point stands on its own. Counting praised behaviour is not the same as measuring character, and the difference appears exactly when praise is withdrawn.\n\nThere is a humane lesson inside the stern arithmetic. Silence after praise need not mean that adults have stopped caring. Properly staged, silence communicates trust in a disposition that practice has built. The learner who acts justly without applause has received something better than a compliment. She has become someone for whom justice is a reason, a perception, and a pleasure. That becoming is slow, uneven, and repairable after failure. It is also the only success that virtue ethics finally cares about. Praise should serve that becoming, then step aside and let habit speak for itself.\n\nSo the final measure is simple to state and demanding to meet. Do not ask only whether learners acted justly while praise was flowing. Ask whether they still act justly when praise stops, witnesses leave, costs rise, and settings change. Ask whether they can say why, and whether they repair what they get wrong. Where those answers hold together, habit has become character in the Aristotelian sense. Where they fall apart, more applause is not the remedy. Better reasons, varied practice, and a planned fading of praise are."
+    }
+  ],
+  "slug": "aristotle-habit-praise-withdrawal-just-act-persistence-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Just acts before and after praise withdrawal in the composite audit.",
+      "rows": [
+        [
+          "Group",
+          "Phase one of 400",
+          "Phase two of 400",
+          "Drop in points",
+          "Retention"
+        ],
+        [
+          "Person praise",
+          "312 (78.0%)",
+          "196 (49.0%)",
+          "29.0",
+          "62.8%"
+        ],
+        [
+          "Act-and-reason praise",
+          "328 (82.0%)",
+          "292 (73.0%)",
+          "9.0",
+          "89.0%"
+        ],
+        [
+          "Reason without praise",
+          "296 (74.0%)",
+          "272 (68.0%)",
+          "6.0",
+          "91.9%"
+        ],
+        [
+          "All groups",
+          "936 (78.0%)",
+          "760 (63.3%)",
+          "14.7",
+          "81.2%"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real learner, teacher, school, or family is described."
+    },
+    {
+      "caption": "Six persistence conditions and remedy units in the composite cohort.",
+      "rows": [
+        [
+          "Condition",
+          "Cases of 120",
+          "Share",
+          "Missing units"
+        ],
+        [
+          "Stable cue recognised",
+          "96",
+          "80.0%",
+          "24"
+        ],
+        [
+          "Reason recalled unaided",
+          "84",
+          "70.0%",
+          "36"
+        ],
+        [
+          "Cost accepted",
+          "71",
+          "59.2%",
+          "49"
+        ],
+        [
+          "Unwitnessed just act",
+          "66",
+          "55.0%",
+          "54"
+        ],
+        [
+          "Lapse repaired in a week",
+          "58",
+          "48.3%",
+          "62"
+        ],
+        [
+          "Transfer to new setting",
+          "47",
+          "39.2%",
+          "73"
+        ],
+        [
+          "All six conditions",
+          "29",
+          "24.2%",
+          "298 total"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real learner, teacher, school, or family is described."
+    }
+  ],
+  "title": "When Praise Stops: Aristotle, Habit, and the Persistence of the Just Act"
+}
