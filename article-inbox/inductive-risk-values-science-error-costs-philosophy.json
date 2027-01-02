@@ -1,0 +1,223 @@
+{
+  "abstract": "Objective: This article asks how sure scientists must be before accepting a hypothesis whose errors will fall on patients, workers, ecosystems or taxpayers, and whether that threshold can ever be value-free. The problem is inductive risk: evidence rarely settles a claim completely, so accepting or rejecting it always gambles on being wrong in one direction rather than another. Method: The analysis reconstructs the argument from Rudner and Douglas, tests it against defences of the value-free ideal, and compares three settings, drug safety, chemical exposure limits and climate advice, where false positives and false negatives carry sharply unequal costs. Result: The comparison shows that values legitimately set the standard of proof, the design of studies and the wording of conclusions, but they must never substitute for evidence or decide in advance which answer a study will reach. Conclusion: Therefore, objectivity should mean disclosed, contestable and symmetric handling of error costs, not the absence of values. This contribution extends the inductive risk debate into a practical audit: who bears each kind of error, who chose the threshold, and could the same standard survive if the costs were reversed?",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Philosophy of science",
+    "Ethics of science",
+    "Social epistemology"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a philosophical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "AcceptanceThreshold = f(CostOfFalsePositive, CostOfFalseNegative, Reversibility, DistributionOfHarm)",
+    "LegitimateValueInfluence = SetsStandardOfProof + Disclosed + Contestable - SubstitutesForEvidence",
+    "ErrorCostAudit = WhoBearsFalseAlarm + WhoBearsMissedWarning + WhoChoseThreshold + ReversalTest"
+  ],
+  "keywords": [
+    "inductive risk",
+    "values in science",
+    "value-free ideal",
+    "error costs",
+    "scientific objectivity",
+    "evidence thresholds"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2027-01-02T17:19:00Z",
+  "references": [
+    {
+      "authors": "Rudner, Richard",
+      "database": "cambridge university press",
+      "source": "Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "The Scientist Qua Scientist Makes Value Judgments",
+      "url": "https://doi.org/10.1086/287231",
+      "year": 1953
+    },
+    {
+      "authors": "Douglas, Heather E.",
+      "database": "cambridge university press",
+      "source": "Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "Inductive Risk and Values in Science",
+      "url": "https://doi.org/10.1086/392855",
+      "year": 2000
+    },
+    {
+      "authors": "Douglas, Heather E.",
+      "database": "university of pittsburgh press",
+      "source": "University of Pittsburgh Press",
+      "source_site": "doi.org",
+      "title": "Science, Policy, and the Value-Free Ideal",
+      "url": "https://doi.org/10.2307/j.ctt6wrc78",
+      "year": 2009
+    },
+    {
+      "authors": "Steel, Daniel",
+      "database": "cambridge university press",
+      "source": "Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "Epistemic Values and the Argument from Inductive Risk",
+      "url": "https://doi.org/10.1086/650206",
+      "year": 2010
+    },
+    {
+      "authors": "Betz, Gregor",
+      "database": "springer",
+      "source": "European Journal for Philosophy of Science",
+      "source_site": "doi.org",
+      "title": "In Defence of the Value Free Ideal",
+      "url": "https://doi.org/10.1007/s13194-012-0062-x",
+      "year": 2013
+    },
+    {
+      "authors": "Biddle, Justin B.",
+      "database": "elsevier",
+      "source": "Studies in History and Philosophy of Science Part A",
+      "source_site": "doi.org",
+      "title": "State of the Field: Transient Underdetermination and Values in Science",
+      "url": "https://doi.org/10.1016/j.shpsa.2012.09.003",
+      "year": 2013
+    },
+    {
+      "authors": "John, Stephen",
+      "database": "springer",
+      "source": "Synthese",
+      "source_site": "doi.org",
+      "title": "Inductive Risk and the Contexts of Communication",
+      "url": "https://doi.org/10.1007/s11229-014-0554-7",
+      "year": 2015
+    },
+    {
+      "authors": "Elliott, Kevin C.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "doi.org",
+      "title": "A Tapestry of Values: An Introduction to Values in Science",
+      "url": "https://doi.org/10.1093/acprof:oso/9780190260804.001.0001",
+      "year": 2017
+    },
+    {
+      "authors": "Frank, David M.",
+      "database": "springer",
+      "source": "Synthese",
+      "source_site": "doi.org",
+      "title": "Ethics of the Scientist qua Policy Advisor: Inductive Risk, Uncertainty, and Catastrophe in Climate Economics",
+      "url": "https://doi.org/10.1007/s11229-017-1617-3",
+      "year": 2019
+    },
+    {
+      "authors": "Havstad, Joyce C.",
+      "database": "cambridge university press",
+      "source": "Canadian Journal of Philosophy",
+      "source_site": "doi.org",
+      "title": "Sensational Science, Archaic Hominin Genetics, and Amplified Inductive Risk",
+      "url": "https://doi.org/10.1017/can.2021.15",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A regulator reads two dossiers on the same industrial solvent. One study, with forty exposed workers followed for six years, finds a worrying rise in kidney damage. Another, larger but funded by the manufacturer and shorter in follow-up, finds nothing clear. Nobody in the room believes the evidence is complete, because evidence about slow harms almost never is. Yet a decision cannot wait for completeness: either the exposure limit is tightened now, with real costs for the factory and its town, or it stays where it is, with real costs that may surface in bodies twenty years later. The question is not only what the data say. It is how sure is sure enough, and sure enough for whom?\n\nThat question is the problem of inductive risk. Richard Rudner argued in 1953 that scientists, precisely in their capacity as scientists, make value judgments whenever they accept or reject a hypothesis, because no hypothesis is ever established with certainty and the decision to accept it depends on how serious a mistake would be [1]. Heather Douglas later widened the point: values do not enter only at the final moment of acceptance, but throughout a study, in its design, its classification of data, its choice of statistical method and its interpretation of ambiguous results [2]. If both are right, the familiar picture of science as a value-free zone, with values allowed only outside the laboratory door when policy begins, cannot survive contact with ordinary research practice.\n\nThe stakes are easy to miss because the vocabulary of statistics sounds neutral. A significance level, a confidence interval, a demand for replication before a warning is issued: each looks like pure method. But every such convention silently prices the two possible errors. Demanding very strong evidence before declaring a chemical dangerous protects producers from false alarms while exposing workers to missed warnings. Demanding very strong evidence before declaring it safe reverses the protection. There is no third option in which nobody is exposed to a gamble, because delay itself is a decision with a distribution of harms. The unknown in this debate is therefore not whether values influence thresholds, but which influences are legitimate, who may set them, and how they can be challenged by the people who will pay for a mistake.\n\nCritics of this line of argument worry, reasonably, that admitting values into science opens the door to wishful thinking, political pressure and the corruption of inquiry by whoever funds it. That worry deserves a precise answer rather than dismissal. There is a difference between letting values set the standard of proof and letting them manufacture the result. A courtroom analogy helps: the presumption of innocence is a value-laden choice about which error, convicting the innocent or freeing the guilty, a society fears more, yet nobody thinks the presumption licenses fabricating evidence. This article argues that scientific thresholds deserve the same treatment. They are moral and political choices wearing technical clothes, and they should be disclosed, justified and contested as such, while the evidence itself remains answerable to the world.\n\nThe objective here is to turn that claim into a usable audit. After reconstructing the debate, the article compares three settings in which false positives and false negatives fall on different people with different severity: drug safety signals, chemical exposure limits and climate advice. In each setting the same formal structure appears, a threshold chosen under uncertainty, but the identity of the error-bearer changes, and with it the justification the threshold needs. The contribution is a set of five audit questions, summarised in Table 2, that any reader can put to a study, a guideline or an advisory report: who bears a false alarm, who bears a missed warning, who chose the threshold, whether the standard is symmetric, and whether outsiders can contest it. A science that can answer those questions in public does not need to pretend to be value-free in order to be objective.\n\nTwo clarifications prevent misunderstanding. First, nothing here says that all values are equally welcome in research. A sponsor's desire for a favourable headline is a value, but it is not a legitimate reason to raise the bar for detecting harm. Legitimacy comes from the standing of those who bear the errors and from the openness of the choice to criticism, not from the mere presence of a preference. Second, the argument does not dissolve the distinction between science and politics. It relocates it. Scientists remain responsible for the quality, honesty and uncertainty of the evidence; the choice of how much uncertainty is tolerable before acting belongs, in part, to the communities exposed to the consequences. Keeping those responsibilities distinct, while admitting they interact, is the challenge this article takes up.\n\nA further example shows why the issue cannot be confined to regulators. A journal editor deciding whether to publish a surprising result, a clinician deciding whether a screening test helps more than it harms, and a city engineer deciding whether a levee model is trustworthy all face the same structure. Each must act, or refuse to act, before uncertainty resolves. Each refusal also has consequences, although they are easier to overlook because no signature attaches to them. The asymmetry between acts and omissions is one reason error costs stay hidden: the false alarm has an author, while the missed warning often has only a history. An adequate account of inductive risk must therefore treat delay, silence and the demand for more research as choices with moral content, not as the neutral background against which choices occur. Sometimes more research is exactly right. The point is that its rightness needs argument, especially when the people waiting for certainty are not the people exposed during the wait.\n\nThere is also a question of scale. A single threshold may look modest, yet thresholds accumulate across a research system. If every study of a new technology demands overwhelming evidence of harm before warning, while demanding only modest evidence of benefit before adoption, the system as a whole leans toward deployment regardless of what any individual scientist intended. Conversely, a system that demands overwhelming evidence of safety before any innovation will quietly protect incumbents, whose risks are familiar and therefore discounted. Inductive risk is thus not only a property of individual decisions but of portfolios of decisions, funding streams and editorial norms. Auditing one threshold at a time is necessary but insufficient; the pattern of thresholds reveals whose errors a scientific culture has learned to fear and whose it has learned to tolerate."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Rudner's original argument was deliberately narrow, and its narrowness is part of its force [1]. He did not claim that scientists should let their hopes colour their observations. He claimed that acceptance is an act, not a passive registration of fact. Because inductive evidence never amounts to proof, accepting a hypothesis means judging that the evidence is strong enough given what rides on being wrong. His example concerned the testing of a drug ingredient for toxicity: how confident must we be that it is safe before it goes into medicine? The answer plainly depends on the severity of the harm a mistake would cause, and severity is not a quantity the data contain. A scientist who sets the bar without considering consequences has not avoided a value judgment; she has made one implicitly, usually by inheriting a convention.\n\nDouglas extended this insight from the moment of acceptance to the whole inferential pipeline [2]. Long before a conclusion is announced, researchers decide which endpoints to measure, how to categorise borderline cases, which statistical model to fit, how to handle missing data and which anomalies to treat as noise. Each decision can shift the balance between the two errors, and each is therefore a place where non-epistemic values, values about health, fairness or environmental protection, can legitimately matter. In her book-length treatment she distinguishes direct and indirect roles for values: values may legitimately influence choices among methods and standards, but they must not play a direct role in determining whether a claim is true, because that would replace evidence with desire [3]. The distinction is the hinge of the whole debate. It permits a scientist to demand stronger evidence before declaring a pesticide safe, because children bear the cost of a miss, while forbidding her to report safety because she wishes the pesticide were safe.\n\nDaniel Steel pressed the argument further by asking whether even epistemic values, such as simplicity or predictive accuracy, escape the problem [4]. His analysis suggests that appeals to purely epistemic virtues often smuggle in judgments about which errors matter, since a preference for avoiding false positives over false negatives can be dressed up as a preference for rigour. If that is right, the boundary between epistemic and non-epistemic values is more porous than the value-free ideal requires, and the honest response is not to police an imaginary border but to make the trade-offs explicit wherever they occur.\n\nThe value-free ideal has able defenders, and their objections sharpen the account. Gregor Betz argues that scientists can avoid value judgments by refusing the binary act of acceptance altogether, instead reporting probabilities, uncertainties and conditional statements, and leaving the decision to policymakers [5]. On this view, the IPCC-style practice of attaching calibrated likelihood language to findings shows that science can inform without endorsing. The reply developed in the literature is twofold. First, the choice of what to model, which scenarios to present and how to phrase a likelihood already shapes the decision space, so values migrate upstream rather than disappear. Second, in many settings, from clinical guidelines to exposure limits, some body must eventually convert uncertainty into a threshold, and pretending the conversion is purely technical hides its moral content from the people it governs.\n\nJustin Biddle's survey of the field adds a temporal dimension: underdetermination is often transient, a product of limited data at a moment in time, and values that fill the gap during that window can lock in research programmes, funding lines and regulatory defaults that persist after better evidence arrives [6]. This matters for inductive risk because an early threshold, chosen under pressure, can become invisible infrastructure. Stephen John, in turn, shifts attention from acceptance inside science to communication outside it, arguing that how findings are announced, with what caveats and to which audiences, creates its own inductive risks, since a technically accurate statement can predictably mislead [7]. A press release that says no significant effect was found, when the study was too small to detect the effect that matters, has made an error-cost choice on behalf of its readers.\n\nKevin Elliott's tapestry metaphor gathers these threads: values enter science at many points, in the choice of questions, concepts, methods and applications, and the task is not to purge them but to weave them in ways that serve both truth and the public good [8]. Elliott emphasises that some value influences improve science epistemically, for example when concern for affected communities leads researchers to measure outcomes that matter to those communities and that a narrower design would have missed. Values, on this picture, are not contaminants introduced into a pure process; they are part of how inquiry is directed, and they can be criticised, improved or rejected like any other part.\n\nTwo recent extensions show the argument still developing. David Frank examines climate economics, where the scientist doubles as policy advisor and the errors at stake include civilisational catastrophe, arguing that standard cost-benefit framing can understate the moral weight of the worst outcomes [9]. Joyce Havstad shows how inductive risk is amplified when findings about archaic hominin genetics are sensationalised in public, because claims about ancestry and identity carry social consequences far beyond the laboratory [10]. Together they illustrate the range of the problem: sometimes the cost of error is measured in hospital admissions, sometimes in the stories a society tells about who belongs to it. In both cases, asking only whether a claim is supported by evidence, without asking what a mistake would do and to whom, leaves the most important part of the decision unexamined.\n\nThe historical setting of Rudner's argument helps explain its enduring appeal. Writing in the early years of statistical quality control and postwar drug regulation, he addressed a practice in which significance testing already supplied a ready-made threshold, conventionally five per cent, that could be mistaken for a law of nature [1]. His intervention was to ask what justified that number when the hypothesis concerned toxicity rather than, say, the fairness of a coin. The answer could not come from mathematics alone, because the same probability of error is tolerable in one context and reckless in another. Later philosophers sometimes treat the five per cent convention as a harmless default. Rudner's point is that defaults are decisions, and decisions about other people's exposure require reasons that can be given to those people.\n\nDouglas's contribution also reframes the familiar contrast between science and advocacy. On the value-free picture, a scientist who cares about the outcome is compromised, and detachment is the remedy. On Douglas's picture, caring about outcomes is unavoidable once error costs are acknowledged, and the remedy is not detachment but discipline: values must be explicit, must be answerable to the evidence, and must not be allowed to select results [2][3]. This reframing explains why some value influences strengthen inquiry. A researcher who worries about missed harms may design a longer follow-up, measure outcomes that matter to affected communities, or report uncertainty in a form decision-makers can actually use. Such choices are value-laden and epistemically better. The opposite of objectivity, on this account, is not concern but concealment."
+    },
+    {
+      "title": "Method",
+      "text": "This study is a philosophical analysis, and its method is comparative case reconstruction rather than data collection. The procedure had four steps. First, the primary sources were selected by a simple inclusion criterion: works that either formulate the argument from inductive risk, defend the value-free ideal against it, or extend it to a new domain, with preference for texts that other participants in the debate treat as reference points. That criterion yields the ten references cited here, spanning Rudner's 1953 formulation to recent work on climate advice and human origins research. Exclusion followed the same logic in reverse: general philosophy of science with no bearing on error costs, and purely technical statistics with no discussion of acceptance, were left aside, not because they lack merit but because they do not test the claim at issue.\n\nSecond, each source was read for its answer to three questions. Where exactly do values enter the research process? Which value influences does the author permit, and which does she forbid? And who, in the author's examples, bears the cost when the threshold is set wrongly? Recording the answers in that order matters, because authors who agree that values enter often disagree about the second and third questions, and those disagreements are where practical guidance lives. Douglas and Betz, for instance, differ less about whether uncertainty exists than about whether scientists may legitimately resolve it into acceptance, and that difference decides who is accountable for a threshold.\n\nThird, three hypothetical cases were constructed to vary the identity of the error-bearer while holding the formal structure constant. In the drug safety case, both errors fall mainly on patients, but in different ways: a false alarm withdraws a treatment, a missed warning leaves a harm in place. In the chemical exposure case, the errors fall on different parties, producers bearing false alarms and workers bearing missed warnings, and the exposure is largely involuntary for one side. In the climate advice case, the bearers are separated in time, present taxpayers paying for false alarms and future residents paying for missed warnings, which raises the further question of representation for people who cannot contest the threshold. The cases are hypothetical by design; using invented but realistic scenarios avoids pretending to adjudicate any actual regulatory dispute while keeping the moral geometry visible. Numbers in the cases are illustrative, chosen to make asymmetries concrete rather than to report measurements.\n\nFourth, the analysis applied a reversal test to each case. If the costs of the two errors were swapped, would the same threshold still look reasonable, and would its defenders still defend it with the same arguments? A threshold that survives reversal is likely tracking something defensible, such as the severity or irreversibility of harm. A threshold that collapses under reversal is probably tracking the political strength of whoever currently bears the cheaper error. This test operationalises the symmetry condition in Table 2 and gives the audit its critical edge: it converts a vague suspicion of bias into a question with an answer.\n\nSeveral limitations should be stated plainly. The case comparison cannot settle any empirical dispute about a particular drug, chemical or climate model, and it does not try to. The literature selection favours the Anglophone analytic debate, so traditions that approach values in science differently, including feminist and postcolonial science studies except where they intersect the cited works, are underrepresented. Finally, the audit proposed here evaluates thresholds; it does not by itself determine what any threshold should be. That determination needs domain knowledge and democratic input that philosophy can demand but cannot supply. These limits define the scope of the conclusions: the article offers criteria for judging how error costs are handled, not a substitute for the handling itself.\n\nOne further methodological choice deserves explicit statement, because it follows the literature rather than merely describing it. Following Douglas, the analysis treats acceptance broadly, to include the practical commitments embedded in guidelines, limits and advisory language, and not only the private belief of an individual scientist [2]. Following John, it treats communication as part of the research act whose risks require justification, rather than as a downstream translation of finished results [7]. These choices widen the scope of the audit, and a narrower study, confined to hypothesis testing inside journals, would reach correspondingly narrower conclusions. The widening is deliberate: the error costs that matter most to patients, workers and future residents are usually incurred at the point where a finding becomes a threshold, a warning or a silence, and a method that stopped before that point would miss the phenomenon it was built to examine."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result of the comparison is that the formal symmetry of the two errors is almost always a moral illusion. In textbook statistics, a false positive and a false negative are mirror images, each with a probability attached. In the three cases, they are not mirror images at all. A false alarm about a drug and a missed warning about the same drug both harm patients, but one harm is visible, attributable and litigable, while the other is diffuse, delayed and easily ascribed to the underlying disease. Institutions respond to visible errors more than diffuse ones, so an unexamined threshold drifts toward avoiding the error that generates complaints. The finding that error costs differ in visibility, reversibility and distribution, not only in size, is the central empirical-moral fact the audit is built to expose [2][8].\n\nConsider the drug safety case in detail. Suppose a new anticoagulant prevents strokes in thousands of patients but may cause rare internal bleeding. A regulator who demands near-certainty of safety before approval protects the identifiable few who would bleed, at the price of strokes among the unidentifiable many who never receive the drug. A regulator who approves quickly reverses the sacrifice. Neither regulator is value-free; each has priced two kinds of suffering. What objectivity requires is not the impossible absence of pricing but its disclosure: the approval document should state, in plain language, which error was feared more and why, so that patients and clinicians can see the gamble they are being asked to share. Rudner's point, seventy years on, is that this disclosure is part of the science, not public relations added afterwards [1].\n\nThe chemical exposure case adds involuntariness, and involuntariness changes the moral arithmetic. Workers in a plant rarely choose their exposure in any meaningful sense; refusing the job may mean refusing rent and food. When the party bearing the missed warning did not consent to the gamble, while the party bearing the false alarm is a firm that can spread compliance costs across customers and shareholders, a threshold that treats the two errors as equal is not neutral. It systematically transfers risk downward. Douglas's framework explains why: the choice of how much evidence to demand before tightening a limit is a value judgment about whose health may be wagered for whose convenience, and it belongs in the open [2][3]. The reversal test makes the transfer visible. Ask whether the same evidential bar would be defended if executives, rather than line workers, breathed the solvent for thirty years, and the threshold's real justification, or lack of it, usually announces itself.\n\nClimate advice stretches the same structure across generations. A false alarm, in the form of adaptation spending for a flood that arrives later or weaker than projected, costs present taxpayers money that could have funded schools or hospitals. A missed warning costs future residents their homes, and the cost is partly irreversible: a neighbourhood built in a flood plain cannot be unbuilt when the water comes. Frank's analysis of climate economics shows how easily standard frameworks discount the second cost, because discount rates and damage functions embed judgments about how much future suffering counts [9]. Here the audit question about who chose the threshold becomes a question about representation. Future residents cannot contest the discount rate, so the duty to disclose and justify it falls entirely on present institutions. A threshold that cannot be contested by its error-bearers needs stronger justification, not weaker, and that principle generalises beyond climate policy to any decision whose victims are absent, diffuse or not yet born.\n\nThe second result concerns where legitimate value influence ends. The cases support Douglas's distinction between setting a standard and dictating an answer [3], but they also show the distinction needs guarding at three points. The first guard is symmetry: the same evidential bar must apply to welcome and unwelcome results, or rigour becomes a weapon rather than a virtue. Steel's warning that epistemic values can disguise error-cost preferences is precisely a warning about asymmetric rigour [4]. The second guard is disclosure of the threshold's rationale in terms a non-specialist error-bearer can understand and challenge. John's work on communication implies that a technically correct report which predictably misleads its audience has failed this guard, however pure its internal methods [7]. The third guard is revisability: because Biddle's transient underdetermination means early thresholds are chosen under the greatest uncertainty, they should carry explicit review triggers, so that better evidence actually revises them instead of bouncing off institutional inertia [6].\n\nBetz's defence of the value-free ideal survives this analysis in a reduced but useful form [5]. He is right that scientists should not smuggle policy preferences into probability statements, and that reporting uncertainty honestly is a genuine virtue. Where the defence fails is in supposing that refusing acceptance removes values from science. The choice of which uncertainties to quantify, which scenarios to model and which likelihood words to use still shapes decisions, and someone downstream still converts the report into a threshold, often with less scrutiny than the science received. The audit therefore relocates Betz's virtue rather than rejecting it: honesty about uncertainty is necessary, but it must be joined to honesty about the error-cost choices that uncertainty forces.\n\nHavstad's case of archaic hominin genetics supplies a useful stress test, because the errors there are not primarily physical [10]. A sensational claim about ancestry can entrench racial narratives or unsettle identities, while excessive caution can withhold knowledge people legitimately want about their past. The audit handles the case without strain: the error-bearers are identifiable communities, the threshold question is how strong genetic evidence must be before public claims are made, and the symmetry test asks whether equally strong claims flattering to majority audiences would face the same bar. That the framework travels from toxicology to human origins suggests it captures something general about acceptance under uncertainty, not something peculiar to regulation.\n\nA final discussion point concerns expertise and democracy. Nothing in the audit asks laypeople to set significance levels, just as nothing in a fair trial asks jurors to write the rules of evidence. The claim is narrower: when a threshold distributes the risk of error across people, the distribution is a public matter, and experts owe the public an account of it that goes beyond citing convention. Elliott's tapestry image is apt here, because a tapestry can be inspected thread by thread; the demand is simply that the threads not be hidden inside the fabric of technical language [8]. Science that meets that demand can be both value-laden and trustworthy. Science that refuses it asks for trust it has not earned, however accurate its measurements may be.\n\nThe audit also clarifies a recurring dispute about precaution. Precautionary reasoning is often caricatured as a demand for zero risk, which no technology could meet, and then dismissed. Understood through inductive risk, precaution is something more precise: a claim about where the burden of uncertainty should fall when harms are serious, irreversible or involuntarily imposed. If a new substance might damage children's development, and the damage would be undetectable until a cohort has grown up, then demanding proof of harm before restricting exposure places the entire cost of uncertainty on children. Requiring evidence of safety before widespread exposure places more of that cost on producers. Neither allocation is dictated by the data, because the data are precisely what is missing. The choice is moral and political, and the audit's contribution is to force it into the open, where it can be argued about with the affected parties represented, instead of settling it by a statistical convention nobody voted on.\n\nA related dispute concerns replication. Demanding replication before acting on a finding is usually presented as simple rigour, and often it is. But replication takes time, funding and access to the exposed population, and during that interval the status quo continues to distribute its own risks. When the original finding concerns a benefit, delay costs opportunity; when it concerns a harm, delay costs exposure. The asymmetry is rarely acknowledged in methodological advice, which treats the unreplicated finding as the only source of risk. A symmetric standard would ask, for each demand for more evidence, what happens to whom while the evidence is gathered, and whether the same demand would be made if the finding pointed the other way. Studies of publication bias suggest the demand is not symmetric in practice: surprising harms and surprising benefits face different journeys through review, funding and publicity. Naming that asymmetry is the first step toward correcting it, and it is a step the value-free ideal cannot take, because it has no vocabulary for the values already shaping the journey.\n\nThe framework also speaks to automated and algorithmic decision systems, where thresholds are literally numbers in code. A model that flags patients for intervention, workers for monitoring or neighbourhoods for policing embodies an error-cost choice in its cut-off score, and that choice is frequently inherited from a default, tuned for overall accuracy, or set by a vendor. Overall accuracy is itself a value judgment, since it weights false alarms and missed warnings by their frequency rather than by their severity for the people affected. The audit questions translate directly: who bears each error, who chose the cut-off, would the same cut-off be defended if the errors fell on a more powerful group, and can affected people contest their classification? That these questions are rarely asked of deployed systems shows how thoroughly the value-free picture survives in technical dress. The mathematics is impeccable; the moral choice inside it is unexamined.\n\nNone of this implies that thresholds should be set by referendum or that expertise counts for nothing. Estimating probabilities, designing studies and detecting artefacts are expert tasks, and the audit does not redistribute them. What it redistributes is the authority to price errors. That pricing combines empirical estimates, which experts supply, with judgments about severity, fairness and acceptable imposition, on which affected communities have standing that no credential overrides. Mature scientific institutions already recognise this in fragments: ethics boards weigh risks to participants, regulators hold public consultations, and guideline panels include patient representatives. The argument here is that these fragments express a general truth about inductive risk, and that recognising the truth generally would make the fragments more coherent, more honest and harder to capture by the interests that benefit from invisible thresholds.\n\nOne objection remains: that making values explicit will politicise science and invite every interested party to demand thresholds favourable to itself. The objection assumes that the alternative is a politics-free threshold, which the preceding analysis denies. Interested parties already press for favourable thresholds, through funding, litigation, publicity and the quiet selection of which studies get done. Explicitness does not create that pressure; it creates a record against which pressure can be identified and resisted. A regulator who must state whose errors she fears most can be argued with, appealed against and, where the reasoning fails, reversed. A regulator who hides behind convention can be none of those things. Transparency is therefore not a concession to politics but a defence of science against the politics that already surrounds it, and the audit's insistence on contestability is the mechanism of that defence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to ask how sure is sure enough when the errors of science fall on patients, workers, ecosystems and taxpayers, and whether the threshold for accepting a hypothesis can ever be value-free. The objective was not to weaken scientific standards but to locate them honestly. Comparing drug safety, chemical exposure limits and climate advice, the analysis found that false positives and false negatives almost never cost the same, that their costs differ in visibility, reversibility and distribution, and that every threshold therefore prices one kind of mistake against another. That pricing is a value judgment, as Rudner argued and Douglas showed in detail, and pretending otherwise does not remove the values; it removes them from scrutiny.\n\nThe result is a redefinition of objectivity for decisions under uncertainty. Objectivity cannot mean the absence of values, because acceptance, design and communication all require choices that evidence alone does not dictate. It can mean disclosed, contestable and symmetric handling of error costs: stating who bears a false alarm and who bears a missed warning, naming who chose the threshold, applying the same standard when the costs are reversed, and leaving the choice open to challenge by the people exposed to it. Values may set the standard of proof; they must never substitute for evidence or decide the answer in advance. That boundary, guarded by symmetry, disclosure and revisability, is what separates legitimate value influence from corruption of inquiry.\n\nThe contribution of the five-question audit is practical. It gives readers of a guideline, an advisory report or a headline a way to interrogate a threshold without needing to redo the underlying study, and it gives scientists a way to defend their thresholds in terms that acknowledge the gamble instead of hiding it inside convention. Future work should test the audit against real regulatory documents, where thresholds and their rationales are matters of record, and extend it to automated decision systems, whose error costs are often distributed by design choices no one remembers making. In every setting, the question remains the same, and it is a question science cannot answer alone: how sure is sure enough, and sure enough for whom?\n\nThe practical upshot can be stated as a habit of reading. Whenever a study, guideline or headline announces that evidence is insufficient, ask insufficient for what, and for whom. Whenever a threshold is defended as standard practice, ask whose errors the standard was designed to avoid. Whenever delay is recommended in the name of rigour, ask who is exposed during the delay and whether they consented to wait. These questions do not replace statistical competence; they complete it, by reconnecting the mathematics of uncertainty to the people who live inside it. A scientific culture that asks them routinely will still make mistakes, because inductive risk cannot be eliminated. It will make its mistakes more fairly, more openly and with better prospects of correction, which is the most that objectivity under uncertainty can honestly promise.\n\nIt is worth ending where the argument began, with the regulator and the two dossiers. Nothing in this article tells her whether to tighten the exposure limit; that depends on toxicology she must weigh and on a community she must hear. What the article insists on is the form her decision should take. She should be able to say, in language the workers and the town can understand, which mistake she fears more, why, who chose the standard she applied, and what evidence would change her mind. If she can say those things, her decision is objective in the only sense available under uncertainty, however the future judges its outcome. If she cannot, no citation of statistical convention will make it so. How sure is sure enough is finally a question about responsibility, and responsibility cannot be delegated to a threshold."
+    }
+  ],
+  "slug": "inductive-risk-values-science-error-costs-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Three settings where the two errors do not cost the same",
+      "rows": [
+        [
+          "Setting",
+          "False positive",
+          "False negative",
+          "Who bears the worse error",
+          "Threshold implication"
+        ],
+        [
+          "Drug safety signal",
+          "Useful medicine withdrawn, patients lose treatment",
+          "Harmful medicine stays on the market",
+          "Patients, in both directions but differently",
+          "State both harms before setting the bar"
+        ],
+        [
+          "Chemical exposure limit",
+          "Industry pays for needless controls",
+          "Workers absorb a toxin for decades",
+          "Workers, often without consent",
+          "Precaution grows as exposure becomes involuntary"
+        ],
+        [
+          "Climate advice",
+          "Costly adaptation to a risk that recedes",
+          "Unprepared cities face flood and heat",
+          "Future residents with no vote today",
+          "Discounting the future is itself a value choice"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    },
+    {
+      "caption": "Table 2. An audit for legitimate value influence on inductive risk",
+      "rows": [
+        [
+          "Audit question",
+          "What to disclose",
+          "Failure sign"
+        ],
+        [
+          "Who bears a false alarm?",
+          "The group harmed if the claim is accepted wrongly",
+          "Costs counted only for the sponsor"
+        ],
+        [
+          "Who bears a missed warning?",
+          "The group harmed if the claim is rejected wrongly",
+          "Silence treated as the safe default"
+        ],
+        [
+          "Who chose the threshold?",
+          "The committee, rule or convention that fixed the bar",
+          "A statistical custom presented as nature"
+        ],
+        [
+          "Is the standard symmetric?",
+          "Whether the same bar would apply with costs reversed",
+          "Rigour demanded only from unwelcome results"
+        ],
+        [
+          "Can outsiders contest it?",
+          "Data, assumptions and dissenting readings",
+          "Values hidden inside technical language"
+        ]
+      ],
+      "source": "Author's synthesis of the cited literature"
+    }
+  ],
+  "title": "How sure is sure enough? Inductive risk, error costs and values in science"
+}
