@@ -1,0 +1,269 @@
+{
+  "abstract": "A child who fails a face match at a school bus door may be delayed in public while peers board. The objective of this article is to determine when facial recognition for school bus boarding and guardian alerts can be justified. The method is a theoretical audit of 120 declared composite boarding files against seven conditions covering necessity, consent parity, fail-safe boarding, alert minimisation, demographic testing, deletion, and independent correction. The results show only 11 fully justified files, while demographic testing was missing in 97 files and custody-safe alert minimisation in 91 files. The contribution is a board-first framework that separates identification from care and treats every guardian alert as a disclosure needing justification. The conclusion is that no entitled child should need a successful face match to ride to school. Human adults must remain authoritative, alerts must reveal as little routine as safety allows, templates must be deleted quickly, and families must be able to correct records. Where those conditions cannot be met, rosters, cards, staffing, and human messages are the justified tools.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the boarding files, children, guardians, drivers, schools, routes, vendors and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Fully justified share: 11 / 120 = 0.0917",
+    "Demographic testing missing share: 97 / 120 = 0.8083",
+    "Alert minimisation missing share: 91 / 120 = 0.7583",
+    "Consent parity missing share: 86 / 120 = 0.7167",
+    "Fail-safe boarding missing share: 73 / 120 = 0.6083",
+    "Conditions met total: 41 + 34 + 47 + 29 + 23 + 27 + 36 = 237 checks",
+    "Missing conditions total: 79 + 86 + 73 + 91 + 97 + 93 + 84 = 603 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 237 + 603 = 840 checks",
+    "Outcome check: 11 + 49 + 37 + 23 = 120 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "facial recognition schools",
+    "school bus boarding",
+    "guardian alerts",
+    "children privacy",
+    "biometric consent",
+    "demographic error testing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:07:48Z",
+  "references": [
+    {
+      "authors": "Andrejevic, M., & Selwyn, N.",
+      "database": "taylor francis",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://doi.org/10.1080/17439884.2020.1686014",
+      "title": "Facial recognition technology in schools: critical questions and concerns",
+      "url": "https://doi.org/10.1080/17439884.2020.1686014",
+      "year": 2020
+    },
+    {
+      "authors": "Taylor, E.",
+      "database": "wiley",
+      "source": "The Sociological Review",
+      "source_site": "https://doi.org/10.1111/j.1467-954X.2010.01930.x",
+      "title": "I spy with my little eye: the use of CCTV in schools and the impact on privacy",
+      "url": "https://doi.org/10.1111/j.1467-954X.2010.01930.x",
+      "year": 2010
+    },
+    {
+      "authors": "Buolamwini, J., & Gebru, T.",
+      "database": "crossref",
+      "source": "Proceedings of Machine Learning Research",
+      "source_site": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "year": 2018
+    },
+    {
+      "authors": "Grother, P., Ngan, M., & Hanaoka, K.",
+      "database": "crossref",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://doi.org/10.6028/NIST.IR.8280",
+      "title": "Face Recognition Vendor Test Part 3: Demographic Effects",
+      "url": "https://doi.org/10.6028/NIST.IR.8280",
+      "year": 2019
+    },
+    {
+      "authors": "Barocas, S., & Selbst, A. D.",
+      "database": "crossref",
+      "source": "California Law Review",
+      "source_site": "https://doi.org/10.15779/Z38BG31",
+      "title": "Big Data's Disparate Impact",
+      "url": "https://doi.org/10.15779/Z38BG31",
+      "year": 2016
+    },
+    {
+      "authors": "Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., & Vertesi, J.",
+      "database": "acm",
+      "source": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+      "source_site": "https://doi.org/10.1145/3287560.3287598",
+      "title": "Fairness and Abstraction in Sociotechnical Systems",
+      "url": "https://doi.org/10.1145/3287560.3287598",
+      "year": 2019
+    },
+    {
+      "authors": "Garvie, C.",
+      "database": "cambridge university press",
+      "source": "The Cambridge Handbook of Information Technology, Life Sciences and Human Rights",
+      "source_site": "https://doi.org/10.1017/9781108775038.014",
+      "title": "Face Recognition and the Right to Stay Anonymous",
+      "url": "https://doi.org/10.1017/9781108775038.014",
+      "year": 2022
+    },
+    {
+      "authors": "Stark, L., & Hutson, J.",
+      "database": "crossref",
+      "source": "Fordham Intellectual Property, Media and Entertainment Law Journal",
+      "source_site": "https://ir.lawnet.fordham.edu/iplj/vol32/iss4/2",
+      "title": "Physiognomic Artificial Intelligence",
+      "url": "https://ir.lawnet.fordham.edu/iplj/vol32/iss4/2",
+      "year": 2022
+    },
+    {
+      "authors": "Sharon, T., & Koops, B.-J.",
+      "database": "springer",
+      "source": "Ethics and Information Technology",
+      "source_site": "https://doi.org/10.1007/s10676-020-09575-7",
+      "title": "The ethics of inattention: revitalising civil inattention as a privacy-protecting mechanism in public spaces",
+      "url": "https://doi.org/10.1007/s10676-020-09575-7",
+      "year": 2021
+    },
+    {
+      "authors": "Raji, I. D., Gebru, T., Mitchell, M., Buolamwini, J., Lee, J., & Denton, E.",
+      "database": "acm",
+      "source": "Proceedings of the 2020 AAAI/ACM Conference on AI, Ethics, and Society",
+      "source_site": "https://doi.org/10.1145/3375627.3375820",
+      "title": "Saving Face: Investigating the Ethical Concerns of Facial Recognition Auditing",
+      "url": "https://doi.org/10.1145/3375627.3375820",
+      "year": 2020
+    },
+    {
+      "authors": "Learned-Miller, E., Ordóñez, V., Morgenstern, J., & Buolamwini, J.",
+      "database": "crossref",
+      "source": "Algorithmic Justice League",
+      "source_site": "https://people.cs.umass.edu/~elm/papers/FRTintheWild.pdf",
+      "title": "Facial Recognition Technologies in the Wild: A Call for a Federal Office",
+      "url": "https://people.cs.umass.edu/~elm/papers/FRTintheWild.pdf",
+      "year": 2020
+    },
+    {
+      "authors": "Wang, X., Wu, Y. C., Zhou, M., & Fu, H.",
+      "database": "frontiers",
+      "source": "Frontiers in Big Data",
+      "source_site": "https://doi.org/10.3389/fdata.2024.1337465",
+      "title": "Beyond surveillance: privacy, ethics, and regulations in face recognition technology",
+      "url": "https://doi.org/10.3389/fdata.2024.1337465",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A school bus door is a small place where a large moral decision can hide. A child climbs two steps, looks toward a camera, and waits for a sound. The sound may mean that the right child boarded the right bus. It may also mean that a face template matched, a route record opened, and a guardian received an alert. When the sound does not come, the child may be asked to step aside. That pause happens in public, in front of peers, under time pressure. This article asks whether facial recognition at school bus boarding can be justified at all. It asks a narrower question as well. If a school claims that boarding checks protect children, what must be true before the camera is switched on? The question matters because the bus is not an optional shop or a voluntary club. For many students, the bus is the only practical way to reach compulsory schooling. Refusal can therefore carry a cost that a consent form does not reveal.\n\nScholarship on facial recognition in schools warns that safety language can normalise monitoring before its educational need is proved [1]. Research on school surveillance likewise shows that pupils experience cameras as a lesson about trust, suspicion, and privacy [2]. A boarding camera teaches that lesson at the start and end of every school day. It also creates a record of movement between home, stop, school, and guardian. That record can protect a child who boards the wrong bus. It can also expose where a child waits, who collects the child, and when a home is empty. The same alert can reassure one guardian and endanger another family. Custody disputes, protective orders, informal care arrangements, and shared phones make recipient choice morally central. A system that sends precise boarding details to an outdated contact list is not merely inefficient. It can disclose a child's routine to a person who should not receive it.\n\nAccuracy creates a second problem. Commercial face analysis has shown uneven performance across demographic groups [3]. Large vendor testing also found demographic differences in false positive and false negative behaviour [4]. On a bus, those errors are not abstract percentages. A false nonmatch can delay or deny transport to a child who has done nothing wrong. A false match can tell a guardian that a child boarded when another child did. Both errors attack the safety purpose used to justify the system. The contribution of this article is a new framework for judging bus boarding recognition before procurement, during piloting, and after deployment. The framework separates identification from care. It treats a match as one signal among several, never as permission for a child to travel. It also treats the guardian alert as a disclosure that needs its own justification. A school must justify the camera, the template, the alert, the retention period, and the vendor relationship separately. Success in one part cannot excuse failure in another.\n\nA fast boarding line does not justify a permanent route history. A reassuring alert does not justify training a vendor model on children's faces. A correct match does not justify leaving an unmatched child at the roadside. The article develops seven conditions covering necessity, consent and opt-out parity, fail-safe boarding, alert minimisation, demographic testing, deletion and vendor limits, and correction with independent review. It then audits a declared composite set of 120 boarding files against those conditions. The files are invented teaching constructions, not records of real children, schools, drivers, guardians, or vendors. Their purpose is to make trade-offs countable without pretending to measure a real district. The central claim is simple. No child should need a successful face match in order to ride to school. If recognition is used, human recognition by a driver or attendant must remain authoritative. The camera may assist a careful adult. It must not replace the adult's duty to get every entitled child safely aboard.\n\nThat claim may sound modest, yet many deployment designs reverse it. They make the child prove identity to the machine before the adult may act. This article argues that the reversal is the ethical failure. It converts a public duty of transport into a biometric test. It also shifts the cost of error from the institution to the child. A just system keeps that cost with the institution that chose the technology. The sections that follow explain the theory, state the audit method, and examine the results. They also consider the strongest safety argument for boarding recognition. A missing child, a wrong bus, and a crowded transfer point are real fears for families and schools. The framework does not dismiss those fears. It asks whether less intrusive tools can answer them with fewer lasting harms. A driver-held roster, a card tap, a numbered badge, a staffed transfer desk, and a guardian message sent by a human may solve many cases. Where those tools work, facial recognition fails the necessity test. Where they do not work, the remaining conditions still apply. Safety is a reason to design carefully. It is not a blank permission to identify every child every day.\n\nThe bus door also concentrates inequalities that are dispersed elsewhere in schooling. Rural children may have no alternative route when a match fails. Children in special transport may already be marked as different before the camera speaks. New arrivals may lack a stable guardian phone number for alerts. Families with shift work may depend on neighbours whose names change across the week. A design built around a single household, a single phone, and a single routine will fail those children first. Justice therefore begins with the least stable routine, not the easiest one. If the system protects that child without stigma, it may protect others as well. If it works only when family life is tidy, it is not a public system. It is a private convenience imposed on a public duty [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Facial recognition in education is often defended through a chain of small conveniences. Attendance becomes faster. Queues become shorter. Adults receive earlier warnings. Each benefit sounds administrative, yet the underlying change is constitutional in a modest sense. The school begins to know children through machine-readable bodies before it knows them through relationships. Andrejevic and Selwyn argue that school facial recognition can reshape schooling along divisive and authoritarian lines [1]. Their warning is relevant at the bus door because transport is a gateway to education itself. A child excluded by a failed match is not merely inconvenienced by a login problem. The child may miss lessons, meals, medication routines, and the safe return home. Taylor's study of school CCTV shows that pupils understand surveillance through everyday feelings of privacy and trust [2]. A bus camera intensifies that experience because it does not only watch. It names, sorts, and announces a judgement about identity.\n\nThe judgement may be invisible to peers when it succeeds. It becomes visible when a child is held back for a second look. That visibility can mark difference without any adult intending stigma. Hats, hairstyles, glasses, facial differences, religious dress, injuries, and growth can all affect matching. So can rain on the lens, backlight at dawn, a crowded step, and a moving queue. A theory of justice must therefore ask who repeatedly pays for ordinary variation. Buolamwini and Gebru showed that commercial gender classification performed unevenly across intersectional groups [3]. Their study was not a school bus trial, and it should not be read as one. Its lesson is methodological and moral. Aggregate accuracy can hide concentrated failure among people already exposed to misrecognition. NIST vendor testing gives a related warning for face recognition itself [4]. Demographic differentials varied by algorithm and task, which means a vendor claim needs local evidence. A school cannot borrow a laboratory score and apply it to children in winter light.\n\nChildren's faces change, and enrolment photographs age quickly. A system tested on adults may behave differently on younger faces. A system tested indoors may behave differently at a roadside stop. The relevant unit is not the algorithm in isolation. It is the child, camera, driver, queue, alert list, and appeal route together. Barocas and Selbst explain how data-driven systems can produce discriminatory outcomes without explicit intent [5]. Target choices, labels, proxies, and feedback loops can carry inequality into apparently neutral tools. At boarding, the target variable might be a successful match rather than a safe journey. Optimising for match speed can then punish children whose faces, bodies, or routines fit the template poorly. It can also reward schools for reducing adult staffing, which removes the human fallback. Selbst and colleagues warn against treating fairness as a property of a technical tool alone [6]. Fairness belongs to the sociotechnical system that assigns benefits, burdens, explanations, and remedies.\n\nThat point is decisive for bus boarding. A threshold setting is also a decision about how many children may be delayed. An alert template is also a decision about what guardians may learn. A retention rule is also a decision about how long a childhood route remains searchable. None of those decisions becomes ethical merely because software can implement it. Consent theory adds another constraint. A guardian signature is not enough when refusal means a slower lane, a visible badge, or loss of transport. Students also have developing autonomy and a right to be heard about their own bodies. Assent should be informed, revisable, and free from peer penalty. Garvie's defence of a right to stay anonymous highlights the value of moving through public space without routine identification [7]. Children travelling to school are not suspects entering a secure facility. They are rights holders using a public service. Anonymity here does not mean that no adult may know who boarded. It means that identity knowledge should be limited to the people and moments that care requires.\n\nA driver needs to know that an entitled child is aboard. A transport office may need a count and an exception report. A vendor does not need a growing archive of faces and routes. A guardian may need timely assurance, but not necessarily a precise map of every stop. Stark and Hutson criticise physiognomic artificial intelligence for inferring status and character from bodies [8]. Bus recognition usually claims only identity, not character. Still, the warning matters when identity data are later used to infer behaviour. Boarding times can become punctuality scores. Route histories can become discipline evidence. Alert logs can become custody evidence. Function creep is not a remote possibility when data are stored in searchable form. It is a predictable pressure from institutions that already hold the data. Sharon and Koops defend civil inattention as a privacy-protecting social practice [9]. People in public often preserve privacy by not recording, naming, and following one another.\n\nA bus queue depends on a similar practice. Children should be able to arrive, board, sit, and travel without becoming data events for distant audiences. The driver may greet them by name. Peers may notice who is present. Those human forms of recognition are bounded by memory and context. A biometric log is different because it can be copied, searched, merged, and retained. The ethical question is therefore not whether recognition occurs. It is whether recognition is proportionate, contestable, and forgetful. Proportionality requires a defined harm, evidence that the tool reduces it, and comparison with less intrusive alternatives. Contestability requires that a child or guardian can challenge a log without needing technical expertise. Forgetfulness requires deletion by default, not deletion after a family discovers the archive. These principles also protect staff. Drivers should not be forced to defend a machine decision they did not make. Attendants should not become data-entry clerks for vendor errors.\n\nA human override must be real, quick, and free from discipline for using it. If override use is counted against a driver, the override exists only on paper. If a child must wait for office approval, the fail-safe has failed. The theory used here is therefore a floor, not a celebration of biometric schooling. Some readers will argue that no facial recognition of children on buses can pass. Others will argue that a narrow, local, short-lived system could help in specific transfer settings. The seven conditions allow that disagreement to become precise. They show exactly which safeguard is missing and who bears the resulting risk. They also prevent a common rhetorical move. That move cites a rare missing-child scenario to justify daily identification of every child. Rare harms matter, but their rarity affects proportionality. Daily burdens matter too, especially when they fall on the same children. A framework that counts both is more honest than a slogan about safety or privacy alone.\n\nA further theoretical distinction separates verification from identification. Verification asks whether a presented credential matches one claimed record. Identification searches a face against many records and assigns a name. Bus boarding often slides from the first practice into the second without public debate. A card tap verifies entitlement with limited disclosure. A face search identifies the child and creates a richer event record. The difference matters for error, retention, and future searching. A searchable gallery can be queried for purposes far from transport. It can also be breached as a gallery, not merely as a list of card numbers. Children cannot change their faces after a breach in the way adults replace passwords. That irreversibility raises the standard of justification. It also strengthens the case for local processing, short retention, and strict vendor separation [7]. A school that cannot explain where templates live should not collect them. A school that cannot delete them everywhere should not promise privacy. The burden of proof belongs to the institution holding the irreversible identifier.\n\nCare ethics adds a relational test to these rights-based arguments. Care is attentive to dependency, vulnerability, and the concrete setting of action. At a bus stop, dependency is obvious and time is short. A caring system does not ask a frightened child to perform for a lens. It gives the driver time, information, and authority to help. It also recognises guardians as partners rather than data recipients. Partnership means explaining uncertainty honestly. A false alert should be corrected quickly and without defensiveness. A missing alert should trigger human contact, not blame for a phone setting. These practices build the trust that surveillance often claims to replace [2][9]. Trust is not soft decoration around a technical system. It determines whether families report custody changes, whether drivers use overrides, and whether children ask adults for help. A system that erodes trust can therefore reduce safety while appearing efficient."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field study. Its sample is a declared composite set of 120 school bus boarding files. Each file describes one proposed or operating boarding arrangement in invented form. No real child, guardian, driver, school, route, vendor, or municipality is described. The composite construction is stated here so that no reader mistakes the counts for empirical prevalence. The value of the sample lies in comparison across design choices. A file can combine strong consent language with weak deletion rules. Another can offer a careful alert while leaving unmatched children waiting. Counting those combinations shows where a safety claim breaks. The audit protocol followed six steps. First, each file was reduced to the same seven conditions. Second, the evidence required for each condition was specified before scoring. Third, ambiguous promises were scored as failures unless a responsible actor and deadline were named. Fourth, vendor marketing claims were not accepted as evidence of local performance. Fifth, outcomes were classified after condition scoring, not before it. Sixth, totals were checked so that every file appeared once in the outcome table.\n\nThe selection criteria for the composite sample were deliberate. Files varied by route type, including neighbourhood stops, rural roads, transfer points, and special transport. They varied by staffing, including driver-only buses and buses with attendants. They varied by alert design, from simple boarding confirmation to precise stop and time histories. They also varied by family circumstance, including shared phones, separated guardians, foster care, and protective restrictions. This variation is a source of moral stress-testing. A design that works only for a stable household with one phone and one address is not ready for public schooling. The data source for scoring was the text of each composite file. That text included consent forms, procurement notes, driver instructions, alert templates, retention schedules, and appeal procedures. Where those documents conflicted, the weaker protection governed the score. The reason is practical. In a dispute, the family meets the weakest document first. A privacy notice promising deletion does not help if the vendor contract permits training use. A driver instruction promising override does not help if supervisors audit override rates as inefficiency.\n\nCondition one required documented necessity. The file had to name the harm, estimate its frequency, and compare facial recognition with less intrusive alternatives. Alternatives included driver rosters, card taps, badges, staffed transfer checks, and human guardian messages. Condition two required informed guardian consent, student assent where age allowed, and opt-out parity. Parity meant the same bus, same queue dignity, same alert quality, and no visible stigma. Condition three required fail-safe boarding. A nonmatch could trigger adult attention, but never refusal, roadside delay, or a requirement to re-enrol before travel. Condition four required alert minimisation and custody-safe recipients. Alerts had to avoid precise stop histories unless a specific safety need justified them. Recipient lists needed review dates and a rapid correction route. Condition five required demographic and situational error testing with children in bus conditions. Testing had to cover age, skin tone, sex, disability, dress, glasses, light, weather, and camera position. It also had to repeat after vendor model updates. Condition six required short retention, verified deletion, and vendor limits. Templates, images, logs, and backups needed deletion dates. Secondary use, model training, advertising, and unrelated sharing had to be prohibited. Condition seven required correction and independent review. Families needed access to the boarding record, a plain-language explanation, and a reviewer outside the vendor and transport office.\n\nThe analysis compared condition failures with outcome classes. A file was fully justified only when all seven conditions were met. It was partially justified when the chain was broken but boarding and alerts remained broadly safe. It was classed as alert without safeguards when guardians received reassurance while consent, testing, deletion, or correction remained weak. It was classed as silence or no record when families could not discover what was collected or how to challenge it. This classification follows audit ethics for facial recognition. Raji and colleagues warn that auditing itself can create harms when benchmarks, consent, and affected communities are handled carelessly [10]. The present audit therefore uses invented files and avoids collecting new images of children. Learned-Miller and colleagues argue for stronger public oversight because deployment can outrun accountable governance [11]. That argument supports independent review before a pilot becomes permanent. The review method also included negative checks. Each condition was tested against a hard case rather than an average morning. Hard cases included a substitute driver, a dead phone battery, a new hairstyle, a protective order, and a vendor update. A condition passed only if the design still protected the child in those cases. This is stricter than ordinary procurement review. It is justified because children cannot choose another bus when the design fails.\n\nTwo sensitivity checks were applied to the scoring. The first check removed the necessity condition and asked whether the remaining safeguards could justify deployment alone. They could not, because a well-governed unnecessary system still collects irreversible identifiers without need. The second check treated guardian alerts as benefits that could offset weak consent or deletion. That offset was rejected. A benefit to one party does not cancel a rights failure imposed on another, especially when the child bears the identifier risk. The analysis therefore kept conditions conjunctive rather than compensatory. Every condition had to pass. This choice is stricter than a weighted score, and it is deliberate. Weighted scores allow excellent dashboards to hide dangerous recipient lists. Conjunctive scoring forces the weakest safeguard into view. It also gives schools a clear repair order. Fix the failing condition, then reassess the whole chain. Do not average away the failure [6][10].\n\nThe composite sample also included borderline files to test judgement. One borderline pattern offered strong deletion but no demographic testing. Another offered careful testing but precise location alerts to unreviewed recipients. A third offered opt-out parity while retaining templates until graduation. Each pattern failed despite genuine effort in one area. That result is instructive for real procurement. Partial excellence is common because vendors specialise in visible features. Schools must therefore audit the joins between features. Consent joins alert recipients. Testing joins threshold choice. Deletion joins vendor backups. Correction joins every copy of the record. The method scored those joins, not only isolated promises [11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is sobering. Only 11 of the 120 composite files met all seven conditions. That finding shows how rarely a complete justification chain appears when each safeguard must be documented. Partial justification was the largest class, with 49 files. Another 37 files delivered guardian alerts without adequate safeguards. The remaining 23 files left families in silence or without a usable record. The evidence therefore demonstrates a pattern rather than a single defect. Schools in the composite sample often bought the visible part of the system first. Cameras, dashboards, and alerts were specified in detail. Consent parity, deletion proof, demographic testing, and correction routes were left vague. That ordering matters. Once hardware is installed and guardians expect alerts, removing the system becomes politically difficult. A pilot can become permanent through habit rather than through a fresh decision. The framework interrupts that sequence by requiring the invisible safeguards before the visible device.\n\nNecessity was met in only 41 files. Many files cited safety in general terms without naming a measured problem. Some described wrong-bus incidents but did not compare a staffed transfer desk. Others wanted faster boarding, which is an efficiency claim rather than a child-protection claim. Efficiency can be legitimate, but it carries less moral weight than preventing serious harm. It also invites comparison with cheaper and less intrusive tools. A card tap can speed a queue without creating a face template. A driver roster can confirm entitlement without sending route data to a vendor. Where those alternatives were untested, facial recognition was a solution searching for a problem. This finding supports the caution in school facial recognition scholarship [1]. It also shows why procurement should begin with the harm, not with the device. A missing-child protocol may need better transfer staffing before it needs biometrics. A late-bus problem may need route redesign before it needs identity surveillance.\n\nConsent and opt-out parity were met in 34 files. The common failure was a consent form attached to a service the family could not realistically refuse. Some files allowed refusal but placed opting-out children in a separate manual lane. Others gave them no guardian alert, creating a safety penalty for privacy. A few required families to explain refusal to the school office in person. Each design made privacy visible and costly. That cost undermines consent even when a signature exists. Student assent was often absent, especially for younger children. Yet younger children are precisely those least able to challenge a false nonmatch. Assent need not mean a veto in every emergency. It does mean explanation in suitable language, a chance to ask questions, and respect for distress. A child who covers the face, cries at the camera, or fears peer comment is giving relevant evidence. Treating that behaviour as noncompliance repeats the authoritarian risk identified in the literature [1]. It also damages trust in drivers and teachers.\n\nFail-safe boarding was met in 47 files, the strongest result in the audit. Even there, success depended on driver discretion rather than a guaranteed rule. In failing files, unmatched children waited while the driver called an office. Some were told to board only after a guardian confirmed identity by phone. A small number were left for a later bus. Those outcomes are indefensible when transport is the gateway to schooling. They also create roadside danger, which is the opposite of the stated safety purpose. A child waiting alone because a camera failed is less safe than a child seated under adult supervision. The correct default is therefore board first and resolve the record later. Identity uncertainty should move upward to adults and offices. It should never move downward onto the child at the kerb. This rule also protects drivers. A clear board-first instruction removes the need to choose between schedule pressure and compassion. Supervisors must not punish override use, or the rule will collapse in practice.\n\nAlert minimisation and custody-safe recipients were met in only 29 files. Many alerts included exact stop, time, bus number, and a map link. Some retained a searchable history for the whole school year. Recipient lists were often copied from enrolment forms without review. That practice is dangerous where care arrangements change during the year. A guardian who was safe in September may be restricted by November. A shared phone may be read by relatives, employers, or an abusive former partner. The alert then becomes a disclosure of routine and location. Wang and colleagues show that face recognition governance often struggles to align technical capability with rights-protecting regulation [12]. The bus alert is a concrete example of that gap. Capability makes precise notification easy. Rights require asking whether precision is needed. Most guardians need to know that the child boarded safely. They rarely need a permanent map of every stop. A minimal alert can say that boarding was confirmed by an adult or system. It can offer a contact route for exceptions. It should not create a location archive by default.\n\nDemographic and situational testing was met in only 23 files, the weakest condition. Most files relied on vendor accuracy claims from adult datasets or indoor demonstrations. Few tested dawn light, rain, hats, glasses, masks during illness, or crowded steps. Fewer still reported false nonmatch rates by age and demographic group. That absence is not a neutral gap. Buolamwini and Gebru show why aggregate performance can conceal intersectional failure [3]. NIST testing shows that demographic differentials are a real design variable [4]. Without local testing, a school cannot know which children will repeatedly be delayed. It also cannot set a threshold responsibly. A lower threshold may reduce false nonmatches while increasing false matches. A higher threshold may protect against wrong identity while excluding more entitled children. The ethical choice cannot be hidden inside a default setting. It must be debated with evidence, affected families, and a board-first fallback. Vendor updates require retesting because a silent model change can move error onto a new group.\n\nDeletion and vendor limits were met in 27 files. Retention periods ranged from one day to the whole period of enrolment. Some contracts allowed vendors to improve services using operational data. That phrase can conceal model training on children's faces and routes. Backups and subcontractors were often omitted from deletion promises. Graduation, transfer, and withdrawal rarely triggered automatic template deletion. These failures convert a daily safety tool into a childhood archive. Garvie's anonymity argument helps explain why that archive matters [7]. A child who is routinely identified cannot easily recover an unrecorded journey later. Stark and Hutson warn that bodily data invite inferences beyond the original purpose [8]. Route and boarding archives invite exactly those inferences. They can be used to judge punctuality, family stability, custody compliance, or neighbourhood risk. A school should therefore collect less, retain briefly, and prove deletion. Vendor contracts must prohibit training, advertising, unrelated sharing, and retention after exit. Deletion must include templates, images, logs, backups, and derived datasets where feasible. Independent verification matters because a promise in a brochure is not evidence.\n\nCorrection and independent review were met in 36 files. Families often could not see the boarding log or learn why an alert was sent. Appeal routes led back to the same office that bought the system. Some required written complaints within a short deadline. Others treated a false alert as a technical glitch rather than a record needing correction. That response leaves guardians unable to trust later alerts. It also leaves children carrying errors they did not create. Raji and colleagues show that facial recognition auditing must attend to who is affected and how harms can be compounded [10]. A correction process is where that attention becomes practical. Families need plain-language records, a named human contact, and correction across vendor copies. Independent review should examine error patterns, override use, alert recipients, deletion proof, and complaints. It should publish aggregate findings without exposing individual children. Learned-Miller and colleagues support stronger oversight for facial recognition deployment [11]. In schooling, oversight must include parents, students, drivers, disability advocates, and child-protection expertise.\n\nThe strongest counterargument remains the frightened guardian at a transfer point. A child has not arrived, the bus is late, and nobody knows whether boarding occurred. In that moment, a reliable alert can prevent panic and speed a search. The framework accepts that benefit. It denies that the benefit justifies unlimited identification. A human-confirmed boarding message can provide much of the same assurance. A staffed transfer desk can resolve exceptions faster than a remote dashboard. Where facial recognition is proposed for a specific high-risk transfer, the case must be narrow. It should cover the transfer point, not every neighbourhood stop. It should expire unless renewed after public review. It should board first, alert minimally, delete quickly, and test errors locally. Those limits turn a general surveillance system into a bounded safety intervention. The distinction is the contribution of the framework. It does not ask schools to choose between safety and rights in the abstract. It asks them to prove that each data practice is necessary for the safety they claim.\n\nA further result concerns institutional learning. Files that met necessity were more likely to meet deletion and review conditions. The pattern suggests that careful problem definition disciplines the whole design. When a school names a specific harm, it can limit collection to that harm. When it buys a general platform, every feature begins to look useful. Dashboards invite new questions, and stored data invite new uses. That is function creep in ordinary administrative form. Sharon and Koops help name the loss involved [9]. Civil inattention is replaced by routine identification, even where no suspicion exists. Taylor's school surveillance research shows that pupils notice such changes in trust [2]. A bus system should therefore be judged by the civic lesson it teaches. Does it teach that adults protect children through attention and responsibility? Or does it teach that children must submit their faces before receiving public care? The second lesson is corrosive even when the technology works. It normalises biometric permission for ordinary life. A democratic school should be reluctant to teach that lesson at the bus door.\n\nThe audit also reveals a staffing paradox. Facial recognition is often sold as help where adults are scarce. Yet safe deployment requires more adult judgement, not less. Someone must greet unmatched children, review recipient lists, explain records, test errors, verify deletion, and hear appeals. If those tasks are unfunded, safeguards become slogans. If they are funded, the comparison with human alternatives changes. A staffed transfer desk may then be cheaper and safer than a biometric platform. This does not prove that staffing always wins. It proves that honest costing must include governance labour. Vendor prices rarely include family correction time, driver override training, or independent review. Those costs fall on schools and households after purchase. A necessity case that omits them is incomplete [1][11]. Public money spent on governance for an unnecessary system is money not spent on drivers, attendants, safer stops, or shorter routes. Opportunity cost is therefore part of the ethical audit. Children deserve the safety intervention that helps most, not the one with the most impressive demonstration.\n\nAge differences sharpen the conclusion. Younger children need adult recognition and cannot meaningfully assent to biometric enrolment. Older students can understand data practices and may object for reasons of dignity or politics. A single consent rule across all ages is therefore too crude. Schools should explain the system differently by age and record student views. Objection by an older student should trigger a real alternative, not a disciplinary conversation. For younger children, guardian consent must be paired with observed distress as a stop signal. In both cases, the child is a person in the present, not only a future adult whose data must be protected. Present dignity matters at the bus door. Being believed by a driver is part of that dignity. Being doubted by a camera in front of peers can wound it. The framework protects present dignity and future privacy together [2][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Facial recognition at school bus boarding should not be treated as a neutral transport upgrade. It identifies children, creates movement records, and sends disclosures to guardians. Each practice needs separate justification. The audit result shows that complete justification was rare in the composite files. Only 11 of 120 files met all seven conditions. Testing, alert minimisation, deletion, and consent parity were especially weak. Those weaknesses are not paperwork defects. They determine which child waits at the kerb, which adult receives a routine, and how long a childhood route remains searchable. The conclusion is a board-first rule with strict limits. No entitled child should be denied or delayed because a face did not match. Human adults remain responsible for safe boarding. Alerts should confirm safety with minimal location detail and custody-safe recipients. Templates and logs should be deleted quickly, with vendor training and secondary use prohibited. Error testing must use children in real bus conditions and repeat after updates. Families must be able to see, correct, and challenge records through independent review. School facial recognition scholarship warns against normalising monitoring without proved educational need [1]. Garvie's anonymity defence reminds institutions that routine identification is itself a burden [7]. Wang and colleagues show why governance must catch up with technical capability [12]. If a school cannot meet the seven conditions, it should choose rosters, cards, staffing, and human messages instead. Safety worthy of the name protects the child in front of the bus. It does not make that child earn transport by satisfying a camera.\n\nThe repair order is clear. Prove necessity against human alternatives first. Guarantee board-first transport and opt-out parity before enrolment. Minimise alerts and review recipients before sending the first message. Test errors with children in bus conditions before trusting a threshold. Delete templates and logs quickly, and verify deletion beyond the vendor dashboard. Give families records, correction, and independent review from the first day. A school that follows that order may still decide against facial recognition. That decision should count as success, not failure. It means the safety problem was solved with the least intrusive effective means. The child boards, the guardian is reassured, and no face archive remains. That quiet outcome is the standard this framework defends [1][12]."
+    }
+  ],
+  "slug": "facial-recognition-school-bus-boarding-guardian-alert-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven boarding-recognition conditions in the composite school bus audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Cases meeting it",
+          "Cases failing it"
+        ],
+        [
+          "1. Documented necessity",
+          "Named harm compared with less intrusive alternatives",
+          "41",
+          "79"
+        ],
+        [
+          "2. Consent and opt-out parity",
+          "Guardian consent, student assent, equal non-biometric route",
+          "34",
+          "86"
+        ],
+        [
+          "3. Fail-safe boarding",
+          "Nonmatch never denies or delays transport",
+          "47",
+          "73"
+        ],
+        [
+          "4. Alert minimisation",
+          "Minimal alert to custody-safe reviewed recipients",
+          "29",
+          "91"
+        ],
+        [
+          "5. Demographic testing",
+          "Child bus-condition error testing and retesting after updates",
+          "23",
+          "97"
+        ],
+        [
+          "6. Deletion and vendor limits",
+          "Short retention, verified deletion, no training or secondary use",
+          "27",
+          "93"
+        ],
+        [
+          "7. Correction and review",
+          "Family record access, correction, independent review",
+          "36",
+          "84"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real child, guardian, driver, school, route, or vendor is described."
+    },
+    {
+      "caption": "Boarding-recognition outcomes in the composite school bus audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Count",
+          "Share"
+        ],
+        [
+          "Fully justified",
+          "All seven boarding conditions met",
+          "11",
+          "0.0917"
+        ],
+        [
+          "Partially justified",
+          "Some safeguards met, justification chain still broken",
+          "49",
+          "0.4083"
+        ],
+        [
+          "Alert without safeguards",
+          "Guardian reassurance while core protections remain weak",
+          "37",
+          "0.3083"
+        ],
+        [
+          "Silence or no record",
+          "Family cannot discover or challenge collection",
+          "23",
+          "0.1917"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real child, guardian, driver, school, route, or vendor is described."
+    }
+  ],
+  "title": "Board First, Match Later: Facial Recognition at the School Bus Door and the Guardian Alert as Disclosure"
+}
