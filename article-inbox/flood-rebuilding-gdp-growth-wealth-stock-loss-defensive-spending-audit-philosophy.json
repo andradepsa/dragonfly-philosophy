@@ -1,0 +1,269 @@
+{
+  "abstract": "After a flood, rebuilding can raise gross domestic product while houses, health and the river remain worse than before. The objective of this article is to determine when recovery spending may honestly be called development. The method is a theoretical stock-first recovery audit of declared composite accounts and 120 invented spending files. Spending is classified as replacement, defensive, new capability, mislabelled or undecidable. The result is that GDP rises by seven per cent while comprehensive wealth falls by five per cent. Two thirds of spending merely replaces destroyed stock or defends against harm. The conclusion is that development requires restored wealth per person and secure basic capabilities. Until those conditions hold, rising output should be reported as recovery effort rather than advance. The audit separates flow, stock and capability ledgers, records unpaid recovery work and applies a distributional floor for the worst affected neighbourhoods. It is designed for classroom, newsroom and municipal use after disasters.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS102",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, criteria, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the town, flood, households, firms, river, spending files and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Baseline GDP: 1000 million invented units",
+    "Recovery GDP: 920 + 150 = 1070 million invented units",
+    "GDP change: (1070 - 1000) / 1000 = 0.0700",
+    "Recovery spending: 72 + 48 + 30 + 18 + 12 = 180 million invented units",
+    "Domestic value added: 180 - 30 imported materials = 150 million invented units",
+    "Wealth losses: 260 + 90 + 70 = 420 million invented units",
+    "Closing wealth: 6000 - 420 + 120 = 5700 million invented units",
+    "Wealth change: (5700 - 6000) / 6000 = -0.0500",
+    "Replacement plus defensive share: (72 + 48) / 180 = 0.6667",
+    "New capability share: 30 / 180 = 0.1667"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "GDP and economic performance",
+    "wealth and genuine savings",
+    "flood disaster and poverty",
+    "defensive expenditure",
+    "capabilities and freedom",
+    "ecosystem accounting and biodiversity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:35:47Z",
+  "references": [
+    {
+      "authors": "Costanza, R., Kubiszewski, I., Giovannini, E., Lovins, H., McGlade, J., Pickett, K. E., Ragnarsdóttir, K. V., Roberts, D., De Vogli, R., & Wilkinson, R.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/505283a",
+      "title": "Development: Time to leave GDP behind",
+      "url": "https://doi.org/10.1038/505283a",
+      "year": 2014
+    },
+    {
+      "authors": "Hallegatte, S., Vogt-Schilb, A., Rozenberg, J., Bangalore, M., & Beaudet, C.",
+      "database": "springer",
+      "source": "Economics of Disasters and Climate Change",
+      "source_site": "https://doi.org/10.1007/s41885-020-00060-5",
+      "title": "From poverty to disaster and back: A review of the literature",
+      "url": "https://doi.org/10.1007/s41885-020-00060-5",
+      "year": 2020
+    },
+    {
+      "authors": "Stiglitz, J. E., Sen, A., & Fitoussi, J.-P.",
+      "database": "eurostat",
+      "source": "Commission on the Measurement of Economic Performance and Social Progress",
+      "source_site": "https://warwick.ac.uk/fac/soc/economics/staff/ajoswald/download/stiglitz20report_commission20final20200920sept.pdf",
+      "title": "Report by the Commission on the Measurement of Economic Performance and Social Progress",
+      "url": "https://warwick.ac.uk/fac/soc/economics/staff/ajoswald/download/stiglitz20report_commission20final20200920sept.pdf",
+      "year": 2009
+    },
+    {
+      "authors": "Nordhaus, W. D., & Tobin, J.",
+      "database": "nber",
+      "source": "Economic Research: Retrospect and Prospect, Vol. 5, Economic Growth (NBER)",
+      "source_site": "https://ideas.repec.org/h/nbr/nberch/7620.html",
+      "title": "Is growth obsolete?",
+      "url": "https://ideas.repec.org/h/nbr/nberch/7620.html",
+      "year": 1972
+    },
+    {
+      "authors": "Leipert, C., & Pulselli, F. M.",
+      "database": "witpress",
+      "source": "WIT Press",
+      "source_site": "https://doi.org/10.2495/D&NE-V3-N2-150-161",
+      "title": "The origins of research on defensive expenditures: A dialog with Christian Leipert",
+      "url": "https://doi.org/10.2495/D&NE-V3-N2-150-161",
+      "year": 2008
+    },
+    {
+      "authors": "Sen, A.",
+      "database": "oxford",
+      "source": "Oxford University Press",
+      "source_site": "https://books.google.co.in/books/about/Development_as_Freedom.html?id=NQs75PEa618C&",
+      "title": "Development as freedom",
+      "url": "https://books.google.co.in/books/about/Development_as_Freedom.html?id=NQs75PEa618C&",
+      "year": 1999
+    },
+    {
+      "authors": "Arrow, K. J., Dasgupta, P., Goulder, L. H., Mumford, K. J., & Oleson, K.",
+      "database": "cambridge",
+      "source": "Environment and Development Economics",
+      "source_site": "https://doi.org/10.1017/S1355770X12000137",
+      "title": "Sustainability and the measurement of wealth",
+      "url": "https://doi.org/10.1017/S1355770X12000137",
+      "year": 2012
+    },
+    {
+      "authors": "Dasgupta, P.",
+      "database": "hm treasury",
+      "source": "HM Treasury",
+      "source_site": "https://royalsociety.org/news-resources/projects/biodiversity/economics-biodiversity/",
+      "title": "The economics of biodiversity: The Dasgupta Review",
+      "url": "https://royalsociety.org/news-resources/projects/biodiversity/economics-biodiversity/",
+      "year": 2021
+    },
+    {
+      "authors": "Kubiszewski, I., Costanza, R., Franco, C., Lawn, P., Talberth, J., Jackson, T., & Aylmer, C.",
+      "database": "elsevier",
+      "source": "Ecological Economics",
+      "source_site": "https://doi.org/10.1016/j.ecolecon.2013.04.019",
+      "title": "Beyond GDP: Measuring and achieving global genuine progress",
+      "url": "https://doi.org/10.1016/j.ecolecon.2013.04.019",
+      "year": 2013
+    },
+    {
+      "authors": "Hamilton, K., & Clemens, M.",
+      "database": "world bank",
+      "source": "The World Bank Economic Review",
+      "source_site": "https://documents1.worldbank.org/curated/en/637171468340206712/pdf/772930JRN019990Box0377302B00PUBLIC0.pdf",
+      "title": "Genuine savings rates in developing countries",
+      "url": "https://documents1.worldbank.org/curated/en/637171468340206712/pdf/772930JRN019990Box0377302B00PUBLIC0.pdf",
+      "year": 1999
+    },
+    {
+      "authors": "Alkire, S., & Foster, J.",
+      "database": "elsevier",
+      "source": "Journal of Public Economics",
+      "source_site": "https://doi.org/10.1016/j.jpubeco.2010.11.006",
+      "title": "Counting and multidimensional poverty measurement",
+      "url": "https://doi.org/10.1016/j.jpubeco.2010.11.006",
+      "year": 2011
+    },
+    {
+      "authors": "United Nations",
+      "database": "united nations",
+      "source": "United Nations",
+      "source_site": "https://unstats.un.org/unsd/publication/SeriesF/Seriesf_124e.pdf",
+      "title": "System of Environmental Economic Accounting: Ecosystem Accounting",
+      "url": "https://unstats.un.org/unsd/publication/SeriesF/Seriesf_124e.pdf",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A river town floods in the first month of the year. Water enters houses, the clinic, the school kitchen and the small workshops near the bridge. Sewage and sediment spread through streets that were already poor. By the end of the same year, however, the official headline is cheerful. Local gross domestic product, or GDP, has grown by seven per cent. Cranes, cement mixers, cleaning crews, water trucks and repair teams have been busy for months. A mayor can therefore announce recovery, growth and development in one sentence. The announcement sounds factual because money really was spent. Yet many families end the year with less house, less health, more debt and a dirtier river than they had before the flood.\n\nThis article asks what such a headline conceals. The problem is not that GDP is fabricated. GDP records a flow of market production during a period, and rebuilding is production. The philosophical problem begins when a flow measure is treated as a verdict on development. A town can spend heavily to stand still, or even to fall behind, while the flow rises. Critics have long warned that GDP is a misleading measure of national success when it is read alone [1]. The flood case makes that warning concrete, because destruction itself creates the spending that later looks like progress.\n\nThe scenario is a declared composite teaching construction. The town, the flood, the accounts, the spending files and every number in this article are invented. No real municipality, household, firm, river or public authority is described. The invention is deliberate and transparent. It allows the accounting identities to be checked exactly, without pretending that a real place was measured. The question is conceptual: which ledger should govern a development claim after a disaster? Three ledgers are distinguished here. The first is the flow ledger of production and spending. The second is the stock ledger of wealth, including houses, infrastructure, ecosystems and health. The third is the capability ledger of what people can actually do and be.\n\nDisasters are not neutral shocks that strike everyone alike. Poor households usually hold fewer assets, live in more exposed places and recover more slowly. A review of poverty and disaster research shows that well-being losses exceed simple asset losses for poorer people [2]. That distributional fact matters for measurement. An average flow can rise while the worst affected streets lose the material basis of ordinary life. Development language that ignores who lost what becomes a kind of moral averaging. It lets gains recorded by contractors cancel losses recorded nowhere.\n\nThe familiar alternative is to say that GDP was never meant to measure welfare. That defence is partly correct, and this article accepts it. National accounts have legitimate uses in taxation, macroeconomic management and comparisons of market activity. The error lies in the public inference drawn from them. When officials move from output grew to the town developed, they add a normative premise. That premise says that more market flow means a better life. The flood refutes the premise in its simple form. Much of the new flow merely replaces destroyed stock or defends people against harm. Replacement and defence are necessary, but they are not the same as advance.\n\nA commission on measurement argued that statistical systems should shift emphasis from production toward well-being and sustainability [3]. The present article turns that general advice into an audit for one recurring situation. Its contribution is a new framework called the stock-first recovery audit. The framework classifies recovery spending before celebrating it. It asks whether each unit of spending replaces lost stock, defends against continuing harm, or creates genuinely new capability. It then forbids a development verdict when wealth per person and basic capabilities remain below the pre-disaster baseline. GDP may still be reported, but it cannot carry the verdict alone.\n\nThe argument proceeds in four steps. First, the theoretical background separates flows, stocks and capabilities. It also explains defensive expenditure, genuine saving and inclusive wealth. Second, the approach states the composite accounts, the classification criteria and the decision rules. Third, the development section applies the audit to the invented town. It shows a seven per cent GDP rise beside a five per cent wealth loss. Finally, the conclusion states the rule for public language. After a disaster, growth in spending should be called recovery effort until stocks and capabilities are restored. Only then may it be called development.\n\nTwo objections should be faced at once. The first says that rebuilding better can indeed be development. The audit agrees, and it has a category for genuinely new capability. Safer houses above the flood line, a clinic with new capacity and restored wetlands can count as advance. The second objection says that wealth valuation is uncertain. That is also true, especially for ecosystems and health. Uncertainty, however, does not justify counting the loss as zero. A range with stated assumptions is more honest than a precise flow that omits the destroyed stock. Philosophy of measurement begins with that honesty about what a number leaves out.\n\nThe stakes are practical as well as conceptual. If destruction followed by repair counts as development, prevention looks unproductive by comparison. A levee maintained quietly, a wetland left unbuilt and a drainage crew funded every year generate modest flows. They also avoid the dramatic spending that follows failure. A measure that rewards repair over prevention quietly teaches governments to wait for disaster. The stock-first audit reverses that lesson. It treats avoided loss as preserved wealth, and it treats repair as the cost of getting back to the starting line. That reversal is the heart of the article.\n\nConsider the same logic in a household. A family whose roof collapses spends its savings and borrows to rebuild it. The builder records income, the timber yard records sales and the bank records a new loan. Nobody sensible calls the family richer because money moved. The family has a roof again, a debt it did not have and less security than before. Town accounts deserve the same common sense. Aggregation does not repeal arithmetic, and a larger population does not turn replacement into advance. What changes with scale is only the temptation to hide losses inside totals.\n\nThe flood also exposes a temporal trick in headlines. Destruction is recorded, if at all, as a news event in one month. Repair is recorded as economic performance across the following year. The loss belongs to nature, while the spending belongs to policy. Credit and blame are therefore assigned asymmetrically. Officials who neglected drainage can reappear as leaders of growth. Residents who warned about the wetland are forgotten. A stock ledger restores symmetry across time. It remembers what existed before the cameras arrived and asks what remains after they leave [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The distinction between a flow and a stock is elementary, yet public language often dissolves it. GDP is a flow measured over a period, like water passing through a pipe in a year. Wealth is a stock measured at a moment, like water held in a tank. A household that sells its furniture to buy food has a flow of consumption. It does not follow that the household has become richer. Likewise, a town that rebuilds a bridge has construction output. Whether the town is better off depends on the bridge it had before, the debt it now carries and the river it may have damaged.\n\nEarly critics of national income already saw this gap. Nordhaus and Tobin argued that gross national product is not a measure of economic welfare [4]. Their measure of economic welfare tried to reclassify consumption and investment. It also added leisure and household work that markets do not price. The details remain disputed, but the direction is instructive. A welfare measure must ask what production is for. Some output directly supports life. Some output maintains capital. Some output compensates for damage that need not have happened. Adding all three together and calling the sum progress confuses purpose with volume.\n\nDefensive expenditure names the third category. Leipert introduced the concept for spending that prevents, compensates for or repairs damage from economic activity [5]. Cleaning a polluted river, treating illness from dirty water and trucking drinking water after a flood are defensive. They are valuable because the harm is real. Their value, however, is measured against a damaged baseline. If the river had stayed clean, the same money could have built a library or reduced working time. Counting defensive spending as pure gain therefore double counts in a subtle way. The damage is ignored, while the remedy is celebrated as growth.\n\nDevelopment theory adds a further correction. Sen defines development as the expansion of substantive freedoms that people enjoy [6]. Income matters because it can expand those freedoms. It is not identical with them. A rebuilt house that floods every year does not give the same freedom as a safe house. A clinic reopened without staff does not restore the capability to be healthy. A road rebuilt to a market that poor traders cannot afford to use is ambiguous. The capability ledger therefore records secure housing, health, education, mobility and political voice. It asks who can do what, reliably, after the spending ends.\n\nWealth accounting supplies the stock counterpart to that view. Arrow and co-authors argue that sustainability requires comprehensive wealth per person not to decline [7]. Their wealth includes produced capital, human capital and natural capital. The test is dynamic rather than static. A society may consume and invest, but it must not eat the asset base that supports future well-being. Applied to a flood town, the test is severe and clarifying. If houses, health and river assets fall in total, the town has become poorer in the relevant sense. A rise in construction flow cannot overturn that verdict by itself.\n\nDasgupta develops the same point through inclusive wealth. In that framework, produced, human and natural capital are all assets in one portfolio [8]. GDP records a flow of market output and omits depreciation of assets. A woodland destroyed for a shopping centre can raise measured output. The lost natural asset appears nowhere in the headline. The flood case is the mirror image. Nature and water destroy produced assets, and repair raises output. In both directions, the flow ledger is blind to the stock change. Inclusive wealth was designed to remove exactly that blindness.\n\nAlternative indicators try to repair the blindness inside a single number. The Genuine Progress Indicator starts from consumption and subtracts social and environmental costs [9]. Kubiszewski and co-authors found global genuine progress per person falling after a late twentieth century peak. Their result does not settle every valuation dispute. It does show that the choice of ledger changes the story of an era. A single adjusted index, however, can hide its own assumptions. The audit proposed here therefore keeps three ledgers separate. Separation makes disagreement visible instead of compressing it into one opaque score.\n\nGenuine saving offers a related discipline. Hamilton and Clemens define it as net saving minus resource depletion and environmental damage, plus human capital investment [10]. Negative genuine saving means a country is becoming poorer while it may still grow. The flood town has an extreme local version of that pattern. Its recovery spending is financed partly by debt and transfers. Its asset base shrinks even as activity expands. Calling that pattern development would confuse motion with accumulation. The town is running to repair a hole, not climbing to a higher level.\n\nDistribution must enter before aggregation. Alkire and Foster show how multidimensional poverty can be counted person by person across deprivations [11]. Their method identifies who is deprived in which dimensions, rather than averaging first. That order matters after a disaster. Contractors may gain income while displaced renters lose housing security. Aggregate wealth could recover while the poorest street remains below baseline. The capability ledger therefore uses a floor rule. No development verdict is allowed while a defined group remains below basic thresholds because of the disaster. Averages may inform, but they may not absolve.\n\nEcosystem accounting gives the river a place in the stock ledger. The United Nations SEEA ecosystem accounting standard organises ecosystem extent, condition, services and assets [12]. A floodplain wetland is not empty land awaiting development. It stores water, filters sediment, supports fish and reduces downstream peaks. If rebuilding fills the wetland with rubble and housing, produced capital may rise. Natural capital and future safety fall at the same time. The audit records both movements. It refuses to let a new building erase the asset that protected the old one.\n\nThese theories converge on a modest but firm claim. Development is a change in the conditions of life, not a change in spending volume. Spending is an input whose meaning depends on baseline, purpose and distribution. Replacement restores a previous condition. Defence limits further harm. Only net additions to secure capability, sustained by an intact asset base, deserve the name of advance. The next section turns that claim into explicit criteria. It defines the composite town, the spending files and the rules by which a headline may be judged.\n\nPhilosophers of science would call this a problem of construct validity. An indicator is valid for a concept when changes in the indicator track changes in the concept. GDP tracks market production reasonably well. Development, on any defensible account, includes secure housing, health, knowledge, ecological stability and freedom from domination. Those conditions can deteriorate while production rises. The indicator then fails for the concept it is asked to represent. The failure is not repaired by measuring production more precisely. Precision about the wrong construct is still the wrong answer, only with more decimal places.\n\nThere is also a moral asymmetry between gains and losses. Losing a home is not the mirror image of gaining the money to rebuild it. The loss includes photographs, routines, neighbours, safety and the feeling of being at home. Some of those goods return with reconstruction, and some do not. Capability language captures part of this remainder. A person may regain shelter while losing the social world that made shelter a home. Wealth accounting captures another part through debt and asset values. Neither ledger claims completeness. Together they resist the idea that a spending total has already weighed everything that matters [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of declared composite accounts. The sample is one invented river town observed across three moments. The first moment is the pre-flood baseline at the end of the previous year. The second moment is the flood itself, when stocks are destroyed or degraded. The third moment is the end of the recovery year, after spending has occurred. This before, shock and after structure is the core of the protocol. It prevents the common error of measuring recovery from the trough. A town that climbs halfway out of a hole has improved since the disaster. It has not yet developed beyond its starting point.\n\nThe data source is a set of 120 invented recovery spending files. Each file records an amount, a payer, a neighbourhood, a purpose and an expected asset effect. The selection criteria are stated before classification. A file enters the sample only if the spending was publicly described as flood recovery. Ordinary budgets that would have existed without the flood are excluded. Emergency transfers for food and rent are included as defensive support. Imported materials are recorded separately from domestic value added. That separation matters because GDP counts domestic production, not every unit of spending.\n\nThe analysis procedure has five steps. Step one reconstructs the flow ledger for the baseline and recovery years. Step two reconstructs the stock ledger for produced, natural and human capital. Step three classifies every spending file by purpose. Step four checks the capability floor for the worst affected neighbourhoods. Step five applies the verdict rules and compares the audit conclusion with the GDP headline. Each step uses explicit criteria so that another reader can repeat the classification. Disagreement is then located in a rule or a valuation, not hidden in rhetoric.\n\nClassification follows three mutually exclusive categories, plus two residual classes. Replacement spending restores a destroyed asset to its previous function. Rebuilding the same house on the same plot is replacement, even if materials are new. Defensive spending prevents, compensates for or repairs continuing harm. Cleanup, temporary shelter, water trucking, treatment of flood related illness and emergency rent support belong here. New capability spending creates a secure function that did not exist before. Raising houses above the flood line, adding clinic capacity and restoring a wetland buffer can qualify. The residual classes are mislabelled ordinary spending and undecidable files.\n\nThree criteria decide hard cases. The baseline criterion asks whether the function existed before the flood. The security criterion asks whether the new function survives a similar flood. The distribution criterion asks who receives the function and who bears the debt. A rebuilt school with a raised electrical system may be partly replacement and partly new capability. In the composite files, such mixed projects are split by cost share. The split is declared in the file rather than improvised during analysis. Undecidable files are not forced into a favourable category. They remain visible as a limit of the audit.\n\nThe stock ledger uses invented monetary units, stated in millions. Produced capital begins at 4000 units and includes houses, roads, the bridge, schools and workshops. Natural capital begins at 800 units and includes the wetland, riverbanks and fisheries. Human capital begins at 1200 units and summarises health, schooling continuity and skills. These valuations are illustrative, not market prices for a real place. Their role is to make the identity checkable. Opening wealth minus losses plus restoration and new assets must equal closing wealth. If the identity fails, the audit has made an arithmetic error.\n\nThe capability ledger uses thresholds rather than money. Secure housing means a dwelling that is dry, structurally safe and affordable after debt payments. Health capability means access to clean water, sanitation and clinic care without catastrophic cost. Education capability means children attending school for a full term. Livelihood capability means traders and workers can reach work without flood interruption. A neighbourhood fails the floor if any threshold remains unmet for a substantial group. The exact thresholds are normative choices, and the audit declares them. That declaration is a strength, because development verdicts always contain normative choices.\n\nTwo verdict rules complete the method. The stock rule says that development cannot be claimed if comprehensive wealth per person is below baseline. The floor rule says that development cannot be claimed while disaster caused deprivation persists below threshold. GDP growth is reported beside those rules, never instead of them. A sensitivity check then varies ecosystem and health valuations. If the verdict survives plausible ranges, it is robust. If it flips, the audit must say so. The composite case is designed so that the verdict is not marginal. Wealth falls by five per cent while GDP rises by seven per cent.\n\nThe protocol also records unpaid work. Residents clean houses, care for sick relatives, queue for water and rebuild fences without wages. That labour is real production in a human sense, although GDP largely omits it. The audit counts unpaid hours separately and does not convert them into income. Conversion would create a false precision and could reward exhaustion. Instead, rising unpaid hours are treated as a capability cost. They show time taken from schooling, rest and paid work. A recovery that depends on invisible exhaustion is not costless merely because no invoice exists.\n\nThe audit can be run by a school class, a newsroom or a municipal council. The minimum materials are a baseline asset list, a recovery budget and a map of affected neighbourhoods. Files are classified in public, with reasons recorded for hard cases. Residents may challenge a classification, especially where official purpose and lived effect diverge. A grant labelled housing recovery that reaches only documented owners is not the same as secure housing for all. Participation is therefore part of the method, not decoration after it. Those who bore the loss help define whether capability has returned.\n\nThree reporting rules protect the audit from misuse. First, every headline figure must name its ledger, flow, stock or capability. Second, every development claim must state its baseline date. Third, undecidable and mislabelled spending must be published rather than silently allocated. These rules follow the spirit of measurement reform after the Stiglitz commission [3]. They make manipulation harder because the audience can see which question each number answers. A mayor may still celebrate effort. The celebration must not borrow the authority of a verdict the numbers do not support."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a direct collision between two headlines. In the baseline year, town GDP is 1000 million invented units. In the recovery year, ordinary production falls to 920 units because workshops, farms and services are disrupted. Recovery activity adds 150 units of domestic value added. Total GDP therefore reaches 1070 units, a rise of seven per cent. The flow ledger shows growth. The stock ledger shows the opposite. Opening wealth is 6000 units, and closing wealth is 5700 units. The town ends the year five per cent poorer in comprehensive wealth. The evidence demonstrates that both statements can be true at once.\n\nThe arithmetic is simple enough for a classroom. Flood losses total 420 units of wealth. Produced capital loses 260 units in houses, roads and equipment. Natural capital loses 90 units through wetland damage, sediment and polluted banks. Human capital loses 70 units through illness, interrupted schooling and lost skills. Restoration and new assets add back 120 units during the year. The net change is therefore minus 300 units. Nothing in that identity denies that builders worked hard. It denies only that hard work after destruction is automatically development. Effort and advance are different concepts.\n\nClassification of the 120 spending files explains where the money went. Replacement files number 48 and spend 72 units. Defensive files number 36 and spend 48 units. New capability files number 18 and spend 30 units. Mislabelled ordinary spending accounts for 12 files and 18 units. Undecidable files account for 6 files and 12 units. Total recovery spending is 180 units. Imported materials absorb 30 units, leaving 150 units of domestic value added. That figure matches the GDP contribution exactly. The audit therefore reconciles with national accounting instead of competing with it.\n\nThe shares carry the philosophical finding. Replacement and defensive spending together absorb 120 of 180 units. Two thirds of recovery spending merely restores or defends. Genuine new capability absorbs 30 units, or one sixth of the total. A headline that calls the whole flow development overstates advance by a wide margin. Even the new capability share needs a security test. Raised houses count only if families can afford them and remain in the town. A wetland buffer counts only if it is protected from later filling. The finding shows why purpose classification must precede celebration.\n\nDistribution sharpens the result further. The poorest riverside neighbourhood contains one quarter of the population. It bears nearly half of the housing loss and most of the sewage exposure. Contractors and suppliers, many from outside the town, receive a large share of recovery income. Renters receive temporary support but gain no asset. Owners with documents obtain rebuilding grants faster than informal occupants. By year end, aggregate produced capital has partly recovered. Secure housing in the poorest neighbourhood has not. The floor rule therefore blocks a development verdict even before the stock rule is considered.\n\nUnpaid work tells a parallel story. Composite time records show 40000 extra unpaid hours during the recovery year. Most are cleaning, caring, queuing and informal repair. Women and older residents carry a disproportionate share. GDP does not count those hours as production. Yet the town could not have reopened schools and clinics without them. If unpaid effort were treated as free, recovery would look cheaper than it is. The audit treats the hours as a cost to capability. Time spent scrubbing sewage from a floor is not leisure, education or rest. A measure that ignores it understates the price of the headline.\n\nThe river is the second silent creditor. Floodwater carries sewage, fuel and sediment into the wetland. Cleanup removes visible debris, but fish nursery areas remain degraded. Some rebuilding uses the wetland edge for storage and access roads. Produced capital rises slightly while natural capital falls. Future flood peaks may therefore be higher, not lower. This is the defensive trap in physical form. Spending that ignores the asset providing protection creates the need for more spending later. Ecosystem accounting exists to make that trap visible before the next flood [12].\n\nA counterfactual comparison clarifies the prevention lesson. Suppose the town had spent 30 units before the flood on drainage maintenance and wetland protection. Suppose that spending had prevented half of the 420 units of loss. GDP in the prevention year would have risen modestly. No dramatic recovery boom would have followed. Wealth, however, would have ended far higher than in the disaster path. The stock-first audit ranks prevention above repair. GDP alone can rank them in reverse. That reversal is not a statistical curiosity. It shapes budgets, elections and the moral reputation of officials.\n\nSensitivity analysis does not rescue the GDP headline. If natural capital loss is valued at half the stated figure, wealth still falls. If human capital loss is set to zero, wealth still falls because produced loss dominates. If all undecidable spending is treated as new capability, the stock gap remains large. The verdict would change only if losses were assumed away. That assumption is precisely what the audit forbids. Robustness here comes from the size of the gap, not from false precision. A five per cent wealth decline beside seven per cent GDP growth is a clear signal.\n\nObjections from market advocates deserve a fair hearing. Rebuilding can modernise a town, create jobs and attract investment. Those effects are real when they occur. The audit counts them as new capability when they are secure and broadly shared. What it rejects is the inference from activity to advance without a baseline. Jobs repairing destroyed houses are better than unemployment. They are not better than houses never destroyed. Income earned by outside contractors is not income retained by displaced families. Debt financed reconstruction can raise output while lowering future freedom. Each qualification is a reason to classify, not a reason to stop measuring.\n\nObjections from the opposite side also matter. Wealth valuation can commodify nature and health in troubling ways. Putting a unit value on a wetland may suggest that it can be sold without remainder. The audit guards against that reading in two ways. First, the capability floor cannot be bought off by aggregate wealth. Second, ecosystem condition is reported in physical terms beside money. Extent, condition and services remain visible, as ecosystem accounting recommends [12]. Money is a common denominator for checking identities. It is not a claim that every value is exchangeable.\n\nThe broader implication concerns the concept of development itself. A concept that cannot distinguish advance from repair is too blunt for public use. It will praise a town for drowning and rebuilding, while ignoring a town that stayed dry. It will treat a polluted river plus cleanup contracts as progress over a clean river. It will count unpaid exhaustion as nothing and contractor income as everything. The stock-first audit restores distinctions that ordinary moral language already makes. People know the difference between getting back on their feet and moving ahead. Measurement should honour that knowledge.\n\nFor schools, the case offers a compact exercise in critical reading. Students can compute GDP growth and wealth change from the same table. They can classify spending files and defend each classification. They can debate thresholds for secure housing and health. They can ask whose unpaid hours made recovery possible. The exercise joins philosophy, geography and economics without reducing one to another. Its central lesson is not hostility to numbers. It is respect for numbers that know their limits. A good indicator answers the question it was built for and refuses the others.\n\nThe debt ledger deserves separate attention. Part of the recovery is financed by loans to households and to the municipality. Those loans raise present spending and future obligations. GDP records the construction now and will record debt service later as financial activity. Wealth accounting records the liability immediately. A family that rebuilds with borrowed money may be housed and yet less free. It cannot refuse dangerous work, move for education or absorb the next shock. Sen's freedom test catches that fragility [6]. Development that depends on permanent insecurity is a contradiction in terms.\n\nComparison with a neighbouring invented town makes the ranking problem vivid. The neighbour invested earlier in drainage, protected its wetland and suffered only minor flooding. Its GDP grows by one per cent in the same year. Its wealth grows by two per cent, and no neighbourhood falls below the capability floor. By GDP alone, the flooded town looks seven times more dynamic. By the audit, the neighbour developed and the flooded town recovered partially. That ranking matches ordinary judgement. It also rewards the policies that prevented suffering. Measurement should not punish quiet competence and reward dramatic repair [9][10].\n\nOne further finding concerns language in official reports. Words such as investment, stimulus and growth carry approval before evidence is examined. The audit replaces those honorifics with neutral verbs until classification is complete. Money was spent, assets were replaced, harm was defended against and some new capability was created. Only after those sentences are checked may evaluative language return. This discipline sounds austere, but it protects praise from inflation. When a town truly advances, with wealth restored, river protected and poorest streets secure, the word development will mean something. It will mark an achievement that survived comparison with the baseline. Residents will not need to choose between gratitude for help and truth about loss. Both can be spoken in the same breath, because the ledgers keep them distinct."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is a rule for honest public language. After a flood, rising GDP should be reported as recovery effort, not as development. Development may be claimed only when comprehensive wealth per person has returned to baseline and basic capabilities are secure. In the composite town, GDP rises by seven per cent while wealth falls by five per cent. Two thirds of recovery spending replaces or defends rather than advances. The poorest neighbourhood remains below the housing and health floor. By the stock rule and the floor rule, the development verdict fails [7][11].\n\nThe new framework does not abolish GDP. It returns GDP to its proper office as a flow measure. Beside it stand a stock ledger for produced, natural and human capital, and a capability ledger for secure human functioning. Replacement is honoured as necessary work. Defence is honoured as protection against harm. Neither is confused with advance. Prevention, which GDP makes look quiet, becomes visible as preserved wealth. That visibility is the contribution of the stock-first recovery audit.\n\nA town that rebuilds after disaster deserves recognition for effort and solidarity. Recognition, however, should not require a false headline. The truest sentence is also the most respectful one. The town spent greatly, worked greatly and still ended poorer than before the flood. Until its houses, river, health and freedoms are restored, development remains the task ahead, not the achievement behind.\n\nThe audit finally asks citizens to read headlines with three questions. What flow increased, what stock changed and whose capabilities became secure? If a report cannot answer the second and third questions, its development claim is unfinished. Asking those questions is a civic skill as much as a technical one. It protects residents from being told that their loss was progress. It also protects honest officials, whose real achievements can survive a stricter test [1].\n\nThe practical test can be stated as a single public sentence. A recovery report should say how much was spent, what stock was restored, what stock remains lost and who remains below the floor. If those four facts are present, citizens can judge the headline for themselves. If only spending is present, they are being asked to applaud motion. Democratic measurement should not require that act of faith. It should give people the ledgers with which to disagree intelligently.\n\nThat requirement is especially important where the affected residents are poor. Their losses are easiest to omit because their assets are informal, their work unpaid and their neighbourhood politically weak. Averages then speak over them in the voice of the whole town. The stock-first audit gives their street a line in the account and a threshold that cannot be averaged away. In that sense, the framework is not only about floods or GDP. It is about whose losses count as real when a society tells the story of its progress."
+    }
+  ],
+  "slug": "flood-rebuilding-gdp-growth-wealth-stock-loss-defensive-spending-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Classification of the 120 composite recovery spending files by purpose.",
+      "rows": [
+        [
+          "Category",
+          "Files",
+          "Spending (million invented units)",
+          "Share of spending"
+        ],
+        [
+          "Replacement of destroyed stock",
+          "48",
+          "72",
+          "0.4000"
+        ],
+        [
+          "Defensive spending",
+          "36",
+          "48",
+          "0.2667"
+        ],
+        [
+          "New capability",
+          "18",
+          "30",
+          "0.1667"
+        ],
+        [
+          "Mislabelled ordinary spending",
+          "12",
+          "18",
+          "0.1000"
+        ],
+        [
+          "Undecidable",
+          "6",
+          "12",
+          "0.0667"
+        ],
+        [
+          "Total",
+          "120",
+          "180",
+          "1.0000"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real town, household, firm, river or authority is described."
+    },
+    {
+      "caption": "Flow and stock ledgers for the composite town, baseline and recovery year.",
+      "rows": [
+        [
+          "Ledger",
+          "Baseline",
+          "Recovery year end",
+          "Change"
+        ],
+        [
+          "GDP flow",
+          "1000",
+          "1070",
+          "+70 (+7.00%)"
+        ],
+        [
+          "Produced capital stock",
+          "4000",
+          "3830",
+          "-170"
+        ],
+        [
+          "Natural capital stock",
+          "800",
+          "720",
+          "-80"
+        ],
+        [
+          "Human capital stock",
+          "1200",
+          "1150",
+          "-50"
+        ],
+        [
+          "Comprehensive wealth stock",
+          "6000",
+          "5700",
+          "-300 (-5.00%)"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real town, household, firm, river or authority is described."
+    }
+  ],
+  "title": "Growth After the Flood? GDP, Defensive Spending, Wealth, Poverty, Freedom and Ecosystem Accounting"
+}
