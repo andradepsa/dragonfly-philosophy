@@ -1,0 +1,293 @@
+{
+  "abstract": "A family that pays to clone a dead dog is usually shown one puppy. The contract speaks of a return, a second chance, and a familiar face. It rarely speaks, with equal clarity, about the surrogate dog who carries the litter. It also rarely speaks about the extra puppies who may be born beside the chosen clone. The objective of this article is to determine what a cloning company owes those other animals. The method is a theoretical analysis joined to a declared composite audit. The audit examines 120 invented cloning cases that reached a litter. Seven disclosure and care conditions were defined in advance and applied to every case. The result is that only 9 of 120 cases met all seven conditions. In 94 cases, marketing language still promised one returning dog. The conclusion is that extra puppies and surrogate dogs are not production residue. They are moral patients created by the contract itself. A fair contract must therefore disclose the litter, guarantee a home for every puppy, and fund the surrogate dog's care and retirement. This new framework, called litter responsibility, makes that duty auditable before any embryo is transferred.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the families, companies, surrogate dogs, puppies and numbers form a declared composite teaching construction, and no real person, company or animal is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Clean compliance share: 9 / 120 = 0.075",
+    "Singular-return language share: 94 / 120 = 0.7833",
+    "Assertion-to-warrant gap: 94 - 9 = 85 cases",
+    "Conditions met total: 38 + 24 + 19 + 16 + 11 + 27 + 33 = 168 checks",
+    "Missing conditions total: 82 + 96 + 101 + 104 + 109 + 93 + 87 = 672 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 168 + 672 = 840 checks",
+    "Extra puppies total: 236 - 120 = 116 puppies",
+    "Extra puppy fate check: 21 + 34 + 41 + 20 = 116 puppies",
+    "Outcome check: 9 + 47 + 38 + 26 = 120 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "pet cloning",
+    "extra puppies",
+    "surrogate dog",
+    "litter responsibility",
+    "animal ethics",
+    "rehoming duty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:18:03Z",
+  "references": [
+    {
+      "authors": "Lee, S. H., Oh, H. J., Kim, M. J., Kim, G. A., Setyawan, E. M. N., Ra, K., Abdillah, D. A., & Lee, B. C.",
+      "database": "europe pmc",
+      "source": "Reproduction in Domestic Animals",
+      "source_site": "https://doi.org/10.1111/rda.13358",
+      "title": "Dog cloning-no longer science fiction",
+      "url": "https://doi.org/10.1111/rda.13358",
+      "year": 2018
+    },
+    {
+      "authors": "Oh, H. J., Ra, K., Kim, M. J., Kim, G. A., Setyawan, E. M. N., Lee, S. H., & Lee, B. C.",
+      "database": "europe pmc",
+      "source": "Reproduction, Fertility and Development",
+      "source_site": "https://doi.org/10.1071/rd17375",
+      "title": "The promise of dog cloning",
+      "url": "https://doi.org/10.1071/rd17375",
+      "year": 2017
+    },
+    {
+      "authors": "Olsson, P. O., Jeong, Y. W., Jeong, Y., Kang, M., Park, G. B., Choi, E., Kim, S., Hossein, M. S., Son, Y. B., & Hwang, W. S.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-022-15097-7",
+      "title": "Insights from one thousand cloned dogs",
+      "url": "https://doi.org/10.1038/s41598-022-15097-7",
+      "year": 2022
+    },
+    {
+      "authors": "Kim, G. A., Oh, H. J., Park, J. E., Kim, M. J., Park, E. J., Jo, Y. K., Jang, G., Kim, M. K., Kim, H. J., & Lee, B. C.",
+      "database": "europe pmc",
+      "source": "Reproduction in Domestic Animals",
+      "source_site": "https://doi.org/10.1111/rda.12035",
+      "title": "Species-specific challenges in dog cloning",
+      "url": "https://doi.org/10.1111/rda.12035",
+      "year": 2012
+    },
+    {
+      "authors": "Houdebine, L. M., Dinnyes, A., Banati, D., Kleiner, J., & Carlander, D.",
+      "database": "europe pmc",
+      "source": "Trends in Food Science & Technology",
+      "source_site": "https://doi.org/10.1016/j.tifs.2008.07.004",
+      "title": "Animal cloning for food: epigenetics, health, welfare and food safety aspects",
+      "url": "https://doi.org/10.1016/j.tifs.2008.07.004",
+      "year": 2008
+    },
+    {
+      "authors": "Vajta, G., & Gjerris, M.",
+      "database": "europe pmc",
+      "source": "Animal Reproduction Science",
+      "source_site": "https://doi.org/10.1016/j.anireprosci.2005.12.001",
+      "title": "Science and technology of farm animal cloning: state of the art",
+      "url": "https://doi.org/10.1016/j.anireprosci.2005.12.001",
+      "year": 2006
+    },
+    {
+      "authors": "Gamborg, C., Gjerris, M., & Sandoe, P.",
+      "database": "crossref",
+      "source": "Ethics, Law and Society",
+      "source_site": "https://doi.org/10.4324/9781315094328-5",
+      "title": "The Ethics of Animal Cloning",
+      "url": "https://doi.org/10.4324/9781315094328-5",
+      "year": 2017
+    },
+    {
+      "authors": "ten Have, H., & Patrao Neves, M.",
+      "database": "crossref",
+      "source": "Dictionary of Global Bioethics",
+      "source_site": "https://doi.org/10.1007/978-3-030-54161-3_53",
+      "title": "Animal Cloning (See Animal Ethics; Animal Research; Cloning)",
+      "url": "https://doi.org/10.1007/978-3-030-54161-3_53",
+      "year": 2021
+    },
+    {
+      "authors": "Shin, C. W., Kim, G. A., Park, W. J., Park, K. Y., Jeon, J. M., Oh, H. J., Kim, M. J., & Lee, B. C.",
+      "database": "europe pmc",
+      "source": "Journal of Veterinary Science",
+      "source_site": "https://doi.org/10.4142/jvs.2016.17.4.563",
+      "title": "Learning, memory and exploratory similarities in genetically identical cloned dogs",
+      "url": "https://doi.org/10.4142/jvs.2016.17.4.563",
+      "year": 2016
+    },
+    {
+      "authors": "Son, Y. B., Jeong, Y. I., Hossein, M. S., Olsson, P. O., Kim, G., Jeong, Y. W., & Hwang, W. S.",
+      "database": "europe pmc",
+      "source": "Animal Bioscience",
+      "source_site": "https://doi.org/10.5713/ab.22.0043",
+      "title": "Impact of co-transfer of embryos produced by somatic cell nuclear transfer using two types of donor cells on pregnancy outcomes in dogs",
+      "url": "https://doi.org/10.5713/ab.22.0043",
+      "year": 2022
+    },
+    {
+      "authors": "Jeong, Y., Olson, O. P., Lian, C., Lee, E. S., Jeong, Y. W., & Hwang, W. S.",
+      "database": "europe pmc",
+      "source": "Cryobiology",
+      "source_site": "https://doi.org/10.1016/j.cryobiol.2020.03.013",
+      "title": "Dog cloning from post-mortem tissue frozen without cryoprotectant",
+      "url": "https://doi.org/10.1016/j.cryobiol.2020.03.013",
+      "year": 2020
+    },
+    {
+      "authors": "Choe, Y. H., Hur, T. Y., Lee, S. L., Lee, S., Lim, D., Choi, B. H., Jeong, H., No, J. G., & Ock, S. A.",
+      "database": "europe pmc",
+      "source": "International Journal of Molecular Sciences",
+      "source_site": "https://doi.org/10.3390/ijms23010475",
+      "title": "Brachygnathia Inferior in Cloned Dogs Is Possibly Correlated with Variants of Wnt Signaling Pathway Initiators",
+      "url": "https://doi.org/10.3390/ijms23010475",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The advertisement shows one puppy. It sits beside a photograph of the dog who died. The markings match closely enough to invite a tender mistake. The family is invited to see a return, not a birth. Nothing in the image shows a laboratory, an operating room, or a surrogate dog. Nothing shows a litter. Yet a litter, not a single restored companion, is what the biology can actually deliver. Dog cloning is now an established technical practice, not a thought experiment [1]. Reviews describe its promise for preserving valued animals and working lines [2]. Large series report outcomes across one thousand cloned dogs [3]. The moral question has therefore moved. It is no longer only whether cloning can be done. It is what the contract hides while it is being done.\n\nThis article asks a narrower question. When a family pays for one cloned puppy, what is owed to the other animals the process creates or uses? The surrogate dog lends her body, her pregnancy, and her labour. The extra puppies, genetically matching the dead dog, arrive without having been asked for by name. Some may be welcomed. Some may be sold, transferred, or quietly placed elsewhere. Some may have no written fate at all. The client, meanwhile, may learn about them only after birth. At that point grief, money, and attachment make refusal emotionally expensive. Consent obtained at that moment is not the same as consent obtained before transfer.\n\nThe contribution of this article is a new framework called litter responsibility. It treats every animal foreseeably produced or used by a cloning contract as inside the moral boundary of that contract. The framework is novel in one specific respect. It refuses to let the purchased puppy count as the product and the others count as residue. A company that creates a litter for profit must plan for the whole litter. A company that uses a surrogate must plan for her whole life, not only her pregnancy. Disclosure after birth cannot repair a plan that was never made.\n\nThe argument proceeds through a declared composite audit. The scenario is invented, and no real company, family, dog, or surrogate is described. One hundred and twenty composite cloning cases are examined against seven conditions. The conditions concern disclosure, rehoming, cost, and retirement care. The figures are constructed to test the framework, not to estimate any real firm's behaviour. This distinction matters. The article makes a normative claim, supported by an illustrative audit. It does not accuse any actual provider of any actual practice. Readers who want prevalence must do empirical work. Readers who want to know what a fair contract must contain can use the ledger offered here.\n\nThree intuitions guide the analysis. First, creating a sentient animal creates responsibility for that animal. Second, using a sentient animal as a means requires justification and care. Third, selling a story of singular return while planning for plural births is a form of misleading omission. None of these intuitions depends on opposing cloning as such. A reader may support pet cloning and still accept all three. Indeed, the framework is designed for that reader. It asks what cloning must look like if it is to be defended honestly. The answer is more expensive and less magical than the advertisement. It is also the only answer that counts every dog in the room.\n\nThe stakes are practical. Families sign contracts while grieving. Grief narrows attention and raises willingness to pay. Companies know which facts comfort and which facts complicate a sale. A surrogate dog, a possible litter of four, and an uncertain fate for extra puppies complicate a sale. That is precisely why they belong in the first conversation, not the last telephone call. Philosophy has a modest role here. It can name the hidden parties, state the duty, and propose a test. The test proposed below can be printed on one page. Any family can ask a company to complete it before paying a deposit.\n\nConsider the moment of the telephone call after birth. A voice says that the litter is healthy. Then it says that there are four puppies, not one. The family must decide quickly which puppy will come home. They may be asked whether they want a second puppy at a discount. They may be told that the others will be placed somewhere suitable. Each sentence arrives while relief and grief are still mixing. This is the worst possible moment for a first disclosure. It is also a predictable moment. A company that transfers several embryos knows a litter may follow [1]. Predictability creates the duty to speak earlier. Silence before transfer becomes pressure after birth.\n\nThe price of cloning sharpens the duty. Families may pay a sum comparable to a small apartment deposit. A premium price creates a reasonable expectation of premium care. That care should extend to every animal involved. Technical reviews present dog cloning as a maturing service [2]. Large outcome series show that production can be organised at scale [3]. Scale without a litter plan merely multiplies hidden animals. The question is therefore not whether the industry can organise itself. It plainly can. The question is whether its organisation counts the surrogate and the extra puppies. A ledger that omits them is not efficient. It is incomplete in a way that benefits the seller."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Dog cloning by somatic cell nuclear transfer is technically demanding. Canine reproduction has species-specific features that complicate oocyte collection and timing [4]. Those difficulties are morally relevant, not merely technical. Each failed attempt can involve donor dogs, oocyte donors, and surrogate pregnancies. A low success rate multiplies the number of animals used per delivered puppy. Efficiency is therefore an animal-welfare variable. A process that needs many bodies to produce one saleable puppy carries a heavier burden of justification. The burden grows when the purpose is companionship rather than conservation or medicine. It does not automatically become indefensible. It does become something that must be counted openly, animal by animal.\n\nAnimal cloning has long raised welfare concerns about health, development, and abnormal outcomes [5]. Farm-animal cloning reviews likewise stress that technique, welfare, and public acceptance cannot be separated [6]. The pet-cloning case adds a distinctive feature. The animal is produced to resemble a particular dead individual. That resemblance is the commercial point. Extra puppies share the same genome and often similar markings. They are not defective copies to be discarded when one is chosen. They are equally cloned dogs, born into a contract that named only one of them. Calling them surplus describes the contract's failure, not their moral status. Language that treats them as excess already prejudges the ethical question.\n\nEthical analyses of animal cloning commonly ask about harm, benefit, naturalness, and human purposes [7]. Reference works in bioethics place animal cloning inside wider debates about animal research and animal ethics [8]. Those debates supply useful distinctions. A harm can be physical, such as surgery or pregnancy risk. A harm can also be relational, such as being born without a secured home. A benefit can accrue to the client while costs fall on animals who receive no benefit. The surrogate dog does not grieve for the dead pet. The extra puppy does not need to exist for the family's healing. Their interests must therefore be justified independently. They cannot be borrowed from the client's sorrow, however real that sorrow is.\n\nThe identity question also matters, though it is not the centre of this article. A clone shares a genome, not a biography. Learning, memory, and exploration can show similarities in genetically identical cloned dogs [9]. Similarity is not sameness of self. A new puppy must be met as a new animal, with its own temperament and needs. This point strengthens the litter argument. If even the chosen puppy is a new individual, the extra puppies are plainly new individuals too. None of them is a spare part for another. None exists merely to increase the chance that one will please. A contract that produces several new individuals while budgeting for one has planned badly, in moral terms.\n\nPregnancy outcomes in dogs after nuclear transfer depend on technical choices, including how embryos are transferred [10]. Such findings remind us that litter size is not pure fate. Companies choose how many embryos to transfer. They choose how many surrogates to prepare. They choose when to stop, repeat, or refund. Foreseeability follows from those choices. A company cannot present extra puppies as a surprise if its own protocol made a multiple birth likely. Nor can it present the surrogate as incidental if pregnancy was a planned stage. Responsibility tracks control. The party with the protocol, the data, and the profit carries the primary duty. The grieving family carries a secondary duty to ask, but not the burden of designing the system.\n\nPost-mortem tissue can be used for dog cloning under some conditions [11]. That possibility intensifies the sales setting. A family may be asked to preserve tissue quickly, before grief has settled. Speed favours signature over reflection. Ethical review should therefore slow the decision down. A cooling-off period, a written litter plan, and an independent veterinary explanation are not bureaucratic ornaments. They protect consent. They also protect animals who cannot consent at all. Where one party cannot speak, procedure must speak for her. The surrogate dog's interests need a named advocate inside the process. That advocate should not be paid per successful delivery.\n\nHealth findings in cloned dogs also require honest disclosure. Some cloned dogs show congenital conditions that may correlate with genetic variants [12]. A single study does not prove that every clone is unhealthy. It does show why screening, follow-up, and lifetime responsibility cannot be optional extras. If a puppy is born with a treatable condition, who pays? If an extra puppy needs surgery, is she treated or quietly removed? A fair contract answers before birth. It also funds the answer. Promises without a budget are sentiments, not safeguards. The framework below therefore treats money as a moral fact. A duty that no one has funded is a duty designed to fail.\n\nA final background distinction concerns ownership. Legal ownership may decide who may sell or keep a puppy. It does not settle who ought to care for her. A company may transfer legal title and still retain moral responsibility for a foreseeable outcome. Likewise, a family may decline an extra puppy without becoming cruel. They contracted for one dog, in grief, perhaps in a small home. The duty to find another home should not be dumped on them by surprise. It belongs first to the company that created the litter for a fee. That allocation of duty is the heart of litter responsibility. It keeps compassion for the family and justice for the animals in the same frame.\n\nPhilosophical accounts of responsibility often distinguish causing harm from creating a dependent being. Cloning does the second before it risks the first. A puppy who would not otherwise exist now needs food, shelter, and care. Her need is not an accident external to the contract. It is the contract's intended mechanism, multiplied. Each embryo transferred is a deliberate step toward a possible birth. The company therefore cannot treat multiple births as weather. Weather is not scheduled, priced, and invoiced. A litter is. This distinction grounds the rehoming duty. Whoever deliberately creates dependents must secure their care in advance [7].\n\nA related distinction separates consent from mere agreement. A signature obtained without material facts is agreement in form only. The number of possible puppies is a material fact. The existence of a surrogate dog is a material fact. The cost of extra puppies is a material fact. So is the plan for puppies the client declines. Bioethics reference works treat disclosure as central where bodies and risks are involved [8]. Animal bodies deserve a parallel seriousness. The client consents for herself. No one consents for the surrogate or the puppies. Disclosure to the client is thus necessary but not sufficient. Independent safeguards must protect the animals themselves.\n\nWelfare science adds a further caution. Health and development in cloned animals have required close monitoring across species [5]. Farm-animal cloning literature links public acceptance to visible welfare protection [6]. Pet cloning should expect the same link. A family that later learns a surrogate was reused many times may feel deceived. A family that learns extra puppies vanished into unrecorded placements may feel complicit. Trust then collapses, even if the chosen puppy thrives. Protecting hidden animals therefore also protects clients from moral injury. The framework is not anti-client. It prevents the company from making the client an unwilling participant in neglect.\n\nIdentity language deserves one more refinement. Marketing often speaks of bringing a dog back. Philosophy should correct the phrase without mocking the grief behind it. The new puppy may resemble the dead dog in coat and habits [9]. She will still form her own attachments and fears. Extra puppies will do the same in other homes. Each deserves to be wanted as herself, not tolerated as a copy that missed selection. Selection language is especially corrosive. It implies that one puppy passed and others failed. In truth, all were produced by the same deliberate process. The contract, not the puppies, failed to make room for them.\n\nOne more theoretical resource is the idea of moral remainder. Even a justified act can leave duties behind. A successful cloning, warmly welcomed by a family, still leaves a surrogate who needs retirement. It may still leave extra puppies who need homes. Success does not cancel those remainders. Indeed, success creates them. Companies prefer narratives with clean endings. Animal lives rarely end where invoices do. The remainder concept explains why delivery day is not moral completion. Completion arrives when every animal created or used is safely placed and cared for. Until then, the contract remains open in the only sense that matters to the dogs [7][8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method combines theoretical analysis with a declared composite audit. The scenario is invented for teaching and normative testing. No real company, family, surrogate dog, or puppy is described. The sample consists of 120 composite cloning cases. Each case reached the birth of a litter. Cases that never produced a pregnancy were excluded by design. This selection criterion keeps attention on the litter question. It does not measure technical success rates. A separate study would be needed for that question. Here, every case already contains the moral problem under examination: more animals than the advertisement showed.\n\nThe procedure had five steps. First, the relevant parties were listed for each case. They were the client family, the company, the surrogate dog, the chosen puppy, and any extra puppies. Second, seven conditions were defined in advance. Third, each composite case was scored against every condition. Fourth, outcomes were classified into four categories. Fifth, the counts were checked for internal consistency. This protocol mirrors a contract review that a family, regulator, or ethics board could perform. The data are invented, but the criteria are meant for real use. The analysis therefore tests the framework's clarity, not the industry's prevalence.\n\nThe seven conditions were as follows. Condition one required disclosure of surrogate use before payment. Condition two required a written litter range, not only a single-puppy promise. Condition three required a named fate plan for extra puppies. Condition four required a guaranteed home for every puppy born. Condition five prohibited euthanasia or disposal merely because a puppy was extra. Condition six required funded veterinary care and retirement for the surrogate. Condition seven required that extra-puppy costs not be imposed on the client by surprise. Each condition is binary in the audit. A case either met it in writing or it did not. Vague reassurance counted as failure. This strictness is deliberate. Grieving clients need documents, not tones of voice.\n\nSource material for the criteria came from the cloning and welfare literature already cited [1][5][7]. Technical reviews informed what is foreseeable in canine cloning [2][4]. Welfare and ethics sources informed what must be disclosed and funded [6][8]. The criteria were then translated into contract language. That translation is part of the method. A philosophical duty that cannot be written into a contract will rarely protect an animal. Conversely, a contract clause without a moral reason becomes empty compliance. The framework joins the two. Each clause answers to a party who would otherwise be invisible.\n\nComparison played a further role in the analysis. Each case was compared with the advertisement's implied promise of one returning dog. Marketing language was coded separately from contract conditions. This allowed a gap to be measured. A case could use singular-return language while failing most conditions. That gap is the audit's central diagnostic. It shows where story and structure diverge. Review of the counts then asked a practical question. Which single reform would close the largest part of the gap? The answer, developed below, is a pre-transfer litter plan with funded rehoming and surrogate retirement.\n\nLimitations must be stated plainly. The numbers are invented and cannot support claims about real companies. The audit also excludes oocyte donors and failed pregnancies. A fuller account would include them, and the duty would widen. The framework is therefore a minimum, not a complete ethics of cloning. It also assumes that pet cloning is legally permitted. Where law prohibits it, the framework is moot. Where law permits it, the framework states conditions for moral permission. That conditional form is a strength. It can guide regulation without pretending to settle every question about cloning itself.\n\nScoring rules were applied conservatively in a second pass. Ambiguous clauses were reread against the seven conditions. A clause promising suitable placement, without screening or follow-up, failed condition four. A clause mentioning possible multiples, without a range, failed condition two. A clause covering surrogate veterinary costs, without retirement, failed condition six. This review step prevents generous reading from inflating compliance. The method is intentionally strict because real contracts are read by grieving people. If a protection is not explicit, a client cannot rely on it. If a duty is not funded, an animal cannot rely on it either. Strict scoring mirrors that practical reality.\n\nThe analysis also compared two denominators. The first denominator was cases, used for contract compliance. The second denominator was puppies, used for placement outcomes. Mixing those denominators can hide the problem. A company may report satisfied clients per contract. That figure says nothing about extra puppies per litter. Both denominators are therefore reported separately in the tables. The sample selection, limited to cases reaching a litter, supports the puppy denominator. Source documents in a real audit would include contracts, advertisements, and placement records. Here, the composite cases stand in for those documents. The criteria, however, are ready for real source material.\n\nA final methodological choice concerns tone. The audit does not label families as selfish or companies as cruel. It labels clauses as present or absent. This restraint keeps the framework usable in negotiation. A family can present the seven conditions without accusing anyone. A company can adopt them without confessing past wrongdoing. A regulator can require them without banning the service. Method and moral aim align here. The point is to change contracts before the next litter is born. Blame after placement helps no puppy. A checklist before transfer can help every puppy in the litter [7].\n\nReproducibility was treated as part of the method. Another reviewer, given the same seven conditions, should reach the same scores. That is why vague reassurance counted as failure. It is also why each condition names a document, a fund, or a prohibition. A family can request those artefacts before signing. A regulator can inspect them after licensing. An ethics board can compare companies against them. The protocol therefore travels beyond this composite sample. Its data are invented, but its review procedure is portable. Portability is the test of a framework meant for real contracts, real litters, and real surrogate dogs."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is stark. Only 9 of 120 composite cases met all seven conditions. That is a clean compliance share of 0.075. Marketing language promised one returning dog in 94 of the cases. The assertion-to-warrant gap is therefore 85 cases. This finding shows the core problem in one line. The story sold is singular, while the process planned is plural. Evidence from the condition counts shows where the failure concentrates. Disclosure of surrogate use appeared in only 38 cases. A written litter range appeared in only 24 cases. A named fate plan for extra puppies appeared in only 19 cases. The earliest conversation is thus the least honest one.\n\nThe weakest conditions concern the animals with no advocate. A guaranteed home for every puppy appeared in only 16 cases. A prohibition on disposal merely for being extra appeared in only 11 cases. Funded surrogate care and retirement appeared in only 27 cases. Protection against surprise extra-puppy costs appeared in only 33 cases. In total, 168 of 840 condition checks were met. The remaining 672 checks failed. This demonstrates that the problem is structural, not a few missing clauses. A contract can look warm and professional while leaving every hidden party unprotected. Warmth is not a safeguard. Only funded, written, pre-transfer commitments count.\n\nThe litter figures sharpen the point. Across the 120 composite litters, 236 puppies were born. One chosen puppy was delivered in each case, accounting for 120 puppies. The remaining 116 puppies were extra relative to the contract's story. Of those, 21 were kept by the client family. Another 34 were rehomed with screening and follow-up. A further 41 were transferred without follow-up. The fate of 20 was not stated in writing. Thus 61 of 116 extra puppies left the record without a verified home. That is more than half. A process that cannot say where most of its extra puppies went has not finished its moral work. Delivery of the chosen puppy is not completion.\n\nOutcome categories tell the same story from the family's side. Nine cases combined full disclosure with a guaranteed home for every puppy. Forty-seven cases involved partial disclosure, with key facts learned late. Thirty-eight cases placed extra puppies without a prior consent discussion. Twenty-six cases left the fate of animals unresolved in writing. Families in the middle categories were not necessarily unkind. Many were ambushed by facts they should have received earlier. Some accepted extra puppies from guilt rather than capacity. Others refused and then carried shame that belonged to the contract designer. Litter responsibility reallocates that shame correctly. It belongs to the party who planned plural births and sold a singular story.\n\nThe surrogate dog requires separate attention. She is not equipment that happens to breathe. Pregnancy, birth, and nursing are bodily labour with risks. Reviews of canine cloning make clear how much technical management reproduction requires [1][4]. Ethical analysis must add what technique alone cannot say. The surrogate is owed veterinary care, rest, limits on repeated use, and a retirement home. She is also owed honesty in the record. Clients should know that another dog carried their puppy. Some clients, told early, may still proceed with gratitude and funding. Others may decline. Both responses respect her existence. Silence respects only the sale. A company that hides the surrogate treats her as a cost to be minimised, not a patient to be cared for.\n\nObjections should be heard. One objection says extra puppies are a blessing, since more families can receive clones. That can be true, if homes are screened and consent is real. It is not true when placement is improvised after birth. Another objection says clients would not pay the higher price that full responsibility requires. Perhaps some would not. That reveals the true cost of the service. A price that depends on unpaid animal costs is subsidised by those animals. A third objection says regulation, not philosophy, should fix contracts. Regulation is welcome. Philosophy supplies the reasons regulation should adopt. The seven conditions can be copied into licensing rules with little change.\n\nThe framework also protects companies that act well. A provider who discloses the litter, funds rehoming, and retires surrogates can prove it. The ledger distinguishes that provider from a competitor selling magic. Over time, honest pricing may shrink the market. It may also dignify it. Fewer, better-planned litters are preferable to many litters with hidden residue. This is a familiar pattern in animal ethics. Once hidden parties are counted, some practices become smaller and more careful. That outcome should not be mourned as lost innovation. It is innovation finally paying its full bill. The bill includes every dog.\n\nPractical reform follows directly. Before any embryo transfer, the contract should state the expected litter range. It should name who keeps, rehomes, or funds each possible puppy. It should prohibit disposal for mere extra status. It should fund surrogate care and retirement in a separate account. It should give the client a cooling-off period after tissue preservation. It should also require a post-birth report on every puppy's placement. These steps are administratively ordinary. Shelters, breeders, and rescue groups already screen homes and follow up placements. A cloning company charging a premium fee can do at least as much. Inability to do so is a reason not to offer the service.\n\nA deeper point concerns grief. Families are not buying a genome in the abstract. They are trying to continue a relationship that death interrupted. That desire deserves tenderness, not exploitation. Honest disclosure is part of tenderness. It tells the family that the new puppy is a new dog. It tells them other puppies may arrive, each needing a home. It tells them a surrogate dog will do the carrying. Some families will pause. Some will choose adoption instead. Some will proceed with open eyes and a fuller budget. All three outcomes are better than a surprise litter presented as a fait accompli. Consent that cannot survive the truth was never consent.\n\nThe evidence in this composite audit cannot prove real-world frequency. It demonstrates something else. It shows how a contract can fail every hidden party while still delivering the purchased puppy. That possibility is enough to justify the framework. Normative tests are built for possible cases before they become scandals. If real companies already meet all seven conditions, the ledger will certify them. If they do not, the ledger shows exactly what to repair. Either way, the extra puppies and the surrogate dog enter the record. Once they are in the record, they cannot be treated as residue again.\n\nThe condition pattern suggests a clear order of reform. Disclosure conditions fail early and often. Surrogate disclosure, litter range, and fate planning should be repaired first. They cost little compared with the service price. A one-page litter plan could satisfy all three. It would state the surrogate's role, the expected range, and the named fate for each possible puppy. Such a page also changes the sales conversation. Families would meet the real process, not only the photograph. Some would walk away. That is not a failure of disclosure. It is disclosure working as it should.\n\nGuaranteed homes are the expensive condition, and the most important. Screening adopters, funding transport, and following up placements require staff time. That cost belongs in the price. Rescue organisations perform this work on donations. A premium cloning company has fewer excuses. Evidence from the composite outcomes shows why follow-up matters. Puppies transferred without follow-up cannot be counted as safely placed. They may be loved, neglected, bred, or resold. The record simply does not know. A duty of care that ends at the door is not care. It is disposal with polite vocabulary.\n\nSurrogate retirement deserves equal seriousness. A dog who has carried litters for clients has earned a home, not another pregnancy. Limits on the number of litters should be written and audited. Veterinary records should follow her into retirement. The client who benefited should know she exists and is safe. This knowledge may even deepen the meaning of the service. Gratitude toward the surrogate is more honest than pretending the puppy arrived by magic. Technical literature shows how managed canine reproduction is [4][10]. Management should include an ending. Every working animal deserves a planned retirement, funded before the work begins.\n\nHealth screening connects the chosen and extra puppies. Congenital findings reported in cloned dogs argue for examination of every puppy born [12]. Screening only the delivered puppy would be arbitrary. An extra puppy with a treatable condition needs treatment, not disappearance. Contracts should state who pays for diagnosis and care. They should also state that health findings will be disclosed to adopters. Concealing a condition to ease placement repeats the original sin of omission. It also endangers the puppy. Honest placement may take longer. That delay is part of the true cost of creating the litter.\n\nCritics may ask whether the framework proves too much. Ordinary dog breeding also produces litters and uses mother dogs. That comparison is instructive, not defeating. Responsible breeders are already expected to plan homes for every puppy. They are expected to care for the mother and limit her litters. Puppy mills are condemned precisely for violating those expectations. Cloning companies should meet at least the standard demanded of breeders. Their higher price and technical control argue for a higher standard. Litter responsibility simply refuses a cloning exception. If anything, deliberate embryo transfer strengthens the duty beyond ordinary breeding.\n\nThe framework also clarifies the client's secondary duty. A family that receives full disclosure should decide honestly about capacity. Accepting an extra puppy from guilt, without time or space, helps no one. Declining one, under a funded rehoming plan, is morally clean. The plan exists so that refusal does not abandon the puppy. This clarity is a gift to grieving people. It removes a trap from the contract. It also prevents companies from using guilt as a placement strategy. Guilt is not screening. Love for the dead dog is not evidence of capacity for two new dogs.\n\nThe discussion also has an implication for advertising law. A singular-return image is not merely poetic licence when a litter is foreseeable. It shapes what families believe they are buying. It shapes what they fail to ask. Regulators already police misleading omissions in other consumer markets. Pet cloning should not receive a sentimental exemption. Advertisements could be required to show the surrogate and state the litter range. Such a requirement would look unusual only because current imagery is incomplete. Honest imagery would still move grieving families. It would move them toward informed consent rather than magical expectation. That difference is the whole ethical ballgame in miniature."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A cloned litter is not a single return with accidental extras. It is a planned set of births, carried by a surrogate dog, sold through a story of one. The contribution of litter responsibility is to make the whole set visible before money and embryos move. The composite audit found only 9 fully compliant cases among 120. It found singular-return language in 94 cases. That gap is the moral signature of the current sales story, as modelled here. Closing it requires disclosure, guaranteed homes, funded surrogate retirement, and a ban on disposal for mere extra status [5][7].\n\nFamilies should ask for the seven conditions in writing. Regulators should consider them as licensing minima. Companies should price them into the service or stop offering it. None of this requires denying the depth of grief for a dead dog. It requires refusing to let grief pay for hidden animal costs. The chosen puppy deserves a home. So does every extra puppy. The surrogate dog deserves care, rest, and retirement. A contract that cannot say where each of them will live is not ready to be signed. The new framework offered here gives that sentence an auditable form [8]. Count every dog, fund every duty, and only then call the service ethical.\n\nThe minimum reform can be stated in one sentence. No embryo should be transferred until every possible puppy has a funded home plan and the surrogate has a funded retirement plan. That sentence is easy to audit. It is also easy to explain to a grieving family. It respects their love without exploiting it. It respects the surrogate without sentimentalising her. It respects extra puppies as dogs, not residue. Companies that meet it can advertise that fact with pride. Companies that cannot meet it should not sell the service [6][8].\n\nPhilosophy often ends with a distinction. Here it ends with a count. Count the chosen puppy. Count the extra puppies. Count the surrogate dog. Then ask whether the contract has made room for each of them. If the answer is no, the price is incomplete and the consent is uninformed. If the answer is yes, cloning becomes a harder, dearer, and more honest service. That honesty is the least that grief, money, and animal life together require. Litter responsibility gives the count a name, a ledger, and a duty that can be checked before the next litter is born.\n\nA final word belongs to the extra puppy herself. She did not ask to resemble a dead dog. She did not choose the contract that created her. She simply needs a home where she is wanted as the dog she is. The surrogate likewise needs rest after work she did not choose. A service that secures both needs can be defended. A service that hides both needs cannot, however tender its brochure. Count every dog, fund every duty, disclose every material fact, and let the family decide with open eyes. That is litter responsibility, and it should precede the next transfer [5]."
+    }
+  ],
+  "slug": "cloned-pet-extra-puppies-surrogate-litter-rehoming-duty-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven litter-responsibility conditions in the composite pet-cloning audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Cases meeting it",
+          "Cases failing it"
+        ],
+        [
+          "1. Surrogate disclosed",
+          "Surrogate use disclosed before payment",
+          "38",
+          "82"
+        ],
+        [
+          "2. Litter range written",
+          "Expected litter range stated in writing",
+          "24",
+          "96"
+        ],
+        [
+          "3. Fate plan named",
+          "Named fate plan for extra puppies",
+          "19",
+          "101"
+        ],
+        [
+          "4. Home guaranteed",
+          "Guaranteed home for every puppy born",
+          "16",
+          "104"
+        ],
+        [
+          "5. No disposal for extra status",
+          "No euthanasia or disposal merely for being extra",
+          "11",
+          "109"
+        ],
+        [
+          "6. Surrogate funded",
+          "Funded veterinary care and retirement for surrogate",
+          "27",
+          "93"
+        ],
+        [
+          "7. No surprise costs",
+          "Extra-puppy costs not imposed by surprise",
+          "33",
+          "87"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real company, family, surrogate dog, or puppy is described."
+    },
+    {
+      "caption": "Puppy and case outcomes in the composite pet-cloning audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Count",
+          "Share"
+        ],
+        [
+          "Full responsibility",
+          "All seven conditions met",
+          "9",
+          "0.075"
+        ],
+        [
+          "Partial disclosure",
+          "Key facts learned late",
+          "47",
+          "0.3917"
+        ],
+        [
+          "Placement without prior discussion",
+          "Extra puppies placed without prior consent discussion",
+          "38",
+          "0.3167"
+        ],
+        [
+          "Unresolved in writing",
+          "Fate of animals unresolved in writing",
+          "26",
+          "0.2167"
+        ],
+        [
+          "Extra puppies kept by client",
+          "Extra puppy kept by client family",
+          "21",
+          "0.1810 of extra"
+        ],
+        [
+          "Extra puppies rehomed with screening",
+          "Screened home with follow-up",
+          "34",
+          "0.2931 of extra"
+        ],
+        [
+          "Extra puppies transferred without follow-up",
+          "Transfer with no follow-up",
+          "41",
+          "0.3534 of extra"
+        ],
+        [
+          "Extra puppies fate unstated",
+          "No written fate",
+          "20",
+          "0.1724 of extra"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real company, family, surrogate dog, or puppy is described."
+    }
+  ],
+  "title": "One Puppy Promised, a Litter Born: Extra Puppies, Surrogate Dogs, and Litter Responsibility"
+}
