@@ -1,0 +1,276 @@
+{
+  "abstract": "A clinic that markets embryo editing as a cure may obtain signatures without securing informed parental consent. The objective of this article is to determine when therapeutic framing undermines authorization for heritable editing. The method is a theoretical disclosure audit of 120 declared composite units from an invented brochure, consent form and counselling script. Units are classified by promise, logistics, risk, research status, alternatives, descendants and governance, then scored on a six condition rubric. The result is that promise and logistics form 55.00 per cent of disclosure, while research status forms 8.33 per cent. The therapy to research ratio is 4.2000, and consent quality scores four of twelve points. The conclusion is that parental agreement should not count as informed consent unless plain experimental language, honest probabilities, parity of alternatives, independent counselling and intergenerational oversight are present. Hope deserves respect, but candour must govern authorization. The framework is offered for ethics review, regulation, counselling and classroom analysis of reproductive technologies.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, criteria, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the clinic, parents, child, embryo, disclosure units and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Total disclosure units: 30 + 50 + 40 = 120 invented units",
+    "Therapeutic promise share: 42 / 120 = 0.3500",
+    "Logistics and cost share: 24 / 120 = 0.2000",
+    "Promotional and logistical share: (42 + 24) / 120 = 0.5500",
+    "Protective disclosure share: 54 / 120 = 0.4500",
+    "Research status share: 10 / 120 = 0.0833",
+    "Therapy to research ratio: 42 / 10 = 4.2000",
+    "Alternatives and descendants share: (9 + 7) / 120 = 0.1333",
+    "Consent rubric score: 4 / 12 = 0.3333",
+    "Rubric threshold gap: 9 - 4 = 5 points"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "heritable genome editing",
+    "parental consent",
+    "therapeutic misconception",
+    "embryo editing ethics",
+    "disclosure audit",
+    "reproductive autonomy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:44:11Z",
+  "references": [
+    {
+      "authors": "Baltimore, D., Berg, P., Botchan, M., Carroll, D., Charo, R. A., Church, G., Corn, J. E., Daley, G. Q., Doudna, J. A., Fenner, M., Greely, H. T., Jinek, M., Martin, G. S., Penhoet, E., Puck, J., Sternberg, S. H., Weissman, J. S., & Yamamoto, K. R.",
+      "database": "europe pmc",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.aab1028",
+      "title": "A prudent path forward for genomic engineering and germline gene modification",
+      "url": "https://doi.org/10.1126/science.aab1028",
+      "year": 2015
+    },
+    {
+      "authors": "Lanphier, E., Urnov, F., Haecker, S. E., Werner, M., & Smolenski, J.",
+      "database": "europe pmc",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/519410a",
+      "title": "Don't edit the human germ line",
+      "url": "https://doi.org/10.1038/519410a",
+      "year": 2015
+    },
+    {
+      "authors": "Lander, E. S., Baylis, F., Zhang, F., Charpentier, E., Berg, P., Bourgain, C., Friedrich, B., Joung, J. K., Li, J., Liu, D., Naldini, L., Nie, J. B., Qiu, R., Schoene-Seifert, B., Shao, F., Terry, S., Wei, W., & Winnacker, E. L.",
+      "database": "europe pmc",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/d41586-019-00726-5",
+      "title": "Adopt a moratorium on heritable genome editing",
+      "url": "https://doi.org/10.1038/d41586-019-00726-5",
+      "year": 2019
+    },
+    {
+      "authors": "Kim, S. Y. H., De Vries, R., Holloway, R. G., & Kieburtz, K.",
+      "database": "europe pmc",
+      "source": "Journal of Medical Ethics",
+      "source_site": "https://doi.org/10.1136/medethics-2016-103597",
+      "title": "Understanding the therapeutic misconception from the research participant's perspective",
+      "url": "https://doi.org/10.1136/medethics-2016-103597",
+      "year": 2016
+    },
+    {
+      "authors": "Gyngell, C., Douglas, T., & Savulescu, J.",
+      "database": "europe pmc",
+      "source": "Journal of Applied Philosophy",
+      "source_site": "https://doi.org/10.1111/japp.12249",
+      "title": "The Ethics of Germline Gene Editing",
+      "url": "https://doi.org/10.1111/japp.12249",
+      "year": 2017
+    },
+    {
+      "authors": "Heynemann, S., Lipworth, W., McLachlan, S. A., Philip, J., John, T., & Kerridge, I.",
+      "database": "europe pmc",
+      "source": "Internal Medicine Journal",
+      "source_site": "https://doi.org/10.1111/imj.16015",
+      "title": "When research becomes practice: the concept of the therapeutic misconception and challenges to consent in clinical trials",
+      "url": "https://doi.org/10.1111/imj.16015",
+      "year": 2023
+    },
+    {
+      "authors": "Cavaliere, G.",
+      "database": "europe pmc",
+      "source": "Medicine, Health Care and Philosophy",
+      "source_site": "https://doi.org/10.1007/s11019-017-9793-y",
+      "title": "Genome editing and assisted reproduction: curing embryos, society or prospective parents?",
+      "url": "https://doi.org/10.1007/s11019-017-9793-y",
+      "year": 2018
+    },
+    {
+      "authors": "Liaw, Y. Q.",
+      "database": "europe pmc",
+      "source": "Medicine, Health Care and Philosophy",
+      "source_site": "https://doi.org/10.1007/s11019-023-10189-1",
+      "title": "An analysis of different concepts of identity in the heritable genome editing debate",
+      "url": "https://doi.org/10.1007/s11019-023-10189-1",
+      "year": 2024
+    },
+    {
+      "authors": "Baylis, F., Darnovsky, M., Hasson, K., & Krahn, T. M.",
+      "database": "europe pmc",
+      "source": "The CRISPR Journal",
+      "source_site": "https://doi.org/10.1089/crispr.2020.0082",
+      "title": "Human Germ Line and Heritable Genome Editing: The Global Policy Landscape",
+      "url": "https://doi.org/10.1089/crispr.2020.0082",
+      "year": 2020
+    },
+    {
+      "authors": "Kaan, T., Xafis, V., Schaefer, G. O., Zhu, Y., Labude, M. K., & Chadwick, R.",
+      "database": "europe pmc",
+      "source": "PLoS Genetics",
+      "source_site": "https://doi.org/10.1371/journal.pgen.1009742",
+      "title": "Germline genome editing: Moratorium, hard law, or an informed adaptive consensus?",
+      "url": "https://doi.org/10.1371/journal.pgen.1009742",
+      "year": 2021
+    },
+    {
+      "authors": "Ranisch, R., Trettenbach, K., & Arnason, G.",
+      "database": "europe pmc",
+      "source": "Medicine, Health Care and Philosophy",
+      "source_site": "https://doi.org/10.1007/s11019-022-10115-x",
+      "title": "Initial heritable genome editing: mapping a responsible pathway from basic research to the clinic",
+      "url": "https://doi.org/10.1007/s11019-022-10115-x",
+      "year": 2023
+    },
+    {
+      "authors": "Segers, S.",
+      "database": "europe pmc",
+      "source": "Human Reproduction",
+      "source_site": "https://doi.org/10.1093/humrep/dead167",
+      "title": "Heritable genome editing: ethical aspects of a developing domain",
+      "url": "https://doi.org/10.1093/humrep/dead167",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A couple learns that both partners carry the same severe hereditary condition. Each pregnancy faces a substantial risk of a child with pain, disability or early death. A private clinic then offers a new service described as embryo correction. The brochure promises a healthy baby, a corrected gene and freedom from the family disease. The consent form is long, technical and signed on the same day as payment. Nothing in the scene is presented here as a real clinic or a real family. It is a declared composite teaching scenario, invented to test a philosophical problem. The problem is whether parental consent can remain informed when the language of treatment surrounds an experimental intervention on a future person.\n\nHeritable genome editing differs from ordinary reproductive medicine in one decisive respect. The intervention is made in an embryo, before the person most affected exists as a decision maker. Any change may pass to descendants who also cannot consent. Early calls for prudence therefore stressed safety, public deliberation and restraint before clinical use [1]. A stronger warning argued that the human germ line should not be edited at all [2]. Later, a moratorium proposal asked for a pause, transparent criteria and international discussion before heritable editing proceeded [3]. These positions differ, yet each treats consent by two adults as necessary rather than sufficient.\n\nThe clinic scene adds a quieter danger to the familiar debate about safety. Parents may sign every page and still misunderstand what kind of act they authorize. They may believe that doctors are treating their future child as a patient. They may expect personal benefit to be the governing purpose of the procedure. They may also assume that a marketed service has already crossed the threshold of proven therapy. In research ethics, this pattern is called the therapeutic misconception. It arises when participants confuse the aims, design or likely benefit of research with ordinary clinical care [4].\n\nThe central question of this article is therefore precise. When does disclosure for heritable embryo editing become so framed by therapeutic promise that parental consent loses its moral authority? The question does not ask whether editing an embryo is always wrong. It also does not ask whether parents may ever accept reproductive risk. Parents accept risk in conception, pregnancy, screening and assisted reproduction every day. The narrower issue is the quality of authorization when uncertainty is high, alternatives exist and the affected person cannot speak. A signature obtained under a misconception may be legally recorded while remaining ethically thin.\n\nThis distinction matters because severe hereditary disease creates real suffering and real hope. Dismissing parental hope as irrational would be both cruel and philosophically lazy. A family that has buried a child does not need a lecture on abstract purity. Their desire to avoid repeating that loss deserves respect. Yet respect for hope is not the same as permission to sell hope as treatment. The more intense the hope, the greater the duty of candour becomes. Vulnerability does not remove autonomy, but it changes what institutions must do to protect autonomy.\n\nConsider how the same facts change under two descriptions. Under a research description, parents join an uncertain attempt to learn whether editing can be done safely. Under a treatment description, parents purchase a service expected to deliver a healthy child. The laboratory steps may be identical, but the moral relationship is not. Research requires equipoise, stopping rules, independent review and freedom to withdraw. Treatment requires a favourable balance of expected benefit and harm for the patient. A clinic cannot borrow the trust attached to treatment while retaining the uncertainty of research. That borrowed trust is the mechanism examined in this paper.\n\nLanguage also shapes who counts as the patient. A brochure may speak of curing the baby before implantation has even occurred. Such speech creates an imagined child waiting for rescue by technology. Refusal then feels like abandoning that child, rather than declining an experiment. Alternatives begin to sound like surrender, although they may be safer and effective. The emotional cost of saying no rises with every image of the promised healthy infant. Consent obtained after that framing cannot be assessed by clauses alone. The story told before the form is part of the consent process.\n\nThe contribution of this article is a new framework for auditing consent disclosure in heritable editing. It separates therapeutic promise, research status, risk, alternatives, intergenerational effects and governance. It then asks whether the balance and placement of those messages support understanding. Counting clauses is not enough, because a warning buried after forty pages may not correct a headline promise. The framework therefore examines proportion, sequence, parity of alternatives and checks of comprehension. Its purpose is practical as well as theoretical. Ethics committees, regulators, counsellors and teachers can use it before any clinic is allowed to recruit parents.\n\nThree claims organize the analysis. First, therapeutic misconception in embryo editing is distinctive because the supposed patient does not yet exist. Second, parental authority is fiduciary, so it cannot transfer an unlimited right to impose irreversible genetic risk. Third, valid consent requires structural safeguards, not merely more pages of information. These claims leave open a narrow path for future research under strict governance. They close the easier path in which marketing language converts an experiment into a purchasable cure. That difference is the ethical centre of the paper.\n\nThe argument proceeds through theory, method and a composite audit. The theoretical background explains autonomy, parental fiduciary duty, the open future and distributive justice. The approach defines a reproducible disclosure audit with explicit criteria and selection rules. The development applies the audit to 120 invented disclosure units. The conclusion states the minimum conditions under which consent could begin to count. Throughout, the invented numbers test the framework and do not describe any real provider. This limit is stated openly so that a teaching model is never mistaken for field evidence.\n\nThe stakes extend beyond one family decision. A clinic that normalizes therapeutic language for heritable editing changes expectations for every later family. It also changes what journalists report, what investors fund and what regulators feel able to prohibit. Early framing therefore has path dependent effects. Once a service is sold as treatment, withdrawal looks like denial of care. Once parents are described as customers, public deliberation can be dismissed as interference. Philosophical scrutiny must arrive before those descriptions harden. Consent audit is one way to intervene while categories remain contestable and reform remains comparatively inexpensive."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The ethics of germline editing begins with a conflict between preventing suffering and governing irreversible change. Supporters argue that editing could spare a future child a grave disease. Critics reply that embryo selection, donor gametes, adoption or remaining childless may avoid the same suffering. A balanced philosophical account must compare editing with those alternatives rather than with doing nothing [5]. It must also ask who bears the risk when predictions fail. The child bears the biological risk, the parents bear grief and cost, and society bears precedent. Consent by parents cannot by itself settle all three burdens.\n\nAutonomy is often treated as a signature plus information. That thin account fails in ordinary medicine and fails more clearly here. A person may receive accurate facts yet organize them around a false practical belief. Research participants, for example, may know that a study is experimental while still expecting individualized therapeutic benefit [4]. The misconception is therefore not simple ignorance. It is a mistaken frame through which true statements are interpreted. Correcting it requires changing the frame, not only adding clauses to a form.\n\nThe therapeutic misconception becomes sharper when a clinic sells an intervention. Commercial language naturally emphasizes success, expertise and personal rescue. It rarely gives equal visual weight to failure, uncertainty or the option of refusal. Reviews of consent in trials show that the boundary between research and practice is easily blurred [6]. In embryo editing, that blur has an added metaphysical twist. There is no existing patient whose disease is being treated in the embryo. The language of cure quietly invents a patient and then casts parents as that patient's proxies.\n\nParental authority is real, but it is not ownership. Parents may choose schools, religions, diets and medical treatments for children within wide limits. Those choices are normally revisable, socially supervised and directed to an existing child. Heritable editing is different in duration, bodily depth and reach across generations. Philosophical work on reproductive genome editing asks whether the aim is curing embryos, helping prospective parents or reshaping society [7]. Each answer implies a different limit on parental discretion. If the main beneficiary is parental desire, the justification must be stricter than if a patient is being healed.\n\nA fiduciary account gives parental authority its proper shape. Fiduciaries may act for another person, but only within loyalty, care and accountability. They may not use the beneficiary as a means to their own project. Parents naturally have projects of family, identity and hope, and those projects are not shameful. The ethical problem begins when a clinic treats parental project as sufficient warrant for genetic risk. A future child is not a vessel for repairing family history. Disclosure must therefore separate parental benefit, child benefit and social benefit with unusual clarity.\n\nThe idea of an open future adds another constraint. A child should not have central life options closed before she can evaluate them. Editing to avoid a lethal disease may protect an open future rather than restrict it. Editing for preferred traits, social advantage or parental identity would point in the opposite direction. The distinction is morally important but clinically unstable. Disease categories expand, risk predictions become probabilistic and normal variation can be relabelled as defect. A consent process must therefore state the exact indication and forbid silent expansion to enhancement.\n\nIdentity complicates the language of benefit. If an embryo is edited, is the resulting child the same person made healthy? Or has one possible person been replaced by another with a different genome? The debate over identity in heritable editing shows that simple harm language can mislead [8]. Parents cannot straightforwardly say that they benefited this child by editing, if identity itself is contested. They can say that they sought a child without a particular disease. Honest disclosure should preserve that distinction instead of promising rescue of an already waiting baby.\n\nThe nonidentity problem deepens the same point. A child born after editing may have a life worth living even if an unintended change causes harm. It does not follow that the decision was therefore justified. Moral evaluation also concerns the reasons, risks and alternatives available before birth. A fortunate outcome cannot retroactively convert reckless authorization into careful consent. Conversely, a bad outcome does not prove that parents acted wrongly if risks were honestly weighed. Consent quality must be judged at the time of decision, with the information architecture then present. This temporal discipline protects parents from hindsight blame and clinics from outcome based excuse.\n\nJustice also belongs inside consent, not outside it. A costly clinic service may be available only to wealthy families. It may divert attention from care for people already living with the condition. It may also send a social message that some lives are mistakes to be engineered away. Global policy mapping shows that heritable editing is governed unevenly across jurisdictions [9]. Uneven governance invites clinic shopping and regulatory escape. Parents consenting in one country may thus join a practice that another society has judged unsafe or unjust.\n\nEugenics is a word that requires care in this debate. Voluntary parental choice to avoid severe disease is not identical to coercive state programmes. Yet markets can produce soft coercion when insurers, employers or social norms reward edited children. A choice presented as free may become expected once competitors adopt it. Disclosure limited to one family cannot capture that collective pressure. Public governance must therefore ask how individual consent aggregates into social norm. The question is not whether parents are eugenicists. The question is whether institutions create a world in which refusal becomes blameworthy.\n\nGovernance proposals respond to these problems in different ways. A moratorium creates time for evidence, public engagement and enforceable limits [3]. Adaptive consensus models try to avoid both permanent prohibition and premature clinical use [10]. Responsible pathway proposals insist on staged translation from basic research to any clinic [11]. Ethical reviews of the field likewise stress that technical possibility does not create moral permission [12]. The shared point is institutional. Consent must sit inside a public framework that parents and clinics cannot waive by private contract.\n\nThis background yields a test with five parts. Disclosure must name the act as experimental when evidence remains preliminary. It must present alternatives with parity, including refusal and embryo selection where lawful. It must distinguish parental hope from benefit to an existing patient. It must explain effects on the future child and descendants without false precision. Finally, it must provide independent counselling, cooling off time and oversight beyond the seller. A process missing these elements may produce agreement, but it does not yet produce morally robust consent.\n\nA further distinction separates risk acceptance from risk imposition. Adults may accept danger to themselves for reasons others find unwise. Parents, however, impose some risks on children who cannot refuse. Ordinary parenting would be impossible if every imposed risk required the child's consent. The standard is therefore not zero risk, but reasonable care under fiduciary constraint. Editing must be compared with the baseline risks of reproduction and with safer alternatives. It must also meet a higher standard when harm could be inherited. Disclosure that omits baseline and comparator risks leaves parents unable to apply that standard."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical disclosure audit designed for a declared composite scenario. The objective is to test whether consent materials communicate research status as clearly as therapeutic promise. The sample consists of 120 invented disclosure units. Thirty units imitate brochure claims, fifty imitate consent clauses and forty imitate counselling script lines. No real clinic, parent, child, embryo or counsellor is described. The numbers are constructed so that every calculation can be checked by the reader. This transparency is part of the method, because hidden data would weaken a philosophical audit.\n\nThe first step is selection of the unit of analysis. A unit is one claim, clause or script line carrying a single main message. Compound sentences are split when they combine benefit with risk. Headlines count as units because placement gives them disproportionate force. Repetition also counts, since repeated promise can outweigh a single warning. This rule may appear crude, yet it captures a real feature of communication. People remember the story they hear most often, not the footnote they saw once.\n\nThe second step is classification by primary function. Seven categories are used: therapeutic promise, logistics and cost, risk and uncertainty, research status, alternatives, future child and descendants, and governance. A statement promising a healthy baby belongs to therapeutic promise. A statement about fees, travel or eligibility belongs to logistics and cost. A statement about mosaicism, off target change or unknown long term effects belongs to risk. A statement calling the procedure experimental belongs to research status. The remaining categories capture alternatives, intergenerational effects and independent oversight.\n\nThe criteria for classification are deliberately conservative. Ambiguous units are placed in the category most favourable to the clinic. A sentence saying that correction may help a baby avoid disease counts as promise, not risk. A sentence mentioning both uncertainty and hope counts according to its main verb. This rule prevents the audit from manufacturing failure by hostile coding. If the composite still fails under generous rules, the failure is more instructive. The same conservatism applies to the rubric scores used later.\n\nSequence is recorded as a secondary feature of the sample. Brochure units come first, counselling units second and consent clauses last. That order imitates a common commercial pathway from attraction to commitment. Early promise can anchor later interpretation, a pattern consistent with misconception research [4][6]. The audit does not assign extra numerical weight to early units. It notes sequence qualitatively when interpreting proportion. This restraint keeps arithmetic simple while preserving an important ethical observation. A warning that arrives after payment has a different moral force from a warning that opens the conversation.\n\nThe third step is comparison of proportions. The audit calculates the share of promotional and logistical units. It also calculates the share of protective units, defined as risk, research status, alternatives, future child and governance. A therapy to research ratio compares promise units with explicit experimental status units. An alternatives and descendants share tests whether the two most neglected topics appear at all. These measures do not prove what any parent understood. They show what the communication environment made easy or difficult to understand.\n\nThe fourth step is a six condition rubric for consent quality. Each condition receives zero, one or two points. The conditions are purpose clarity, probability honesty, alternative parity, voluntariness insulation, intergenerational representation and independent oversight. Two points mean the safeguard is explicit, repeated and checked. One point means it is present but weak, late or unchecked. Zero means it is absent or contradicted by stronger contrary messaging. The maximum score is twelve, and the audit treats nine as a minimum threshold for serious consideration.\n\nThreshold choice requires justification rather than assertion. Nine points allow weakness in some conditions but not collapse across the process. A process scoring nine could still be criticized, yet it would show structural seriousness. A process scoring four lacks the basic architecture of informed authorization. The threshold is therefore a screening device, not a declaration of moral perfection. Real regulators could set it higher for heritable interventions. They should not set it lower merely because demand is intense. Demand measures desire, not understanding.\n\nThe fifth step is review against the literature. The categories are checked against work on therapeutic misconception, germline ethics and governance [4][5][10]. The protocol also records limits. Invented units cannot estimate prevalence in real clinics. Proportion cannot replace interviews with parents or observation of counselling. Philosophical judgement cannot be reduced to arithmetic. The analysis therefore uses numbers as a diagnostic lens, not as a moral verdict machine. A low score identifies where argument and institutional redesign must begin.\n\nSeveral safeguards protect the audit from circularity. The threshold is stated before the result is interpreted. The scenario is declared invented in the abstract, tables and declarations. References are real and cited for concepts, not for the invented counts. Equations show every numerator and denominator. Tables preserve totals so that shares can be recomputed. These features make the contribution reproducible as a teaching and review tool. Another reader can replace the composite units with real materials, subject to ethics approval and privacy protection.\n\nCoding reliability is addressed through explicit decision rules. A unit mentioning both benefit and uncertainty is coded by its dominant speech act. Promises use verbs such as cure, correct, prevent and guarantee. Warnings use verbs such as may, unknown, fail and harm. Governance units must name an actor, power or procedure. Mere mention of ethics without authority does not count as strong oversight. These rules allow another coder to reproduce the classification. Disagreement can then be located in a rule rather than hidden in intuition."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result of the composite audit is unfavourable to the imagined clinic. Of 120 disclosure units, 42 promise therapeutic benefit and 24 concern logistics or cost. Promotional and logistical messaging therefore forms 66 units, or 55.00 per cent of the sample. Protective messaging forms the remaining 54 units, or 45.00 per cent. Risk and uncertainty receive 18 units. Research status receives only 10 units. Alternatives receive 9 units, future child and descendants receive 7, and governance receives 10. The evidence shows a communication environment organized first around purchase and hope.\n\nThe therapy to research ratio makes the imbalance clearer. Forty two promise units divided by ten research status units gives a ratio of 4.2000. A parent thus meets the language of cure more than four times as often as the language of experiment. Repetition matters because consent is formed over time, not at the instant of signature. By the time a technical clause calls the procedure investigational, the family story may already be settled. The clause then sounds like legal caution rather than a description of reality. This finding demonstrates how accurate disclosure can still mislead through proportion.\n\nAlternatives and descendants together receive only 16 of 120 units. Their combined share is 0.1333, or 13.33 per cent. That weakness is ethically central, not decorative. If embryo selection could avoid the disease without editing, parents need that option presented with equal dignity. If donor gametes, adoption or childlessness are relevant, they must not be framed as failure. If descendants may inherit an unintended change, that fact cannot be a late appendix. A consent process that marginalizes alternatives quietly manufactures necessity for the product being sold.\n\nThe six condition rubric gives the composite process four points from a possible twelve. Purpose clarity receives one point because research status appears but is contradicted by cure language. Probability honesty receives zero because success is implied without denominators, failure modes or confidence limits. Alternative parity receives one point because alternatives are named but not developed. Voluntariness insulation receives one point because refusal is allowed, yet payment and scheduling create momentum. Intergenerational representation receives zero because no independent voice speaks for the future child. Independent oversight receives one point because a committee is mentioned without power, membership or appeal route.\n\nThe total score is therefore 4 divided by 12, equal to 0.3333. It falls far below the pre stated threshold of nine points. This result does not prove that every real clinic would fail. It shows that a plausible marketing led process can fail while containing many true statements. That distinction is the main finding of the audit. Misconception is produced by architecture: headlines, repetition, sequence, price, timing and professional authority. Reform must therefore redesign architecture, not merely lengthen forms.\n\nSequence intensifies the numerical imbalance. The first thirty brochure units introduce the promised child before any serious uncertainty appears. Counselling then repeats the family story in warmer and more personal language. Only later do consent clauses introduce mosaicism, off target effects and unknown follow up. Parents are asked to absorb the hardest facts after emotional commitment has formed. They may also have told relatives, arranged leave and paid a deposit. Withdrawal remains formally possible while becoming socially and financially costly. A process serious about voluntariness would reverse that order.\n\nProbability honesty deserves separate attention. A claim that most embryos can be corrected hides several denominators. It may exclude embryos that fail development, fail testing or carry unintended changes. It may also confuse correction of a variant with birth of a healthy child. Honest disclosure needs a cascade from eggs retrieved to embryos edited, transferred, implanted and born. Each step needs uncertainty, not a single reassuring percentage. Without that cascade, parents compare a vivid success image with abstract risk. The comparison is rigged by presentation even when no sentence is false.\n\nOne objection says that parents are adults and may choose hope under uncertainty. The objection is partly correct. Competent adults may join risky research, spend money on long shots and accept tragic trade offs. The audit does not deny that liberty. It denies that a seller may exploit the frame in which liberty is exercised. When the same institution profits from enrolment, controls information and provides counselling, voluntariness needs insulation. Independent counselling is not paternalism. It is a structural condition for trusting that the choice belongs to the parents.\n\nA second objection says that severe disease makes editing morally urgent. Urgency is real when a condition causes suffering or death. Yet urgency can justify research priority without justifying premature sale. The moratorium argument was precisely that speed should not outrun safety and public legitimacy [3]. Adaptive governance also separates permission to investigate from permission to market [10]. A clinic that cannot yet state success probability honestly has not earned therapeutic language. It may invite participation in regulated research, with research protections, or it should not recruit at all.\n\nA third objection concerns embryo selection. Selection also raises moral questions about disability, equality and parental preference. Editing is sometimes presented as kinder because it preserves the embryo rather than discarding it. That claim deserves serious discussion, especially where embryo moral status is held strongly. Still, preserving an embryo does not erase risk to the resulting child. Nor does it remove the need to compare outcomes honestly. Philosophical comparison must include the burdens of each route, not only the intention behind it [5][7].\n\nDisability perspectives further complicate the promise of a healthy baby. People living with a condition may hear that their lives are errors a clinic can correct. Parents may love a disabled child and still wish to avoid suffering in another. Both truths can coexist, but marketing rarely holds them together. Disclosure should separate preventing pain from devaluing persons. It should involve affected communities in language review. Without that step, consent may be informed about technique while remaining uninformed about social meaning.\n\nAccess and justice also test the meaning of choice. If only wealthy parents can buy editing, the resulting advantage may harden into biological class difference. If public systems later fund editing for severe disease, eligibility lines will decide whose suffering counts. Those lines cannot be drawn by clinic marketing. They require public reasons, disability participation and review of opportunity cost. Parents consenting to a private purchase are not responsible for solving distributive justice alone. Institutions are responsible for not using parental love to bypass public decision. Consent forms should state that social authorization remains contested where that is true.\n\nThe identity problem also changes what honesty requires. A brochure saying that doctors will cure your baby assumes a stable patient before birth. A more accurate statement would say that editing aims to produce a child without a targeted variant. The difference sounds small, yet it changes the moral picture. It reveals that parents are choosing among possible futures, not rescuing an existing child from disease. Identity analysis in the literature warns against hiding that choice inside therapeutic metaphor [8]. Honest language may reduce sales, and that is exactly why it is ethically required.\n\nGovernance is the final safeguard because private consent cannot legitimate public precedent. Each clinical use normalizes the next, expands indications and creates data that others will cite. Global policy unevenness means that one permissive clinic can affect norms far beyond its city [9]. Responsible pathway models therefore require staged evidence and public criteria before clinical translation [11]. Ethical review of heritable editing likewise treats governance as part of the intervention, not as paperwork after it [12]. Parents should be told who can stop the procedure, who monitors children over time and who pays for harm.\n\nLong term follow up creates a further consent paradox. A child edited before birth may later be asked to join registries and genetic monitoring. Refusal by that adult must be respected, even if data would help others. Parents cannot promise lifelong participation on behalf of descendants. Disclosure should therefore distinguish necessary safety monitoring in childhood from optional research in adulthood. It should also state who owns genomic data and who may access it. A clinic that sells certainty at birth while leaving data duties vague has disclosed too little. Intergenerational ethics includes privacy as well as bodily risk.\n\nA redesigned process would look different from the composite. The first page would call the intervention experimental in plain language. Benefit claims would carry denominators, uncertainty ranges and failure descriptions. Alternatives would receive equal space, equal respect and independent explanation. Counselling would be separated from sales, with a cooling off period before payment. A child advocate or ethics panel would represent intergenerational interests. Long term follow up, data sharing, compensation for harm and stopping rules would be stated before signature. Comprehension would be checked by teach back, not assumed from initials.\n\nTeach back is especially important because misconception can survive nodding. Parents should be asked to explain, in their own words, what is experimental. They should state the alternatives, the main unknowns and the right to withdraw. They should also explain who bears risk if an unintended change appears later. Incorrect answers should trigger renewed counselling, not embarrassment or exclusion. The point is not to test intelligence or worthiness for parenthood. The point is to verify that the institution communicated successfully. Failure belongs first to the process, not to the family.\n\nSuch redesign would not settle every moral dispute about embryo editing. Citizens will still disagree about embryo status, disability, eugenics and the proper limits of parental choice. The framework does not pretend to dissolve those disagreements. Its narrower achievement is to prevent disagreement from being bypassed by sales language. If society permits research, parents must enter as research participants and fiduciaries, not as customers buying a cure. If society prohibits clinical use, the same audit exposes evasion through wellness or fertility branding. Either way, disclosure quality becomes publicly inspectable.\n\nThe composite numbers should be read with their stated limits. They are invented, and no prevalence claim follows from them. Their value lies in making a mechanism visible and testable. A real study would need ethics approval, privacy protection, interviews and observation of counselling. It would also need to test comprehension rather than count clauses alone. Until such evidence exists, the prudent conclusion is conditional. Where promise dominates research status by four to one, consent should be presumed fragile. Institutions bear the burden of proving otherwise.\n\nThe audit also reveals a subtle problem with trust. Parents may trust a clinician precisely because that clinician appears confident and kind. Confidence, however, is not evidence, and kindness is not disclosure. A warm counselling style can lower defences while leaving misconception intact. Institutions should therefore separate empathy from persuasion in training and review. Counsellors need permission to slow the process, recommend refusal and document disagreement. If their employment depends on enrolment, that permission is fragile. Structural independence protects both families and honest professionals from commercial pressure."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Parental consent for heritable embryo editing cannot be reduced to a signature. In the composite audit, therapeutic promise and logistics formed 55.00 per cent of disclosure. Research status formed only 8.33 per cent, and the therapy to research ratio was 4.2000. The consent rubric scored four of twelve points, below the stated threshold of nine. The result shows how a process can contain true clauses while still producing therapeutic misconception. That misconception is especially serious because the future child cannot consent [1][3].\n\nThe conclusion is conditional rather than absolutist. Editing to avoid grave hereditary disease raises a genuine moral claim. Parents deserve compassion, accurate information and respect for reproductive liberty. They do not deserve marketing that converts experiment into cure. Valid authorization requires plain research language, probability honesty, parity of alternatives and independent counselling. It also requires representation of future child and descendant interests, cooling off time and enforceable oversight [10][11][12].\n\nClassroom use follows naturally from the same framework. Students can code a fictional brochure, calculate the ratio and debate the rubric threshold. They can then rewrite the first page so that experiment, alternatives and descendants appear before promise. That exercise teaches argument with evidence rather than opinion about technology in the abstract. It also shows why philosophy matters before a technique reaches the market. Concepts such as autonomy, fiduciary duty and identity change what counts as a fair form. A signature is an event, but consent is an achievement.\n\nThe new framework offered here makes those requirements auditable. It counts proportion, sequence and safeguards instead of trusting page length. It also declares its invented scenario so that teaching numbers are never confused with field evidence. Applied to real materials, with proper ethics approval, it could protect families and public trust. Until disclosure passes such a test, clinics should not call parental agreement informed consent. Hope may open the conversation, but only candour can authorize the act.\n\nThe minimum standard can be stated plainly. Call experiment by its name, show denominators, present alternatives with parity and separate counselling from sales. Represent the future child, allow time for refusal and place the whole process under independent oversight. A clinic unable to meet that standard may still conduct lawful laboratory research. It should not recruit parents through the promise of a cured baby. That boundary protects hope from exploitation and science from premature commercialization."
+    }
+  ],
+  "slug": "embryo-editing-parental-consent-therapeutic-misconception-disclosure-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Classification of the 120 composite disclosure units by primary function.",
+      "rows": [
+        [
+          "Category",
+          "Units",
+          "Share"
+        ],
+        [
+          "Therapeutic promise",
+          "42",
+          "0.3500"
+        ],
+        [
+          "Logistics and cost",
+          "24",
+          "0.2000"
+        ],
+        [
+          "Risk and uncertainty",
+          "18",
+          "0.1500"
+        ],
+        [
+          "Research status",
+          "10",
+          "0.0833"
+        ],
+        [
+          "Alternatives",
+          "9",
+          "0.0750"
+        ],
+        [
+          "Future child and descendants",
+          "7",
+          "0.0583"
+        ],
+        [
+          "Governance and oversight",
+          "10",
+          "0.0833"
+        ],
+        [
+          "Total",
+          "120",
+          "1.0000"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real clinic, parent, child, embryo or counsellor is described."
+    },
+    {
+      "caption": "Six condition consent quality rubric for the composite disclosure process.",
+      "rows": [
+        [
+          "Condition",
+          "Score of 2",
+          "Main weakness"
+        ],
+        [
+          "Purpose clarity",
+          "1",
+          "Research status contradicted by cure language"
+        ],
+        [
+          "Probability honesty",
+          "0",
+          "Success implied without denominators"
+        ],
+        [
+          "Alternative parity",
+          "1",
+          "Alternatives named but not developed"
+        ],
+        [
+          "Voluntariness insulation",
+          "1",
+          "Payment and scheduling create momentum"
+        ],
+        [
+          "Intergenerational representation",
+          "0",
+          "No independent voice for future child"
+        ],
+        [
+          "Independent oversight",
+          "1",
+          "Committee mentioned without power or appeal"
+        ],
+        [
+          "Total",
+          "4 of 12",
+          "Below threshold of 9"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented scores, no real clinic, parent, child, embryo or counsellor is described."
+    }
+  ],
+  "title": "Treatment or Experiment? Parental Consent, Therapeutic Misconception and Disclosure in Heritable Embryo Editing"
+}
