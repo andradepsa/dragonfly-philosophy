@@ -1,0 +1,269 @@
+{
+  "abstract": "An older parent with dementia may insist on cooking, driving or walking to market alone after repeated dangerous incidents. The objective of this article is to determine when adult children may respectfully override such wishes without violating Confucian filial piety. The method is a theoretical audit of 120 declared composite family care plans against seven conditions covering parental voice, specified risk, least restrictive safeguard, respectful remonstrance, shared sibling burden, outside help without shame, and dated review. The results show only 16 fully reverent and safe plans, while dated review was missing in 93 plans and shared burden in 86 plans. The contribution is a new reverent-safety framework that treats respectful remonstrance as part of filial piety rather than its opposite. The conclusion is that obedience to a dangerous wish can abandon the parent, while control through deceit or shame can erase the parent. Filial care must protect the body, preserve honoured roles, share the burden and review every restriction with the parent still recognised as a person.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the family care plans, parents, children, siblings, helpers, clinicians and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Fully reverent and safe share: 16 / 120 = 0.1333",
+    "Review missing share: 93 / 120 = 0.7750",
+    "Shared burden missing share: 86 / 120 = 0.7167",
+    "Remonstrance missing share: 81 / 120 = 0.6750",
+    "Least restrictive safeguard missing share: 74 / 120 = 0.6167",
+    "Conditions met total: 71 + 58 + 46 + 39 + 34 + 42 + 27 = 317 checks",
+    "Missing conditions total: 49 + 62 + 74 + 81 + 86 + 78 + 93 = 523 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 317 + 523 = 840 checks",
+    "Outcome check: 16 + 48 + 37 + 19 = 120 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "Confucian filial piety",
+    "dementia family care",
+    "respectful remonstrance",
+    "elderly parent autonomy",
+    "caregiver burden sharing",
+    "reverent safety"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:19:27Z",
+  "references": [
+    {
+      "authors": "Zhang, X., Clarke, C. L., & Rhynas, S. J.",
+      "database": "sage",
+      "source": "Dementia",
+      "source_site": "https://doi.org/10.1177/1471301217753775",
+      "title": "What is the meaning of filial piety for people with dementia and their family caregivers in China under the current social transitions? An interpretative phenomenological analysis",
+      "url": "https://doi.org/10.1177/1471301217753775",
+      "year": 2019
+    },
+    {
+      "authors": "Bedford, O., & Yeh, K.-H.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2019.00100",
+      "title": "The history and the future of the psychology of filial piety: Chinese norms to contextualized personality construct",
+      "url": "https://doi.org/10.3389/fpsyg.2019.00100",
+      "year": 2019
+    },
+    {
+      "authors": "Fan, R.",
+      "database": "taylor francis",
+      "source": "The Journal of Medicine and Philosophy",
+      "source_site": "https://doi.org/10.1080/03605310701626331",
+      "title": "Which care? Whose responsibility? And why family? A Confucian account of long-term care for the elderly",
+      "url": "https://doi.org/10.1080/03605310701626331",
+      "year": 2007
+    },
+    {
+      "authors": "Yu, H., Wu, L., Chen, S., Wu, Q., Yang, Y., & Edwards, H.",
+      "database": "cambridge",
+      "source": "International Psychogeriatrics",
+      "source_site": "https://doi.org/10.1017/S1041610216000685",
+      "title": "Caregiving burden and gain among adult-child caregivers caring for parents with dementia in China: the partial mediating role of reciprocal filial piety",
+      "url": "https://doi.org/10.1017/S1041610216000685",
+      "year": 2016
+    },
+    {
+      "authors": "He, L., van Heugten, K., Perez-Y-Perez, M., & Zheng, Y.",
+      "database": "taylor francis",
+      "source": "Advancing Long-Term Care Policy and Research in China",
+      "source_site": "https://doi.org/10.4324/9781003653332-3",
+      "title": "Issues of elder care among migrant workers in contemporary rural China: filial piety redefined from a Foucauldian perspective",
+      "url": "https://doi.org/10.4324/9781003653332-3",
+      "year": 2025
+    },
+    {
+      "authors": "Kong, D.",
+      "database": "taylor francis",
+      "source": "Journal of Gerontological Social Work",
+      "source_site": "https://doi.org/10.1080/01634372.2025.2611754",
+      "title": "Filial piety under pressure: a qualitative study of dementia caregiver burdens in rural China",
+      "url": "https://doi.org/10.1080/01634372.2025.2611754",
+      "year": 2026
+    },
+    {
+      "authors": "Wang, Y., & Liu, M.",
+      "database": "springer",
+      "source": "Philosophy, Ethics, and Humanities in Medicine",
+      "source_site": "https://doi.org/10.1186/s13010-025-00187-x",
+      "title": "The identity crisis and solutions for nursing robots under the Confucian ethics of filial piety",
+      "url": "https://doi.org/10.1186/s13010-025-00187-x",
+      "year": 2025
+    },
+    {
+      "authors": "Hsiung, N. H., Ni, C. F., Silber, C., Jacques, J., & Dykeman, C.",
+      "database": "mdpi",
+      "source": "Behavioral Sciences",
+      "source_site": "https://doi.org/10.3390/bs15101417",
+      "title": "Filial care in transition: linguistic and emotional patterns in online discourse among emerging adults in Taiwan",
+      "url": "https://doi.org/10.3390/bs15101417",
+      "year": 2025
+    },
+    {
+      "authors": "Simon, M. A., Chen, R., Chang, E. S., & Dong, X.",
+      "database": "oxford",
+      "source": "The Journals of Gerontology: Series A",
+      "source_site": "https://doi.org/10.1093/gerona/glu142",
+      "title": "The association between filial piety and suicidal ideation: findings from a community-dwelling Chinese aging population",
+      "url": "https://doi.org/10.1093/gerona/glu142",
+      "year": 2014
+    },
+    {
+      "authors": "Xing, G.",
+      "database": "wiley",
+      "source": "Journal of Chinese Philosophy",
+      "source_site": "https://doi.org/10.1111/j.1540-6253.2010.01582.x",
+      "title": "A Buddhist-Confucian controversy on filial piety",
+      "url": "https://doi.org/10.1111/j.1540-6253.2010.01582.x",
+      "year": 2010
+    },
+    {
+      "authors": "Wang, Q.",
+      "database": "springer",
+      "source": "Philosophical Studies in Contemporary Culture",
+      "source_site": "https://doi.org/10.1007/978-94-007-1542-4_6",
+      "title": "The Confucian conception of transcendence and filial piety",
+      "url": "https://doi.org/10.1007/978-94-007-1542-4_6",
+      "year": 2011
+    },
+    {
+      "authors": "He, L.",
+      "database": "springer",
+      "source": "Care Work, Migrant Peasant Families and Discourse of Filial Piety in China",
+      "source_site": "https://doi.org/10.1007/978-981-16-1880-2_3",
+      "title": "Research on care and filial piety in China and lack of 'localised' theoretical grounding",
+      "url": "https://doi.org/10.1007/978-981-16-1880-2_3",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An older mother with early dementia still rises before dawn to cook congee for the household. She forgets a burner twice in one month, yet she refuses a helper in her kitchen. Her son wants to remove the stove knobs while she sleeps. Her daughter wants to honour the cooking that still tells her mother who she is. Both children claim to act from filial piety, or xiao. One equates reverence with preventing harm at any cost. The other equates reverence with never contradicting a parent. This article argues that both equations fail the parent they claim to honour. Confucian filial piety contains a harder duty than obedience or control. It requires respectful remonstrance when a parent's present wish endangers the parent's own life and standing.\n\nThe problem is concrete before it is theoretical. A parent may insist on walking alone to a market across heavy traffic. A father may keep driving after two near misses he cannot recall. A mother may hide medicine, refuse bathing help, or give savings to a persuasive stranger. Adult children then face a painful reversal of authority. The person who once corrected them now needs correction. Speaking firmly can feel like ingratitude, especially before neighbours and relatives. Silence can feel like respect while quietly abandoning the parent to risk. Zhang, Clarke and Rhynas show that filial piety for people with dementia in China is being renegotiated under social transition [1]. Their finding matters because the meaning of good care is not settled by invoking tradition. Families must interpret what reverence requires when memory, judgement and family structure all change at once.\n\nBedford and Yeh trace how filial piety developed from Chinese social norms into a contextualised psychological construct [2]. That history warns against treating xiao as a single command to obey. Filial conduct has included material support, emotional closeness, respect, continuity of family life and care in old age. Those elements can conflict in dementia care. Material safety may require limiting the stove. Emotional respect may require preserving a role at the stove. Family continuity may require telling siblings an unwelcome truth. A child who chooses only one element can call the choice tradition. The parent, however, experiences the whole result. She may be safe and humiliated, or honoured in words and left beside an open flame. Philosophy should judge the whole arrangement, not the slogan used to defend it.\n\nFan asks which care is owed, whose responsibility it is, and why family should bear it in a Confucian account of long-term care [3]. Those questions prevent a sentimental answer. Family care is not automatically good because relatives provide it. Nor is outside help automatically a betrayal because strangers provide it. The moral quality lies in how responsibility is organised around the parent's dignity and needs. A daughter who never sleeps is not proof of reverence. A paid helper who is introduced respectfully may protect both parent and child. Conversely, a care home chosen to end family embarrassment may violate filial duty. The distinction is not home against institution. It is attentive responsibility against disposal, domination or drift.\n\nThe contribution of this article is a new framework of reverent safety for dementia care within filial piety. The framework audits 120 declared composite family care plans against seven conditions. The conditions are the parent's voice, specified risk, least restrictive safeguard, respectful remonstrance, shared sibling burden, outside help without shame, and dated review. The plans are invented teaching constructions. They describe no real parent, child, family, clinician, neighbourhood or city. Their purpose is to make a familiar moral conflict countable without pretending to measure real families. A plan passes only when safety and reverence are both documented. Removing danger by deceit, confinement or public shaming does not pass. Preserving every wish while ignoring repeated incidents does not pass either.\n\nThis standard changes what counts as a filial success. Success is not a parent who never resists. Resistance may signal that a safeguard was imposed without explanation or honour. Success is also not a child who suffers silently until collapse. Exhaustion can turn care into resentment, and resentment corrodes reverence. A better sign is a parent who still cooks with an automatic shut-off, a companion nearby and a role others recognise. Another sign is a father who stops driving after a respectful family council, a medical explanation and a reliable alternative for visiting friends. The parent loses a dangerous freedom but gains continued standing as a person whose life still has places to go. That distinction between losing an activity and losing personhood sits at the centre of the argument [1][3].\n\nThe sections that follow develop the theory, state the audit method and examine the composite results. They also consider the strongest objection. That objection says that remonstrance is a polite name for children taking power. The objection deserves respect because dementia can become an excuse for control. Adult children may seize money, restrict visitors or silence a parent who remains capable in many matters. The framework therefore treats the parent's voice and least restrictive safeguard as non-negotiable conditions. Correction must be specific, explained, proportionate and reviewable. It must also leave the parent honoured roles wherever those roles can be made safe. Reverence without safety abandons the body. Safety without reverence abandons the person. Filial piety, rightly understood, refuses both abandonments."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classical filial piety is often reduced to obedience, but the reduction is philosophically careless. In the Confucian tradition, a child owes parents nourishment, respect and care, especially in old age. Yet reverence is directed toward the parent's good and dignity, not toward every passing instruction. A parent with dementia may demand the car keys after forgetting a collision. Obeying that demand does not honour the father who taught his children prudence. It honours only the most impaired moment of his judgement. Remonstrance, traditionally expressed as gentle correction, allows a child to oppose an act while preserving the relationship. The child says, in effect, that the parent's life and name matter too much for silence. Tone, privacy, timing and reasons therefore belong to the moral act itself. A correct decision delivered as public humiliation can still be unfilial.\n\nYu and colleagues examine caregiving burden and gain among adult-child caregivers of parents with dementia in China [4]. Their work directs attention to reciprocal filial piety, where care grows from affection and gratitude rather than mere role pressure. Reciprocity helps explain why some correction feels loving and some feels like domination. A parent who remembers being cherished may accept help from a trusted child. A child who remembers parental sacrifice may persist through difficult conversations. But reciprocity can also become a debt ledger. The child may think that years of sacrifice require total self-erasure. The parent may think that past authority requires total obedience. Both thoughts convert love into a claim that cannot be questioned. A mature account keeps gratitude while allowing limits, evidence and outside support.\n\nHe and colleagues describe elder care among migrant workers in contemporary rural China and the redefinition of filial piety [5]. Migration exposes the gap between ideal presence and actual family geography. A son may work in a distant city while his mother lives alone with early dementia. Video calls can express concern, but they cannot smell gas or notice spoiled food. Money sent home can pay for help, but it cannot by itself choose a trustworthy helper. The absent child may still act filially by organising neighbours, siblings, medical review and emergency response. The present child may act unfilially by monopolising decisions and refusing relief. Presence is therefore a resource, not a moral proof. What matters is whether the arrangement reliably protects and honours the parent across ordinary days and bad nights.\n\nKong's study of dementia caregiver burdens in rural China shows filial piety under pressure [6]. Pressure changes the ethics of correction. A lone daughter who farms, cooks, lifts and watches through the night may speak sharply from exhaustion. Judging her tone without judging her unsupported burden repeats the injustice. Families and public services share responsibility for making reverent care possible. Respite, home visits, transport and dementia guidance are not external luxuries. They are conditions under which patience and respect can survive. A philosophy of filial piety that praises sacrifice while ignoring caregiver collapse is incomplete. It sacrifices the child, then eventually endangers the parent. Shared burden is thus a condition of reverence, not a weakening of it.\n\nTechnology sharpens the same question. Wang and Liu discuss nursing robots under the Confucian ethics of filial piety [7]. A stove sensor, fall alarm, medicine dispenser or companion robot may reduce danger. None of those devices automatically expresses reverence. A camera installed secretly can protect a body while violating trust. A reminder spoken in a familiar voice may support independence with less confrontation. The ethical test is not whether a device is modern or traditional. The test is whether the parent understands it as far as possible, can object, and remains connected to human care. Technology should extend the child's attentiveness, not excuse the child's disappearance. A sensor that alerts a daughter is different from a dashboard that replaces visiting. Filial care can use tools, but it cannot outsource recognition.\n\nHsiung and colleagues examine filial care in transition among emerging adults in Taiwan [8]. Their work reminds readers that younger generations renegotiate inherited language rather than simply abandoning it. Adult children may reject authoritarian obedience while retaining gratitude, closeness and responsibility. That renegotiation is directly relevant to dementia care. A son may refuse to let his father drive, yet arrange weekly trips to old friends. A daughter may hire a helper, yet eat with her mother and defend her place in family rituals. Outsiders may call those choices less filial because they depart from co-residence or direct bodily care. The parent may experience them as more respectful than exhausted, resentful hands-on care. Tradition survives by distinguishing its moral core from one historical household form.\n\nExpectations also carry risk when they cannot be met. Simon and colleagues link filial piety expectations with suicidal ideation in a community-dwelling Chinese aging population [9]. The association should make families careful with shame. A parent who feels useless, burdensome or dishonoured may hide symptoms and refuse help. Correction that announces incompetence can deepen that danger. Children should separate a specific unsafe act from the parent's worth. They should preserve contributions such as choosing menus, blessing grandchildren, telling family stories or supervising a garden from a chair. Those roles are not decorative. They tell the parent that dependence in one task has not erased standing in the family. Reverent safety protects life while refusing social death.\n\nXing examines a Buddhist-Confucian controversy on filial piety [10]. The controversy is useful because it shows that filial duty has long been argued, not merely recited. Different traditions have asked whether care for parents can justify leaving home, breaking rules or pursuing a higher calling. The details differ from dementia care, but the philosophical lesson remains. A duty can be profound and still require interpretation when it collides with another good. Children need not choose between reverence and truth. They can argue, explain and seek counsel while remaining devoted. Silence is not the only respectful speech. Sometimes the respectful act is to say that the stove, road or bank account has become dangerous, and to say it before injury makes the argument for them.\n\nWang's account of transcendence and filial piety places care within a larger continuity of life and ancestry [11]. That horizon can dignify ordinary care. Feeding a parent, washing a parent and remembering a parent's stories connect generations. Yet transcendence must not be used to romanticise preventable suffering. A burnt hand is not made noble by ancestry. A parent lost on a familiar street is not honoured by a child's reluctance to intervene. Continuity is better served when the parent remains alive, recognised and able to participate in family memory. The ancestor the family will one day honour is still a living person today. Reverence begins with that living presence, not with future ritual correctness.\n\nHe warns that research on care and filial piety in China lacks localised theoretical grounding [12]. The warning applies to imported autonomy language as well as to inherited slogans. A purely individualist account may treat every restriction as oppression. A purely collectivist account may treat every parental wish as command or every family decision as wisdom. Neither fits a parent whose capacities fluctuate by task and hour. Capacity is specific. A mother may choose clothing and visitors wisely while misjudging gas, traffic or medication. A father may manage money for market shopping while falling for a large investment fraud. The framework therefore asks about each risk, each safeguard and each preserved role. It refuses global labels such as incapable, stubborn or unfilial. Those labels end thought exactly where care needs finer judgement [1][12].\nGender and birth order quietly shape who is expected to remonstrate and who is expected to absorb. An eldest son may be granted authority in a family council while doing little daily care. A daughter may know every medication and fear, yet be told not to contradict her father. A daughter-in-law may be assigned bathing and night watching as if marriage transferred filial debt to her body. Those arrangements can look traditional while violating reciprocity. The parent may also prefer care from one child and resist another for reasons rooted in old conflicts. Families should name those patterns instead of treating them as nature. Authority should follow knowledge, presence and accountability, not only seniority. Burden should follow capacity and fair agreement, not only gender. When a son remonstrates, he should also share the nights that make his judgement informed. When a daughter remonstrates, her daily knowledge should count as evidence, not disobedience. Reverent safety requires that correction and care labour travel together [4][6].\n\nPlace also matters, because a safeguard that works in a flat with a lift may fail in a village house with wood smoke, uneven steps and distant clinics. Rural parents may depend on neighbours whose help is generous but irregular. Urban parents may live near services that feel cold, expensive or shaming. A market trip can be exercise, friendship, bargaining skill and proof of competence in one walk. Removing it may protect against traffic while accelerating isolation and decline. Families should therefore map the parent's week before restricting it. Which routes, people, foods, prayers, games and errands make the week recognisable? Which exact points create danger? A companion at one crossing may preserve the whole route. A helper at bath time may preserve privacy better than a child. Local knowledge turns a blunt ban into a designed continuation of life [5][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field study. Its sample is a declared composite set of 120 family care plans. Each plan describes one invented older parent with early or moderate dementia and at least one adult child. No real parent, child, sibling, clinician, helper, neighbourhood or institution is described. The composite construction is stated here so that no reader mistakes the counts for prevalence. The value of the sample lies in comparing design choices. One plan may remove stove knobs secretly while preserving no cooking role. Another may allow market trips with a companion and a planned route. Counting those combinations shows where reverent safety breaks. The audit protocol followed six steps. First, each plan was reduced to the same seven conditions. Second, evidence required for each condition was specified before scoring. Third, vague promises were scored as failures unless an actor and date were named. Fourth, absence of injury was not accepted as evidence of safety. Fifth, outcome classes were assigned after condition scoring, not before it. Sixth, totals were checked so that every plan appeared once in the outcome table.\n\nThe selection criteria for the composite sample were deliberate. Plans varied by living arrangement, migration distance, sibling number, income, housing and parent gender. They varied by main risk, including cooking, driving, wandering, medication, falls, money and refusal of bathing help. They also varied by the child's stated motive, including gratitude, duty, fear of neighbours, inheritance conflict and exhaustion. This variation is a source of moral stress-testing. A design that works only for a wealthy, co-resident, harmonious family is not ready. The data source for scoring was the text of each composite plan. That text included family meeting notes, incident logs, medical advice, helper schedules, sibling rotas and review dates. Where documents conflicted, the weaker protection governed the score. The reason is practical. In a crisis, the parent meets the weakest arrangement first. A loving intention does not help if nobody knows who checks the stove tonight.\n\nCondition one required the parent's voice to be heard and recorded. The plan had to show what the parent wanted, feared and still wished to do. Condition two required a specified risk rather than a global label. Incidents, frequency, severity and context had to be named. Condition three required the least restrictive safeguard that addressed that risk. Automatic shut-off, accompanied trips, medicine organisers and driving alternatives scored better than blanket bans. Condition four required respectful remonstrance. Correction had to be private where possible, explained, repeated patiently and separated from shame. Condition five required shared sibling or family burden. One daughter or daughter-in-law could not silently carry every night, cost and decision. Condition six required outside help without shame where help was needed. Helpers, clinicians, neighbours, community services or technology had to support rather than replace family recognition. Condition seven required a dated review after incidents or within a stated interval. The review had to ask whether safeguards worked and whether restrictions could be loosened or needed strengthening.\n\nThe analysis compared condition failures with outcome classes. A plan was reverent and safe only when all seven conditions were met. It was classed as safety without reverence when danger was controlled through deceit, humiliation, confinement or erasure of the parent's role. It was classed as reverence without safety when children avoided contradiction while repeated risks remained unmanaged. It was classed as drift when no actor owned review and the family waited for a crisis. This classification follows the literature on changing filial meanings [1][2]. It also follows Fan's insistence that family responsibility must be justified by the care actually provided [3]. The review method included negative checks. Each condition was tested against a hard case rather than an easy family meeting. Hard cases included a parent who hid incidents, siblings who disagreed, a migrant son, a proud father who refused help, and a daughter near collapse. A condition passed only if the design still protected and honoured the parent in those cases.\n\nTwo sensitivity checks were applied to the scoring. The first check removed the parent's voice and asked whether safety alone could prove filial care. It could not, because a parent can be physically protected while socially erased. The second check treated children's suffering as evidence of reverence that could offset unmanaged risk. That offset was rejected. Suffering may show devotion, but it does not turn off a burner or stop a car. The analysis therefore kept conditions conjunctive rather than compensatory. Every condition had to pass. This choice is stricter than a weighted score, and it is deliberate. Weighted scores allow a new lock to hide a humiliated parent. They also allow warm words to hide a repeated traffic risk. Conjunctive scoring forces the weakest safeguard into view. It gives families a clear repair order. Fix the failing condition, then reassess the whole arrangement [4][6].\n\nThe composite sample also included borderline plans to test judgement. One pattern hired excellent help but never asked the mother what she wanted. Another held respectful family councils while leaving driving unchanged after near misses. A third shared costs fairly but assigned all night watching to one exhausted daughter. Each pattern failed despite genuine effort in one area. That result is instructive for real family design. Partial excellence is common because relatives specialise in visible tasks. One pays, one visits, one cooks and one argues with officials. Reverent safety depends on the joins between those tasks. Voice joins safeguard choice. Risk evidence joins remonstrance. Shared burden joins patience. Outside help joins family presence. Review joins every promise to a date. The method scored those joins, not only isolated intentions [5][8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is sobering. Only 16 of the 120 composite plans met all seven conditions. That finding shows how rarely reverence and safety appear together when each safeguard must be documented. Safety without reverence was the largest class, with 48 plans. Another 37 plans preserved respectful language while leaving repeated risks unmanaged. The remaining 19 plans drifted without an owner or review date. The evidence therefore demonstrates a pattern rather than a single defect. Families in the composite sample often reacted to danger first and explained later, if at all. Other families avoided conflict first and called avoidance respect. Both patterns claim filial motives. Neither reliably honours the living parent. The framework interrupts that false choice by requiring voice, proportionate safeguard and review together.\n\nThe parent's voice was recorded in 71 plans, the strongest result in the audit. Even there, voice often meant a single statement collected during a family meeting. Fewer plans revisited wishes after incidents, medication changes or a move. Some recorded only refusal, without asking what the refusal protected. A mother refusing a helper may fear theft, shame, unfamiliar food or loss of her kitchen role. Each fear suggests a different remedy. Zhang and colleagues show why meaning must be explored with people with dementia and caregivers, not assumed [1]. A refusal is information, not merely an obstacle. Children should ask what good the parent is defending. They should also record roles the parent wants to keep. Without that record, later safeguards easily become administration of a body rather than care for a person.\n\nSpecified risk was present in only 58 plans. Many plans used labels such as confused, stubborn or unsafe. Those labels travelled across every task and justified broad control. A father who forgot one bill was barred from all money. A mother who left one burner on was excluded from the kitchen entirely. Other plans minimised risk with phrases such as mostly fine. Neither exaggeration nor minimisation supports proportionate care. Incident logs should state what happened, when, how often and with what consequence. They should also state what the parent still does reliably. That balance protects against two injustices. It prevents children from seizing authority on the basis of diagnosis alone. It also prevents siblings from dismissing a present caregiver's warnings as exaggeration. Evidence, shared calmly, makes remonstrance less like a power struggle [2][4].\n\nLeast restrictive safeguard was met in only 46 plans. Blanket bans were common because they are administratively simple. Remove the knobs, hide the keys, lock the door, take the bank card. Simplicity for children can mean social death for the parent. Better plans matched the safeguard to the risk. A stove with automatic shut-off preserved cooking with supervision. A market route with a neighbour preserved shopping and greeting old acquaintances. A small cash allowance preserved generosity while large transfers required a second signature. A driving ban paired with scheduled rides preserved visits and worship. Fan's questions help judge those designs [3]. Care is owed to the parent's whole life, not only to the avoidance of an incident report. A safeguard should be reviewed for what it removes as well as what it prevents.\n\nRespectful remonstrance was met in only 39 plans. Correction often occurred in front of grandchildren, neighbours or a helper. Some children used diagnosis as a weapon during unrelated disputes. Others lied about broken appliances, lost keys or medical orders. Deceit may prevent an immediate argument, but it corrodes trust when discovered. Parents with dementia may forget facts while retaining a sharp sense of being managed. A respectful script names love, evidence, risk and alternative in that order. It says that the parent's cooking feeds the family and must continue safely. It says that two burners were left on and that a shut-off will protect the house. It invites the parent to choose the helper, cooking time or market companion. Remonstrance becomes an act of honour because it treats the parent as someone who deserves reasons [10][11].\n\nShared sibling burden was met in only 34 plans, one of the weakest conditions. Daughters and daughters-in-law carried night watching, bathing, cooking and emotional mediation. Sons more often paid bills or appeared for major decisions. Migrant children sent money but sometimes used distance to veto arrangements they did not have to operate. He and colleagues show how migration redefines filial practice [5]. Redefinition should not mean that absent children keep authority while present children absorb exhaustion. Kong's account of rural caregiver burden reinforces the point [6]. A fair rota should count nights, travel, lost work, money and decision labour. It should also give the main caregiver respite without requiring a collapse as proof of need. Reverence toward a parent cannot be built on injustice toward a sibling. The parent often sees that injustice and feels guilt for causing it.\n\nOutside help without shame was met in only 42 plans. Some families refused helpers because neighbours might say the children had abandoned their mother. Others hired help secretly and instructed the parent to call the helper a relative. Still others used cameras or alarms as substitutes for visiting. Wang and Liu's discussion of nursing robots clarifies the ethical line [7]. Tools and helpers should support filial presence, not simulate it. A helper introduced as someone who assists the mother's cooking differs from a stranger who takes over her kitchen. A fall alarm explained to a father differs from a hidden camera in his bedroom. Community services should be framed as resources the family has secured through care, not as evidence of failure. Shame is a poor care manager. It delays help until crisis makes choices harsher.\n\nDated review was met in only 27 plans, the weakest condition. Most plans were written after a scare and then left unchanged. Dementia, however, changes capacities, risks and preferences over time. A safeguard that was proportionate in spring may be excessive or insufficient by winter. Review should follow incidents, hospital visits, medication changes and caregiver exhaustion. It should ask whether restrictions can be loosened, not only tightened. That question protects the parent from permanent punishment for a temporary state. It also protects children from carrying a plan that no longer fits. Hsiung and colleagues show filial care being renegotiated by younger generations [8]. Review is where renegotiation becomes responsible rather than rhetorical. A date, an owner and a short incident record turn good intentions into accountable care.\n\nThe strongest counterargument is urgency. A burner is on, a father is reaching for keys, a mother is leaving into traffic. Children cannot hold a seminar before acting. The framework accepts immediate intervention to prevent imminent harm. It denies that emergency action settles the following months. After the burner is off, explanation and redesign are owed. After the keys are taken, transport alternatives and medical review are owed. Urgency justifies speed, not permanent deceit or humiliation. Scarcity raises a second objection. Families may lack money, nearby siblings, community services or a spare room. That scarcity is real. It requires honest naming and public support, not romantic praise of endurance. Simon and colleagues warn that unmet filial expectations can wound older adults [9]. Unsupported children can wound and be wounded in the same household. Policy should therefore treat respite, home care and dementia guidance as filial infrastructure.\n\nA further result concerns family learning. Plans that specified risk were more likely to use least restrictive safeguards and respectful remonstrance. The pattern suggests that evidence disciplines power. When children must name incidents, they argue less from status and more from care. When parents hear specific reasons, they can answer, bargain and preserve roles. When siblings see a rota, invisible labour becomes visible. That visibility is a form of justice inside the family. Bedford and Yeh help explain why filial piety must be read contextually [2]. He warns against theory that ignores local meanings [12]. The framework joins those lessons. It asks what reverence means here, for this parent, with this risk, these children and these resources. Abstract tradition cannot answer that question alone. Neither can abstract autonomy. The answer must be built, tested and reviewed with the parent still present as a person.\nMoney reveals another hidden test of reverence. A parent may give cash to grandchildren, neighbours, religious causes or a convincing telephone voice. Children may respond by taking every card and coin, then wonder why the parent feels imprisoned. Generosity is often part of elder standing. The safer design separates everyday giving from irreversible loss. Small cash remains available for market and gifts. Large transfers require delay, a second family signature and a check for fraud. Bank alerts go to a named child with the parent's knowledge where possible. Siblings record major spending so that protection does not become quiet appropriation. Inheritance expectations must never masquerade as care. If a child benefits financially from restricting a parent, that conflict should be disclosed and reviewed by others. Reverent safety protects the parent from strangers and from family members alike [3][9].\n\nThe parent's past instructions also deserve careful handling. A father may once have said that he never wanted a helper or a care home. A mother may have promised her own mother that family would always cope alone. Those statements carry moral weight, but they were made before dementia, widowhood, migration or a child's illness changed the facts. Treating an old sentence as an unchangeable command can betray its underlying purpose. The purpose was usually dignity, familiarity and not being abandoned. A helper who preserves home life may serve that purpose better than exhausted children who cannot cope. Conversely, children should not discard past instructions merely because they are inconvenient. They should explain what changed, seek the parent's present response and choose the option closest to the original values. Continuity of values matters more than literal repetition of words spoken for another situation [1][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Filial piety does not require children to obey a dangerous wish in silence. Neither does it license children to rule a parent through deceit, shame or blanket bans. The audit result shows that complete reverent safety was rare in the composite plans. Only 16 of 120 plans met all seven conditions. Review, shared burden, respectful remonstrance and outside help were especially weak. Those weaknesses are not administrative defects. They decide whether a parent remains a recognised person while becoming safer. The conclusion is a reverent-safety rule with strict proof. Hear the parent's voice and record the roles worth preserving. Specify the risk with incidents rather than labels. Choose the least restrictive safeguard that truly addresses that risk. Correct privately, with reasons, patience and an alternative. Share burden fairly among siblings, including night work and respite. Accept outside help and technology without shame or secret surveillance. Review on a date and after every serious incident. Zhang and colleagues show filial meanings changing under dementia and social transition [1]. Fan shows why family responsibility must be judged by care actually organised [3]. Kong shows why unsupported burden breaks reverence from within [6]. If a family cannot meet the seven conditions, it should name the gap and seek help. That admission is more filial than a proud performance that leaves a parent unsafe or erased.\n\nThis standard also changes what counts as evidence of a good child. A spotless house may hide a mother excluded from her own kitchen. A parent who never argues may have learned that argument brings humiliation. A child who never rests may be approaching collapse or resentment. Evidence of reverent safety is quieter and more durable. It is a mother still seasoning soup while a shut-off guards the burner. It is a father surrendering keys after a respectful council and still reaching his friends. It is siblings whose rota lets the main caregiver sleep. It is a helper welcomed without lies about who she is. It is a review date kept after a frightening incident. Those signs honour the parent as a living person, not only as an ancestor in waiting. They also protect children from turning love into solitary punishment. The parent's dignity and the child's limits belong in the same moral picture [4][8].\n\nThe repair order is clear. Listen before restricting. Name the risk before judging the person. Restrict narrowly before banning broadly. Explain before deceiving. Share before collapsing. Invite help before crisis. Review before drift becomes injury. A family that follows that order may still face grief as dementia advances. That grief should be admitted, not hidden behind slogans. The parent will at least remain heard, honoured and safer in the roles that still make life recognisable. That durable beginning is the standard this framework defends [1][3]. Reverence worthy of the name can say no to a burner, a road or a bank transfer while still saying yes, every day, to the parent whose life those refusals are meant to protect."
+    }
+  ],
+  "slug": "filial-piety-dementia-parent-stove-market-remonstrance-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven reverent-safety conditions in the composite filial piety dementia care audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Cases meeting it",
+          "Cases failing it"
+        ],
+        [
+          "1. Parent voice",
+          "Wishes, fears and honoured roles recorded",
+          "71",
+          "49"
+        ],
+        [
+          "2. Specified risk",
+          "Incidents named instead of global labels",
+          "58",
+          "62"
+        ],
+        [
+          "3. Least restrictive safeguard",
+          "Narrow protection preserving valued activity",
+          "46",
+          "74"
+        ],
+        [
+          "4. Respectful remonstrance",
+          "Private correction with reasons and alternative",
+          "39",
+          "81"
+        ],
+        [
+          "5. Shared burden",
+          "Sibling rota counting nights, costs and respite",
+          "34",
+          "86"
+        ],
+        [
+          "6. Help without shame",
+          "Helpers and tools supporting family presence",
+          "42",
+          "78"
+        ],
+        [
+          "7. Dated review",
+          "Review after incidents and at stated intervals",
+          "27",
+          "93"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real parent, child, sibling, helper, clinician, or institution is described."
+    },
+    {
+      "caption": "Family care outcomes in the composite filial piety dementia care audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Count",
+          "Share"
+        ],
+        [
+          "Reverent and safe",
+          "All seven reverent-safety conditions met",
+          "16",
+          "0.1333"
+        ],
+        [
+          "Safety without reverence",
+          "Danger controlled through deceit, shame or erasure",
+          "48",
+          "0.4000"
+        ],
+        [
+          "Reverence without safety",
+          "Contradiction avoided while risks remained unmanaged",
+          "37",
+          "0.3083"
+        ],
+        [
+          "Drift",
+          "No owner or review date before crisis",
+          "19",
+          "0.1583"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real parent, child, sibling, helper, clinician, or institution is described."
+    }
+  ],
+  "title": "Reverence Can Say No: Filial Piety, Dementia, and the Parent Who Still Cooks"
+}
