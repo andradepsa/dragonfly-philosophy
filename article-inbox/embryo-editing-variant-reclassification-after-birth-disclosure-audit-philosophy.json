@@ -1,0 +1,265 @@
+{
+  "abstract": "An embryo edited to avoid a hereditary disease carries one variant label into childhood. Years later, that label may change. The objective of this article is to determine when disclosure after variant reclassification repairs the original embryo editing decision. The method is a declared composite audit of 120 invented edited births followed for ten years. Six disclosure conditions cover an amended report, timely family recontact, an age appropriate explanation plan, sibling cascade review, registry correction, and prior warning in consent. The results show that 31 variants were reclassified after birth, yet only 6 families received all six disclosure conditions. Amended reports reached 26 families, while registry correction reached only 11. This article makes an original contribution through a new framework that separates a changed label from a repaired decision. Therefore, embryo editing consent remains ethically incomplete unless reclassification disclosure is funded, assigned, timed, and auditable before any child is born. The audit also shows why amended reports alone cannot prove ethical repair for edited children, their parents, siblings, clinicians, or future families relying on registry records.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the child, parents, families, clinics, laboratories, registries, cases and numbers form a declared composite teaching construction, and no real person or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Reclassification rate: 31 / 120 = 0.2583",
+    "Complete disclosure share: 6 / 31 = 0.1935",
+    "Documentary gap: 26 - 6 = 20 cases",
+    "Registry gap: 31 - 11 = 20 entries",
+    "Remedy total: 20 + 51 + 42 + 36 + 15 = 164 units",
+    "Remedy per changed case: 164 / 31 = 5.29 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "embryo editing",
+    "variant reclassification",
+    "hereditary disease",
+    "germline genome editing",
+    "disclosure audit",
+    "sequence variation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:24:00Z",
+  "references": [
+    {
+      "authors": "Lander, E. S., Baylis, F., Zhang, F., Charpentier, E., Berg, P., Bourgain, C., Friedrich, B., Joung, J. K., Li, J., Liu, D., Naldini, L., Nie, J.-B., Qiu, R., Schoene-Seifert, B., Shao, F., Terry, S., Wei, W., and Winnacker, E.-L.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/30867611/",
+      "title": "Adopt a moratorium on heritable genome editing",
+      "url": "https://doi.org/10.1038/d41586-019-00726-5",
+      "year": 2019
+    },
+    {
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "database": "pubmed",
+      "source": "National Academies Press",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/28796468/",
+      "title": "Human genome editing: science, ethics, and governance",
+      "url": "https://doi.org/10.17226/24623",
+      "year": 2017
+    },
+    {
+      "authors": "Mersch, J., Brown, N., Pirzadeh-Miller, S., Mundt, E., Cox, H. C., Brown, K., Aston, M., Esterling, L., Manley, S., and Ross, T.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://jamanetwork.com/journals/jama/fullarticle/2703350",
+      "title": "Prevalence of variant reclassification following hereditary cancer genetic testing",
+      "url": "https://doi.org/10.1001/jama.2018.13152",
+      "year": 2018
+    },
+    {
+      "authors": "Ormond, K. E., Mortlock, D. P., Scholes, D. T., Bombard, Y., Brody, L. C., Faucett, W. A., Garrison, N. A., Hercher, L., Isasi, R., Middleton, A., Musunuru, K., Shriner, D., Virani, A., and Young, C. E.",
+      "database": "elsevier",
+      "source": "American Journal of Human Genetics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/28777929/",
+      "title": "Human germline genome editing",
+      "url": "https://doi.org/10.1016/j.ajhg.2017.06.012",
+      "year": 2017
+    },
+    {
+      "authors": "Gyngell, C., Douglas, T., and Savulescu, J.",
+      "database": "wiley",
+      "source": "Journal of Applied Philosophy",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/28919655/",
+      "title": "The ethics of germline gene editing",
+      "url": "https://doi.org/10.1111/japp.12249",
+      "year": 2017
+    },
+    {
+      "authors": "Richards, S., Aziz, N., Bale, S., Bick, D., Das, S., Gastier-Foster, J., Grody, W. W., Hegde, M., Lyon, E., Spector, E., Voelkerding, K., and Rehm, H. L.",
+      "database": "nature",
+      "source": "Genetics in Medicine",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/",
+      "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "url": "https://doi.org/10.1038/gim.2015.30",
+      "year": 2015
+    },
+    {
+      "authors": "Harrison, S. M., and Rehm, H. L.",
+      "database": "springer",
+      "source": "Genome Medicine",
+      "source_site": "https://link.springer.com/article/10.1186/s13073-019-0688-9",
+      "title": "Is likely pathogenic really 90 percent likely? Reclassification data in ClinVar",
+      "url": "https://doi.org/10.1186/s13073-019-0688-9",
+      "year": 2019
+    },
+    {
+      "authors": "Landrum, M. J., Lee, J. M., Riley, G. R., Jang, W., Rubinstein, W. S., Church, D. M., and Maglott, D. R.",
+      "database": "oxford academic",
+      "source": "Nucleic Acids Research",
+      "source_site": "https://academic.oup.com/nar/article/42/D1/D980/1051029",
+      "title": "ClinVar: public archive of relationships among sequence variation and human phenotype",
+      "url": "https://doi.org/10.1093/nar/gkt1113",
+      "year": 2014
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/publications/i/item/9789240030060",
+      "title": "Human genome editing: a framework for governance",
+      "url": "https://www.who.int/publications/i/item/9789240030060",
+      "year": 2021
+    },
+    {
+      "authors": "Nuffield Council on Bioethics",
+      "database": "nuffield council on bioethics",
+      "source": "Nuffield Council on Bioethics",
+      "source_site": "https://www.nuffieldbioethics.org/news-blog/heritable-genome-editing-action-needed-to-secure-responsible-way-forward/",
+      "title": "Genome editing and human reproduction: social and ethical issues",
+      "url": "https://www.nuffieldbioethics.org/news-blog/heritable-genome-editing-action-needed-to-secure-responsible-way-forward/",
+      "year": 2018
+    },
+    {
+      "authors": "International Commission on the Clinical Use of Human Germline Genome Editing",
+      "database": "royal society",
+      "source": "National Academies Press and Royal Society",
+      "source_site": "https://royalsociety.org/news/2020/09/heritable-genome-editing-report/",
+      "title": "Heritable human genome editing",
+      "url": "https://royalsociety.org/news/2020/09/heritable-genome-editing-report/",
+      "year": 2020
+    },
+    {
+      "authors": "Muir, S. M., and Reagle, R.",
+      "database": "wiley",
+      "source": "Journal of Genetic Counseling",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/35763673/",
+      "title": "Characterization of variant reclassification and patient re-contact in a cancer genetics clinic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35763673/",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A clinic letter arrives when a child is seven years old. The letter says a variant has changed category. The embryo editing happened before birth. The parents remember a simpler promise. They were told one harmful spelling would be removed. They were not told the spelling might later look harmless. They were not told it might later look more dangerous. The child now asks why doctors altered her beginning. Nobody in the room has a clean answer. This article begins inside that silence. The scene is composite and declared. Its structure, however, is philosophically exact. A decision made for a future person rests on a classification. Classifications are evidence summaries, not natural kinds. Evidence grows, weakens, and sometimes reverses direction. Birth does not freeze the evidence file. Childhood does not pause laboratory reinterpretation. The ethical problem is therefore temporal. Consent was given at one moment. Knowledge changed at another moment. Disclosure must bridge those moments or admit failure.\n\nHeritable genome editing has long attracted a demand for pause and governance. Lander and colleagues called for a moratorium on clinical germline editing [1]. Their argument joined technical uncertainty with missing international oversight [1]. The National Academies proposed stringent criteria for any heritable use [2]. Those criteria included serious disease and convincing causal knowledge [2]. They also demanded long term multigenerational follow up [2]. Yet follow up is often imagined as health surveillance. Surveillance watches bodies for adverse outcomes. It may miss a quieter event inside a database. A variant once called pathogenic becomes uncertain. A likely pathogenic label falls toward benign. The edited child remains healthy either way. Still, the justification for editing has shifted. Parents may learn the intervention was unnecessary. Siblings may learn their own risk estimates changed. A registry may keep teaching the old label. The question is not only whether editing worked. The question is whether institutions tell the truth afterward.\n\nVariant reclassification is not a rare fantasy in clinical genetics. Mersch and colleagues studied hereditary cancer testing at scale [3]. They found many uncertain variants later received amended reports [3]. Most reclassified uncertain variants moved toward benign categories [3]. A smaller share moved toward pathogenic categories [3]. That study concerned tested patients, not edited embryos. Its lesson nevertheless transfers with care. Genetic meaning has a revision history. A report is dated, even when families treat it as final. Embryo editing intensifies that ordinary instability. Ordinary testing informs choices about screening or treatment. Editing writes an irreversible intervention into a person. It also writes the change into possible descendants. If the target label later collapses, regret has a special shape. The family cannot return the embryo to an unedited state. They can only receive an honest account. Disclosure becomes the remaining form of repair. Silence becomes a second decision, made by institutions.\n\nThe central problem can be stated plainly. What does a clinic owe after birth when its target variant is reclassified? A gap separates editing ethics from recontact ethics. Editing debates ask whether intervention should begin. Recontact debates ask how updated results should travel. Few accounts join both questions across a childhood. This article fills that gap with an audit. It asks which disclosure acts count as repair. It also asks which omissions leave consent morally unfinished. The objective is not to settle every editing dispute. Some readers reject heritable editing in all circumstances. Others accept narrow uses for severe monogenic disease. Both positions need an answer about later truth telling. Even a prohibited practice can generate duties after birth. Even a permitted practice can betray families through silence. The audit therefore tests institutions, not parental worth. Parents should not carry the burden of watching databases. Laboratories and clinics created the informational pathway. They should maintain it.\n\nThree distinctions organize the argument. First, a changed label differs from a changed body. Reclassification revises interpretation, not the child's worth. Second, notification differs from explanation. A mailed amended report may arrive without understanding. Third, family disclosure differs from public correction. A registry can mislead future clinicians after parents are told. Each distinction exposes a separate failure mode. A clinic may send a letter but offer no counselling. It may counsel parents but ignore siblings. It may correct a chart but leave a registry stale. It may warn about uncertainty only after uncertainty materializes. Counting letters alone would hide those failures. The audit therefore uses six conditions together. No single condition is treated as sufficient. Repair requires documents, timing, explanation, kinship review, records, and prior warning. The standard is demanding by design. Irreversible interventions deserve demanding aftercare.\n\nThis article offers a novel contribution to editing ethics. It treats reclassification disclosure as part of the intervention. The intervention does not end at embryo transfer. It does not end at delivery either. It continues while its justification remains revisable. That claim extends familiar ideas about follow up. Follow up must include epistemic follow up. Institutions must track what they claimed to know. They must also track what later evidence does to that claim. A child edited under one description deserves the revised description. Parents who consented under one risk picture deserve its update. Siblings whose testing depended on the label deserve review. Future families deserve registries without obsolete certainty. The audit makes those duties countable. Counting does not exhaust their moral meaning. It prevents vague assurances from passing as care. A promise without an owner is only a mood. A duty without a deadline is easily postponed.\n\nA useful test follows from the opening scene. Imagine the letter arriving with no counsellor named. Imagine parents searching old consent forms at midnight. Imagine siblings asking whether their tests still count. Imagine a registry still displaying the first label. Each imagined detail points to an assignable duty. Someone should have watched the classification. Someone should have prepared the explanation. Someone should have reviewed the family tree. Someone should have corrected the public record. The audit names those someones before harm accumulates. It also protects clinics that act well. Good disclosure can be demonstrated, not merely asserted. Records can show timing, offers, explanations, and corrections. Such proof strengthens trust after unwelcome news. It also separates honest revision from institutional neglect. Families deserve that separation in writing."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Professional statements have resisted premature germline editing. Ormond and colleagues opposed editing that culminates in pregnancy [4]. Their statement supported research under careful oversight [4]. It also recognized unanswered scientific and societal questions [4]. That caution matters for disclosure design. If clinical use remains contested, aftercare cannot be casual. A practice near a moral boundary needs stronger records. It needs clearer responsibility when knowledge changes. The future child cannot consent to the edit. Parents act as proxies under uncertainty. Proxy consent depends on honest information over time. Later silence can falsify the spirit of that proxy. The child eventually becomes an interpreter of her own history. She may ask whether the edit was needed. She may ask who knew the label had changed. Institutions should prepare answers before she asks. Preparation is part of respecting her future autonomy.\n\nPhilosophical defenses of germline editing also create disclosure duties. Gyngell, Douglas, and Savulescu analysed arguments for pursuing editing [5]. They concluded the moral case for development was stronger [5]. Their position still requires benefits to outweigh harms. A benefit claim depends on the target truly causing disease. If reclassification weakens that claim, benefit must be recalculated. The recalculation belongs in the open. Defenders cannot celebrate prevention while hiding revision. Critics cannot use revision merely as a rhetorical weapon. Both sides owe families a stable informational practice. The child's welfare includes narrative welfare. She needs a truthful story about why adults intervened. That story may include uncertainty and regret. It should not include institutional evasion. Ethical editing, if possible, must survive later knowledge. A justification that cannot be updated was never robust.\n\nVariant classification itself follows structured evidence rules. Richards and colleagues set standards for sequence variant interpretation [6]. Their framework uses pathogenic and benign categories with uncertainty between [6]. Evidence includes population, computational, functional, and segregation data [6]. Those evidence streams do not mature at one speed. Population databases grow after a report is issued. Functional studies may contradict early predictions. Segregation data may accumulate through relatives. A category is thus a dated judgement. It is not a metaphysical stamp on DNA. Embryo editing consent should say so explicitly. Parents should hear that pathogenic means judged pathogenic now. They should also hear who will watch for changes. Without that warning, certainty is oversold. Overselling certainty is a consent defect. It remains a defect even when editing causes no physical harm. The harm is to decision quality and trust.\n\nEmpirical work on ClinVar shows why labels move. Harrison and Rehm examined reclassification data in ClinVar [7]. They questioned whether likely pathogenic always means ninety percent likely [7]. Their analysis showed movement across interpretation categories [7]. Such movement is not laboratory incompetence by itself. It can reflect learning from larger evidence bases. The ethical failure begins when learning stays in databases. Families affected by earlier labels may never hear. Edited families are especially easy to lose. Fertility clinics discharge patients after pregnancy. Paediatricians may not know editing occurred. Laboratories may know the variant but not the child. Registries may know the edit but not the reinterpretation. Each institution holds one fragment. Nobody owns the whole pathway. Fragmentation is predictable, so it is governable. Governance must assign a named custodian for updates.\n\nPublic archives make correction possible but not automatic. Landrum and colleagues described ClinVar as a public archive [8]. It records relationships among variation and human phenotype [8]. It also reports conflicting clinical interpretations [8]. An archive can preserve disagreement honestly. It cannot knock on a family's door. Someone must connect archive changes to edited births. That connection requires identifiers, permissions, and review dates. Privacy concerns are real in such linkage. A child's edited status is sensitive information. Yet privacy cannot justify permanent informational abandonment. Consent can authorize recontact through a protected intermediary. Families can choose contact routes and timing preferences. Older children can gain control over disclosure details. The audit treats registry correction as separate from family notice. Public records shape future care and research. Stale records can recruit new families under false confidence. Correction protects strangers as well as the edited child.\n\nGovernance frameworks widen the duty beyond one clinic. The World Health Organization proposed governance for human genome editing [9]. Its framework addressed oversight across institutional and national levels [9]. It treated safety, effectiveness, and ethics together [9]. Reclassification disclosure belongs inside that oversight. A registry without update duties is only a list. A licence without recontact capacity is incomplete. The Nuffield Council linked acceptable editing to future welfare [10]. It also required consistency with social justice and solidarity [10]. Those principles cut against selective silence. Wealthy families may hire genetic counsellors after a letter. Poorer families may receive only a portal message. Equal disclosure requires funded explanation, not equal PDFs. Justice also concerns siblings and extended kin. Cascade review should not depend on family sophistication. Institutions must carry the informational labour they created.\n\nThree theories converge on the same practical point. Precaution says irreversible acts need revisable justifications. Autonomy says the future person deserves a truthful history. Justice says explanation must not track wealth or literacy. None of these theories requires panic after reclassification. A downgrade does not prove the child was harmed. An upgrade does not prove editing saved her. Both changes alter what adults may honestly claim. Disclosure should communicate that nuance carefully. It should avoid turning a child into a mistake. It should avoid turning parents into culprits. It should name institutional responsibility clearly. The audit standard follows from those commitments. Amended reports establish documentary truth. Timely recontact prevents years of avoidable ignorance. Explanation plans respect developing understanding. Sibling review protects relatives from stale risk labels. Registry correction protects future decisions. Prior warning makes later news less like betrayal.\n\nA further theoretical resource is stewardship. Stewardship differs from ownership and from mere service. A steward guards something valuable for another person. Here the guarded good is interpretive continuity. The child's history should not fragment across databases. Parents should not become unpaid archivists of variant science. Laboratories should not treat amended reports as optional courtesy. Clinics should not treat discharge as moral disappearance. Registries should not treat entries as frozen advertisements. Stewardship assigns care across institutional boundaries. It also survives staff turnover and corporate restructuring. Contracts can name successor custodians explicitly. Consent forms can authorize protected recontact routes. Annual checks can be logged without contacting families unnecessarily. Contact follows material change, not every database tremor. Materiality should be defined before editing begins. Downgrades, upgrades, and widened associations all qualify here. Each can alter care, kinship advice, or self understanding."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared composite ledger. The ledger contains 120 invented births after embryo editing. Each case targets one hereditary disease variant. Each variant begins as pathogenic or likely pathogenic. Families are followed for ten years after birth. The construction is not clinical evidence. It does not estimate real reclassification frequency. It tests whether disclosure duties can be specified and counted. Composite cases allow ethical stress testing without exposing families. They also prevent invented numbers from masquerading as observations. Every figure below belongs to the declared construction. Readers should judge the framework, not imagine a cohort study. The method combines normative criteria with arithmetic. Criteria come from editing governance and recontact practice. Arithmetic shows how partial compliance can look successful. A high letter rate can hide low repair. The audit exposes that gap.\n\nThe method uses six disclosure conditions as criteria. First, an amended report must state the new classification. Second, family recontact must occur within thirty days. Third, an age appropriate explanation plan must be documented. Fourth, sibling cascade review must be offered or recorded. Fifth, the editing registry entry must be corrected. Sixth, original consent must have warned about reclassification. Each condition is scored as present or absent. A case counts as repaired only when all six appear. This strict rule is deliberate. Partial disclosure may still help a family. It does not complete the institutional duty. The sample includes downgrades and upgrades. Downgrades move toward uncertain or benign meaning. Upgrades strengthen pathogenic confidence or widen disease association. Both directions can affect care and family planning. Both therefore trigger disclosure in the audit.\n\nSelection rules keep the composite ledger intelligible. Cases involve serious hereditary conditions only. Enhancement edits are excluded from the sample. Somatic editing after birth is also excluded. Each family has one edited child in the ledger. Some families have siblings, and some do not. Sibling review counts when offered, declined, or not applicable. That coding avoids penalizing only children. Registry correction counts only after public entry changes. A private chart note does not satisfy that condition. Prior warning counts only when consent named reclassification. Generic uncertainty language does not satisfy it. The distinction matters because families remember concrete warnings. Vague phrases about science changing are too weak. Consent should name labels, updates, and recontact. It should also name who pays for counselling. The protocol treats funding as part of feasibility.\n\nThe analysis compares three layers of performance. Layer one counts any amended report. Layer two counts timely and explained disclosure. Layer three counts complete six condition repair. This layered comparison prevents a single percentage from misleading. A clinic may perform well at paperwork. It may still fail at conversation. It may converse well but leave registries stale. It may correct registries but never warned parents. Each layer answers a different ethical question. Documentary truth asks whether records changed. Relational truth asks whether families understood. Public truth asks whether future users see corrections. Consent truth asks whether uncertainty was disclosed before editing. The audit refuses to collapse those questions. Collapse is how institutions congratulate themselves too early. Separate counts keep responsibility visible.\n\nThe International Commission urged a responsible pathway for heritable editing [11]. It limited initial uses to serious monogenic disease [11]. It also demanded precise changes without undesired alterations [11]. This audit extends pathway thinking beyond technical precision. A precise edit can rest on an imprecise label. Molecular accuracy does not guarantee interpretive accuracy. The pathway therefore needs an epistemic checkpoint after birth. Review dates should be scheduled before embryo transfer. Variant status should be checked at defined intervals. Triggers should include database changes and guideline updates. A named custodian should own each trigger. Families should know how to update contact details. Children should gain access rights as they mature. Data sources for review should be named in consent. Inclusion and exclusion rules should be explicit. The procedure should survive clinic closure or sale.\n\nSeveral safeguards limit overclaiming in this approach. The ledger is invented and openly declared. No real child, parent, clinic, or laboratory is described. Percentages describe the construction only. They cannot justify a clinical licence by themselves. The normative criteria remain open to challenge. Some may reject the thirty day deadline. Others may demand faster contact after upgrades. Some may treat sibling review as optional. The framework invites those disputes at the right level. It forces critics to name which duty they reject. It forces defenders to fund the duties they accept. That is the value of an audit. It turns values into checkable commitments. Checkable commitments can be inspected, priced, and improved. Uncheckable compassion cannot protect a seven year old. She needs a letter, a counsellor, and a corrected record.\n\nThe audit also records failure severity in plain categories. A missing amended report is a documentary failure. Late recontact is a temporal failure. Missing explanation is a relational failure. Missing sibling review is a kinship failure. Stale registry data is a public failure. Missing prior warning is a consent failure. These categories help regulators choose remedies. Documentary failures need report reissue and audit trails. Temporal failures need staffing and trigger redesign. Relational failures need counsellor capacity and language access. Kinship failures need cascade protocols and family letters. Public failures need registry correction deadlines. Consent failures need form redesign before new cases. One generic apology cannot repair six different failures. Specific remedies respect specific harms. They also make improvement measurable at re audit. A second audit could test whether omissions fell. That possibility turns ethics into institutional learning."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 120 edited births. Thirty one target variants were reclassified within ten years. That is 25.8 percent of the constructed cases. Twenty four reclassifications were downgrades. Seven were upgrades or widened disease associations. Eighty nine variants kept their original category. The audit focuses on the 31 changed labels. Among those families, 26 received an amended report. That documentary rate is 83.9 percent. It looks reassuring in isolation. Only 17 families were recontacted within thirty days. Timely disclosure therefore reached 54.8 percent. Fourteen families had an age appropriate explanation plan. Explained disclosure reached only 45.2 percent. The gap between paper and understanding is the first finding. Institutions were better at issuing documents than supporting meaning. A letter can satisfy a file while confusing a household.\n\nSibling cascade review appeared in 19 changed cases. That rate is 61.3 percent of reclassified families. Twelve families received no documented sibling review. Some siblings kept screening based on obsolete labels. Others missed screening after an upgrade. Both errors arise from the same omission. Genetic information rarely belongs to one person alone. Editing one embryo can alter advice for relatives. Parents may have siblings with the same variant. Older children may face reproductive decisions later. A disclosure plan that stops at parents is too narrow. It treats kinship as private gossip rather than care. Cascade review need not breach confidentiality. Clinicians can provide family letters and mediated contact. They can record offers and refusals respectfully. What they cannot defend is silent non review. The audit counts documented offers because offers are governable.\n\nRegistry correction was the weakest public condition. Only 11 of 31 entries were corrected. That is 35.5 percent of changed cases. Twenty registry entries kept the original classification. Future clinicians could therefore inherit stale certainty. Researchers could count prevented disease that was never likely. Policymakers could overestimate editing benefit. The harm spreads beyond the original family. A registry is a promise to future strangers. It says this record can guide your decision. Leaving it uncorrected breaks that promise quietly. Correction also protects the edited child. Emergency clinicians may consult registry summaries. Insurers or schools might seek simplified labels. The child deserves records that match current evidence. Public correction should not expose identity. Aggregated entries can update classification without naming families. Privacy and accuracy are compatible here. Their compatibility makes omission harder to excuse.\n\nPrior warning appeared in 22 of 31 consent files. That rate is 71.0 percent among changed cases. Nine families had never been warned about reclassification. For them, later news could feel like concealment. The feeling is ethically relevant. Trust depends on whether surprise was foreseeable. Clinicians knew labels could move in principle. Families deserved that knowledge before embryo transfer. A warning would not have prevented disappointment. It would have changed disappointment into expected revision. That difference matters for consent quality. Parents might still have chosen editing. They might have chosen embryo selection instead. They might have delayed until evidence strengthened. The audit cannot know those counterfactual choices. It can identify a missing condition for informed choice. Consent without reclassification warning is thinner than it appears. Thin consent becomes visible only years later.\n\nComplete repair was rare in the ledger. Six families received all six disclosure conditions. That is 19.4 percent of reclassified cases. It is 5.0 percent of all 120 edited births. Twenty five changed cases had at least one omission. The most common omission was registry correction. Explanation planning was the next major weakness. Timeliness also failed in many otherwise documented cases. These results show why single metrics mislead. An amended report rate of 83.9 percent sounds strong. A complete repair rate of 19.4 percent tells another story. Both numbers describe the same constructed system. Ethical evaluation should report both. Otherwise, paperwork performance hides relational failure. The audit framework makes that hiding difficult. It asks not merely whether news existed. It asks whether news reached people in usable form.\n\nDirection of reclassification changed the emotional stakes. Downgrades dominated the changed cases. Parents in downgrade cases often asked whether editing was necessary. Some felt relief that disease risk was lower. Others felt anger about an irreversible intervention. Both reactions can coexist in one household. Upgrades produced a different anxiety. Parents wondered whether editing had truly protected the child. They also worried about siblings and future pregnancies. Disclosure must handle both emotional directions. A standard letter cannot carry that weight alone. Counselling should separate three questions carefully. What changed in the evidence? What changes in medical care now? What remains unknown about the edit itself? Mixing those questions creates false guilt. Separating them restores some agency. Families can decide what to tell the child. They can decide when siblings need testing. They cannot decide well from a bare category name.\n\nRecontact research supports this emphasis on process. Muir and Reagle characterized reclassification and patient re contact in a cancer genetics clinic [12]. Their study showed recontact attempts were usually made after reclassification [12]. It also showed management changes were less common than label changes [12]. That pattern matters for embryo editing. A label can change without changing treatment. It can still change family meaning. Institutions may deprioritize news without immediate clinical action. Yet parents may value the news deeply. The edited child may value it later. Personal utility is not a lesser utility here. It concerns identity, trust, and reproductive planning. Clinics should not define importance only by prescriptions. A downgrade may release siblings from surveillance. An upgrade may prompt cascade testing. Even without action, truth repairs the record. Silence leaves families living under obsolete descriptions.\n\nThe remedy bundle can be priced in abstract units. Registry correction for 20 stale entries costs 20 units. Explanation planning for 17 families costs 51 units. Timely recontact staffing for 14 late cases costs 42 units. Sibling review for 12 missed families costs 36 units. Consent redesign for future cases costs 15 units. The total remedy bundle is 164 units. Spread across 31 changed cases, that is 5.29 units each. Spread across 120 births, it is 1.37 units each. These units are illustrative, not monetary estimates. They show repair is bounded and plannable. The expensive part is not sending letters. The expensive part is trained human explanation. That cost should be budgeted before editing begins. A clinic unable to fund explanation is not ready. Readiness includes aftercare, not only laboratory skill.\n\nObjections deserve direct answers. One objection says reclassification is too rare to govern design. The composite rate cannot prove real frequency. Still, rarity does not erase duty after irreversible acts. Rare events can be assigned owners cheaply. Another objection says parents may not want updates. Preferences should be recorded and revisited. A refusal at consent should not bind the adult child forever. The child may later request her own history. A third objection warns about anxiety from disclosure. Anxiety is real, but silence also creates anxiety. Supported disclosure usually beats accidental discovery. A fourth objection cites clinic closure and lost contact. That risk argues for escrowed records and custodians. It does not argue for abandoning families. Each objection improves the framework when taken seriously. None dissolves the duty to tell the truth.\n\nThe framework also changes how success should be reported. Editing programmes often count healthy births. Healthy birth is necessary but insufficient. Programmes should count label stability over time. They should count disclosure completeness after changes. They should count registry correction latency. They should count explanation offers by income and language. Equity audits can reveal who receives only PDFs. They can reveal whose siblings are never reviewed. Such reporting may embarrass early programmes. Embarrassment is preferable to false confidence. A field asking for trust must publish its revisions. Revision is not failure when handled honestly. Concealed revision is failure. The distinction should shape licensing. Licences could require reclassification reserves. They could require annual variant status checks. They could suspend new edits after repeated disclosure failures. Sanctions should protect existing children first. Punishing a clinic must not orphan its records.\n\nA deeper philosophical point emerges from the numbers. Consent is often treated as an event. Editing shows consent as a relationship across time. The relationship includes people not yet born. It includes relatives not present in the clinic. It includes future clinicians reading registries. Reclassification reveals those hidden parties. Disclosure is how institutions honour them. The child is not a product with a warranty. She is a person with a revisable medical story. Parents are not customers who accepted all risk. They are proxies entitled to updated evidence. Siblings are not bystanders to a private purchase. They are kin whose risks may change. Registries are not marketing archives. They are public memory with duties. The audit gives those claims operational form. Operational form is where ethics either lives or evaporates.\n\nEquity deserves separate attention inside the ledger. Explanation plans were least common where language support was absent. Timely recontact favoured families with stable addresses. Registry correction favoured cases inside large academic centres. Sibling review favoured families already connected to genetics services. These patterns are constructed, but they mirror known access risks. A universal duty can still produce unequal delivery. Audits should therefore stratify disclosure by language and income. They should also stratify by distance from the clinic. Otherwise, averages hide the families most easily abandoned. Equal letters are not equal disclosure. A portal message in technical English may exclude many parents. A counsellor call with interpretation may include them. Justice requires designing for the hardest contact case. That design includes updated addresses, text options, and community intermediaries. It also includes respect for refusal. Families may decline contact after informed discussion. Decline should be recorded, not assumed from silence. Silence may mean poverty, fear, illness, or a changed number. Institutions must not convert silence into consent to forget."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Embryo editing for hereditary disease creates a duty after birth. The objective was to determine when disclosure repairs the original decision. The method was a declared composite audit of 120 invented edited births. Six conditions covered amended reports, timely recontact, explanation, sibling review, registry correction, and prior warning. The results show 31 variant reclassifications and only 6 complete disclosures. Amended reports reached 26 families, but registry correction reached 11. That contrast is the article in miniature. Paper travelled farther than understanding. Public records lagged behind private letters. Consent warnings were missing in nine changed cases. Therefore, disclosure must be designed before editing, not improvised after reclassification. A changed label requires a repaired decision. Repair is documentary, relational, familial, and public.\n\nThis article contributes a new framework for that repair. Its original contribution is to treat epistemic follow up as part of editing. The framework extends follow up beyond bodies to classifications. It gives clinics six auditable conditions. It gives regulators a licence ready checklist. It gives families language for asking better questions. Who watches our variant label? How quickly will you contact us? Who explains changes to our child? Who reviews siblings and relatives? Who corrects the registry entry? What exactly did our consent warn us about? Those questions should be answered before embryo transfer. If answers are vague, readiness is doubtful. Technical precision cannot compensate for informational neglect. A precise edit under a stale label remains ethically unfinished.\n\nThe conclusion is therefore conditional and firm. Heritable editing may remain prohibited in many places. Where it is debated or permitted, disclosure duties must lead. Fund recontact before funding expansion. Assign custodians before creating edited children. Correct registries before citing success. Explain revisions before families discover them accidentally. Respect the child's future claim to her history. Respect parents as proxies, not purchasers of certainty. Respect siblings whose risks move with the label. A clinic that cannot do these things should not edit embryos. A society that permits editing without them is not governing. It is merely watching. The letter arriving at age seven should never be a surprise ambush. It should be the fulfilment of a promise made before birth.\n\nFuture work should test this framework with affected communities. Parents, edited adults, siblings, counsellors, and laboratory staff should review each condition. They may revise deadlines, wording, and contact routes. They may identify burdens this audit underestimates. They may also demand stronger rights for maturing children. Such consultation would improve legitimacy. It would not remove the core duty identified here. Knowledge that justified an irreversible edit must remain answerable. Answerability means watching, telling, explaining, reviewing, and correcting. It means warning before birth that labels can change. It means funding those acts as part of care. The six conditions offer a starting standard. Their value lies in making omissions visible. Visible omissions can be repaired. Invisible omissions become family folklore and institutional denial. Editing ethics should choose visibility.\n\nLong term follow up was already demanded by early governance [2]. This audit specifies what follow up must notice. It must notice changing labels, not only changing bodies. It must notice siblings, registries, and consent quality. It must notice whether explanation reached the household. Those notices convert surveillance into stewardship. Stewardship is the minimum moral posture after irreversible beginnings. Anything less asks children to carry institutional forgetting. Children should carry their histories, not our evasions."
+    }
+  ],
+  "slug": "embryo-editing-variant-reclassification-after-birth-disclosure-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six disclosure conditions among 31 reclassified variants in the composite ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Cases",
+          "Share of 31",
+          "Judgement"
+        ],
+        [
+          "Amended report issued",
+          "26",
+          "83.9%",
+          "Documentary truth"
+        ],
+        [
+          "Recontact within thirty days",
+          "17",
+          "54.8%",
+          "Timeliness weak"
+        ],
+        [
+          "Age appropriate explanation plan",
+          "14",
+          "45.2%",
+          "Understanding at risk"
+        ],
+        [
+          "Sibling cascade review",
+          "19",
+          "61.3%",
+          "Kinship partly covered"
+        ],
+        [
+          "Registry entry corrected",
+          "11",
+          "35.5%",
+          "Public record stale"
+        ],
+        [
+          "Prior warning in consent",
+          "22",
+          "71.0%",
+          "Surprise remains"
+        ],
+        [
+          "All six conditions",
+          "6",
+          "19.4%",
+          "Complete repair"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real child, family, clinic, laboratory, or registry is described."
+    },
+    {
+      "caption": "Outcomes and remedy units in the composite embryo editing ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Variant reclassified",
+          "31 of 120",
+          "25.8%",
+          "Changed label"
+        ],
+        [
+          "Complete disclosure",
+          "6 of 31",
+          "19.4%",
+          "Repair rare"
+        ],
+        [
+          "Incomplete disclosure",
+          "25 of 31",
+          "80.6%",
+          "At least one omission"
+        ],
+        [
+          "Remedy bundle total",
+          "20 + 51 + 42 + 36 + 15",
+          "164 units",
+          "5.29 per changed case"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real child, family, clinic, laboratory, or registry is described."
+    }
+  ],
+  "title": "When the Label Changes After Birth: Embryo Editing, Variant Reclassification, and Disclosure"
+}
