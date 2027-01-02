@@ -1,0 +1,283 @@
+{
+  "abstract": "A facial-recognition camera at a school gate does not see only the enrolled students it was bought to identify. It also captures the grandmother collecting a child, the delivery rider waiting at the fence, the neighbour walking a dog along the pavement, and the younger sibling who is not yet a pupil. The objective of this article is to specify when that bystander capture can be justified and when a notice on the wall is being asked to do moral work it cannot do. The method is a theoretical audit of a declared composite register of ninety-six invented gate-crossing episodes, scored against seven conditions: notice before entering the capture field, a minimised field of view, prompt erasure of non-matching probes, no secondary use, an alternative route of equal dignity, a usable erasure request that does not require enrolment, and independent oversight of logs and errors. The result is that only six of the ninety-six episodes meet all seven conditions, although the composite school describes its gate as compliant in eighty-one cases. This article makes an original contribution by treating the bystander, rather than the enrolled student, as the test of justification, and it offers a new framework that separates being warned from having a real choice. The conclusion is that notice without avoidance, erasure, and review is information about a capture, not permission for it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the school, gate, bystanders, register and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Fully justified share: 6 / 96 = 0.0625",
+    "Assertion-to-warrant gap: 81 - 6 = 75 episodes",
+    "Missing conditions total: 65 + 72 + 78 + 56 + 69 + 81 + 75 = 496 units",
+    "Missing conditions per episode: 496 / 96 = 5.1667",
+    "Outcome check: 6 + 10 + 35 + 45 = 96 episodes",
+    "Compliance assertion share: 81 / 96 = 0.8438"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "facial recognition in schools",
+    "bystander capture",
+    "notice and consent",
+    "right to obscurity",
+    "biometric erasure",
+    "school surveillance ethics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:47:21Z",
+  "references": [
+    {
+      "authors": "Andrejevic, M., and Selwyn, N.",
+      "database": "crossref",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://doi.org/10.1080/17439884.2020.1686014",
+      "title": "Facial recognition technology in schools: critical questions and concerns",
+      "url": "https://doi.org/10.1080/17439884.2020.1686014",
+      "year": 2020
+    },
+    {
+      "authors": "Mobilio, G.",
+      "database": "crossref",
+      "source": "Digital Governance",
+      "source_site": "https://doi.org/10.1007/978-94-6265-639-0_3",
+      "title": "When the Kids Aren't Alright: The Use of Facial Recognition Technologies at School",
+      "url": "https://doi.org/10.1007/978-94-6265-639-0_3",
+      "year": 2024
+    },
+    {
+      "authors": "Taylor, E.",
+      "database": "crossref",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://doi.org/10.1057/9781137308863",
+      "title": "Surveillance Schools: Security, Discipline and Control in Contemporary Education",
+      "url": "https://doi.org/10.1057/9781137308863",
+      "year": 2013
+    },
+    {
+      "authors": "Kaplan, S.",
+      "database": "crossref",
+      "source": "Everyday life in the culture of surveillance",
+      "source_site": "https://doi.org/10.48335/9789188855732-2",
+      "title": "To be a face in the crowd: Surveillance, facial recognition, and a right to obscurity",
+      "url": "https://doi.org/10.48335/9789188855732-2",
+      "year": 2023
+    },
+    {
+      "authors": "Pin, A.",
+      "database": "crossref",
+      "source": "Artificial Intelligence and Human Rights",
+      "source_site": "https://doi.org/10.1093/law/9780192882486.003.0012",
+      "title": "Artificial Intelligence, the Public Space, and the Right to Be Ignored",
+      "url": "https://doi.org/10.1093/law/9780192882486.003.0012",
+      "year": 2023
+    },
+    {
+      "authors": "Moraes, T. G., Almeida, E. C., and Pereira, J. R. L. de",
+      "database": "crossref",
+      "source": "AI and Ethics",
+      "source_site": "https://doi.org/10.1007/s43681-020-00014-3",
+      "title": "Smile, you are being identified! Risks and measures for the use of facial recognition in (semi-)public spaces",
+      "url": "https://doi.org/10.1007/s43681-020-00014-3",
+      "year": 2021
+    },
+    {
+      "authors": "Hope, A.",
+      "database": "crossref",
+      "source": "British Educational Research Journal",
+      "source_site": "https://doi.org/10.1080/01411920902834233",
+      "title": "CCTV, school surveillance and social control",
+      "url": "https://doi.org/10.1080/01411920902834233",
+      "year": 2009
+    },
+    {
+      "authors": "Mobilio, G.",
+      "database": "crossref",
+      "source": "Internet Policy Review",
+      "source_site": "https://doi.org/10.14763/2023.1.1699",
+      "title": "Your face is not new to me – Regulating the surveillance power of facial recognition technologies",
+      "url": "https://doi.org/10.14763/2023.1.1699",
+      "year": 2023
+    },
+    {
+      "authors": "Wang, X., Wu, Y. C., Zhou, M., and Fu, H.",
+      "database": "crossref",
+      "source": "Frontiers in Big Data",
+      "source_site": "https://doi.org/10.3389/fdata.2024.1337465",
+      "title": "Beyond surveillance: privacy, ethics, and regulations in face recognition technology",
+      "url": "https://doi.org/10.3389/fdata.2024.1337465",
+      "year": 2024
+    },
+    {
+      "authors": "Catanzariti, B.",
+      "database": "crossref",
+      "source": "Data Justice and the Right to the City",
+      "source_site": "https://doi.org/10.1515/9781474492973-022",
+      "title": "Facial recognition and the right to appear: Infrastructural challenges in anti-surveillance resistance",
+      "url": "https://doi.org/10.1515/9781474492973-022",
+      "year": 2022
+    },
+    {
+      "authors": "Lupton, D., and Williamson, B.",
+      "database": "crossref",
+      "source": "New Media & Society",
+      "source_site": "https://doi.org/10.1177/1461444816686328",
+      "title": "The datafied child: The dataveillance of children and implications for their rights",
+      "url": "https://doi.org/10.1177/1461444816686328",
+      "year": 2017
+    },
+    {
+      "authors": "Buolamwini, J., and Gebru, T.",
+      "database": "semantic scholar",
+      "source": "Proceedings of Machine Learning Research",
+      "source_site": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine a camera mounted above a school gate at half past seven in the morning. The scene is invented for this article. No real school, student, parent, neighbour, vendor, or municipality is described, and every number that follows belongs to a declared composite teaching construction. In the scene, an enrolled student walks through the marked lane, the system compares the face with a stored template, and the gate opens. That is the transaction the purchase order described. But the camera's field is wider than the lane. A grandmother steps into the frame to hand over a forgotten lunchbox. A delivery rider pauses at the fence with a parcel for the office. A neighbour crosses the pavement with a dog, on a route used for years before the camera arrived. A younger sibling, too young to be enrolled, holds an older child's hand. Each of these people is detected, measured, and compared against a gallery they never joined. None of them was asked. Most of them do not know that a comparison happened at all.\n\nThis article is about those people. Debates about facial recognition in schools usually begin with the enrolled student: whether attendance, security, or convenience can justify biometric processing of children who must attend school [1][2]. That question matters, and the literature has shown how compulsory schooling weakens any appeal to consent, how mission creep expands the purposes of a system bought for one task, and how errors and classifications can fall unevenly on students who least fit administrative categories [1][3]. Yet the bystander exposes a sharper version of the same problem. The enrolled student at least appears in a policy, a consent form, an enrolment record, and a complaints procedure. The bystander appears nowhere. There is no form because there is no relationship. There is no opt-out because there was never an opt-in. There is often no record that the person can request, because the system's own vocabulary calls the capture a non-match and treats it as a nonevent. The philosophical question is therefore precise: what, if anything, justifies processing the face of a person who has no institutional relationship with the school, who gains no benefit from the system, and who may have no practical way to avoid it?\n\nA common answer is notice. A sign is fixed to the fence stating that facial recognition is in operation, and the sign is then treated as if it settled the moral account: people were warned, they chose to pass, and their passing is read as acceptance. This article argues that the inference from warning to permission fails in three distinct ways. First, a warning delivered inside the capture field, or legible only after the face has already been measured, does not precede the act it is supposed to authorise. Second, a warning without an alternative route of equal dignity does not offer a choice; it announces a cost for using a pavement, a gate, or a public service that the person may have a right to use. Third, a warning says nothing about what happens after capture: how long a non-matching probe is kept, whether a vendor copy exists, whether the image can be searched later against another list, and whether the person can obtain erasure without first enrolling in the very system they object to. Notice is therefore one condition among several, not a solvent that dissolves the others.\n\nThe distinction matters because facial recognition is not ordinary observation. A human guard who glances at a grandmother's face forgets it, cannot search it against ten thousand stored faces, and cannot retain a mathematical template for later comparison. Scholarship on obscurity makes this point in general form: being visible in public is not the same as being identifiable, searchable, and aggregable, and the loss of practical obscurity changes what people can do without inhibition or explanation [4][5]. Work on semi-public spaces likewise stresses that the processing chain, from detection through template creation to storage and sharing, creates risks that a sign at the entrance does not by itself govern [6]. When the setting is a school, those risks meet an institution that already exercises unusual power over a captive population and over the families who must approach it [7][3]. The bystander at the gate stands at the edge of that power, close enough to be processed, too peripheral to be represented in its governance.\n\nTo make the argument testable rather than rhetorical, the article constructs a composite register of ninety-six invented gate-crossing episodes involving bystanders and scores each episode against seven warrant conditions. The conditions are deliberately demanding but not utopian. They do not require the school to abandon its gate, to obtain signed consent from every passer-by, or to prove that no risk could ever arise. They require that notice come before capture, that the field of view be minimised to the task, that non-matching probes be erased promptly including vendor copies, that secondary uses be excluded, that an alternative route exist without stigma or serious delay, that erasure be requestable without enrolment or disproportionate identification, and that logs and errors be open to independent oversight. The result is stark: only six of ninety-six episodes, or 6.3 percent, meet all seven conditions, while the composite school asserts compliance in eighty-one cases, or 84.4 percent. The gap of seventy-five episodes between assertion and warrant is the article's central finding, and it mirrors a pattern reported in wider audits of facial recognition, where deployments are described as lawful and proportionate before the evidence for those descriptions has been assembled [8][9].\n\nThe contribution of the article is twofold. It extends school-surveillance ethics beyond the enrolled student to the person the institution does not count. It also provides a new framework for distinguishing three states that policy language often merges: a capture that is merely explained by the camera's field of view, a capture that is announced by a sign, and a capture that is actually justified by necessity, minimisation, erasure, choice, and review. The framework is intended to be usable by a school board, a data-protection officer, or a parent association without specialist equipment: each condition can be checked by walking the route, reading the sign from the point where capture begins, asking where a non-match goes, and attempting the erasure request as a stranger would. If those ordinary tests cannot be passed, the article concludes, the honest description is not that bystanders consented by passing. It is that the school has built a system whose costs fall on people it never had to persuade."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background rests on four bodies of work: critical studies of facial recognition in schools, the philosophy and law of obscurity and anonymity in public space, research on children and datafication, and audit research on accuracy and governance. Each body supplies a premise that the bystander case then combines.\n\nFirst, school-based facial recognition has been criticised not only for what it measures but for what it teaches. Andrejevic and Selwyn argue that introducing facial recognition into compulsory schooling risks altering the nature of schools along divisive, authoritarian, and oppressive lines, because systems bought for security or registration tend to expand into monitoring, classification, and the management of outliers [1]. Taylor's study of surveillance schools similarly describes routine practices that identify, verify, categorise, and track pupils, and asks what such fortification does to trust, privacy, and the expectation of being believed [3]. Hope's earlier analysis of CCTV in schools distinguishes access control at the boundary from conduct control and evidence gathering inside it, a distinction that is directly relevant at a gate, where a boundary technology can quietly become a record of everyone who approaches the boundary [7]. Mobilio's legal analysis of facial recognition at school adds that minors require specific protection, that proportionality must be shown rather than asserted, and that the best interests of the child cannot be reduced to administrative convenience [2]. Taken together, these works establish that a school gate is not a neutral doorway. It is a point where institutional power, compulsory attendance, and family dependence converge, so the justification burden for biometric processing there is higher, not lower, than at an ordinary commercial entrance [1][2][3].\n\nSecond, the philosophy of public privacy rejects the idea that a face shown in public is a face surrendered for any use. Kaplan argues that facial recognition changes video surveillance in kind, because data are no longer anonymous and can be aggregated into profiles, and he defends a conditional right to obscurity in public [4]. Pin's account of artificial intelligence, public space, and the right to be ignored makes a related claim: automated recognition shifts the boundary between public and private, and anonymity in public space deserves protection precisely because people must use streets, pavements, and entrances to live their lives [5]. Catanzariti's discussion of facial recognition and the right to appear adds that visibility is unevenly distributed; classification choices and dataset norms affect who can appear in public without friction and who is repeatedly stopped, questioned, or misread [10]. Moraes and colleagues, writing on facial recognition in semi-public spaces in a Brazilian context, emphasise the processing chain and the need for safeguards against inaccuracy, normalisation of surveillance, and opacity [6]. For the bystander, these arguments converge on a single point: walking past a school is an exercise of ordinary freedom, not an application to be identified. A system that converts that walk into a biometric comparison must justify the conversion; the walker does not have to justify the walk [4][5].\n\nThird, research on children and datafication explains why the school setting intensifies the problem even for adults at its edge. Lupton and Williamson describe the datafied child as the object of proliferating monitoring practices that record details of children's lives, often before children can understand or contest them, with implications for rights that existing safeguards have not caught up with [11]. The bystander population at a school gate is not randomly drawn from the public. It includes parents and grandparents whose presence is required by care, younger siblings who will soon be pupils, neighbours whose homes face the gate, and workers whose jobs bring them to the fence. Many are therefore connected to children in ways that make avoidance costly: a parent who refuses the gate may be refusing to collect a child, attend a meeting, or deliver medicine. Consent language fits such relationships badly, because refusal carries a penalty that the institution controls [2][11]. This is one reason Mobilio's broader work on regulating the surveillance power of facial recognition insists that legality, necessity, and proportionality be demonstrated for the specific deployment, rather than borrowed from a generic claim that security is good [8]. A benefit to enrolled students, even a real one, does not automatically transfer as a justification for processing everyone else in the frame.\n\nFourth, audit research shows why governance claims must be checked against logs, thresholds, and error patterns rather than brochures. Buolamwini and Gebru's audit of commercial gender-classification systems found sharply unequal error rates across intersectional groups, with darker-skinned women misclassified at rates up to 34.7 percent while lighter-skinned men faced a maximum error rate of 0.8 percent in the systems studied [12]. That study concerned gender classification rather than school-gate identification, and this article does not treat its figures as estimates for any gate. Its relevance is methodological and moral: facial-analysis systems can perform very differently for different faces, so a claim that a system merely checks everyone equally is an empirical claim requiring disaggregated evidence [12]. Wang and colleagues' review of privacy, ethics, and regulation in face recognition likewise concludes that legal frameworks often fall short of human-rights standards and that governance must place rights and ethics at the centre rather than treating them as after-the-fact compliance [9]. For bystanders, the audit question is acute because a false candidate match can convert a passer-by into a person of interest, while a true non-match can still leave a retained probe image available for later searching. Both outcomes are invisible to the person concerned unless notice, access, erasure, and oversight are designed for strangers and not only for account holders [6][9].\n\nThese four strands yield the article's working definition. Bystander capture is the biometric processing of a person who is not enrolled in, employed by, or formally visiting the school under a recorded arrangement, where processing includes detection, template creation, comparison against a gallery, and any retention of image, template, or log. Capture is justified only when the school can show, for that class of person, that the processing was necessary for a specified aim. It must also show that the field and duration were minimised, that non-matches were erased promptly, that no secondary use followed, that avoidance was genuinely possible without penalty, that rights could be exercised without enrolment, and that an independent party could verify these claims. The definition deliberately separates three questions that are often collapsed. Was the person warned? Could the person choose otherwise? Can the person undo or contest what happened? A sign answers only the first question. The remaining sections test how often, in the composite register, all three questions can be answered yes."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite register. The register contains ninety-six invented gate-crossing episodes. An episode is one bystander's passage through, or pause within, the capture field of a school facial-recognition gate during arrival, departure, or a daytime delivery. The episodes were constructed to vary the features that the theoretical background identifies as morally salient. These included whether notice was visible before the capture field began, whether the camera field was masked to the enrolled lane or spilled onto the pavement. They also varied how long a non-matching probe was retained, whether vendor or cloud copies existed, whether the probe could be searched later, whether an alternative route existed, how an erasure request could be made, and whether logs were independently reviewed. No episode describes a real person or school, and the counts are illustrative devices for testing the framework, not measurements of any actual deployment. This declared-invention design follows the article's purpose, which is to specify warrant conditions and show how an assertion of compliance can outrun them, rather than to estimate prevalence in a named district [8][9].\n\nEach episode was scored against seven conditions. The first condition, prior notice, requires a sign or equivalent warning that is legible before the person enters the capture field, states that facial recognition rather than ordinary CCTV is in use, and identifies the responsible institution in plain language. A sign inside the field, a generic camera pictogram, or text readable only at the gate itself fails this condition, because warning after measurement cannot authorise measurement [6][5]. The second condition, minimised field, requires that the capture zone be limited to the enrolled lane by positioning, masking, or triggering, so that the public pavement and waiting areas are not routinely processed. This condition operationalises necessity: if the aim is to admit enrolled students, processing neighbours on the pavement is surplus collection [2][8]. The third condition, prompt erasure of non-matches, requires that a probe which does not match the gallery be deleted within a short, stated period, including copies held by a vendor, in backups, and in diagnostic logs. Retention for unspecified improvement, training, or troubleshooting fails, because a non-match is precisely the record of a person the system had no reason to keep [6][9].\n\nThe fourth condition, no secondary use, requires that bystander probes and logs not be searched against watchlists, shared for unrelated investigations, used to train or tune models, or combined with other records to build a history of approaches to the school. This condition addresses mission creep, the expansion from gate admission to general monitoring that the school-surveillance literature repeatedly warns against [1][3]. The fifth condition, alternative route of equal dignity, requires a way to collect a child, make a delivery, or pass the school without biometric processing that is not substantially longer, unsafe, stigmatising, or dependent on explaining oneself to staff each time. A route that requires a parent to wait apart under observation, or a neighbour to cross a busy road, is an alternative in geometry only [4][10]. The sixth condition, usable erasure without enrolment, requires that a bystander can ask what was captured and obtain deletion through a channel that does not demand creating an account, enrolling a face for comparison, or surrendering more identification than the capture itself took. This condition tests whether rights exist for strangers or only for users [5][9]. The seventh condition, independent oversight, requires that capture counts, retention settings, false-candidate events, erasure requests, and vendor access be logged and reviewable by a party other than the vendor and the gate operator, with error patterns examined for unequal effects. This condition reflects the audit lesson that equal treatment cannot be assumed from a uniform procedure [12].\n\nScoring was binary for each condition, because the article's question is whether a warrant is present, not whether an institution meant well. An episode meeting all seven conditions counts as fully justified. Episodes meeting five or six conditions count as defensible in explanation but incomplete in remedy, because at least one of choice, erasure, or oversight is missing. Episodes meeting two to four conditions count as administratively explained but not justified: the school can say why the camera was on, but not why this person's face had to be processed and kept. Episodes meeting at most one condition count as unsupported capture. Separately, the register records whether the composite school described the gate as compliant for that episode, allowing an assertion-to-warrant gap to be calculated. The analysis then examines which conditions fail most often, what each failure shows, and what repair would change the classification. Limitations are explicit: the register is invented, the conditions are normative rather than legal advice for any jurisdiction, and a real audit would require technical inspection of camera fields, retention settings, vendor contracts, and logs, together with interviews with the families and neighbours who actually use the gate [1][7]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite register contains ninety-six episodes, and the first result is the distance between compliance as asserted and justification as warranted. The school describes the gate as compliant in eighty-one episodes, which is 84.4 percent of the register. Only six episodes, or 6.3 percent, meet all seven conditions. The assertion-to-warrant gap is therefore seventy-five episodes. That gap does not show that eighty-one captures were malicious. It shows something more ordinary and more instructive: the institution's description of itself is answering a different question from the one the bystander would ask. The school asks whether a sign was posted and whether the system was procured for security. The bystander asks whether she was warned before capture, whether she could have avoided it without penalty, whether her non-matching probe still exists, and whether anyone independent has checked. A governance regime that cannot hear the second set of questions will keep producing the first answer with confidence [8][9].\n\nThe condition-by-condition counts locate the failure. Prior notice is met in thirty-one episodes, or 32.3 percent. In the remaining sixty-five, the sign is inside the capture field, uses a generic camera symbol without naming facial recognition, or becomes legible only at the gate where the comparison has already occurred. This is the most visible failure and the easiest to repair, yet it also reveals the limits of notice as a moral device. Even in the thirty-one episodes where notice genuinely precedes capture, justification does not follow automatically, because warning is information, not choice [4][5]. A neighbour who reads a perfect sign still faces the same pavement, the same school run, and the same absence of an alternative route. Treating that neighbour's continued walk as consent would convert a right to use public space into a duty to detour around any institution that posts a warning. Pin's defence of anonymity and the right to be ignored in public space is aimed at exactly this conversion [5]. Notice is necessary for honesty. It is not sufficient for permission.\n\nThe minimised-field condition is met in only twenty-four episodes, or 25.0 percent. In seventy-two episodes, the camera field spills beyond the enrolled lane onto the pavement, the waiting area, or the road crossing. This failure is technically mundane and morally central. If the stated aim is to admit enrolled students, then routine processing of the pavement is not a side effect to be apologised for; it is collection beyond the aim, repeated every school day. Mobilio's proportionality analysis for facial recognition at school requires the least intrusive means for the specified purpose, and a wide field chosen for installation convenience fails that test even if every later safeguard is perfect [2][8]. Field minimisation also has a distributive dimension. The people most often caught by spill are those who must wait: grandparents without cars, parents with pushchairs, younger siblings, and neighbours whose front doors face the gate. A design choice about lens angle thus becomes a decision about whose faces subsidise the school's convenience [10][3].\n\nPrompt erasure of non-matches is met in eighteen episodes, or 18.8 percent, the second-lowest count in the register. In seventy-eight episodes, a non-matching probe is retained for days or weeks, copied to a vendor environment, preserved in backups, or kept for unspecified system improvement. This is where the vocabulary of non-match does its quiet work. To the system, a non-match is a negative result. To the person, it is a retained biometric record created without relationship, benefit, or choice. Moraes and colleagues stress that the processing chain must be governed end to end, because risk accumulates at storage, sharing, and reuse, not only at the moment of capture [6]. Wang and colleagues similarly argue that regulation fails when it governs collection in the abstract while leaving retention and secondary access under-specified [9]. A school that cannot state, in one sentence, when a stranger's probe and every copy of it cease to exist has not finished designing the system. It has finished purchasing it.\n\nThe no-secondary-use condition performs best, met in forty episodes, or 41.7 percent, yet it still fails in fifty-six. In those episodes, probes or logs can be searched later, shared for unrelated purposes, or used to tune the model. Secondary use is the point at which gate admission becomes general surveillance of approach. Hope's distinction between access control, conduct control, and evidence gathering shows how a boundary system can slide into investigating behaviour and assembling records [7]. Andrejevic and Selwyn warn that school facial recognition is especially prone to this slide because data collected for one administrative purpose become attractive for others once they exist [1]. For the bystander, secondary use breaks the only story that could have justified capture in the first place. Even if processing a grandmother's face were necessary to open a gate for her grandchild, searching that face next month against a different list is a new act requiring a new justification, and it is an act she will never be told about [1][6].\n\nAn alternative route of equal dignity exists in twenty-seven episodes, or 28.1 percent. In sixty-nine, avoidance means a long detour, an unsafe crossing, waiting apart under observation, or explaining oneself to staff on every occasion. This condition is where the philosophy of obscurity becomes concrete. Kaplan's conditional right to obscurity and Catanzariti's right to appear both protect the ability to be present in public without being singled out, classified, or made to account for oneself [4][10]. A stigmatising alternative does not preserve that ability; it prices it. Parents who must choose between biometric processing and being marked as difficult at their child's school are not choosing freely, and neighbours who must cross a busy road to avoid a school camera are paying for the school's design with their safety. The register therefore treats a merely geometric alternative as a failure. Equal dignity means comparable time, comparable safety, and no requirement to perform suspicion in order to decline [4][10].\n\nUsable erasure without enrolment is the weakest condition, met in fifteen episodes, or 15.6 percent. In eighty-one episodes, the bystander who asks for deletion must create an account, submit identification, enrol a reference face so the system can find the probe, or navigate a vendor portal designed for customers. This is the enrolment paradox: to undo a capture that happened because the person was a stranger, the person must stop being a stranger on the system's terms. The paradox shows why rights designed for users fail at the boundary of an institution. Lupton and Williamson note that safeguards for datafied children lag behind the practices that produce the data; at the gate, the same lag affects the adults and siblings around the child [11]. A usable erasure route would accept a date, time, and description, search under supervision, delete image, template, and logs, and confirm deletion without retaining the request as a new biometric record. Anything more demanding converts a right into a second capture [5][9].\n\nIndependent oversight is met in twenty-one episodes, or 21.9 percent. In seventy-five, logs are held by the vendor or the gate operator, retention settings are not reviewed, false-candidate events are not examined for pattern, and erasure requests are counted by the same office that would be embarrassed by them. Oversight matters because every other condition is a claim about a system the bystander cannot inspect. Buolamwini and Gebru's audit demonstrates that facial-analysis performance can differ sharply across groups, so an unexamined claim of equal treatment is not evidence [12]. Taylor and Hope likewise show that school surveillance expands under institutional descriptions of safety that are rarely tested against the experience of those watched [7][3]. Independent oversight need not be elaborate. It requires that someone without an interest in the purchase can see capture counts, field maps, retention settings, vendor access, false-candidate outcomes, and erasure performance, and can publish whether the seven conditions hold. Without that, compliance is a self-description [9][12].\n\nThe outcome classification summarises the register. Six episodes are fully justified. Ten meet five or six conditions and are defensible in explanation but incomplete in remedy. Thirty-five meet two to four conditions and are administratively explained but not justified. Forty-five meet at most one condition and count as unsupported capture. The missing-conditions total is 496 units across ninety-six episodes, an average of 5.17 missing conditions per episode. That average should be read carefully. It does not mean every gate is five-sevenths unjust. It means that, in a register constructed to vary the relevant features, the typical episode fails most of the tests that would convert capture into justified processing. The pattern of failure is also instructive: the weakest conditions are erasure, prompt deletion, oversight, and field minimisation, which are precisely the conditions invisible from the pavement. A parent can see a sign. A parent cannot see a backup, a vendor copy, a retention setting, or a log review that never happens. Governance that concentrates on the visible sign while neglecting the invisible chain will therefore look best exactly where it matters least [6][9].\n\nThree objections deserve direct answers. The first is security: a school must keep unauthorised adults away from children, and facial recognition at the gate serves that aim. The article does not dispute the aim. It disputes the inference from a legitimate aim to unlimited means. A guard, a locked gate, a visitor procedure, a masked camera field, and prompt deletion of non-matches all serve security with less bystander processing, and proportionality requires comparing those means before accepting routine capture of neighbours and grandparents [2][8]. The second objection is triviality: a non-match lasts a moment and harms no one. The register answers that the moment is exactly what retention, secondary search, and false-candidate events extend. A capture that is truly momentary, unrecorded, and unsearchable would meet several conditions by design; the failures counted here arise because real systems keep, copy, and reuse [6][9]. The third objection is consent by presence: people who dislike the camera can go elsewhere. That objection assumes what it must prove, namely that the pavement, the school run, and the collection of a child are optional extras rather than parts of ordinary life. Where avoidance carries penalty, stigma, or danger, presence is not permission [4][5][10].\n\nThe repair agenda follows from the conditions and is deliberately ordinary. Move the sign to before the capture field and name facial recognition in plain language. Mask or reposition the camera so the pavement is not routinely processed, and publish the field map. Set non-match deletion to a short stated period covering vendor copies, backups, and logs, and make the vendor prove it. Prohibit secondary search, sharing, and training use in contract and in configuration, not only in policy prose. Provide an alternative route that a parent can use without explanation or stigma. Build an erasure request that a stranger can complete without enrolling. Give an independent reviewer the logs and the right to publish. None of these steps requires abandoning child safety. Together they convert a sign on a fence into a justification that the person captured could, in principle, examine and contest. Until they are taken, the accurate description of most bystander capture in the register is not consented, not necessary, and not harmless. It is uncounted."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The bystander at the school gate is easy to overlook because every institutional document is written about someone else: the enrolled student, the authorised visitor, the member of staff. Yet the camera does not share that selectivity. It processes the grandmother, the rider, the neighbour, and the younger sibling with the same indifference it applies to the pupil, and it can retain, copy, and search their probes long after the gate has closed. This article has argued that such capture is justified only under demanding conditions: notice before the capture field, a minimised field of view, prompt erasure of non-matches including vendor copies, no secondary use, an alternative route of equal dignity, usable erasure without enrolment, and independent oversight of logs and errors [2][6][9]. In the declared composite register of ninety-six invented episodes, only six meet all seven conditions, while compliance is asserted in eighty-one. The seventy-five-episode gap between assertion and warrant is the practical meaning of treating a sign as permission.\n\nThe conclusion is not that a school may never use technology at its gate, nor that child safety is a pretext to be dismissed. It is that safety for enrolled children cannot be purchased with unexamined processing of everyone who approaches them, and that the people who bear that cost are often those with the least power to refuse: carers who must collect children, neighbours who must use their own street, and workers who must reach the fence [1][11][3]. A warning that arrives after capture, an alternative that stigmatises, an erasure route that requires enrolment, and an oversight regime that marks its own homework do not become adequate because the institution's intentions are protective. Obscurity in public, anonymity on the pavement, and the right to appear without accounting for oneself are not obstacles to education; they are part of the free society education is meant to serve [4][5][10].\n\nThe test proposed here can be applied by any school before the next purchase order is signed. Walk the route as a stranger. Read the sign from where capture begins. Ask where a non-match goes, when every copy is deleted, who can search it, how a grandmother obtains erasure without enrolling, and who independent has seen the logs. If those questions have documented answers, bystander capture may be defensible. If they have only a sign, then the honest finding should be recorded in those words: captured, warned perhaps, but not justified.\nA final implication concerns how schools should count. Registers that record only enrolled students, authorised visitors, and successful matches will always report a tidy system, because the people processed without relationship never enter the denominator. Counting bystanders changes the moral arithmetic.\n\n Once the grandmother, the rider, the neighbour, and the younger sibling are counted as persons to whom justification is owed, questions that looked like technical settings become decisions about rights. They include the angle of a lens, the retention period in a vendor contract, the wording of a sign, the design of a request form, and the independence of a log review [6][9][12]. None of these decisions is made less important by being small. Repeated every morning and afternoon, across a school year, small settings produce the lived experience of approaching a public institution. Children learn from that experience as surely as they learn from lessons, which is why the hidden curriculum of surveillance has concerned researchers from Hope and Taylor to Andrejevic and Selwyn [1][7][3]. A gate that teaches families that identification is the price of approach, and that objection requires enrolment, teaches a civic lesson opposite to the democratic habits schools claim to cultivate. A gate that minimises its field, deletes non-matches, offers a dignified alternative, and submits to independent review teaches a different lesson: that safety and rights are joint constraints on design, and that even a person with no account, no enrolment, and no appointment is owed a justification before her face is measured, kept, or searched. That lesson, repeated daily at the boundary of the school, is worth at least as much as the seconds saved by a wider camera field [4][5][10]."
+    }
+  ],
+  "slug": "facial-recognition-school-gate-bystander-capture-notice-erasure-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven warrant conditions in the composite bystander-capture audit.",
+      "rows": [
+        [
+          "Condition",
+          "Episodes meeting it",
+          "Share of 96",
+          "What failure shows"
+        ],
+        [
+          "Notice before the capture field",
+          "31",
+          "32.3%",
+          "Warning after measurement cannot authorise measurement"
+        ],
+        [
+          "Minimised field of view",
+          "24",
+          "25.0%",
+          "Pavement and waiting areas are processed beyond the aim"
+        ],
+        [
+          "Prompt erasure of non-matches",
+          "18",
+          "18.8%",
+          "A stranger's probe and vendor copies are retained"
+        ],
+        [
+          "No secondary use",
+          "40",
+          "41.7%",
+          "Gate admission expands into search, sharing, or training"
+        ],
+        [
+          "Alternative route of equal dignity",
+          "27",
+          "28.1%",
+          "Avoidance costs time, safety, or standing"
+        ],
+        [
+          "Usable erasure without enrolment",
+          "15",
+          "15.6%",
+          "Undoing capture requires joining the system"
+        ],
+        [
+          "Independent oversight",
+          "21",
+          "21.9%",
+          "Compliance is a self-description without log review"
+        ],
+        [
+          "All seven conditions",
+          "6",
+          "6.3%",
+          "Fully justified bystander capture"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real school, student, parent, neighbour, vendor, or municipality is described."
+    },
+    {
+      "caption": "Outcome classification and assertion gap in the composite register.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Episodes",
+          "Reading"
+        ],
+        [
+          "Fully justified capture",
+          "6 of 96",
+          "6.3%",
+          "All seven conditions met"
+        ],
+        [
+          "Defensible explanation, incomplete remedy",
+          "10 of 96",
+          "10.4%",
+          "Five or six conditions met"
+        ],
+        [
+          "Administratively explained, not justified",
+          "35 of 96",
+          "36.5%",
+          "Two to four conditions met"
+        ],
+        [
+          "Unsupported capture",
+          "45 of 96",
+          "46.9%",
+          "At most one condition met"
+        ],
+        [
+          "School assertions of compliance",
+          "81 of 96",
+          "84.4%",
+          "Gate described as compliant"
+        ],
+        [
+          "Assertion-to-warrant gap",
+          "81 - 6",
+          "75 episodes",
+          "Overclaim to be repaired by minimisation, erasure, choice, and oversight"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real school, student, parent, neighbour, vendor, or municipality is described."
+    }
+  ],
+  "title": "Captured on the Way Past: Auditing Bystander Notice and Erasure at a School Facial-Recognition Gate"
+}
