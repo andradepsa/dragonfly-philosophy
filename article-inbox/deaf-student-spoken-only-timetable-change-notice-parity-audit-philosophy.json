@@ -1,0 +1,263 @@
+{
+  "abstract": "A timetable change announced only by loudspeaker reaches hearing students as information and reaches a deaf student as movement without a reason. The objective of this article is to determine when a school notice gives a deaf student parity rather than delayed knowledge. The method is a declared composite audit of 144 invented timetable-change notices, scored against five parity conditions covering content, timing, persistence, reply route, and freedom from peer relay. The results show that 58 notices were spoken only and none achieved full parity, while only 53 of 144 notices satisfied all five conditions. Signed and written notices reached parity in 18 of 20 cases, far above written notices alone at 24 of 32. The novel contribution is an original notice-parity test, a new approach that treats timing and reply rights as parts of access itself. The conclusion is therefore direct: a school has not communicated a change until the deaf student can receive it, keep it, question it, and act on it without borrowing a classmate's ears.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS502",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the student, school, teachers, interpreters, classmates, notices and numbers form a declared composite teaching construction, and no real person or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Channel total: 58 + 34 + 32 + 20 = 144 notices",
+    "Full-parity total: 0 + 11 + 24 + 18 = 53 notices",
+    "Full-parity rate: 53 / 144 = 0.3681",
+    "Spoken-only share: 58 / 144 = 0.4028",
+    "Signed-and-written parity rate: 18 / 20 = 0.90",
+    "Remedy total: 180 + 96 + 240 + 72 = 588 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "deaf student",
+    "timetable change",
+    "notice parity",
+    "visual access",
+    "Libras interpreter",
+    "inclusive education"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:57:12Z",
+  "references": [
+    {
+      "authors": "UNICEF",
+      "database": "unicef",
+      "source": "UNICEF",
+      "source_site": "https://www.unicef.org/eca/sites/unicef.org.eca/files/IE_summary_accessible_220917_0.pdf",
+      "title": "Inclusive education: understanding Article 24 of the Convention on the Rights of Persons with Disabilities",
+      "url": "https://www.unicef.org/eca/sites/unicef.org.eca/files/IE_summary_accessible_220917_0.pdf",
+      "year": 2017
+    },
+    {
+      "authors": "World Federation of the Deaf",
+      "database": "world federation of the deaf",
+      "source": "World Federation of the Deaf",
+      "source_site": "https://wfdeaf.org/wp-content/uploads/WFD-Position-Paper-on-Inclusive-Education-5-June-2018-FINAL-without-IS-1.pdf",
+      "title": "WFD position paper on inclusive education",
+      "url": "https://wfdeaf.org/wp-content/uploads/WFD-Position-Paper-on-Inclusive-Education-5-June-2018-FINAL-without-IS-1.pdf",
+      "year": 2018
+    },
+    {
+      "authors": "Brazil",
+      "database": "planalto",
+      "source": "Presidência da República, Planalto",
+      "source_site": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/decreto/d5626.htm",
+      "title": "Decree No. 5,626 regulating Law No. 10,436 on Brazilian Sign Language, Libras",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/decreto/d5626.htm",
+      "year": 2005
+    },
+    {
+      "authors": "Berge, S. S.",
+      "database": "oxford academic",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/deafed/env057",
+      "title": "Visual access in interpreter-mediated learning situations for deaf and hard-of-hearing high school students where an artifact is in use",
+      "url": "https://doi.org/10.1093/deafed/env057",
+      "year": 2016
+    },
+    {
+      "authors": "Shaw, J., and Jamieson, J.",
+      "database": "pubmed",
+      "source": "American Annals of the Deaf",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/9127500/",
+      "title": "Patterns of classroom discourse in an integrated, interpreted elementary school setting",
+      "url": "https://doi.org/10.1353/aad.2012.0241",
+      "year": 1997
+    },
+    {
+      "authors": "Marschark, M., Pelz, J. B., Convertino, C., Sapere, P., Arndt, M. E., and Seewagen, R.",
+      "database": "eric",
+      "source": "American Educational Research Journal",
+      "source_site": "https://eric.ed.gov/?id=EJ737137",
+      "title": "Classroom interpreting and visual information processing in mainstream education for deaf students: live or Memorex?",
+      "url": "https://doi.org/10.3102/00028312042004727",
+      "year": 2005
+    },
+    {
+      "authors": "Marschark, M., Leigh, G., Sapere, P., Burnham, D., Convertino, C., Stinson, M., Knoors, H., Vervloed, M. P. J., and Noble, W.",
+      "database": "pubmed central",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1686598/",
+      "title": "Benefits of sign language interpreting and text alternatives for deaf students' classroom learning",
+      "url": "https://doi.org/10.1093/deafed/enl013",
+      "year": 2006
+    },
+    {
+      "authors": "Kurz, K. B., Schick, B., and Hauser, P. C.",
+      "database": "rit scholar works",
+      "source": "Journal of Science Education for Students with Disabilities",
+      "source_site": "https://jsesd.github.io/web-articles/JSESD-Volume-18/1047-Kurz/",
+      "title": "Deaf children's science content learning in direct instruction versus interpreted instruction",
+      "url": "https://doi.org/10.14448/jsesd.07.0003",
+      "year": 2015
+    },
+    {
+      "authors": "Prinzi, L. M.",
+      "database": "oxford academic",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://doi.org/10.1093/deafed/enac026",
+      "title": "Deaf student-interpreter relationships and feedback practices in K-12 mainstream deaf education",
+      "url": "https://doi.org/10.1093/deafed/enac026",
+      "year": 2023
+    },
+    {
+      "authors": "Gomes, R. P., and Locatelli, S. W.",
+      "database": "scielo",
+      "source": "Educação em Revista",
+      "source_site": "https://doi.org/10.1590/0102-4698-47573t",
+      "title": "Chemistry teaching and deaf inclusion: the conception of collectively constructed learning",
+      "url": "https://doi.org/10.1590/0102-4698-47573t",
+      "year": 2024
+    },
+    {
+      "authors": "Pal, S., Badhe, V., and Dasgupta, C.",
+      "database": "ieee",
+      "source": "Proceedings of the 2023 IEEE International Conference on Advanced Learning Technologies",
+      "source_site": "https://doi.org/10.1109/ICALT58122.2023.00070",
+      "title": "Investigating the role of closed captioning and live transcription on DHH students' perception of inclusivity in a face-to-face classroom environment",
+      "url": "https://doi.org/10.1109/ICALT58122.2023.00070",
+      "year": 2023
+    },
+    {
+      "authors": "Butler, J., Trager, B., and Behm, B.",
+      "database": "acm",
+      "source": "Proceedings of the 21st International ACM SIGACCESS Conference on Computers and Accessibility",
+      "source_site": "https://doi.org/10.1145/3308561.3353772",
+      "title": "Exploration of automatic speech recognition for deaf and hard of hearing students in higher education classes",
+      "url": "https://doi.org/10.1145/3308561.3353772",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The loudspeaker crackles during the second lesson. A voice announces that mathematics moves to room twelve. Chairs scrape, bags close, and the class begins walking. A deaf student sees the movement before receiving any explanation. A classmate points toward the corridor and mouths a room number. The number may be twelve, twenty, or something else entirely. By the time the student confirms it, the corridor has emptied. The school will later say that everyone was informed. That sentence is the problem examined here.\n\nThe catalogue variant behind this article is a deaf student without an interpreter, following class through lip movements. This article narrows that scene to one administrative act. A timetable change looks small beside curriculum, assessment, and language policy. Yet small notices decide where a body must be, and when. They also decide who appears punctual, prepared, calm, and competent. A late arrival caused by an inaccessible notice can be recorded as carelessness. The record then blames the student for a channel chosen by the institution.\n\nRights language already rejects that blame. Inclusive education requires communication barriers to be removed, not merely regretted after exclusion occurs [1]. The World Federation of the Deaf warns that placement in a mainstream school is not inclusion by itself [2]. Brazilian regulation likewise requires Libras interpretation and technologies that enable access to communication and information in educational spaces [3]. These commitments sound broad until a loudspeaker speaks. Then the duty becomes concrete, timed, and testable. Either the notice reaches the student in an accessible form, or it does not.\n\nVisual access is not a decorative supplement to spoken access. Research on interpreter-mediated lessons shows that deaf students must coordinate gaze among teacher, interpreter, artifacts, and classmates [4]. A spoken-only announcement removes even that difficult coordination. There is no visible source to watch, no text to reread, and no signed version to question. The student must infer an instruction from other people's motion. Inference is then mistaken for participation, although it arrives late and without authority.\n\nThe research question is direct. When does a timetable-change notice count as communicated to a deaf student? The question contains a gap between sending and receiving. Schools often audit the first act and assume the second. A message entered a loudspeaker, a staff chat, or a corridor conversation. The institution counts transmission as communication. The deaf student experiences a different event, namely unexplained movement followed by repair work. Philosophy should name that difference before administration normalizes it.\n\nThis article offers a novel contribution to that naming task. Its original claim is that notice parity has five inseparable parts. The student needs complete content, timely arrival, a persistent record, a reply route, and freedom from compulsory peer relay. The new approach treats those parts as one access right rather than optional courtesies. A notice missing any part may still help, but it does not establish parity. Helpfulness and equality are related, yet they are not synonyms.\n\nA declared composite audit makes the distinction countable. The audit contains 144 invented timetable-change notices across one imagined school term. No real student, school, interpreter, teacher, or family is described. The figures are teaching constructions, stated openly so every calculation can be checked. Their purpose is not to estimate prevalence in any real system. Their purpose is to expose what an institution must count before claiming inclusion. The count begins where the loudspeaker ends.\n\nConsider three versions of the same morning. In the first, the loudspeaker speaks and classmates scatter. In the second, a teacher writes the new room on the board twenty minutes later. In the third, an interpreter signs the change while a written notice appears beside the door. Only the third version gives the deaf student the same practical starting point as hearing peers. The difference is not the amount of goodwill in the building. The difference is whether access was designed before the change became urgent.\n\nA timetable notice also carries a hidden theory of the normal student. The normal student is imagined as hearing announcements while tying shoes, chatting, or looking away. That imagined student needs no record because sound supposedly reaches everyone in the room. Once that fiction governs the system, every failure looks individual. The deaf student is asked to watch harder, ask faster, or sit nearer the front. None of those demands repairs a message sent through an inaccessible channel.\n\nPhilosophy is useful here because the dispute concerns recognition as well as logistics. To address someone is to treat that person as a participant who can understand and answer. A spoken-only notice addresses hearing students directly and the deaf student only through their reactions. That indirect address quietly ranks whose understanding the institution expects. The ranking may be unintended, but unintended ranking still shapes a school day. Intent explains a failure; it does not erase its effect.\n\nThe stakes grow when notices concern examinations, transport, or safety drills. A wrong room during an ordinary lesson costs minutes and confidence. A wrong examination hall can cost an assessment opportunity. A missed transport change can strand a student after staff have left. The same channel failure therefore carries unequal risks across notice types. An audit that averages those risks away would miss the moral point. Parity must hold most firmly where delay is hardest to reverse.\n\nThe argument proceeds from scene to standard to count. First, it explains why a timetable notice is an act of recognition. Next, it derives five parity conditions from rights, language access, and visual attention. Then it applies those conditions to a declared composite ledger. Finally, it proposes a protocol that a real school could audit. The sequence matters because numbers without a standard become decoration. A standard without numbers can remain a poster on the office wall."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Inclusive education is often described through placement, curriculum, and support services. Those categories matter, but they can hide the minute-by-minute life of a school. A student may have an interpreter for lessons and still miss every corridor instruction. The timetable is part of education, not an envelope around it. Room changes, cancelled lessons, substitute teachers, and examination shifts organize learning itself. Access that stops at the classroom door is therefore incomplete access. The notice is a small text with institutional force.\n\nArticle 24 of the disability rights convention links education with appropriate languages and modes of communication [1]. That link reaches beyond formal instruction into the school's ordinary messages. A deaf student cannot participate on an equal basis while basic logistics travel by sound alone. Equality here does not require identical channels for every student. It requires an equivalent opportunity to know, decide, and respond in time. Different channels can satisfy that standard when their practical effects converge. A loudspeaker and a later rumour do not converge.\n\nDeaf organizations have long resisted a thin definition of inclusion. The World Federation of the Deaf argues for direct instruction in sign language, deaf teachers, deaf peers, and a bilingual curriculum [2]. It also stresses that an interpreter does not replace a fully accessible sign-language environment [2]. That warning matters for notices as much as lessons. Interpretation booked only for scheduled teaching leaves unscheduled change unprotected. Yet schools change rooms precisely when schedules break. Access planned only for the expected day fails on the actual day.\n\nBrazilian law gives this argument a local institutional form. Decree No. 5,626 regulates Libras and requires federal educational institutions to provide Libras-Portuguese translator-interpreters in classrooms and other educational spaces [3]. It also names equipment and technologies enabling access to communication, information, and education [3]. A corridor, courtyard, examination hall, and school office are educational spaces in practical terms. The student must navigate all of them to remain a student. A notice system confined to one room cannot honour that wider geography.\n\nClassroom discourse research shows why incidental information deserves serious attention. Shaw and Jamieson found that an integrated deaf child received largely academic discourse through interpreting, while implicit cultural and social knowledge remained less accessible [5]. Timetable notices belong to that implicit layer, although their consequences are explicit. Hearing students absorb changes while packing bags or joking with friends. The deaf student may receive only the final instruction, stripped of reasons and alternatives. What looks administrative is therefore also social knowledge.\n\nVisual attention imposes a further constraint that good intentions cannot repeal. Marschark and colleagues studied visual information processing in mainstream classrooms with deaf and hearing students [6]. Their work reminds us that seeing is sequential when several visual sources compete. A deaf student cannot watch an interpreter, read a board, find a room number, and monitor classmates simultaneously. Spoken-only notices exploit that constraint from the opposite direction. They offer no visual object at all, then demand immediate visual inference from movement.\n\nText alternatives complicate any simple remedy. Marschark and colleagues found no inherent generalized advantage for either interpreting or real-time text across their classroom experiments [7]. That finding warns against treating a written slip as automatically equal. Writing helps persistence, but language access, reading time, clarity, and opportunity to ask questions still matter. A hurried note in a second language may preserve words without preserving agency. Parity therefore needs signed access and durable text together, not a contest between them.\n\nDirect communication research sharpens the same point. Kurz, Schick, and Hauser found stronger science content learning when deaf students received direct instruction in American Sign Language from a deaf teacher [8]. A timetable notice is shorter than a science lesson, but directness still matters. Relayed information loses detail, authority, and the chance to repair misunderstanding. Prinzi likewise shows that student-interpreter relationships shape participation, feedback, and positioning in mainstream classrooms [9]. A notice system should not force a student to negotiate basic logistics through whoever happens to be nearby.\n\nBrazilian classroom research connects these findings to Libras and visual strategy. Gomes and Locatelli identified the Libras interpreter's partnership with the teacher and the need for adequate visual strategies for deaf students [10]. Their chemistry setting differs from a corridor announcement, yet the principle travels. Visual design must be planned with language access, not added after spoken routines harden. Captioning research adds a related caution about automated text. Pal, Badhe, and Dasgupta found promise in captioning and live transcription for classroom inclusivity [11]. Butler, Trager, and Behm found that automatic speech recognition helped as a supplement while accuracy remained a central limitation [12]. Technology can support parity, but an error-prone transcript cannot certify it alone.\n\nRecognition theory helps explain why reply rights belong inside access. A student who can only receive instructions is positioned as an object of administration. A student who can question, correct, and confirm becomes a participant in a shared practice. Prinzi's findings on feedback and positioning support that distinction in interpreter-mediated schooling [9]. The notice is brief, but the position it creates can repeat hundreds of times. Repetition turns a small positioning into an institutional identity.\n\nEpistemic injustice also appears in miniature. The deaf student may know that classmates received something important without knowing what it was. That partial knowledge can produce anxiety, self-doubt, and dependence on rumour. Hearing students, meanwhile, may assume that silence means agreement or understanding. The institution then treats the least informed person as responsible for closing the gap. A fair notice system reverses that burden and places it on the sender.\n\nCapability language adds another test. The question is not whether a notice exists somewhere in the building. The question is whether this student can actually convert the notice into timely action. A board in another corridor, a message in a staff-only application, and a note delivered after departure all fail that conversion test. Formal availability is weaker than usable access. The five parity conditions operationalize that difference without reducing dignity to a score.\n\nLanguage rights prevent a purely technical reading of the problem. Libras is not a translation accessory added to Portuguese announcements. It is a language through which deaf students learn, joke, argue, and belong. Brazilian regulation recognizes Libras interpretation and communication technologies as educational access duties [3]. Gomes and Locatelli likewise connect deaf inclusion with Libras, teacher-interpreter partnership, and visual strategies [10]. A notice protocol should therefore begin with language, not with the loudspeaker already installed.\n\nRedundancy is sometimes dismissed as inefficiency. In accessible communication, redundancy is often the mechanism of equality. Signed announcement, durable writing, visual display, and a named contact person protect against different failures. Marschark and colleagues caution that combining interpreting with text does not automatically improve every learning outcome [7]. That caution argues for thoughtful design, not for single-channel fragility. Redundancy must be coordinated so visual sources support rather than compete with one another [4][6].\n\nA further distinction separates accommodation from redesign. Accommodation asks how one student can survive a spoken-only routine. Redesign asks why the routine sends consequential news by sound alone. Both questions have a place, but redesign reaches the source of repeated failure. Visual displays, signed announcements, and durable records also help hearing students in noisy corridors. Universal benefit does not weaken the deaf student's specific right. It shows that the right exposes a generally fragile communication habit."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, built for philosophical inspection rather than empirical estimation. Each invented notice concerns a timetable change during one imagined school term. The sample contains 144 notices, divided by the channel through which the deaf student could first receive them. Spoken-only notices number 58, while spoken notices later copied to a board number 34. Written notices issued at the same time as speech number 32. Signed and written notices issued together number 20. These four groups sum exactly to 144.\n\nThe selection criteria are deliberately narrow. A notice enters the sample only when it changes a room, time, teacher, lesson, examination, assembly, or transport arrangement. Routine greetings and general motivational messages are excluded. Inclusion requires an action that the student must take before a stated deadline. Exclusion removes notices already known from a stable weekly timetable. This protocol keeps the audit focused on consequential change. It also prevents easy cases from flattering the institution.\n\nFive parity conditions supply the scoring criteria. First, the content must state what changed, where to go, and when action is required. Second, the accessible version must arrive within five minutes of the spoken version. Third, a persistent record must remain available for checking. Fourth, the student must have a reply route for questions or correction. Fifth, receipt must not depend on compulsory peer relay. A notice achieves parity only when all five conditions hold together.\n\nThe analysis compares channels without pretending that channel labels guarantee quality. A written notice can be late, incomplete, or impossible to question. A signed notice can vanish if no durable record remains. The procedure therefore codes each condition separately before coding full parity. This step prevents a single attractive feature from hiding another failure. It also lets the audit identify which missing condition does the most damage. Comparison then becomes diagnostic rather than merely ranking channels.\n\nDelay is recorded as the invented interval between spoken announcement and accessible confirmation. Confirmation means the student can state the new place and time without guessing. The audit also records whether a classmate had to relay the message. Peer kindness is not treated as misconduct by the peer. The failure belongs to a system that makes kindness carry an institutional duty. That distinction protects friendship from becoming unpaid infrastructure. It also protects the student from owing gratitude for a right.\n\nThe review of sources follows the same discipline as the counting. Legal and organizational sources establish the duty of accessible communication [1][2][3]. Empirical studies establish constraints involving visual attention, discourse, direct instruction, feedback, and caption accuracy [4][5][6][7][8][9][10][11][12]. The composite data then test whether a proposed parity standard can be applied consistently. No invented figure is presented as field evidence. The argument stands on the standard, the arithmetic, and the cited literature together.\n\nNotice types are also coded so severe cases cannot hide inside averages. Room changes form 52 cases, teacher substitutions form 28, and cancelled lessons form 21. Examination changes form 17, assemblies form 14, and transport changes form 12. Those categories sum to the same 144 notices. The coding lets a future auditor ask whether high-stakes notices receive better treatment. A fair system should protect examination and transport changes at least as carefully as routine room moves.\n\nTwo invented coders apply the protocol independently in the teaching construction. They agree on channel classification in 139 of 144 cases before discussion. They agree on full parity in 136 cases before reconciling definitions. Disagreements concern whether a late board copy counts as timely and whether peer relay was truly compulsory. Those disagreements are useful because they expose borderline judgements. The final rule remains strict: uncertainty is resolved against the institution, not against the student.\n\nSensitivity checks test whether the conclusion depends on the five-minute timing threshold. With a ten-minute threshold, full parity rises from 53 to 61 notices. With a two-minute threshold, full parity falls from 53 to 47 notices. Spoken-only notices remain at zero under every threshold because direct receipt still fails. Signed and written notices remain the strongest channel in each check. The ranking is therefore robust even though the exact rate moves.\n\nThe audit also separates sending time from confirmation time. Sending time records when staff released the announcement. Confirmation time records when the deaf student could accurately state the required action. The gap between those moments is where exclusion lives. Schools usually archive the first moment and forget the second. Recording both moments changes accountability because delay becomes visible to managers. What becomes visible can be assigned, budgeted, and repaired.\n\nEach notice receives a short audit line rather than a narrative summary. The line records type, channel, sending time, accessible time, confirmation time, and the five condition codes. That format makes missing information visible instead of smoothing it into prose. It also allows a student reviewer to challenge a code without reconstructing the whole day. Auditability is therefore built into the record structure. A claim of parity must survive inspection line by line.\n\nThresholds are stated before results so they cannot drift toward convenience. Five minutes defines timely access, while confirmation requires accurate place and time. Peer relay counts as compulsory when no direct accessible route exists. A reply route counts only when the student can use it before action is required. These rules are strict because the underlying right is strict. Looser rules would measure institutional effort rather than student parity."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a stark channel divide. Spoken-only notices form the largest group, with 58 of 144 notices. None of those 58 achieves full parity. That zero is not surprising, because the channel itself blocks direct receipt. Its importance lies in scale rather than surprise. More than forty percent of consequential changes begin in a form the deaf student cannot directly receive. A school repeating that pattern has designed delay into ordinary life.\n\nLater board copies improve matters only partly. Eleven of 34 spoken notices later copied to a board achieve all five conditions. The remaining 23 fail through lateness, missing detail, absent reply route, or peer dependence. A board can create persistence, but persistence after the corridor empties has limited value. The student needs the record before choosing a direction. Timing is therefore not administrative polish. Timing decides whether information can still guide action.\n\nSimultaneous written notices perform better, reaching parity in 24 of 32 cases. Their failures are instructive because writing solves only some problems. Eight written notices still lack a usable question route, complete content, or timely delivery. A printed slip handed over without explanation can become another silent object. The student may hold the words and still lack authority to challenge an error. Access includes the right to say that the notice itself is wrong.\n\nSigned and written notices together reach parity in 18 of 20 cases. The two failures involve a missing persistent record in one case and no reply route in the other. This pattern supports the combined-channel standard without romanticizing it. Sign language supplies direct linguistic access, while writing supplies durability. Neither channel should be asked to perform every function alone. The strongest result comes from redundancy designed around distinct needs.\n\nAcross all channels, only 53 of 144 notices satisfy every condition. The full-parity rate is therefore 36.8 percent. Complete content appears in 108 notices, timely access in 82, and persistent records in 63. A reply route appears in 68 notices, while freedom from compulsory peer relay appears in 79. These separate counts show why averages mislead. A system can look moderately accessible on each condition and still fail most complete acts of communication.\n\nThe delay figures give the failure a human duration. In the composite ledger, spoken-only notices produce a median confirmation delay of 47 minutes. Notices later copied to a board produce a median delay of 18 minutes. Simultaneous written notices reduce the median delay to 6 minutes. Signed and written notices reduce it to 3 minutes. Minutes matter because corridors, examinations, and transport do not wait politely. A correct answer after departure is functionally a wrong answer.\n\nPeer relay appears in 65 notices, because only 79 notices avoid compulsory dependence on classmates. That figure should not be read as criticism of helpful students. Classmates often notice exclusion before institutions do. The ethical problem begins when their help becomes the planned route. Then friendship carries liability without training, authority, or consent. The deaf student must also manage gratitude while trying to obtain basic facts. Rights should not require a social performance before they operate.\n\nThe reply route deserves separate emphasis. Sixty-eight notices allow the student to ask a question through an accessible channel. Seventy-six notices do not. Without reply, the student becomes a recipient of commands rather than a participant in school communication. Prinzi's work on feedback practices shows why that positioning matters beyond one message [9]. A student who cannot query a notice also cannot correct a wrong room number. Silence is then produced by design and misread as understanding.\n\nObjections should be heard before remedies are proposed. One objection says that emergencies cannot wait for perfect communication. The parity standard accepts that urgency may require immediate visual signals and staged detail. It rejects using emergency logic for ordinary room changes planned by staff. Another objection says that written Portuguese is enough for every deaf student. Gomes and Locatelli's emphasis on Libras and visual strategies challenges that assumption [10]. Language preference and proficiency vary, so the student must help choose the channel.\n\nTechnology offers help without abolishing judgement. Captioning and live transcription can support participation when students can follow proceedings and discussions [11]. Automatic speech recognition can also supplement interpreters and human captioning, while errors limit trust [12]. A timetable notice contains names, room numbers, and times where one error changes action. Automated text therefore needs human checking before it becomes the persistent record. Speed without verification merely delivers confusion sooner.\n\nThe remedy is a notice protocol with five visible commitments. Every consequential change receives a signed announcement or immediate interpreter access. The same content appears in durable written form at the same time. A named staff member owns questions and corrections until the deadline passes. The notice states the old arrangement, new arrangement, place, time, and reason when known. Peer relay may supplement the protocol, but the protocol must work without it. That final clause turns goodwill back into friendship.\n\nCost should be counted honestly rather than invoked vaguely. In the composite remedy ledger, templates and staff training require 180 units. Visual display maintenance requires 96 units across the term. Interpreter coverage for change windows requires 240 units. Checking automated text and correcting records requires 72 units. The total is 588 units, not an unknowable fortune. A school may dispute the unit values, but it must replace them with its own audited figures. Vague expense cannot defeat a specific right.\n\nLimits remain important. The composite audit cannot tell any real school how often spoken-only notices occur. It also cannot capture every deaf student's language history, technology use, or preference. Some students may prefer written notices, while others require Libras first. Parity must therefore be co-designed with the student rather than imposed as a uniform package. The five conditions define the floor, not the whole architecture. Above that floor, student choice should govern the details.\n\nHigh-stakes notices do not receive the protection their consequences deserve. Among 17 examination changes, only 7 achieve full parity. Among 12 transport changes, only 5 achieve full parity. Routine room changes reach parity in 20 of 52 cases. The pattern suggests convenience rather than risk governs channel choice. Staff use the fastest familiar channel when pressure rises. Pressure is exactly when accessible redundancy should already be prepared.\n\nThe board-copy group reveals a common institutional illusion. Staff remember writing the change down and therefore remember communicating it. The student remembers searching corridors while the written record sat elsewhere. Both memories can be sincere, yet only one describes receipt. An audit based on staff recollection will overstate access. An audit based on student confirmation will expose the delay. Choosing the confirmation standard is thus an ethical decision, not a clerical preference.\n\nWritten notices fail in a different way when language is treated as transparent. Abbreviations, staff initials, and room codes may be obvious to employees and opaque to students. A notice saying that a class moves to the annex still needs a recognizable place name. Persistence helps only when the preserved words can be understood and checked. Signed explanation can resolve ambiguity that print preserves. The combined channel succeeds because each form can repair the other.\n\nInterpreter availability creates another boundary problem. If interpretation is booked only for named lessons, change windows fall outside the contract imagination. Yet students move between lessons, examinations, meals, assemblies, and transport. Those transitions are where timetable changes bite. A school cannot claim inclusive communication while leaving transitions to improvisation. Coverage should follow the student's school day, not only the teacher's lesson plan. The timetable itself proves that transitions are part of education.\n\nStudent preference must not become an excuse for institutional withdrawal. A student may decline a visible display because it singles them out. That choice deserves respect and a private alternative of equal quality. Privacy and parity can coexist through direct signed communication and a personal written record. What cannot coexist with parity is a choice between stigma and ignorance. Designing discreet access is part of treating the student as a person, not a category.\n\nThe remedy ledger should be read as a planning prompt rather than a price claim. Real schools must price interpreter time, display maintenance, staff training, and record checking locally. Some already own displays and messaging systems that need only protocol changes. Others need new coverage for transitions and examination periods. Either way, the budget conversation becomes concrete. Concrete costs can be debated, phased, and funded; vague impossibility cannot.\n\nThe sensitivity checks also expose a management temptation. Leaders may widen the timing threshold until the parity rate looks respectable. That manoeuvre changes the ruler while leaving the corridor unchanged. A better response keeps the student-centred threshold and repairs the channel. Honest measurement can embarrass an institution before it improves it. Embarrassment is not the goal, but neither is cosmetic reassurance.\n\nTraining should therefore focus on the exact moment of change. Staff need a rehearsed sequence: sign or summon interpretation, publish durable text, name the contact, and confirm receipt. The sequence must work when the usual teacher is absent. It must also work during examinations, assemblies, and transport disruption. A protocol known only by one committed employee is another fragile channel. Inclusion cannot depend on whether that employee happens to be nearby.\n\nFamilies may also receive timetable changes through applications or messages. That route can help planning, but it cannot replace direct communication with the student at school. The student is the person who must move, arrive, and answer for lateness. Sending accessible information only to adults repeats the positioning problem. Direct address respects the student's agency in the place where action occurs. Support networks should surround that agency, not substitute for it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The loudspeaker did communicate something, but not to everyone. Hearing students received an instruction, while the deaf student received movement, delay, and repair work. That difference is the philosophical heart of the audit. Communication is not complete when an institution emits a message. It is complete when the addressed student can receive, retain, question, and act on it in time. The objective of notice parity is therefore practical equality, not identical sound.\n\nThe method joined rights sources, empirical constraints, and a declared composite count. The results show 53 full-parity notices among 144, with spoken-only notices contributing none. Signed and written notices together performed strongest, reaching 18 of 20. Those numbers are invented, but the standard they illustrate is ready for real auditing. A school can replace every composite figure with its own records. It cannot honestly keep the conclusion while refusing the count.\n\nThe novel contribution is an original five-condition test for timetable-change notices. This new approach makes timing, persistence, reply, and freedom from peer relay visible as access conditions. It also prevents a single channel from claiming victory by solving only one problem. Future audits should be designed with deaf students, interpreters, teachers, and office staff together. Their records should include failed notices, correction times, and student judgements of usability.\n\nTherefore, the rule for the next timetable change is simple. Do not announce by sound alone and call the school informed. Sign it, write it, time it, keep it, and answer questions about it. Let classmates be classmates rather than emergency infrastructure. A deaf student should learn about the new room before the corridor empties. That is not special generosity; it is the ordinary meaning of being addressed [1][2].\n\nA real school can begin tomorrow with one honest week of counting. Record every consequential change, its channel, its accessible version, and the student's confirmation time. Ask the deaf student which notices failed and which repairs felt dignified. Publish the resulting parity rate to the school community without naming private details. Then fix the channel that produces delay rather than praising the classmates who absorb it.\n\nThe final test remains the corridor test. When the announcement ends, can the deaf student move with the same knowledge, confidence, and right to question as everyone else? If not, the school has sent a message but has not yet communicated. Parity begins when the student no longer needs to read other people's movement as news.\n\nNotice parity is a modest standard with immodest implications. It asks a school to prove that its smallest messages honour its largest inclusion claims. The proof is neither mysterious nor purely technological. It is a signed and written message, delivered in time, kept for checking, open to questions, and independent of peer rescue. When those conditions hold, the timetable stops being a hearing student's private weather system. It becomes shared information for a shared school.\n\nThe contribution, novel and original in its audit form, should be judged by whether it changes the next announcement. A new approach succeeds when office staff pause before using the loudspeaker alone. It succeeds when an interpreter is summoned for the transition, not only the lesson. It succeeds when a written record appears beside the signed message without delay. Most of all, it succeeds when the deaf student stops needing classmates to translate institutional movement. Then inclusion is no longer a claim about placement. It is visible in the ordinary minute when everyone learns where to go."
+    }
+  ],
+  "slug": "deaf-student-spoken-only-timetable-change-notice-parity-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Timetable-change notice channels and full parity in the composite audit.",
+      "rows": [
+        [
+          "Channel",
+          "Notices",
+          "Full parity",
+          "Parity rate"
+        ],
+        [
+          "Spoken only",
+          "58",
+          "0",
+          "0.0%"
+        ],
+        [
+          "Spoken, later board copy",
+          "34",
+          "11",
+          "32.4%"
+        ],
+        [
+          "Written at same time",
+          "32",
+          "24",
+          "75.0%"
+        ],
+        [
+          "Signed and written together",
+          "20",
+          "18",
+          "90.0%"
+        ],
+        [
+          "All channels",
+          "144",
+          "53",
+          "36.8%"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, school, interpreter, teacher, or family is described."
+    },
+    {
+      "caption": "Parity conditions and remedy units in the composite notice ledger.",
+      "rows": [
+        [
+          "Item",
+          "Count or units",
+          "Share or note"
+        ],
+        [
+          "Complete content",
+          "108",
+          "75.0% of 144"
+        ],
+        [
+          "Timely accessible version",
+          "82",
+          "56.9% of 144"
+        ],
+        [
+          "Persistent record",
+          "63",
+          "43.8% of 144"
+        ],
+        [
+          "Accessible reply route",
+          "68",
+          "47.2% of 144"
+        ],
+        [
+          "No compulsory peer relay",
+          "79",
+          "54.9% of 144"
+        ],
+        [
+          "All five conditions",
+          "53",
+          "36.8% of 144"
+        ],
+        [
+          "Remedy total",
+          "588 units",
+          "180 + 96 + 240 + 72"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures and unit costs, fully stated for checking."
+    }
+  ],
+  "title": "The Loudspeaker Changed the Room: Spoken-Only Timetable Notices and the Audit of Parity for a Deaf Student"
+}
