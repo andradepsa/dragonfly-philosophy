@@ -1,0 +1,279 @@
+{
+  "abstract": "A school fire drill can end with a green tick on a facial recognition dashboard while a teacher still counts one student missing. The objective of this article is to determine when that screen may honestly declare a muster complete. The method is a theoretical audit of a declared composite register of 120 invented drill episodes, scored against seven conditions covering purpose, coverage, freshness, independent counting, override authority, escalation, and deletion. The result is that only 14 episodes meet all seven conditions, although 83 carry confident completion language, leaving an assertion-to-warrant gap of 69. This article makes an original contribution through a new framework, the muster override audit, which separates being seen by a camera from being accounted for by a responsible adult. The conclusion is that facial recognition may support reconciliation but must never replace named human counting, explicit override authority, and prompt deletion of drill data after every exercise.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the students, teachers, schools, vendors, drills and numbers form a declared composite teaching construction, and no real student, teacher, school, vendor or drill is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Clean muster share: 14 / 120 = 0.1167",
+    "Assertion-to-warrant gap: 83 - 14 = 69 episodes",
+    "Missing conditions total: 49 + 62 + 76 + 81 + 68 + 87 + 93 = 516 units",
+    "Missing conditions per episode: 516 / 120 = 4.3000",
+    "Outcome check: 14 + 41 + 38 + 27 = 120 episodes",
+    "Confident completion share: 83 / 120 = 0.6917",
+    "Conditions met total: 71 + 58 + 44 + 39 + 52 + 33 + 27 = 324 checks",
+    "Condition checks total: 120 x 7 = 840 checks"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "facial recognition",
+    "school fire drill",
+    "muster list",
+    "override authority",
+    "student privacy",
+    "biometric surveillance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:56:04Z",
+  "references": [
+    {
+      "authors": "Andrejevic, M., and Selwyn, N.",
+      "database": "taylor and francis",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://doi.org/10.1080/17439884.2020.1686014",
+      "title": "Facial recognition technology in schools: critical questions and concerns",
+      "url": "https://doi.org/10.1080/17439884.2020.1686014",
+      "year": 2020
+    },
+    {
+      "authors": "Taylor, E.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://doi.org/10.1057/9781137308863",
+      "title": "Surveillance Schools: Security, Discipline and Control in Contemporary Education",
+      "url": "https://doi.org/10.1057/9781137308863",
+      "year": 2013
+    },
+    {
+      "authors": "Lupton, D., and Williamson, B.",
+      "database": "sage journals",
+      "source": "New Media and Society",
+      "source_site": "https://doi.org/10.1177/1461444816686328",
+      "title": "The datafied child: The dataveillance of children and implications for their rights",
+      "url": "https://doi.org/10.1177/1461444816686328",
+      "year": 2017
+    },
+    {
+      "authors": "Introna, L. D., and Nissenbaum, H.",
+      "database": "new york university",
+      "source": "Center for Catastrophe Preparedness and Response, New York University",
+      "source_site": "https://nissenbaum.tech.cornell.edu/papers/facial_recognition_report.pdf",
+      "title": "Facial Recognition Technology: A Survey of Policy and Implementation Issues",
+      "url": "https://nissenbaum.tech.cornell.edu/papers/facial_recognition_report.pdf",
+      "year": 2009
+    },
+    {
+      "authors": "Buolamwini, J., and Gebru, T.",
+      "database": "pmlr",
+      "source": "Proceedings of Machine Learning Research",
+      "source_site": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "year": 2018
+    },
+    {
+      "authors": "Grother, P., Ngan, M., and Hanaoka, K.",
+      "database": "nist",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://doi.org/10.6028/NIST.IR.8280",
+      "title": "Face Recognition Vendor Test Part 3: Demographic Effects",
+      "url": "https://doi.org/10.6028/NIST.IR.8280",
+      "year": 2019
+    },
+    {
+      "authors": "Marciano, A.",
+      "database": "springer",
+      "source": "Ethics and Information Technology",
+      "source_site": "https://doi.org/10.1007/s10676-018-9493-1",
+      "title": "Reframing biometric surveillance: from a means of inspection to a form of control",
+      "url": "https://doi.org/10.1007/s10676-018-9493-1",
+      "year": 2019
+    },
+    {
+      "authors": "Smith, M., and Miller, S.",
+      "database": "springer",
+      "source": "AI and Society",
+      "source_site": "https://doi.org/10.1007/s00146-021-01199-9",
+      "title": "The ethical application of biometric facial recognition technology",
+      "url": "https://doi.org/10.1007/s00146-021-01199-9",
+      "year": 2022
+    },
+    {
+      "authors": "Almeida, D., Shmarko, K., and Lomas, E.",
+      "database": "springer",
+      "source": "AI and Ethics",
+      "source_site": "https://doi.org/10.1007/s43681-021-00077-w",
+      "title": "The ethics of facial recognition technologies, surveillance, and accountability in an age of artificial intelligence: a comparative analysis of US, EU, and UK regulatory frameworks",
+      "url": "https://doi.org/10.1007/s43681-021-00077-w",
+      "year": 2022
+    },
+    {
+      "authors": "Kostka, G., Steinacker, L., and Meckel, M.",
+      "database": "sage journals",
+      "source": "Public Understanding of Science",
+      "source_site": "https://doi.org/10.1177/09636625211001555",
+      "title": "Between security and convenience: Facial recognition technology in the eyes of citizens in China, Germany, the United Kingdom, and the United States",
+      "url": "https://doi.org/10.1177/09636625211001555",
+      "year": 2021
+    },
+    {
+      "authors": "Wang, X., Wu, Y. C., Zhou, M., and Fu, H.",
+      "database": "frontiers",
+      "source": "Frontiers in Big Data",
+      "source_site": "https://doi.org/10.3389/fdata.2024.1337465",
+      "title": "Beyond surveillance: privacy, ethics, and regulations in face recognition technology",
+      "url": "https://doi.org/10.3389/fdata.2024.1337465",
+      "year": 2024
+    },
+    {
+      "authors": "Perrotta, C., and Selwyn, N.",
+      "database": "taylor and francis",
+      "source": "Learning, Media and Technology",
+      "source_site": "https://doi.org/10.1080/17439884.2020.1686017",
+      "title": "Deep learning goes to school: toward a relational understanding of AI in education",
+      "url": "https://doi.org/10.1080/17439884.2020.1686017",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The alarm sounds during the second lesson, and the corridor fills with students moving toward the yard. Teachers carry class lists, but the office screen already shows a reassuring green tick. The facial recognition system has matched faces at the gate, in the corridor, and near the stairs. It reports that every enrolled student has been seen outside the building. At the assembly point, however, one teacher counts heads twice and still finds one student missing. The screen says complete, while the human count says wait. This article asks which claim should govern the next minute of a school fire drill.\n\nThat conflict matters because a muster list is not an ordinary attendance record. Attendance can be corrected after lunch with little harm to anyone. A muster decision directs adults either to search a building or to stand down. A false green tick can therefore convert a data error into a safety error. A false alarm in the opposite direction can also send staff back inside needlessly. The ethical problem is not simply whether cameras recognise faces accurately. It is whether an institution knows what kind of evidence a match provides. It must also know who may override that evidence, and on what grounds.\n\nFacial recognition entered many schools through promises about security, registration, and orderly movement. Andrejevic and Selwyn warn that such systems can reshape schooling along divisive and authoritarian lines [1]. Taylor likewise shows how surveillance schools identify, verify, categorise, and track pupils continuously [2]. A fire drill seems to offer the strongest possible justification for tracking. Nobody disputes that children should be found quickly during an evacuation. Yet an emergency purpose can quietly expand a system built for ordinary discipline. The drill then becomes both a safety exercise and a rehearsal for permanent visibility.\n\nChildren are not small adults who happen to attend compulsory institutions. Lupton and Williamson argue that dataveillance of children raises distinct rights questions [3]. Students cannot meaningfully refuse a camera placed on the only evacuation route. They also cannot inspect the gallery, correct a template, or challenge a stale match. Parents may receive a notice, but notice is not the same as control. During a drill, even that limited control disappears behind urgency. The school must therefore justify the system before the alarm, not improvise its authority afterwards. Emergency use needs rules that were settled in calm conditions.\n\nThe central distinction in this article is between being seen and being accounted for. A camera sees a face at a place and time, under particular light and crowding. Accounting for a student requires a stronger claim about present safety. That claim normally rests on a named adult seeing the student at the assembly point. It also requires a route for resolving absence, lateness, visitors, and early departures. A match can support that process, but it cannot replace it without argument. Treating a match as proof confuses a sensor event with a completed duty of care.\n\nThis article makes an original contribution through a new framework, the muster override audit. The framework tests seven conditions before a facial recognition result may close a drill. Those conditions concern purpose, coverage, freshness, independent counting, override authority, escalation, and deletion. Each condition protects a different value, from child privacy to physical safety. Failure in one condition does not always make the whole drill unsafe. It does, however, limit what the school may honestly claim from the screen. A green tick should mean that all seven conditions were satisfied, not merely that software finished matching.\n\nThe scenario examined here is a declared composite teaching construction with invented figures. No real school, student, teacher, vendor, or drill is described anywhere in this article. That declaration matters because the numbers illustrate an argument rather than report fieldwork. The philosophical question remains real even though the register is invented. When a machine says that everyone is safe, what must humans still do? The answer developed below is demanding but practical. Humans must count independently, preserve a named override, and treat disagreement as information rather than disobedience.\n\nThe drill setting also exposes a tension between two kinds of care. One kind counts bodies quickly and treats delay as the main danger. Another kind asks how children are governed while adults protect them. A serious school must hold both concerns together, even under time pressure. Safety without rights can become a habit of suspicion toward every student. Rights without safety can become an abstract defence that ignores real risk. The muster override audit refuses that false choice from the outset. It asks for procedures that protect children physically and politically at once.\n\nThree questions organise the argument that follows in this article. First, what exactly does a facial match prove during an evacuation? Second, who may set that proof aside when a human count disagrees? Third, what may the school do with drill data after everyone is safe? Those questions correspond to evidence, authority, and memory. A system can fail on any one of them while succeeding on the others. That is why a single accuracy percentage cannot settle the ethics of deployment. Institutional design, not only model performance, determines whether the green tick deserves trust.\n\nThe Brazilian public school context makes these questions especially concrete. Large classes, shared corridors, and limited staff can make automated help attractive. A dashboard promises order where manual counting feels slow and error prone. Yet scarcity also means fewer adults can challenge a vendor claim or audit a database. The same conditions that invite automation can weaken oversight of automation. That paradox should shape procurement decisions from the beginning. A school should buy the capacity to disagree with the system, not only the system itself. Training, maps, logs, and deletion routines are part of the real price."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Facial recognition is often described as if it simply answers who someone is. Introna and Nissenbaum show that performance depends on task, enrolment, environment, and operating procedure [4]. Verification against a claimed identity differs from identification in an uncontrolled crowd. A school evacuation resembles the harder task more than the easier one. Students move quickly, turn away, wear hoods, carry bags, and cluster around friends. Smoke, rain, glare, or a power cut can degrade images further. A system that performs well at a morning gate may perform differently during evacuation.\n\nError is also unevenly distributed across faces and groups. Buolamwini and Gebru found large intersectional disparities in commercial gender classification systems [5]. Their study concerned gender classification, not school muster lists directly. It nevertheless demonstrates why aggregate accuracy can hide concentrated failure. Grother, Ngan, and Hanaoka likewise documented demographic effects across many face recognition algorithms [6]. Age matters as well, because children's faces change as they grow. A drill system may therefore miss some students repeatedly while appearing reliable overall. Repeated invisibility is both a safety problem and an equality problem.\n\nA second theoretical issue is purpose creep, sometimes called function creep. Data collected for attendance can later serve discipline, safeguarding, marketing, or police requests. Marciano argues that biometric surveillance shifts from inspection toward broader forms of control [7]. The shift rarely arrives as one dramatic decision. It arrives through small, reasonable extensions, each defended by a plausible benefit. Emergency muster use sounds like the most reasonable extension of all. Precisely for that reason, it needs the clearest boundary. If safety can justify any reuse, then purpose limitation has no practical force.\n\nConsent is a weak foundation for biometric systems in compulsory schooling. Students must attend, must evacuate, and must follow staff instructions during drills. A consent form signed by a parent cannot make refusal genuinely costless. Smith and Miller therefore emphasise justification, proportionality, and safeguards for biometric facial recognition [8]. Those ideas matter more than a signature when exit is unavailable. The school should ask whether the same safety gain could come from less invasive means. Class lists, buddy checks, coloured zone cards, and trained marshals are slower but intelligible. Their errors are visible to the people responsible for correcting them.\n\nAccountability is another recurring concern in the literature on facial recognition. Almeida, Shmarko, and Lomas connect ethical deployment with transparency, audit, and impact assessment [9]. A vendor dashboard does not by itself provide any of those things. It may hide thresholds, template quality, camera blind spots, and update history. Teachers then carry responsibility without possessing the knowledge needed to discharge it. That arrangement is morally convenient for institutions and vendors alike. Each can point to the other when a green tick proves wrong. A muster override audit instead assigns responsibility before anything goes wrong.\n\nPublic acceptance does not settle the ethical question either. Kostka, Steinacker, and Meckel found that citizens weigh security against convenience and privacy [10]. Acceptance also varies across countries, institutions, and perceived risks. Parents may welcome a system after a frightening incident at another school. Students may experience the same system as suspicion directed at their daily movements. Both reactions can be sincere, and neither is decisive alone. Democratic legitimacy requires reasons that can be examined, not only preferences that can be counted. A drill policy should therefore publish its purpose, limits, and failure procedure.\n\nRecent reviews continue to stress privacy, ethics, and regulation together. Wang and colleagues describe face recognition governance as a problem beyond surveillance alone [11]. That wider framing fits the school muster case well. The question is not only who watches, but who decides, who appeals, and who deletes. A match retained after the drill becomes a movement record of a minor. Such a record can reveal friendship groups, religious observance, disability support, or counselling visits. Even a short retention period can create a detailed map of an evacuation route. Deletion is therefore part of safety governance, not administrative tidiness.\n\nEducation technology also changes what counts as professional knowledge. Perrotta and Selwyn argue that artificial intelligence in education must be understood relationally [12]. Datasets, platforms, vendors, and school routines shape one another in practice. A teacher who trusts the dashboard may stop learning students' faces and habits. A marshal who distrusts it may be treated as slow or resistant to innovation. Over time, the institution can lose the human skill that the system was meant to support. That loss becomes visible only when power, network, or software fails. Resilience requires practising the manual method, not merely keeping it in a policy folder.\n\nPhilosophically, the green tick raises a problem of testimony and deference. Staff receive a claim from a system they cannot cross-examine in the moment. Deference can be rational when a source is reliable and time is scarce. It becomes irresponsible when known failure modes are ignored for convenience. The relevant comparison is not machine perfection against human fallibility. Both sources err, but they err in different and partly independent ways. Independence is exactly why disagreement between them is valuable. A wise procedure treats conflict as a trigger for checking, not as a contest for authority.\n\nThe theory therefore points toward a modest role for facial recognition. It may prompt a second look, locate a likely zone, or speed up reconciliation. It should not declare a child safe without independent human confirmation. Nor should emergency use silently authorise everyday tracking. Andrejevic and Selwyn's warning about authoritarian schooling remains relevant here [1]. Taylor's account of surveillance schools shows how normalisation happens through routine practice [2]. The muster override audit translates those warnings into testable institutional conditions. It asks whether the school can explain, limit, and if necessary disobey its own screen.\n\nA further concept is epistemic dependence, meaning reliance on knowledge produced elsewhere. Teachers depend on timetables, medical notes, and examination boards every day. Dependence becomes problematic when the dependent person cannot inspect the basis of a claim. Facial recognition scores are especially opaque to non-specialist staff. Thresholds, gallery quality, and model updates may all be hidden by contract. The teacher sees a name and a tick, not a probability with stated limits. That presentation invites more confidence than the underlying evidence may support. Interface design is therefore an ethical choice, not a cosmetic layer.\n\nThe philosophy of technology also warns against treating tools as neutral instruments. A camera network reorganises corridors into zones of expected visibility. Students learn which routes are watched and which faces are repeatedly questioned. Staff learn to look at screens before looking at assembly lines. Those habits persist after the drill ends and the alarm falls silent. Taylor's surveillance schools argument captures this normalising effect well [2]. Andrejevic and Selwyn similarly connect school facial recognition to broader social ordering [1]. The emergency case cannot be sealed off from that everyday formation.\n\nRights language needs care in this setting, because children hold rights while needing protection. Privacy is not a right to disappear during a genuine emergency. Adults may search for a missing child, call names aloud, and share urgent information. The question is whether biometric processing is necessary and proportionate to that aim. Smith and Miller's ethical application framework keeps necessity at the centre [8]. Almeida and colleagues add transparency, audit, and impact assessment to the same demand [9]. A right can be limited for safety without being treated as worthless. The limit itself must be justified, bounded, and reviewed.\n\nFinally, the theory distinguishes rescue information from disciplinary information. Rescue information answers where a child is during a dangerous event. Disciplinary information answers whether a child obeyed rules before or during that event. The same match can serve both purposes, which is precisely the danger. Once data exist, institutional curiosity tends to find new uses for them. Marciano's account of biometric control explains why boundaries erode gradually [7]. A credible policy must therefore separate the two information types in advance. Technical deletion is stronger than a promise to resist temptation later."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite register of 120 invented drill episodes. Each episode represents one school fire drill using facial recognition at evacuation points. The register is a teaching construction, not a sample drawn from real schools. Its purpose is to make the framework concrete and arithmetically checkable. Every figure in the tables can be traced to the stated conditions. No student, teacher, school, vendor, or municipality is described or implied. The analysis therefore evaluates institutional claims, not the performance of any named product.\n\nThe first step was to define the unit of analysis precisely. An episode begins when the alarm sounds and ends when staff declare the muster complete. That definition excludes ordinary morning attendance and later disciplinary use. It includes the announcement, evacuation, assembly count, reconciliation, and stand-down decision. This boundary matters because a system can be accurate at one stage and misleading at another. A match recorded before the alarm cannot prove that a student evacuated. A match after stand-down cannot repair a decision already taken. Timing is part of the evidence, not a technical detail.\n\nThe second step was to state seven selection criteria for a clean muster claim. Purpose must have been declared before emergency use began. Camera coverage and blind spots must be known to drill leaders. Match timestamps must be fresh enough for the evacuation window. An independent human count must be completed at the assembly point. A named person must hold authority to override the screen. Disagreement must trigger a stated escalation procedure without delay. Drill data must be deleted promptly and barred from disciplinary reuse.\n\nThese criteria were chosen to join safety, rights, and accountability in one protocol. Purpose and deletion protect students from function creep after the drill. Coverage and freshness test whether the evidence fits the physical setting. Independent counting and override authority preserve human responsibility during the drill. Escalation connects disagreement to action while time still matters. The criteria also reflect published concerns about school facial recognition [1]. They draw on wider biometric ethics concerning proportionality and safeguards [8]. Impact assessment and audit requirements inform the recording and review elements [9].\n\nThe third step was to score every invented episode against all seven criteria. Each criterion was marked as met or not met, with no partial credit. Binary scoring is crude, but it suits a stand-down decision that is itself binary. Staff either declare the muster complete or they keep checking. Partial compliance can still be described in the outcome classification below. The audit nevertheless refuses to let several strengths compensate for one critical gap. A fresh timestamp cannot cure the absence of an independent count. Good deletion practice cannot cure an unknown camera blind spot.\n\nThe fourth step was to compare confident language with warranted claims. An episode counted as confident when staff announced that everyone was accounted for. It counted as warranted only when all seven criteria were met. The difference between those totals forms the assertion-to-warrant gap. This measure captures the article's central concern in a single number. Schools rarely announce uncertainty with the same clarity as completion. Parents, inspectors, and students hear the green tick as a settled fact. The audit asks how often that settled tone was actually earned.\n\nThe final step was to classify outcomes and check the arithmetic twice. Episodes were grouped as clean, corrected by humans, delayed, or falsely assured. Those classes sum to the full register of 120 episodes. Condition totals were also checked against 840 individual criterion checks. This procedure does not turn invented figures into empirical evidence. It does prevent the argument from depending on inconsistent numbers. Readers can substitute their own school data into the same framework. The method is therefore portable even though the present register is composite.\n\nThe audit also recorded which condition failed first in each invented episode. That ordering matters because early failures can hide later ones from view. If purpose was never declared, families could not contest coverage or deletion. If coverage was unknown, freshness and counting carried more weight than staff realised. If override authority was absent, escalation depended on personality rather than procedure. The register therefore treats conditions as a chain, not a shopping list. A chain metaphor explains why compensation between strengths is limited. The weakest link often determines what the final claim can honestly mean.\n\nSensitivity checks were built into the scoring protocol as well. Episodes were rescored after removing the deletion condition from the framework. They were also rescored after treating human counting as optional. Those comparisons show which safeguards drive the headline result. Removing deletion raises the clean total, but only by ignoring future misuse. Removing human counting raises it further, while weakening live safety evidence. The full seven-condition standard remains the appropriate benchmark for a green tick. Weaker standards may suit a prompt for checking, but not a declaration of completion.\n\nThe protocol also separates three kinds of error for analysis. A false match can place a student outside when the student remains inside. A missed match can make a safe student appear missing at assembly. A stale match can report an old sighting as if it were current. Each error demands a different remedy from school leaders. Threshold tuning may reduce false matches while increasing missed matches. Camera placement may reduce missed matches while expanding surveillance coverage. Freshness expiry addresses stale matches without collecting any new data. Good governance begins by refusing to merge these errors into one accuracy figure.\n\nReaders applying the framework should begin with documents rather than dashboards. The first source is the written purpose approved before procurement or expansion. The second source is a coverage map walked physically with drill marshals. The third source is a timed rehearsal in which screen and count deliberately disagree. That rehearsal tests authority and escalation under realistic social pressure. The fourth source is a deletion log checked after the exercise ends. Together, those sources reveal whether policy survives contact with practice. A vendor demonstration in an empty corridor cannot provide the same evidence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is sobering: only 14 of 120 episodes meet all seven conditions. That is a clean transfer share of about one episode in nine. By contrast, 83 episodes carry confident language that everyone is accounted for. The assertion-to-warrant gap is therefore 69 episodes. This finding shows how easily institutional confidence can outrun institutional evidence. The screen usually produces an answer, and an answer feels like completion. Yet the audit demonstrates that completion requires much more than matching. Most drills in the register were probably orderly, but orderliness is not the same as warrant.\n\nPurpose declaration is met in 71 episodes and missing in 49. In the missing cases, emergency use was added after attendance tracking already existed. Staff assumed that a safety purpose needed no separate explanation to families. That assumption is understandable, but it weakens democratic control over biometric data. Parents who accepted gate registration never considered evacuation mapping. Students who tolerated attendance checks never agreed to location reconstruction. A declared purpose would not solve every rights problem. It would at least force the school to state the new use before relying on it.\n\nCoverage knowledge is met in only 58 episodes, leaving 62 failures. Drill leaders often knew where cameras were installed but not what they missed. Stairwell turns, toilet corridors, sports halls, and side gates created blind spots. A student could evacuate safely without ever producing a usable face image. Another student could be matched in a corridor and then turn back for a bag. Coverage maps therefore matter as much as matching thresholds. Without them, absence of a match has no clear meaning. Presence of a match may also mean less than staff assume.\n\nFreshness is weaker still, with 44 episodes meeting the criterion and 76 failing. Many dashboards displayed the most recent match without making its age prominent. A student seen twelve minutes before the alarm could appear safely outside. That display choice quietly converts old evidence into present assurance. Time stamps should be large, colour-coded, and impossible to overlook during a drill. Matches older than the evacuation window should expire from the muster view. They may remain useful for later investigation under strict rules. They should not help close a live safety decision.\n\nIndependent human counting is met in only 39 episodes. In the remaining 81, the dashboard effectively replaced the assembly count. Teachers checked exceptions rather than counting every student by name. That practice saves minutes, but it removes the main independent evidence source. It also deskills staff who may need manual counting during a power failure. Perrotta and Selwyn's relational account helps explain this gradual dependence [12]. The platform reorganises professional attention even when nobody intends that outcome. A drill should rehearse human competence, not only test vendor infrastructure.\n\nOverride authority is named in 52 episodes and absent in 68. Where nobody held explicit authority, disagreement produced hesitation and informal negotiation. A teacher who doubted the screen risked appearing to challenge senior leadership. A junior marshal might know a student was missing but lack standing to insist. Naming one override holder changes that social dynamic. The holder need not be the principal, but the role must be known in advance. Authority should also include permission to delay stand-down without penalty. Safety decisions should not require courage merely to question software.\n\nEscalation procedure is the second weakest condition, met in 33 episodes. In 87 episodes, staff had no agreed rule for resolving screen and count conflicts. Some waited, some recounted, and some searched without informing the assembly point. Each response could be reasonable in isolation. Together, they show a system improvising at the moment of greatest pressure. A written escalation rule should specify recount, zone check, and search thresholds. It should also state who communicates with emergency services. Introna and Nissenbaum's emphasis on operating procedure is directly relevant here [4]. Technology without procedure transfers risk to the nearest adult.\n\nDeletion and non-reuse form the weakest condition, met in only 27 episodes. In 93 episodes, drill matches remained available for later review or discipline. A student who took a forbidden shortcut could be identified from evacuation data. A student who hid during the drill could face punishment based on safety records. Such reuse teaches students that emergency cooperation creates evidence against them. That lesson can undermine trust in future drills. Lupton and Williamson's child rights framing makes the problem sharper [3]. Children should not have to trade physical safety for permanent traceability.\n\nThe outcome classification adds nuance to the headline result. Fourteen episodes are fully clean, and 41 are made safe by human correction. Thirty-eight episodes involve delayed searching or prolonged uncertainty at the assembly point. Twenty-seven episodes end in false assurance, where completion is declared without warrant. These classes sum to 120, as the equations and tables show. Human correction is therefore doing substantial invisible work in the register. That evidence supports keeping teachers central rather than treating them as dashboard operators. It also shows why vendor accuracy alone cannot describe drill safety.\n\nConsider a composite episode in which the screen reports completion within four minutes. The assembly teacher counts one student short and asks for a recount. Because override authority was named, the drill leader delays stand-down immediately. A marshal checks the sports hall and finds the student helping a younger pupil. The facial system had matched that student near a corridor camera before the alarm. Freshness and independent counting, not matching accuracy, prevented false assurance. This example shows the framework working as intended. Disagreement slowed the announcement and improved the decision.\n\nConsider the opposite composite episode, where no override holder has been named. The screen shows green, while two class lists disagree about one student. Staff debate whether the student left early, joined another class, or remained inside. Nobody wants to order a search that might look alarmist in the drill report. After nine minutes, the student is found safe in a neighbouring assembly zone. The delay caused anxiety but no physical harm in this invented case. In a real fire, the same hesitation could matter gravely. Procedure must therefore reward early escalation rather than punish visible uncertainty.\n\nEquity concerns run through these results rather than sitting beside them. If some faces are matched less reliably, those students generate more exceptions. Exceptions can bring extra questioning, delayed release, or suspicion of hiding. Buolamwini and Gebru show why subgroup performance must be examined separately [5]. Grother and colleagues likewise warn against relying on aggregate demographic performance [6]. A school should test its own cameras, lighting, routes, and student population. It should publish error patterns in a form families can understand. Without that evidence, equal treatment is an assertion rather than a demonstrated practice.\n\nThe framework also clarifies what a school may claim after an imperfect drill. It may say that students evacuated, staff counted, and discrepancies were resolved. It should not say that facial recognition proved everyone safe unless conditions were met. Honest language protects trust when parents later learn about blind spots. It also protects staff from being blamed for limits they did not choose. Almeida and colleagues connect accountability with transparency and audit [9]. Smith and Miller similarly require justification proportionate to biometric intrusion [8]. Precise claims are part of that accountability, not public relations decoration.\n\nA practical policy follows from the audit without requiring new technology. Schools should declare emergency purpose, map blind spots, and expire stale matches. They should count by name at assembly points during every drill. They should name an override holder and rehearse disagreement scenarios deliberately. They should delete drill matches quickly and forbid disciplinary reuse. They should review subgroup errors and publish a short annual summary. Kostka and colleagues show that public judgement depends on perceived safeguards [10]. Visible safeguards can therefore support legitimacy, although they cannot manufacture consent.\n\nThe strongest objection is that these conditions slow down an emergency response. That objection confuses speed of announcement with speed of rescue. Independent counting can proceed in parallel with dashboard reconciliation. A named override holder prevents debate rather than creating it. Freshness rules stop staff chasing students who were seen before the alarm. Escalation thresholds tell marshals where to search first. Wang and colleagues' governance framing supports this broader view of effectiveness [11]. A system is effective only when its outputs improve decisions under pressure. Faster false assurance is not a safety benefit.\n\nThe sensitivity checks reinforce the main finding rather than softening it. Even if deletion were removed, most episodes would still fail another condition. Even if human counting were treated as optional, confident language would exceed warrant. The problem is therefore not one strict criterion distorting an otherwise sound system. It is a pattern of partial governance across purpose, evidence, authority, and memory. That pattern is familiar from wider biometric deployments. Almeida and colleagues argue for impact assessment precisely because gaps accumulate [9]. A school should expect accumulation and design against it, not discover it after procurement.\n\nStaff training emerges as a decisive variable in the composite register. Episodes with rehearsed disagreement resolve conflicts faster than episodes without rehearsal. The difference is not technical knowledge about how matching works. It is social permission to say that the screen might be wrong. Junior staff need that permission most, because they often hold the class list. Senior staff need it too, because they carry public responsibility for stand-down. Training should therefore include a scripted false green tick scenario. Practising dissent before an emergency makes dissent safer during one.\n\nFamilies also need a clearer account than a generic privacy notice. They should know whether drill matches are stored, shared, or deleted. They should know who can view a child's evacuation route and for how long. They should know how to challenge a record that places a child wrongly. Kostka and colleagues show that acceptance depends on context and safeguards [10]. A school that hides its safeguards cannot fairly claim informed public support. Transparency will not end disagreement, but it makes disagreement democratic. Secretive deployment converts parents into spectators of decisions about their children.\n\nVendors should bear part of the burden that the audit reveals. Contracts can require blind spot maps, timestamp display, and automatic expiry. They can require subgroup error reporting on the school's own routes and lighting. They can prohibit secondary use of drill data in explicit contractual language. They can also require deletion certificates after each exercise or term. Without such clauses, the school absorbs risks created by design choices elsewhere. Perrotta and Selwyn's relational perspective shows why procurement is pedagogy by other means [12]. What a contract permits today becomes what a school normalises tomorrow.\n\nThe framework leaves room for a limited, defensible use of facial recognition. A match may prompt staff to check a zone sooner than they otherwise would. It may help locate a student who joined the wrong assembly line. It may speed reconciliation after the named human count is complete. Those benefits are real, but they are auxiliary rather than decisive. The screen should speak in the grammar of suggestion, not command. It should say likely seen, last seen, or not yet reconciled. It should never say safe when the evidence only shows a face was matched."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The green tick at the assembly point should be treated as a claim, not a verdict. In this composite audit, only 14 of 120 drill episodes warrant full confidence. Confident completion language appears in 83 episodes, leaving a gap of 69. That gap is the article's central warning for school leaders. Facial recognition may help reconcile a muster list, but it cannot replace named human counting. Andrejevic and Selwyn's concerns about school surveillance remain pertinent in emergencies [1]. Urgency strengthens the need for limits rather than suspending them.\n\nThe muster override audit offers a practical contribution for schools already using cameras. Declare the purpose, know the blind spots, and expire stale matches. Count independently, name the override holder, and escalate disagreement by rule. Delete drill data promptly and bar its use for discipline. Smith and Miller's proportionality standard supports each of those safeguards [8]. A school unable to meet them should narrow its claims accordingly. It may still run safe drills, but it should not credit the screen with proof it did not provide.\n\nChildren deserve both physical safety and freedom from unnecessary biometric traceability. Those goods are sometimes presented as rivals, but the audit shows a better relation. Human counting protects safety while limiting dependence on facial data. Clear override authority protects students and staff when evidence conflicts. Deletion protects the future from records created under emergency pressure. The safest drill is therefore not the one with the fastest green tick. It is the one where every claim can be explained, challenged, and corrected by a responsible adult.\n\nSchool leaders can begin with one drill and one honest question. What would make us distrust the green tick, and who may act on that distrust? If nobody can answer, the system is governing the school rather than serving it. If the answer names a person, a procedure, and a deletion rule, governance has begun. That beginning does not require rejecting every camera or every match. It requires subordinating automation to accountable human judgement. Children are owed that subordination whenever adults claim to act for their safety.\n\nInspectors and policymakers should ask for evidence beyond vendor accuracy claims. They should request purpose statements, coverage maps, and override rehearsals. They should ask how stale matches expire from the live muster view. They should ask whether drill data have ever informed discipline. They should ask which students generate repeated exceptions and why. Those questions follow directly from the seven conditions in this audit. They also give schools a fair chance to demonstrate responsible practice. A good answer should be documentary and rehearsed, not merely reassuring.\n\nThe argument finally concerns the meaning of being accounted for. A child is not accounted for because a template matched a face. A child is accounted for when a responsible adult can say where that child is. That statement must survive questioning by another adult with a different list. It must also leave the child free from unnecessary records afterwards. Facial recognition can assist that process at the margins. It cannot supply the responsibility that makes the statement trustworthy. The green tick should therefore remain a prompt to check, never a permission to stop caring.\n\nThat conclusion is demanding, but it is also liberating for staff. Teachers need not pretend that a dashboard has removed their judgement. Marshals need not fear that questioning software marks them as obstructive. Leaders need not defend claims stronger than their evidence supports. Families can see exactly which safeguards protect their children. Students can cooperate with drills without surrendering a permanent movement record. Each group gains a clearer role when the screen is kept in its place. Clarity, in an emergency, is itself a form of care.\n\nThe muster override audit therefore ends with a simple institutional test. Before the next alarm, write down the purpose, the blind spots, and the override name. Rehearse the moment when the count and the screen disagree. Delete the drill record and prove that deletion happened. If those steps feel excessive, the school is not ready for biometric muster claims. If they feel ordinary, facial recognition has been returned to its proper auxiliary role. Either way, the decision will belong to accountable adults. That is where responsibility for children must always remain."
+    }
+  ],
+  "slug": "facial-recognition-school-fire-drill-muster-override-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven muster override conditions in the composite school fire drill audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Episodes meeting it",
+          "Episodes failing it"
+        ],
+        [
+          "1. Purpose",
+          "Emergency use declared in advance",
+          "71",
+          "49"
+        ],
+        [
+          "2. Coverage",
+          "Camera blind spots known to leaders",
+          "58",
+          "62"
+        ],
+        [
+          "3. Freshness",
+          "Match age shown and stale matches expired",
+          "44",
+          "76"
+        ],
+        [
+          "4. Human count",
+          "Independent named count at assembly point",
+          "39",
+          "81"
+        ],
+        [
+          "5. Override",
+          "Named person may override the screen",
+          "52",
+          "68"
+        ],
+        [
+          "6. Escalation",
+          "Disagreement triggers a stated search rule",
+          "33",
+          "87"
+        ],
+        [
+          "7. Deletion",
+          "Drill data deleted and barred from discipline",
+          "27",
+          "93"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, teacher, school, vendor, or drill is described."
+    },
+    {
+      "caption": "Outcome classification and assertion gap in the composite drill register.",
+      "rows": [
+        [
+          "Outcome class",
+          "Meaning",
+          "Episodes",
+          "Share of 120"
+        ],
+        [
+          "Full clean muster",
+          "All seven conditions met",
+          "14",
+          "0.1167"
+        ],
+        [
+          "Safe after human correction",
+          "Teachers or marshals repair the claim",
+          "41",
+          "0.3417"
+        ],
+        [
+          "Delayed search",
+          "Uncertainty prolongs reconciliation",
+          "38",
+          "0.3167"
+        ],
+        [
+          "False assurance",
+          "Completion declared without warrant",
+          "27",
+          "0.2250"
+        ],
+        [
+          "Confident completion language",
+          "Staff announce everyone accounted for",
+          "83",
+          "0.6917"
+        ],
+        [
+          "Assertion-to-warrant gap",
+          "Confident minus fully warranted episodes",
+          "69",
+          "0.5750"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, teacher, school, vendor, or drill is described."
+    }
+  ],
+  "title": "The Green Tick at the Assembly Point: Facial Recognition, Fire Drills, and Who May Override the Muster List"
+}
