@@ -1,0 +1,281 @@
+{
+  "abstract": "A migrant child may video-call an elderly parent every Sunday and still be absent when the parent falls on Tuesday. The objective of this article is to determine when a video call counts as filial presence rather than as a record of contact. The method is a declared composite audit of 120 invented migrant-child and elderly-parent dyads followed for ninety days. Each dyad is scored against six presence conditions covering parent-chosen timing, parent initiation, ordinary-life conversation, named local hands, delivered material support, and a tested emergency route. The results show that 88 dyads reached twelve or more calls, yet only 23 satisfied all six conditions. Frequent calling therefore overstated presence by a wide margin. The scarcest protections were a tested emergency route, present in 41 cases, and parent initiation, present in 58 cases. The conclusion is that filial presence at a distance is a ledger of reachability, reciprocity, local care, and rescue, not a count of calls. A call becomes presence only when the parent can summon, shape, and survive beyond it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the migrant children, elderly parents, families, helpers, dyads and numbers form a declared composite teaching construction, and no real person, family, clinic or community record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Frequent caller rate: 88 / 120 = 0.7333",
+    "Full presence share: 23 / 120 = 0.1917",
+    "Frequent-caller gap: 88 - 23 = 65 cases",
+    "Frequent without full presence: 88 - 21 = 67 cases",
+    "Emergency gap: 120 - 41 = 79 cases",
+    "Parent initiation gap: 120 - 58 = 62 cases",
+    "Remedy total: 62 + 56 + 79 + 49 = 246 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "filial piety",
+    "Confucius",
+    "migrant child",
+    "video call presence",
+    "elderly parent care",
+    "transnational family"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:03:09Z",
+  "references": [
+    {
+      "authors": "Confucius, translated by Slingerland, E.",
+      "database": "google books",
+      "source": "Hackett Publishing Company",
+      "source_site": "https://books.google.com/books?id=6DseYHSfaagC",
+      "title": "Analects: With selections from traditional commentaries",
+      "url": "https://books.google.com/books?id=6DseYHSfaagC",
+      "year": 2003
+    },
+    {
+      "authors": "Rosemont, H., Jr., and Ames, R. T.",
+      "database": "ubc press",
+      "source": "University of Hawai'i Press",
+      "source_site": "http://www.ubcpress.ca/the-chinese-classic-of-family-reverence",
+      "title": "The Chinese classic of family reverence: A philosophical translation of the Xiaojing",
+      "url": "http://www.ubcpress.ca/the-chinese-classic-of-family-reverence",
+      "year": 2009
+    },
+    {
+      "authors": "Yeh, K.-H., and Bedford, O.",
+      "database": "wiley",
+      "source": "Asian Journal of Social Psychology",
+      "source_site": "https://psycnet.apa.org/record/2003-10022-004",
+      "title": "A test of the dual filial piety model",
+      "url": "https://doi.org/10.1046/j.1467-839X.2003.00122.x",
+      "year": 2003
+    },
+    {
+      "authors": "Bedford, O., and Yeh, K.-H.",
+      "database": "pubmed central",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6363941/",
+      "title": "The history and the future of the psychology of filial piety: Chinese norms to contextualized personality construct",
+      "url": "https://doi.org/10.3389/fpsyg.2019.00100",
+      "year": 2019
+    },
+    {
+      "authors": "Baldassar, L.",
+      "database": "taylor francis",
+      "source": "Journal of Ethnic and Migration Studies",
+      "source_site": "https://research-repository.uwa.edu.au/en/publications/transnational-families-and-aged-care-the-mobility-of-care-and-the/",
+      "title": "Transnational families and aged care: The mobility of care and the migrancy of ageing",
+      "url": "https://doi.org/10.1080/13691830601154252",
+      "year": 2007
+    },
+    {
+      "authors": "Wilding, R.",
+      "database": "wiley",
+      "source": "Global Networks",
+      "source_site": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1471-0374.2006.00137.x",
+      "title": "'Virtual' intimacies? Families communicating across transnational contexts",
+      "url": "https://doi.org/10.1111/j.1471-0374.2006.00137.x",
+      "year": 2006
+    },
+    {
+      "authors": "Nedelcu, M., and Wyss, M.",
+      "database": "wiley",
+      "source": "Global Networks",
+      "source_site": "https://onlinelibrary.wiley.com/doi/10.1111/glob.12110",
+      "title": "'Doing family' through ICT-mediated ordinary co-presence: Transnational communication practices of Romanian migrants in Switzerland",
+      "url": "https://doi.org/10.1111/glob.12110",
+      "year": 2016
+    },
+    {
+      "authors": "Bedford, O., and Yeh, K.-H.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.570547/full",
+      "title": "Evolution of the conceptualization of filial piety in the global context: From skin to skeleton",
+      "url": "https://doi.org/10.3389/fpsyg.2021.570547",
+      "year": 2021
+    },
+    {
+      "authors": "Cheng, S.-T., and Chan, A. C. M.",
+      "database": "pubmed",
+      "source": "The Journals of Gerontology Series B",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/16960229/",
+      "title": "Filial piety and psychological well-being in well older Chinese",
+      "url": "https://doi.org/10.1093/geronb/61.5.p262",
+      "year": 2006
+    },
+    {
+      "authors": "Madianou, M., and Miller, D.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/Migration-and-New-Media-Transnational-Families-and-Polymedia/Madianou-Miller/p/book/9780203154236",
+      "title": "Migration and new media: Transnational families and polymedia",
+      "url": "https://www.routledge.com/Migration-and-New-Media-Transnational-Families-and-Polymedia/Madianou-Miller/p/book/9780203154236",
+      "year": 2012
+    },
+    {
+      "authors": "King-O'Riain, R. C.",
+      "database": "wiley",
+      "source": "Global Networks",
+      "source_site": "https://mural.maynoothuniversity.ie/id/eprint/9037/1/RK-Emotional-2015.pdf",
+      "title": "Emotional streaming and transconnectivity: Skype and emotion practices in transnational families in Ireland",
+      "url": "https://doi.org/10.1111/glob.12072",
+      "year": 2015
+    },
+    {
+      "authors": "Baldassar, L., Nedelcu, M., Merla, L., and Wilding, R.",
+      "database": "wiley",
+      "source": "Global Networks",
+      "source_site": "https://research-repository.uwa.edu.au/en/publications/ict-based-co-presence-in-transnational-families-and-communities-c/",
+      "title": "ICT-based co-presence in transnational families and communities: Challenging the premise of face-to-face proximity in sustaining relationships",
+      "url": "https://doi.org/10.1111/glob.12108",
+      "year": 2016
+    },
+    {
+      "authors": "Cheung, S.-L., Krijnen, W. P., Fu, Y., van der Schans, C. P., and Hobbelen, H.",
+      "database": "sage journals",
+      "source": "Gerontology and Geriatric Medicine",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918955/",
+      "title": "Filial piety and mental health among older Chinese immigrants in the Netherlands",
+      "url": "https://doi.org/10.1177/23337214221083470",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The phone lights up on Sunday evening. An elderly mother props it against a teapot. Her son appears from another country, smiling into his camera. They talk for twenty minutes about soup, weather, and a grandchild. The call ends with a promise to speak again next week. On Tuesday she slips in the bathroom and cannot reach the phone. The Sunday call was warm, regular, and sincere. It did not help her rise from the floor. This article begins in that gap between contact and presence.\n\nThe scene is composite, and every family in the audit is invented. Its structure, however, is familiar wherever adult children migrate for work. Parents age in one place while children earn in another. Money may travel by transfer within minutes. A face may travel by video within seconds. Hands cannot travel at either speed. The philosophical problem is therefore precise. When does mediated contact count as being present for a parent? When is it only evidence that a child remembered to call?\n\nConfucian traditions give this problem a demanding vocabulary. Filial piety, or xiao, joins care for parents with reverence, gratitude, and continuity of family life. The Analects repeatedly tie serving parents to respect rather than mere feeding [1]. A child who provides food without reverence has not yet fulfilled the relationship [1]. The Classic of Family Reverence likewise treats care for parents as a root of wider humaneness [2]. Those texts arose in worlds of shared households and nearby kin. Migration separates the household while keeping the obligation alive. Video calling then promises a new form of nearness. The promise needs auditing, not simple celebration or dismissal.\n\nModern research warns against treating filial piety as one uniform duty. Yeh and Bedford distinguish reciprocal filial piety from authoritarian filial piety [3]. Reciprocal care grows from gratitude and affection toward parents [3]. Authoritarian care grows from role pressure and submission to hierarchy [3]. Later work describes these as two motivations within the parent-child relationship [4]. The distinction matters for a migrant child on a screen. A scheduled call may express gratitude and love. It may also perform obedience for siblings, relatives, or the child alone. Frequency cannot tell us which motivation is at work. Nor can frequency tell us whether the parent feels accompanied.\n\nResearch on transnational families makes a parallel warning. Baldassar shows that aged care across borders involves mobility, obligation, and negotiated absence [5]. Care can circulate through visits, money, messages, and arrangements with others [5]. Wilding argues that communication technologies reshape intimacy without abolishing distance [6]. Families choose among media and create routines of contact across time zones [6]. Nedelcu and Wyss call one result ordinary co-presence through mediated communication [7]. Such routines can make relatives feel woven into daily life [7]. Yet ordinary co-presence is not identical to rescue, touch, or advocacy. A parent may feel accompanied at breakfast and unprotected at midnight.\n\nThis article therefore separates three claims that families often merge. The first claim is contact: calls happened and were answered. The second claim is presence: the parent could reach, influence, and rely on the child. The third claim is care: bodily and material needs were actually met. Contact is the easiest claim to count. Presence is harder because it includes the parent's agency. Care is hardest because it may require local hands. A just audit must keep the three claims apart. Otherwise a call log becomes a moral certificate. The child feels discharged, siblings stop asking questions, and the parent remains alone with risk.\n\nThe contribution of this article is a new framework, a presence ledger for migrant filial care. The ledger contains six conditions that a video-call routine must satisfy. The parent helps choose the time of contact. The parent can initiate contact without waiting for the child. Conversation includes ordinary life, not only symptoms and instructions. A named local person can provide hands-on help. Material support arrives in a usable form. An emergency route has been tested before it is needed. No single condition replaces the others. Together they define full mediated presence in the audit.\n\nThe central argument is that presence is reciprocal and infrastructural. It is reciprocal because the parent must be an agent, not an audience. It is infrastructural because affection needs devices, electricity, local helpers, money routes, and emergency plans. Confucian reverence supplies the ethical demand behind the ledger [1][2]. Transnational family research supplies its social mechanism [5][6][7]. The audit then tests how often frequent calling meets that demand. The answer is sobering. Most frequent callers in the composite ledger still leave at least one condition unmet. The failure is rarely a failure of love. It is usually a failure of design.\n\nThree objections deserve notice from the start. First, some parents prefer infrequent contact and value independence. The ledger respects that preference through parent-chosen timing. Second, some children cannot migrate back or pay for local care. The ledger records unmet conditions without turning poverty into blame. Third, some families communicate mainly through siblings or neighbours. The ledger credits local hands rather than demanding direct performance. These qualifications keep the audit philosophical rather than punitive. It asks what presence requires, not which child deserves condemnation.\n\nThe article proceeds in four steps. The theoretical background joins Confucian role ethics with research on filial motivations and mediated co-presence. The approach defines the composite dyads, conditions, thresholds, and calculations. The development examines each condition, the frequent-caller gap, and remedies. The conclusion states when a call may honestly be called presence. Throughout, invented numbers are declared as invented. They test the concept; they do not describe real families.\n\nDistance also changes who witnesses filial care. In a shared household, neighbours see daily acts of help. In migration, relatives may see only screenshots, transfers, and holiday visits. The visible record can outshine the invisible work of local helpers. A child abroad may receive praise for Sunday calls. A neighbour who checks the door each night may receive none. The ledger corrects that imbalance by naming local hands. It also protects the migrant child from impossible expectations. No screen can provide touch, lifting, or immediate rescue. Judging a child by an impossible standard produces guilt without improving care. Judging by presence conditions produces repairs that families can actually make. That practical orientation is part of the philosophical claim. Ethics should distinguish failure of love from failure of arrangement. It should also refuse to let arrangement hide behind declarations of love. The parent needs both recognition and a route to help. A serious account of filial piety must hold those needs together [1][5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Filial piety begins with a relationship, not with a task list. In the Analects, serving parents is bound to reverence and to a fitting demeanour [1]. Material provision alone does not settle the moral question [1]. A parent is not a dependent unit to be maintained at lowest cost. The parent remains a person whose history, judgement, and dignity claim recognition. This point survives translation into a migrant setting. A remittance may pay for medicine and food. A video call may display the child's face. Neither automatically honours the parent's voice. Reverence asks whether the parent can still shape the relationship.\n\nThe Classic of Family Reverence deepens that relational picture. Rosemont and Ames present family reverence as a root of Confucian role ethics [2]. Persons become who they are through roles such as parent, child, and neighbour [2]. A role is not a script that removes judgement. It is a set of relationships within which judgement becomes humane. Migration changes how the child's role can be enacted. It does not erase the role, but neither does it freeze its ancient form. Co-residence cannot be the only acceptable proof of care. The question becomes which practices preserve reverence, gratitude, and responsibility across distance.\n\nThat question resists a simple traditional-versus-modern answer. Bedford and Yeh trace changing definitions of filial piety across societies [8]. Surface behaviours vary while deeper motivations may persist [8]. A child who once would have lived beside a parent may now work abroad. The same gratitude may appear as calls, remittances, arranged care, and return visits. Conversely, identical surface behaviour can hide different motivations. Daily calls may express affection in one family. In another they may monitor a parent and enforce obedience. An audit of presence must therefore look beyond visible frequency. It must ask who controls the routine and what the routine makes possible.\n\nThe dual filial piety model gives language for that inquiry. Reciprocal filial piety involves attending to parents from gratitude and affection [3]. Authoritarian filial piety involves suppressing one's wishes under role demands [3]. Bedford and Yeh later describe both as contextualized motivations in parent-child relations [4]. Neither motivation maps neatly onto distance. A nearby child can be authoritarian and cold. A distant child can be reciprocal and attentive. A video call can carry either motivation with equal technical clarity. The screen transmits a face, not a motive. Presence must be inferred from patterns of responsiveness, respect, and follow-through.\n\nEmpirical work on older parents adds a further caution. Cheng and Chan found that respect was a consistent predictor of psychological well-being [9]. Their study also separated perceived filial behaviour from parental expectations [9]. Attention during illness or distress was especially discrepant with expectations [9]. The finding matters for mediated care. A routine call in calm weeks may look successful. The test arrives during pain, fear, bereavement, or a hospital admission. Presence that vanishes under distress is closer to sociability than to filial care. The ledger therefore includes an emergency route as a separate condition. Calm contact cannot compensate for crisis absence.\n\nTransnational care research explains why crisis absence is so common. Baldassar describes care circulating among migrants, parents, and other kin [5]. Distance creates economies of kinship in which money, visits, and messages substitute unevenly [5]. Some forms of care travel well, especially money and information. Other forms travel badly, especially lifting, bathing, cooking, and sitting through the night. A migrant child may coordinate those tasks without performing them. Coordination is real care work, but it depends on local people. If no local person is named, coordination has no hands. The ledger treats named local help as part of presence, not as an optional extra.\n\nMediated intimacy research explains the genuine value of calls. Wilding shows that families use communication technologies to sustain intimacy across distance [6]. Madianou and Miller describe polymedia, in which families choose among many channels [10]. Each channel carries different expectations about timing, privacy, and emotional tone [10]. King-O'Riain describes emotional streaming through long webcam connections [11]. Such streaming can soften longing by recreating everyday togetherness [11]. These accounts refute the claim that mediated contact is simply fake. A shared meal across screens can be a real family practice. A parent may genuinely feel accompanied by a child's ordinary presence.\n\nThe same literature also identifies limits and burdens. Baldassar and colleagues argue that ICT-based co-presence challenges the premise of face-to-face proximity [12]. Being there for each other can occur across distance in diverse ways [12]. Nedelcu and Wyss show that ordinary co-presence routines arise from norms, preferences, and technologies together [7]. Routines can therefore express obligation as well as affection. A parent may wait all day for a call that the child controls. A child may feel unable to miss a call without guilt. Constant availability can become surveillance in either direction. Presence requires freedom within the routine, including the parent's power to initiate, postpone, or refuse.\n\nCheung and colleagues connect filial piety with mental health among older Chinese immigrants [13]. Their work reminds us that expectations travel with migrants and parents alike [13]. A parent may judge a call against memories of co-resident care. A child may judge the same call against the sacrifices of migration. Both judgements can be sincere and still conflict. The ledger does not try to settle every cultural expectation. It sets a floor below which presence should not be claimed. Above that floor, families may reasonably differ. Below it, frequent contact should be named honestly as partial.\n\nThree concepts organize the theory. Reverence means the parent remains an agent whose preferences govern contact. Reciprocity means the child responds to gratitude and need, not only to role pressure. Circulation means care moves through a network rather than resting on one screen. Together they reject two opposite errors. The first error romanticizes the video call as virtual co-residence. The second dismisses it as morally empty because bodies are apart. The ledger occupies the harder middle ground. Mediated presence is possible, but it must be built, tested, and shared with local hands.\n\nA further distinction separates presence from monitoring. Monitoring extracts information from the parent for the child's reassurance. Presence offers attention that the parent can direct and enjoy. The same camera can serve either purpose. A child who demands to inspect the room, the medicine box, and the refrigerator is auditing. A child who asks what the parent wishes to show is visiting. Polymedia choices carry this moral difference in small signals [10]. Voice may feel gentler than video for a parent who dislikes being seen unwell. A short message may respect fatigue better than a long call. Ordinary co-presence depends on such fitting choices, not on maximal contact [7]. More communication can therefore mean less reverence. The ledger's timing and initiation conditions guard against that inversion. They ask whether technology enlarges the parent's agency. If it mainly enlarges the child's oversight, presence has not increased. Filial care becomes administration, and the parent becomes its object. Confucian reverence blocks exactly that reduction [1][2].\n\nGratitude also needs a direction of travel. Children often speak of repaying parents for upbringing. Repayment language can turn care into settlement of a debt. Once the debt feels paid, attention may stop. Reciprocal filial piety is better understood as continuing responsiveness [3][4]. The parent's needs change, and gratitude answers anew. Authoritarian motivation, by contrast, may continue from fear of judgement. Both can produce calls, transfers, and visits. Only responsiveness reliably changes when the parent's condition changes. That is why the ledger tests initiation and emergency readiness. A debt-paying child may keep a schedule and miss a crisis. A responsive child builds channels for unscheduled need. Presence lives in the unscheduled moments as much as in the routine."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a survey of real families. It invents 120 dyads, each joining one migrant adult child with one elderly parent. The parent lives apart from the child, in another city or country. The child has access to video calling throughout the ninety-day window. No real parent, child, family, clinic, or community is described. The numbers are constructed to test a concept with checkable arithmetic. They should not be quoted as prevalence estimates. Their value lies in showing how definitions change the verdict.\n\nEach dyad is scored against six presence conditions. The first condition is parent-chosen timing. At least half of completed calls occur at times the parent helped select. The second condition is parent initiation. The parent can start a call or message without waiting for the child. The device must be charged, reachable, and usable by the parent. The third condition is ordinary-life conversation. Calls include news, humour, memory, food, or neighbourhood life. They are not limited to symptoms, money, and instructions. These three conditions capture reverence and reciprocity in daily practice [1][3][4].\n\nThe remaining conditions capture circulation and rescue. The fourth condition is named local hands. A specific relative, neighbour, friend, or paid carer can attend in person. A vague promise that someone nearby will help does not count. The fifth condition is delivered material support. Money, medicine, food, or equipment arrives in a form the parent can use. A transfer sent but not collected does not count. The sixth condition is a tested emergency route. The parent, child, and local helper have rehearsed whom to call first. The route includes night-time contact and a way into the home. Baldassar's account of circulating care motivates these conditions [5].\n\nFrequent calling is defined separately from presence. A dyad is a frequent caller with twelve or more completed video calls in ninety days. That threshold averages roughly one call each week. It is generous enough to include ordinary weekly routines. It is strict enough to exclude holiday-only contact. Full mediated presence requires all six conditions. Partial presence requires at least three conditions but not all six. Contact without presence means frequent calls with fewer than three conditions. These definitions are stated before the results so the arithmetic can be checked. Changing the threshold would change counts, but not the conceptual distinction.\n\nThe audit also records ninety-day outcomes for each dyad. Full presence means all six conditions held at day ninety. Mediated-only partial presence means calls continued while local or emergency conditions failed. Local-care dominant means hands-on care was secure while mediated reciprocity was weak. Lost or unknown means contact could not be verified at day ninety. The categories are mutually exclusive and sum to 120. They prevent a common reporting error. A family can succeed through local care while failing at mediated presence. Another can excel at calls while failing at rescue. One label should not hide the other.\n\nRemedy units measure the work needed to repair missing conditions. One unit is one concrete repair action for one dyad. Examples include teaching parent initiation, renegotiating call times, naming a local helper, and testing an emergency route. The audit counts four remedy families separately. Missing parent initiation requires device, training, or access repair. Missing local hands requires recruitment or formal arrangement. Missing emergency routes require rehearsal and access planning. Missing parent-chosen timing requires renegotiation of the routine. Remedy units are not prices and not measures of love. They make the burden of repair visible and comparable.\n\nSeveral safeguards limit overclaiming. First, the composite design is declared in the abstract, tables, and declarations. Second, every percentage uses 120 as its denominator unless stated otherwise. Third, frequent calling is never used as a synonym for presence. Fourth, parental preference can justify fewer calls without failing the ledger. Fifth, poverty is recorded as an unmet condition, not as a moral verdict. Sixth, local care by siblings or neighbours counts toward presence. The child need not perform every act personally. Coordination, funding, and gratitude toward helpers can be filial acts [2][5].\n\nThe approach has clear limits. Invented dyads cannot estimate how real families behave. Six conditions cannot capture every meaning of filial piety. A parent with dementia may need different indicators from a healthy parent. A child in precarious migration may face legal barriers to return. Video access may be shared, monitored, or unaffordable in some settings. Cultural expectations about obedience and gratitude also vary [8][13]. The ledger is therefore a floor for honest language, not a complete theory. It asks whether presence may be claimed, not whether a family is good.\n\nCitation practice follows the same discipline. Classical texts ground reverence and role ethics [1][2]. Psychological research grounds reciprocal and authoritarian motivations [3][4][8]. Gerontological research grounds respect and distress expectations [9][13]. Transnational research grounds circulation, polymedia, and co-presence [5][6][10][11][7][12]. The composite numbers ground only the internal arithmetic. No citation is asked to prove an invented count. No invented count is presented as field evidence. That separation keeps the philosophy honest.\n\nTwo coding rules deserve explicit statement. First, a condition is counted only when evidence inside the composite case satisfies its definition. Intention, effort, and expenditure are recorded separately from success. This rule prevents sincere effort from inflating presence counts. Second, disagreement between child and parent is resolved in favour of the parent's experience. If the child reports warm conversation while the parent reports interrogation, ordinary-life conversation fails. If the child reports easy contact while the parent cannot initiate, initiation fails. The rule follows the theory of reverence [1]. It also follows research separating perceived behaviour from parental expectation [9]. A presence claim is a claim about the parent's world. The parent is therefore the primary witness, though not an infallible one. Where capacity is impaired, local helpers provide corroborating evidence. Their testimony can confirm delivery, visits, and emergency readiness. It cannot override a capable parent's stated preference about timing or channel.\n\nThe procedure follows a fixed protocol in five steps. Selection criteria define the composite sample of dyads. Inclusion requires video access, and exclusion removes co-resident families. Each step applies the same criteria to every case. The analysis compares frequent calling with full presence. Source material is reviewed only for concepts, never for invented counts. This method keeps data, criteria, and interpretation separate."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a gap between calling and presence. Eighty-eight of 120 dyads completed twelve or more video calls. That is 73.3 percent of the composite cohort. Only 23 dyads satisfied all six presence conditions. That is 19.2 percent of the cohort. Among the 88 frequent callers, 21 reached full presence. The other 67 frequent callers missed at least one condition. Frequent calling therefore overstated full presence by 67 cases. A call log would have praised nearly three quarters of families. The ledger praises fewer than one fifth without qualification.\n\nThe condition counts show where presence breaks down. Ordinary-life conversation was the most common condition, present in 83 cases. Delivered material support followed in 77 cases. Parent-chosen timing appeared in 71 cases. Named local hands appeared in 64 cases. Parent initiation appeared in only 58 cases. A tested emergency route appeared in only 41 cases. The pattern is instructive. Families are better at talking and sending than at sharing control. They are weakest at preparing for the moment when talk is impossible. Presence fails first at the edges of the routine.\n\nParent-chosen timing is a test of reverence. In 49 dyads, calls followed the child's work schedule alone. Parents waited, prepared, and sometimes missed medication or rest. The call still counted as contact in a log. It did not honour the parent as an agent in the relationship. The Analects tie filial service to reverence, not mere provision [1]. A timetable imposed from abroad can repeat that failure in digital form. Renegotiating time is a small remedy with large meaning. It tells the parent that her day also has structure and worth. It also improves completion, because chosen times fit local routines.\n\nParent initiation is the clearest reciprocity test. In 62 dyads, the parent could not start contact independently. Reasons included uncharged devices, forgotten passwords, poor eyesight, and fear of bothering the child. Some parents waited for Sunday even when frightened on Wednesday. Reciprocal filial piety attends to parents from gratitude and affection [3]. That attention must include a channel the parent can open. Otherwise affection flows only when the child decides to send it. Teaching initiation may require large icons, saved contacts, or a neighbour's help. The remedy is practical, but its meaning is philosophical. The parent becomes a caller, not only a recipient.\n\nOrdinary-life conversation protects the parent from becoming a case. In 37 dyads, calls were dominated by symptoms, bills, and instructions. Such calls can be necessary during illness. As a permanent diet, they shrink the parent to a set of risks. Wilding's account of virtual intimacy values the maintenance of everyday bonds [6]. King-O'Riain shows how streaming ordinary life can soften longing [11]. A parent who tells neighbourhood news remains a narrator of her world. A child who only audits medication becomes a remote manager. The ledger therefore credits humour, memory, food, and gossip. These are not decorations on care. They are evidence that the relationship still exceeds its problems.\n\nNamed local hands expose the limit of the screen. In 56 dyads, no specific person could attend in person. Families often said that relatives lived nearby. Nearby relatives had not agreed to hold keys, visit at night, or respond to falls. Baldassar's circulation of care requires actual pathways, not hopeful geography [5]. A named helper converts concern into capacity. The helper may be a sibling, neighbour, friend, or paid carer. Filial responsibility includes recruiting, thanking, and supporting that person. It does not require pretending that video can lift a body. Honesty about hands protects both parent and child from false assurance.\n\nDelivered material support separates sending from receiving. In 43 dyads, support was sent but not fully usable. Transfers waited uncollected, medicine lacked instructions, or equipment arrived without fitting. The child had spent money and felt discharged. The parent still lacked what the money was meant to secure. Role ethics judges the relationship by enacted care, not intention alone [2]. Delivery must therefore be confirmed from the parent's side. A photograph of a parcel is not the same as food eaten. A bank notification is not the same as medicine taken safely. The ledger counts arrival in usable form.\n\nThe tested emergency route is the scarcest and most important condition. Only 41 dyads had rehearsed whom to call first at night. Seventy-nine dyads lacked a tested route. Many assumed the parent would call the migrant child first. That assumption fails when the parent is unconscious, confused, or separated from the phone. Cheng and Chan show that attention during distress carries special weight for parents [9]. Emergency preparation is attention before distress arrives. It includes keys, neighbour consent, clinic details, and a second contact. A route written in a notebook is weaker than a route rehearsed aloud. Testing reveals dead numbers, locked gates, and helpers who never agreed.\n\nOutcomes at ninety days sharpen the interpretation. Twenty-three dyads reached full mediated presence. Forty-nine remained in mediated-only partial presence. Thirty-one were local-care dominant, with hands secure but reciprocity weak. Seventeen were lost or unknown at follow-up. The categories sum to 120, as required. The largest group is not neglectful silence. It is warm contact with structural gaps. That finding matters for moral language. Families should not be shamed for partial presence. Neither should partial presence be renamed as complete care. Accurate naming directs help to the missing condition.\n\nThe remedy burden is large but countable. Missing parent initiation accounts for 62 remedy units. Missing local hands accounts for 56 units. Missing emergency routes accounts for 79 units. Missing parent-chosen timing accounts for 49 units. The total is 246 remedy units across 120 dyads. That averages 2.05 units per dyad. Emergency rehearsal is the single largest repair family. It is also among the cheapest in money, though costly in coordination. A one-hour rehearsal can reveal more than a month of routine calls. The ledger thus converts anxiety into a work list.\n\nObjections help refine the ledger rather than defeat it. A parent may refuse local helpers and value privacy. Refusal should be recorded, revisited, and respected where capacity allows. Presence then remains partial by informed choice, not by neglect. A child may lack money for paid care or travel. The ledger should trigger family, community, or public support rather than blame. A sibling may provide excellent local care while resenting the migrant child's calls. Circulation then needs gratitude and burden-sharing, not only coordination [5]. A parent may prefer voice calls to video. Polymedia reminds us that channel choice itself carries meaning [10]. The ledger audits presence, not loyalty to one technology.\n\nCultural variation also matters. Bedford and Yeh warn that filial definitions evolve across contexts [8]. Cheung and colleagues show that expectations accompany older immigrants and their families [13]. Some parents prize obedience and frequent reporting. Others prize independence and infrequent contact. The six conditions do not impose one emotional style. They impose agency, reachability, local capacity, usable support, and rescue. A reserved family can meet them quietly. An expressive family can fail them warmly. That separation of style from structure is the ledger's strength. It allows plural forms of filial life without surrendering judgement.\n\nThe philosophical conclusion is therefore conditional. A video call counts as filial presence when it sits inside a reciprocal and rescue-ready network. It counts as contact when it merely recurs. It counts as performance when its main audience is the child's conscience or watching relatives. Authoritarian motivation can produce impressive call frequency [3][4]. Reciprocal motivation produces responsiveness when the parent initiates, refuses, or suffers. Reverence is visible in who may change the routine [1]. Care is visible in who arrives when the screen goes dark. Presence is the name for both together.\n\nThe frequent-caller gap also has a sibling dimension. In many families, one child migrates and another remains nearby. The migrant child may fund care and call often. The nearby child may provide daily hands and receive little recognition. Each can accuse the other of absence. The ledger gives both contributions a common language. Calls, money, coordination, and hands appear as distinct conditions. No single contribution cancels the need for the others. Gratitude must circulate among siblings as well as toward parents [2][5]. A migrant child who thanks and relieves the local sibling strengthens presence. A local sibling who shares information without gatekeeping does the same. Conflict between siblings often appears in the ledger as missing local hands. The helper exists but will not answer the migrant child's messages. Repair then requires mediation before technology. A better phone cannot fix a broken care network.\n\nTime zones create a quieter version of the same problem. A call that suits the child's evening may reach the parent before dawn. Parents may accept the hour to avoid seeming difficult. Their politeness hides the cost from the child. Parent-chosen timing exposes that hidden cost. Rotating the inconvenience can itself be an act of reverence. So can shortening calls during the parent's illness or grief. Ordinary co-presence routines are negotiated, not merely scheduled [7]. Negotiation signals that both lives have claims. A routine that never bends for the parent is not reciprocal. It is a broadcast with a reply button. The distinction matters because parents may protect children from knowing the burden. Silence about burden should not be read as consent. Children should ask directly and believe the answer.\n\nEmergency readiness deserves one more distinction. A plan can fail because nobody knows it, because nobody agreed to it, or because it was never tested. The composite ledger counts only tested routes as present. Testing means the parent or helper actually placed the first call. It also means entry to the home was confirmed. A spare key that no longer fits is not a route. A neighbour who travels for months is not a night responder. A clinic number that answers only in office hours is not enough. These details sound mundane beside Confucian ethics. They are where ethics becomes real at 3 a.m. Reverence without a working key cannot open the door. Love without a responder cannot lift the fallen parent. The ledger joins the high language of filial piety to locks, batteries, and phone numbers. That join is deliberate. Presence is proved in mundane infrastructure or not at all [9][5].\n\nFinally, the ledger changes how success should be reported. Families and services often report contacts completed. A better report would state conditions met and conditions missing. It would name the next repair and its owner. It would record the parent's preferred channel and times. It would date the last emergency rehearsal. Such reporting is less flattering than a call count. It is also more useful to everyone involved. The child sees achievable tasks instead of global guilt. Siblings see each other's contributions instead of competing claims. Helpers receive recognition and clear expectations. The parent gains agency rather than becoming a metric. That is the practical payoff of the philosophical distinction."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A migrant child's video call can be a real act of filial presence. It can also be a recurring record that leaves a parent unreachable, unheard, and unrescued. The composite audit found 88 frequent callers among 120 invented dyads. Only 23 dyads met all six presence conditions. The gap of 67 frequent callers without full presence is the article's central result. Call frequency alone is not an honest measure of care.\n\nThe presence ledger offers a better measure. Parent-chosen timing protects reverence [1]. Parent initiation protects reciprocity [3][4]. Ordinary conversation protects the parent's standing as a person [6][11]. Named local hands and delivered support complete the circulation of care [5]. A tested emergency route protects the parent when communication fails [9]. Together these conditions let mediated presence be claimed without exaggeration. They also show families exactly what to repair next.\n\nFilial piety across distance is neither impossible nor automatic. It is built when gratitude becomes infrastructure. The child who cannot be in the room can still ensure that someone can enter it. The parent who cannot cross borders can still summon, shape, and refuse contact. When those powers hold, the face on the screen is present in a morally serious sense. When they do not, love may remain, but presence has not yet been achieved.\n\nThe next repair is usually small enough to name. Teach the parent to initiate. Renegotiate the hour. Thank and confirm the local helper. Confirm that support arrived in usable form. Rehearse the emergency route before it is needed. Each repair moves contact toward presence. None requires the migrant child to abandon work or return permanently. Together they honour the parent as agent, narrator, and person at risk. That is filial piety fitted to distance without surrendering its demand [1][2][5]."
+    }
+  ],
+  "slug": "confucius-filial-piety-migrant-child-video-call-presence-ledger-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six presence conditions in the composite migrant filial care ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Cases",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Parent-chosen timing",
+          "71",
+          "59.2%",
+          "Reverence in schedule"
+        ],
+        [
+          "Parent can initiate",
+          "58",
+          "48.3%",
+          "Reciprocity channel"
+        ],
+        [
+          "Ordinary-life conversation",
+          "83",
+          "69.2%",
+          "Person, not case"
+        ],
+        [
+          "Named local hands",
+          "64",
+          "53.3%",
+          "Bodily capacity"
+        ],
+        [
+          "Material support delivered",
+          "77",
+          "64.2%",
+          "Usable arrival"
+        ],
+        [
+          "Emergency route tested",
+          "41",
+          "34.2%",
+          "Scarcest protection"
+        ],
+        [
+          "All six conditions",
+          "23",
+          "19.2%",
+          "Full presence"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real parent, child, family, clinic, or community is described."
+    },
+    {
+      "caption": "Ninety-day outcomes and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Full mediated presence",
+          "23 of 120",
+          "19.2%",
+          "All conditions met"
+        ],
+        [
+          "Mediated-only partial",
+          "49 of 120",
+          "40.8%",
+          "Warm contact, gaps"
+        ],
+        [
+          "Local-care dominant",
+          "31 of 120",
+          "25.8%",
+          "Hands secure"
+        ],
+        [
+          "Lost or unknown",
+          "17 of 120",
+          "14.2%",
+          "Follow-up lost"
+        ],
+        [
+          "Remedy bundle total",
+          "62 + 56 + 79 + 49",
+          "246 units",
+          "2.05 per dyad"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real parent, child, family, clinic, or community is described."
+    }
+  ],
+  "title": "The Face on Sunday, the Fall on Tuesday: Confucius, Filial Piety, and the Migrant Child Video Call Presence Ledger"
+}
