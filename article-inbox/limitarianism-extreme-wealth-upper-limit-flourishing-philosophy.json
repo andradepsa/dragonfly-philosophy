@@ -1,0 +1,219 @@
+{
+  "abstract": "Objective: This article asks whether there is a level of wealth above which having more becomes morally indefensible, even if the fortune was legally acquired and its owner gives generously to charity. The problem is that most theories of distributive justice police the floor, asking whether everyone has enough, while leaving the ceiling unexamined. Method: The analysis reconstructs Ingrid Robeyns's limitarianism, compares its democratic, sufficiency-based and ecological arguments, and tests them against critics who see an upper limit as envy, inefficiency or a collapse into ordinary egalitarianism. Result: The comparison shows that the strongest case for a ceiling rests not on resentment of success but on what extreme wealth does to political equality, to the meeting of urgent needs and to a shared planet, although the exact height of the limit remains genuinely contestable. Conclusion: Therefore, limitarianism is best read as a demand to justify excess, not as a confiscation schedule. This contribution reframes the riches line as a burden-of-proof device: above it, wealth must answer for itself.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Political philosophy",
+    "Ethics",
+    "Philosophy of economics"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, analysed the cases and literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was created; the cases are hypothetical and the cited literature is publicly identified in the references.",
+    "ethics": "No human participants or animals were involved; the study is a philosophical analysis of published literature and hypothetical cases.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "ExcessWealth = Holdings - ResourcesForFullFlourishing, when Holdings > RichesLine",
+    "LimitarianClaim = UnmetUrgentNeeds + PoliticalInequality + EcologicalHarm > MarginalValueToHolder",
+    "JustificationBurden = ExcessAboveLine * ConvertibilityIntoPower / PublicBenefitDemonstrated"
+  ],
+  "keywords": [
+    "limitarianism",
+    "extreme wealth",
+    "riches line",
+    "distributive justice",
+    "political equality",
+    "flourishing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2027-01-02T17:19:00Z",
+  "references": [
+    {
+      "authors": "Robeyns, Ingrid",
+      "database": "new york university press",
+      "source": "Wealth: NOMOS LVIII",
+      "source_site": "doi.org",
+      "title": "Having Too Much",
+      "url": "https://doi.org/10.18574/nyu/9781479827008.003.0001",
+      "year": 2017
+    },
+    {
+      "authors": "Robeyns, Ingrid",
+      "database": "taylor francis",
+      "source": "Journal of Human Development and Capabilities",
+      "source_site": "doi.org",
+      "title": "What, If Anything, Is Wrong with Extreme Wealth?",
+      "url": "https://doi.org/10.1080/19452829.2019.1633734",
+      "year": 2019
+    },
+    {
+      "authors": "Kramm, Matthias; Robeyns, Ingrid",
+      "database": "wiley",
+      "source": "European Journal of Philosophy",
+      "source_site": "doi.org",
+      "title": "Limits to Wealth in the History of Western Philosophy",
+      "url": "https://doi.org/10.1111/ejop.12535",
+      "year": 2020
+    },
+    {
+      "authors": "Robeyns, Ingrid; Buskens, Vincent; van de Rijt, Arnout; Vergeldt, Nina; van der Lippe, Tanja",
+      "database": "springer",
+      "source": "Social Indicators Research",
+      "source_site": "doi.org",
+      "title": "How Rich Is Too Rich? Measuring the Riches Line",
+      "url": "https://doi.org/10.1007/s11205-020-02552-z",
+      "year": 2021
+    },
+    {
+      "authors": "Robeyns, Ingrid",
+      "database": "wiley",
+      "source": "Journal of Political Philosophy",
+      "source_site": "doi.org",
+      "title": "Why Limitarianism?",
+      "url": "https://doi.org/10.1111/jopp.12275",
+      "year": 2022
+    },
+    {
+      "authors": "Volacu, Alexandru; Dumitru, Adelin Costin",
+      "database": "springer",
+      "source": "Philosophia",
+      "source_site": "doi.org",
+      "title": "Assessing Non-intrinsic Limitarianism",
+      "url": "https://doi.org/10.1007/s11406-018-9966-9",
+      "year": 2019
+    },
+    {
+      "authors": "Timmer, Dick",
+      "database": "springer",
+      "source": "Philosophia",
+      "source_site": "doi.org",
+      "title": "Defending the Democratic Argument for Limitarianism: A Reply to Volacu and Dumitru",
+      "url": "https://doi.org/10.1007/s11406-018-0030-6",
+      "year": 2019
+    },
+    {
+      "authors": "Huseby, Robert",
+      "database": "wiley",
+      "source": "Journal of Political Philosophy",
+      "source_site": "doi.org",
+      "title": "The Limits of Limitarianism",
+      "url": "https://doi.org/10.1111/jopp.12274",
+      "year": 2022
+    },
+    {
+      "authors": "Timmer, Dick; Neuhäuser, Christian",
+      "database": "springer",
+      "source": "Ethical Theory and Moral Practice",
+      "source_site": "doi.org",
+      "title": "Introduction: Symposium Limitarianism: Extreme Wealth as a Moral Problem",
+      "url": "https://doi.org/10.1007/s10677-022-10354-0",
+      "year": 2022
+    },
+    {
+      "authors": "Timmer, Dick",
+      "database": "springer",
+      "source": "Res Publica",
+      "source_site": "doi.org",
+      "title": "Limitarianism, Upper Limits, and Minimal Thresholds",
+      "url": "https://doi.org/10.1007/s11158-024-09662-2",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine two neighbours in the same city. One cannot afford the medicine that would keep her working, and the clinic that would treat her free of charge has a waiting list measured in years. The other owns, through a company he founded and sold, more wealth than he could spend in several lifetimes of conspicuous luxury, and his foundation endows a concert hall with his name above the door. Almost every theory of justice has something to say about the first neighbour: she does not have enough, and a decent society owes her more. Far fewer theories say anything about the second. His fortune was legally acquired, his taxes are paid, his generosity is real. Is there anything morally wrong with the sheer amount, or does justice fall silent once the rules have been followed and the floor is, in principle, guaranteed?\n\nLimitarianism is the view that justice does not fall silent. Coined and developed by Ingrid Robeyns, it holds that there is an upper limit, a riches line, above which having more resources is morally impermissible, at least in a world where urgent needs go unmet and wealth converts readily into power [1]. The claim is deliberately provocative. It does not say that success is suspect, that effort should go unrewarded, or that everyone should end with the same. It says that beyond the point where resources no longer contribute meaningfully to a flourishing life, their continued concentration needs a justification it rarely receives, because the same resources could meet needs that are not marginal at all.\n\nThe question matters because the ceiling and the floor are connected in practice even when theories treat them separately. Extreme wealth buys political access, shapes media agendas, funds litigation and lobbying, and sets the terms on which tax and regulation are debated. It also commands a disproportionate share of the planet's carbon budget through private jets, multiple residences and investment portfolios. A theory that examines only whether the worst-off have enough, while ignoring what the best-off can do with their surplus, may certify as just a society whose politics and atmosphere are being quietly purchased. The problem this article addresses is whether that silence is defensible, and what exactly a defender of an upper limit must prove.\n\nCritics raise objections that deserve respect rather than caricature. A cap on wealth might punish the productive, shrink investment, drive capital abroad and leave the poor neighbour worse off than before. It might express envy rather than justice. It might be impossible to draw the line anywhere non-arbitrary, since flourishing costs different amounts for a healthy single person and for a parent of a disabled child in an expensive city. And it might add nothing to older views: if the real concern is unmet need, sufficientarianism already says to meet it; if the concern is inequality, egalitarianism already condemns it. A limitarian who cannot answer these charges has a slogan, not a theory.\n\nThe objective of this article is to reconstruct the strongest version of limitarianism, test it against those objections, and identify where its distinctive contribution lies. The method compares three arguments for a ceiling, democratic, sufficiency-based and ecological, and examines the replies each provokes in the recent literature. The conclusion defended is measured: the case for an upper limit is strongest when read as a burden-of-proof device rather than a confiscation schedule. Above the riches line, wealth must answer for itself, showing that its concentration does not corrode political equality, starve urgent needs or burn a shared atmosphere. Where it cannot answer, redistribution is not envy. It is the ordinary operation of justice, applied at the top of the distribution for once.\n\nThe intuition behind an upper limit can be tested by varying the case. Suppose the wealthy neighbour's fortune came not from founding a company but from inheriting a portfolio, and suppose he spends his days lobbying against the taxes that would fund the clinic. Most people's judgment hardens, although the amount is unchanged. Now suppose instead that the fortune is held in a trust that genuinely cannot be spent on influence, that the clinic is fully funded, and that the society's politics are clean. The judgment softens, again without the amount changing. These variations suggest that the moral problem was never the number itself. It is what the number does in a world of unmet needs, purchasable influence and finite atmosphere. Limitarianism, properly understood, is a theory about those doings, and its ceiling is a response to them rather than a fetish of equality for its own sake.\n\nThis contribution also extends the debate in one respect: it treats the riches line as a burden-of-proof device and asks what follows from that framing for policy design, charitable giving and the standing of critics. The extension matters because much public argument about extreme wealth stalls between two unhelpful poles, confiscation rhetoric on one side and the sanctity of property on the other. A burden-of-proof framing occupies the ground between them. It neither assumes that every large fortune is theft nor that every legal fortune is justified. It asks the holder of excess resources, and the institutions that protect them, to give reasons that could be accepted by those who live with the consequences. Where the reasons fail, redistribution follows not as punishment but as the ordinary conclusion of an unanswered justification.\n\nOne more consideration frames the inquiry. Public discussion of extreme wealth is dominated by lists, rankings and anecdotes, the richest person, the largest yacht, the most expensive house, which invite fascination rather than analysis. Philosophy's contribution is to replace fascination with criteria. When does accumulation stop being a private matter and become a public one? Which effects, on politics, on needs, on the atmosphere, trigger that transition, and what evidence would show they are occurring? Framed that way, the debate becomes tractable, and the riches line becomes a tool for organising evidence rather than a slogan for rallies. The pages that follow use it in that spirit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Robeyns introduced limitarianism in a 2017 essay whose title, Having Too Much, states the thesis without ornament [1]. The view, in its general formulation, is that no one should have more than a certain upper limit of valuable goods, in particular income and wealth, in the world as it is and in nearby possible worlds. Two features of the formulation matter. First, it is explicitly non-ideal: it addresses societies with unmet needs, imperfect institutions and concentrated power, not a utopia where surplus would harm no one. Second, the limit is tied to flourishing. Resources beyond what a person needs for a fully flourishing life are excess resources, and the moral question is what may be done with them while others lack the basics of such a life.\n\nIn subsequent work Robeyns separates the question of what is wrong with extreme wealth into distinct complaints [2]. Extreme wealth is associated with political inequality, because money buys influence over the rules themselves. It coexists with unmet urgent needs that the surplus could relieve. It fuels positional competition and status anxiety. And it carries ecological costs out of proportion to any benefit to its holder. None of these complaints requires believing that wealth is intrinsically corrupting or that the wealthy are bad people. Each is a claim about effects in a particular institutional setting, which is why the theory invites empirical scrutiny rather than demanding moral conversion.\n\nThe idea of a limit is older than the term. Kramm and Robeyns trace proposals for capping wealth through the history of Western philosophy, from Plato's ratio between richest and poorest citizens to early modern and Enlightenment worries about luxury and corruption [3]. The history matters because it rebuts the suggestion that an upper limit is a novel invention of resentment. For much of political thought, the concentration of wealth was understood as a threat to the republic itself, and the burden of justification lay on accumulation, not on its critics. Limitarianism revives that older presumption with contemporary tools.\n\nThose tools include measurement. Robeyns and co-authors ask how a riches line could be operationalised, surveying public judgments about how much wealth is too much and relating the line to the cost of a flourishing life in a given society [4]. Their work shows that ordinary citizens do recognise such a line and place it far below the fortunes that dominate headlines. Whether public judgment should fix the threshold is a further question, but the finding undermines the claim that any line must be arbitrary: a threshold can be reasoned about, anchored in the costs of housing, health, education, security and participation, and revised as those costs change.\n\nRobeyns's 2022 statement of the view clarifies its status as a partial theory of distributive justice [5]. Limitarianism does not pretend to answer every question about distribution; it answers one question that other theories neglect, namely whether there is a point at which having more becomes impermissible. Its justification is plural: democratic equality, the urgency of unmet needs and ecological limits each support a ceiling, and the convergence of independent arguments strengthens the case beyond any single strand. This pluralism also explains why the theory can ally with different broader views, sufficientarian, egalitarian or prioritarian, while still adding a distinctive claim about the top of the distribution.\n\nThe critics have refined the theory by attacking it. Volacu and Dumitru assess non-intrinsic limitarianism, the version that condemns excess because of its effects rather than in itself, and argue that its arguments may support other policies, such as reforming political finance, more directly than a wealth cap [6]. Timmer replies that the democratic argument survives this challenge, because the convertibility of wealth into power is so pervasive that insulating politics from money without limiting money itself is unrealistic [7]. The exchange usefully separates two questions: whether extreme wealth is a problem, and whether a ceiling is the right instrument for it. One can concede the first and debate the second without abandoning the limitarian diagnosis.\n\nHuseby presses a different objection: that limitarianism, as specified through flourishing and urgent needs, collapses into sufficientarianism, since all its normative work is done by the floor [8]. If excess is wrong only because needs are unmet, then once needs are met the ceiling evaporates, and the view has no independent content. Timmer and Neuhäuser, introducing a symposium on the topic, frame the resulting debate as a test of whether extreme wealth is a moral problem in its own right or only a symptom of problems elsewhere [9]. Timmer's later analysis of upper limits and minimal thresholds examines the conceptual structure directly, distinguishing views on which excess resources have no moral value for the holder from views on which their value is simply outweighed by other claims [10]. That distinction, between worthless excess and outweighed excess, turns out to matter for policy design, as the discussion below shows.\n\nIt is worth distinguishing limitarianism from two neighbouring views with which it is often confused. The first is strict egalitarianism, which objects to inequality as such and would in principle condemn a gap between the comfortable and the very comfortable even if nobody lacked anything and politics were incorruptible. Limitarianism makes no such claim; its ceiling is triggered by excess in a context of need, power and ecological constraint, and it is silent about differences below the line. The second neighbour is the view that wealth itself is corrupting to its holder, a strand of moralising that runs from ancient philosophy to modern sermons. Robeyns's arguments do not depend on the state of the rich person's soul [1][2]. A saint with a hundred billion would still command political access no citizen should have and carbon space no citizen can justify, and a scoundrel with a modest income raises no limitarian issue at all. Keeping these distinctions clear protects the theory from refutations aimed at targets it never occupied.\n\nThe capability background of Robeyns's work also deserves note, because it explains how flourishing can anchor a line without dictating a single approved way of life [5]. What a person needs resources for is the real freedom to be healthy, educated, housed, connected and politically present, not any particular bundle of commodities. Different lives convert resources into those freedoms at different rates, which is why the riches line must be generous enough to cover expensive conversions, disability, dependants, costly regions, before anything counts as excess. A line drawn with that generosity will be far above median wealth and far below the fortunes that motivate the theory. That combination, permissive toward ordinary success and demanding only toward extremes, is a feature of the view rather than a retreat from it."
+    },
+    {
+      "title": "Method",
+      "text": "This study is a work of political philosophy, and its method is argument reconstruction and comparative testing. The procedure had four steps. First, sources were selected by an inclusion criterion centred on the limitarian debate itself: Robeyns's formulations of the view, the measurement literature on the riches line, and the principal published objections and replies. Works on distributive justice in general were excluded unless they bear directly on the ceiling question, because the aim is to evaluate a specific claim, not to survey the field. The resulting ten references run from the 2017 introduction of the term to recent analyses of its conceptual structure, and they include critics as well as defenders, since a reconstruction that omits the strongest objections would prove nothing.\n\nSecond, each source was analysed for three elements: the argument offered for or against an upper limit, the empirical assumptions the argument requires, and the policy instrument it actually supports. Separating these elements prevents a common confusion in public debate, where agreement that extreme wealth is troubling is treated as agreement on a particular tax, or disagreement about a tax is treated as proof that no problem exists. The democratic argument, for example, needs evidence about the convertibility of wealth into influence; the sufficiency argument needs an account of flourishing and its costs; the ecological argument needs data on the emissions intensity of top-end consumption and investment. Each can fail or succeed independently.\n\nThird, the arguments were tested against a small set of hypothetical cases designed to isolate variables. A founder whose fortune is tied up in a productive company differs from an heir whose wealth sits in passive assets, and both differ from a celebrity whose income is enormous but brief. A society with clean politics and generous public services differs from one where wealth openly purchases legislation. Varying the cases in this way shows which parts of the limitarian claim depend on background injustice and which, if any, hold even when institutions are well designed. The cases are illustrative rather than empirical; no claim is made about any actual person's fortune or any actual country's policy.\n\nFourth, the analysis applied a burden-of-proof test. For each argument, it asked who must justify what to whom if the argument succeeds. Under most distributive theories, the person proposing redistribution carries the full burden. Limitarianism proposes to shift part of that burden above the riches line, so that extreme concentration must justify itself. Evaluating that shift, its fairness and its limits, is the article's central analytical move, and the conclusion is stated in those terms.\n\nThe limitations are clear. Philosophy can clarify what would justify a ceiling, but it cannot by itself fix the ceiling's height, forecast capital flight, or design a tax administration. Those tasks need economics, law and democratic deliberation. The literature surveyed is also largely European and Anglophone, and conceptions of flourishing, property and obligation differ across traditions in ways this article does not explore. Finally, the analysis treats wealth as the relevant resource, following Robeyns, while acknowledging that income, land, data and political connections raise parallel questions. Within those limits, the conclusions concern the structure and strength of the justification, not a ready-made policy.\n\nThe burden-of-proof test used in the fourth step follows the structure of Robeyns's own plural justification, in which democratic, sufficiency and ecological arguments converge on a ceiling from different directions [5]. It also takes seriously the symposium framing of extreme wealth as a moral problem in its own right, rather than a mere symptom of poverty or inequality [9]. Treating the problem as its own allows the analysis to ask what extreme wealth does, through convertibility and exemption, that moderate wealth does not. The test then examines whether shifting the burden of justification above the riches line is fair to holders, informative for policy and responsive to the objections catalogued in Table 2. A framing that could not answer those questions would be rhetoric; one that can answer them earns its place in distributive theory."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that the democratic argument carries more weight than its rivals, because it identifies a harm that persists even when urgent needs are met. Suppose a society guarantees housing, healthcare and education to everyone, so the sufficiency complaint loses its force. If a handful of citizens can still buy media empires, fund permanent lobbying operations and threaten capital flight whenever regulation is proposed, political equality remains compromised. The neighbours from the introduction would both be fed and housed, yet one would write the rules under which the other lives. Timmer's defence of the democratic argument rests on exactly this convertibility: wealth is not one good among others but a meta-resource that purchases influence over the distribution of all the rest [7]. Volacu and Dumitru are right that campaign finance reform and lobbying regulation target the conversion directly [6], but the limitarian reply is that conversion has too many channels, from philanthropy that sets public agendas to the revolving door between regulators and the regulated, for channel-by-channel reform to keep pace. A ceiling addresses the stock that feeds every channel at once.\n\nThe sufficiency argument, by contrast, does its best work at the level of moral psychology. Above the resources needed for a flourishing life, additional wealth buys positional goods, larger houses in scarcer postcodes, more exclusive schools, whose value depends on others not having them. The marginal contribution to the holder's actual wellbeing is small, while the same resources directed to unmet needs would be transformative. Robeyns's framing of excess resources captures this asymmetry [1][2], and the measurement work on the riches line suggests the public recognises it [4]. Huseby's collapse objection nevertheless bites here: if the argument is entirely that needs elsewhere are urgent, the ceiling is doing no independent work beyond the floor [8]. The honest limitarian response is to concede the point for this strand and rest the distinctive claim on democracy and ecology, where the harm of excess does not vanish when the floor is secured. A theory may be partly redundant with its neighbours and still contribute where they are silent.\n\nThe ecological argument is the newest strand and, in a carbon-constrained century, may become the most concrete. The consumption and investment patterns of the very wealthy are associated with emissions far beyond any plausible need, and the atmosphere is a commons in which one person's luxury directly reduces the space available for another's subsistence. A carbon tax targets this harm more precisely than a wealth cap, and the limitarian should welcome the precision. But precision has limits where wealth purchases exemption from the tax's spirit, through offsets of doubtful quality, jurisdictional arbitrage or political pressure to keep the rate low. Here again the ceiling functions as a backstop: it limits the capacity to buy one's way out of shared constraints. The three arguments thus converge on a single structure. Extreme wealth is problematic not because it is large, but because it is convertible, into power, into exemption and into other people's diminished chances.\n\nThe second result concerns the height and nature of the line. Timmer's distinction between excess that has no moral value for the holder and excess whose value is outweighed clarifies what a ceiling would actually do [10]. On the first view, resources above flourishing are simply available for redistribution without loss to anyone. On the second, more plausible view, the holder does lose something, perhaps security against catastrophe, freedom to fund ambitious projects, or the ability to provide for descendants, but the loss is justified by the gains to others and to democratic equality. The second view supports gradual instruments, steeply progressive wealth and inheritance taxation rather than a hard confiscatory cap, and it explains why the line should be set democratically and revised as costs and norms change. Arbitrariness is a real concern, but it is the ordinary arbitrariness of all thresholds in law, from speed limits to tax bands, which societies manage by reasoning publicly about where to draw them. The riches line research shows such reasoning is possible [4]; it does not show that any particular figure is sacred.\n\nObjections from incentives and envy can now be placed. The incentive objection is empirical and design-sensitive: a predictable, gradual, internationally coordinated regime has different effects from a sudden confiscation, and the history of top marginal tax rates far above current levels, in periods of strong growth, at least shows that high taxation of extreme incomes is compatible with prosperity. The envy objection, by contrast, mistakes motive for argument. Even if some supporters of a ceiling were envious, the democratic and ecological claims would stand or fall on their evidence. Robeyns's plural justification is built to survive the discovery that its supporters have mixed motives, as supporters of every tax reform in history have had [5]. What matters is whether extreme concentration can justify itself to those who live under its political and atmospheric consequences.\n\nCharity deserves separate treatment, because the generous billionaire is the limitarian's hardest case. Philanthropy can fund clinics, scholarships and research that governments neglect, and a ceiling that destroyed that funding without replacing it would harm the very people it aims to help. Yet discretionary giving has a structural defect as a substitute for justice: the giver chooses the cause, the timing and the conditions, and the recipients have no claim they can enforce. A concert hall with a name above the door and a clinic with a waiting list can coexist precisely because giving follows the giver's preferences. Limitarianism, read as a burden-of-proof device, handles the case gracefully. Above the line, the holder must show that the concentration serves public purposes at least as well as the public use of the same resources would. Sometimes that showing might succeed, for a foundation genuinely governed in the public interest. Usually it will not, and the resources should flow through democratic channels instead.\n\nThe symposium framing of extreme wealth as a moral problem in its own right is therefore vindicated, with qualifications [9]. The problem is real but relational: it lies in convertibility, exemption and the starvation of urgent needs, not in the mere fact that someone has done well. That qualification protects the theory from its crudest caricatures and focuses policy on the mechanisms that make excess harmful. It also aligns limitarianism with the older tradition Kramm and Robeyns document, in which limits on wealth protected the republic rather than punishing success [3]. A ceiling justified in those terms is not a politics of resentment. It is a politics of equal citizenship, applied to the one resource that can buy its way out of equality.\n\nInheritance is the case where the burden-of-proof framing bites hardest, because the usual defences of large fortunes are weakest there. A founder can claim, with some plausibility, that her wealth rewards risk, effort and value created for others, and that capping it retrospectively breaks faith with the rules under which she built. An heir can claim none of this. His fortune arrives by birth, its size owes nothing to his choices, and its political and ecological effects are identical to the founder's. If excess must justify itself, inherited excess has the least to say. This is why limitarian reasoning converges, from its own direction, on steep inheritance taxation as a first instrument: it targets concentration at the point where desert arguments lapse, it operates at a moment of transfer rather than confiscating a going concern, and it addresses the dynastic form of wealth that most threatens democratic equality across generations. A society that tolerates billionaires but not billionaire dynasties has already accepted the limitarian premise in part.\n\nThe global dimension complicates the picture without dissolving it. The riches line in a wealthy country may sit far above the level at which a person in a poor country could flourish, and unmet urgent needs are global while tax authority is national. A strict limitarian might conclude that excess anywhere is answerable to need everywhere, which would set the effective ceiling by the cheapest flourishing on earth and demand transfers no existing institution can deliver. That conclusion outruns the theory's non-ideal spirit. Robeyns's formulation addresses the world as it is, with its imperfect institutions [1], and a burden-of-proof device can be applied at the level where institutions exist while still acknowledging the moral remainder. National ceilings that fund domestic needs and clean domestic politics are partial implementations, not betrayals, of a principle whose full reach exceeds current machinery. Naming the remainder honestly is preferable to using it as an excuse for doing nothing.\n\nA further question concerns what counts as wealth for the ceiling's purposes. Financial assets are the obvious target, but land in scarce locations, ownership of media and platforms, and control over essential infrastructure can convert into power as effectively as a portfolio. Conversely, a family home, tools of a trade and pension savings represent security rather than excess, and a ceiling that threatened them would be both unjust and politically suicidal. Design must therefore distinguish resources that underwrite a flourishing life and its reasonable security from resources that command other people's options. That distinction is administrable in principle, through exemptions, thresholds and the taxation of transfers and returns rather than of every asset, but it requires the kind of detailed institutional work philosophy can demand and not perform. The limitarian contribution is to insist the work be done, and to supply the criterion, convertibility into power and exemption, by which its results should be judged.\n\nFinally, the theory should be assessed by what it does to public argument. Before limitarianism, debate about extreme wealth oscillated between celebrating founders and denouncing inequality, with no shared question both sides had to answer. The riches line supplies that question: above the resources a flourishing life requires, what justifies continued concentration, given unmet needs, political convertibility and ecological limits? Defenders of large fortunes may answer with investment, innovation, philanthropy or liberty, and those answers can be weighed. What they can no longer do, if the framing is accepted, is treat the question itself as illegitimate, a mere expression of envy unworthy of reply. Shifting the burden of proof is a modest-sounding achievement with large consequences, because in distributive politics, as in law, the side that must justify itself usually loses the cases it cannot explain. Extreme wealth has rarely been asked to explain itself. Limitarianism asks.\n\nA sceptical reader may ask whether the burden-of-proof framing changes anything beyond the rhetoric of debate. Rhetoric, in distributive politics, is not nothing: who must explain themselves determines whose interests are treated as the default and whose as the deviation requiring excuse. For decades, proposals to tax extreme wealth have carried the full burden of justification, while the concentration itself was treated as the natural outcome of markets needing no defence. Reversing that default alters committee hearings, editorial lines and the questions journalists ask, long before any statute passes. It also alters the self-understanding of the wealthy, some of whom already sense that their position requires a justification beyond legality and are searching, through philanthropy or public advocacy, for one that holds. Limitarianism gives that search a clear standard to meet and gives everyone else a clear question to ask. Standards and questions of that kind are how moral change usually begins."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article asked how much is too much: whether there is a level of wealth above which having more becomes morally indefensible, even when the fortune was legally acquired and generously shared. The objective was to test limitarianism, the view that distributive justice needs a ceiling as well as a floor, against its strongest critics. Reconstructing Robeyns's arguments and the replies they provoked, the analysis compared democratic, sufficiency-based and ecological cases for an upper limit, and found them unequal in strength. The sufficiency strand partly collapses into the demand that urgent needs be met, as Huseby warned. The democratic and ecological strands do not collapse, because extreme wealth converts into political power and exemption from shared constraints even in a society where nobody lacks the basics.\n\nThe result is a qualified defence. Limitarianism is best understood not as a confiscation schedule with a magic number, but as a burden-of-proof device: above the riches line, where resources no longer contribute meaningfully to a flourishing life, concentration must justify itself to those who bear its consequences. Where it cannot, progressive taxation of wealth and inheritance, designed gradually and coordinated internationally, is a legitimate instrument of justice rather than an expression of envy. The exact height of the line is a democratic question, to be reasoned about with evidence on flourishing costs, political convertibility and carbon budgets, and revised as those change.\n\nThe contribution of this reframing is to separate the diagnosis from the instrument. One can accept that extreme wealth is a moral problem, because of what it does to political equality, urgent needs and a shared planet, while debating which policies best address it. Future work should examine how the burden-of-proof shift applies to other convertible resources, such as land, data and media ownership, and how it interacts with global justice, since the riches line in one country coexists with unmet needs in another. The neighbour with the concert hall may keep his name above the door. What he may not do, on the argument defended here, is assume that the size of his fortune is nobody else's business.\n\nTwo clarifications close the argument. First, a ceiling on wealth is not a ceiling on achievement, income from work, or the scale of enterprises a person may build and lead. It is a limit on the private command over resources beyond flourishing, and it can coexist with vigorous markets, high rewards and public honour for those who create value. Second, the burden-of-proof framing does not prejudge every case. Some concentrations might justify themselves, through genuinely public-spirited governance or demonstrable benefits that public channels cannot replicate, and a fair hearing should let them try. The claim is only that the hearing should happen, that the reasons should be public, and that silence, legality and generosity on the holder's own terms are not enough. A fortune that can answer for itself has nothing to fear from the question. One that cannot has been living on borrowed justification, and it is time the loan was called in.\n\nThe neighbour with the medicine and the neighbour with the concert hall will not be reconciled by a theory, and this article has not pretended otherwise. What a theory can do is refuse the arrangement in which her need is a problem for charity while his excess is a fact of nature. Limitarianism refuses that arrangement. It insists that the ceiling and the floor belong in the same conversation, that political equality and a shared atmosphere set bounds to legitimate accumulation, and that above the riches line wealth must answer for itself in public reasons. Whether the answer, in a given case, justifies the concentration is a matter for evidence and democratic judgment. That the question must be asked, and asked of the top of the distribution as rigorously as it has always been asked of the bottom, is the conclusion defended here.\n\nThe standard proposed here is deliberately demanding but not impossible to meet, because a justification that no fortune could ever supply would be a ban in disguise, while a justification that every fortune supplies automatically would be no standard at all. Between those extremes lies the space in which democratic argument about wealth should actually take place, with evidence, reasons and the affected parties present."
+    }
+  ],
+  "slug": "limitarianism-extreme-wealth-upper-limit-flourishing-philosophy",
+  "tables": [
+    {
+      "caption": "Table 1. Three arguments for an upper limit and what each must prove",
+      "rows": [
+        [
+          "Argument",
+          "Core claim",
+          "Evidence it needs",
+          "Strongest reply"
+        ],
+        [
+          "Democratic",
+          "Extreme wealth converts into political power",
+          "Lobbying, media ownership, campaign finance effects",
+          "Reform politics directly instead of capping wealth"
+        ],
+        [
+          "Sufficiency",
+          "Above flourishing, extra wealth adds little to a life",
+          "Diminishing marginal value of resources",
+          "People differ in what flourishing costs them"
+        ],
+        [
+          "Ecological",
+          "Luxury consumption drives disproportionate emissions",
+          "Carbon intensity of top-end spending",
+          "Tax carbon, not wealth as such"
+        ]
+      ],
+      "source": "Author's analysis of hypothetical cases and cited literature"
+    },
+    {
+      "caption": "Table 2. Objections to limitarianism and the replies they force",
+      "rows": [
+        [
+          "Objection",
+          "Force of the objection",
+          "Limitarian reply"
+        ],
+        [
+          "It is envy dressed as justice",
+          "Motives matter for public justification",
+          "The claim concerns effects, not feelings about success"
+        ],
+        [
+          "It will shrink the pie for everyone",
+          "Incentives and investment are real",
+          "Design matters: gradual, predictable, international"
+        ],
+        [
+          "It collapses into sufficientarianism",
+          "The ceiling may do no independent work",
+          "The ceiling targets power and excess, not only need"
+        ],
+        [
+          "No non-arbitrary line exists",
+          "Any threshold looks stipulated",
+          "Lines can be reasoned, revisable and democratically set"
+        ],
+        [
+          "Charity already solves it",
+          "Giving can fund urgent needs",
+          "Discretionary giving is not a substitute for justice"
+        ]
+      ],
+      "source": "Author's synthesis of the cited literature"
+    }
+  ],
+  "title": "How much is too much? Limitarianism and the case for an upper limit on wealth"
+}
