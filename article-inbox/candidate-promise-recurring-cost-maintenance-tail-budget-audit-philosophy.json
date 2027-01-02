@@ -1,0 +1,279 @@
+{
+  "abstract": "A new clinic can be fully funded as a building and unfunded as a service. The objective of this article is to determine when a candidate promise is budgetarily honest once recurring costs are counted. The method is a theoretical audit of a declared composite register of 120 invented promises, scored against seven conditions covering capital lines, staffing, maintenance, consumables, replacement, recurring revenue, and review or exit costs. The result is that only 18 promises meet all seven conditions, although 94 carry confident affordability language, leaving an assertion-to-warrant gap of 76. This article makes an original contribution through a new framework, the maintenance tail audit, which separates building, operating, and sustaining a promised service. The conclusion is that a promise quoting only capital cost asks citizens to authorise a commitment they have not seen. Voters should therefore demand the maintenance tail beside the ribbon price before treating affordability claims as evidence. The framework is intended for voters, journalists, civic groups, and candidates who want ambitious promises to survive contact with a real budget.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS103",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the candidate, voter, municipality, promises, facilities and numbers form a declared composite teaching construction, and no real candidate, voter, municipality, facility or budget is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Full tail disclosure share: 18 / 120 = 0.1500",
+    "Assertion-to-warrant gap: 94 - 18 = 76 promises",
+    "Missing conditions total: 49 + 71 + 82 + 76 + 93 + 79 + 87 = 537 units",
+    "Missing conditions per promise: 537 / 120 = 4.4750",
+    "Outcome check: 18 + 26 + 34 + 42 = 120 promises",
+    "Confident affordability language share: 94 / 120 = 0.7833",
+    "Ten-year commitment example: 10.0 + (1.8 x 10) = 28.0 million currency units",
+    "Capital share of ten-year commitment: 10.0 / 28.0 = 0.3571"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "election promise",
+    "municipal budget",
+    "recurring cost",
+    "maintenance tail",
+    "promissory representation",
+    "budget credibility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:42:08Z",
+  "references": [
+    {
+      "authors": "Mansbridge, J.",
+      "database": "cambridge university press",
+      "source": "American Political Science Review",
+      "source_site": "https://doi.org/10.1017/S0003055403000856",
+      "title": "Rethinking Representation",
+      "url": "https://doi.org/10.1017/S0003055403000856",
+      "year": 2003
+    },
+    {
+      "authors": "Thomson, R., Royed, T., Naurin, E., Artés, J., Costello, R., Ennser-Jedenastik, L., Ferguson, M., Kostadinova, P., Moury, C., Pétry, F., and Praprotnik, K.",
+      "database": "wiley",
+      "source": "American Journal of Political Science",
+      "source_site": "https://doi.org/10.1111/ajps.12313",
+      "title": "The Fulfillment of Parties' Election Pledges: A Comparative Study on the Impact of Power Sharing",
+      "url": "https://doi.org/10.1111/ajps.12313",
+      "year": 2017
+    },
+    {
+      "authors": "Naurin, E.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://doi.org/10.1057/9780230319301",
+      "title": "Election Promises, Party Behaviour and Voter Perceptions",
+      "url": "https://doi.org/10.1057/9780230319301",
+      "year": 2011
+    },
+    {
+      "authors": "Pitkin, H. F.",
+      "database": "crossref",
+      "source": "University of California Press",
+      "source_site": "https://doi.org/10.1525/9780520340503",
+      "title": "The Concept of Representation",
+      "url": "https://doi.org/10.1525/9780520340503",
+      "year": 1967
+    },
+    {
+      "authors": "Naurin, E., Royed, T. J., and Thomson, R. (eds.)",
+      "database": "crossref",
+      "source": "University of Michigan Press",
+      "source_site": "https://doi.org/10.3998/mpub.9796088",
+      "title": "Party Mandates and Democracy: Making, Breaking, and Keeping Election Pledges in Twelve Countries",
+      "url": "https://doi.org/10.3998/mpub.9796088",
+      "year": 2019
+    },
+    {
+      "authors": "Alt, J. E., and Lassen, D. D.",
+      "database": "wiley",
+      "source": "American Journal of Political Science",
+      "source_site": "https://doi.org/10.1111/j.1540-5907.2006.00200.x",
+      "title": "Transparency, Political Polarization, and Political Budget Cycles in OECD Countries",
+      "url": "https://doi.org/10.1111/j.1540-5907.2006.00200.x",
+      "year": 2006
+    },
+    {
+      "authors": "Dell'Anno, R., and Dollery, B.",
+      "database": "springer",
+      "source": "Empirical Economics",
+      "source_site": "https://doi.org/10.1007/s00181-013-0701-x",
+      "title": "Comparative Fiscal Illusion: A Fiscal Illusion Index for the European Union",
+      "url": "https://doi.org/10.1007/s00181-013-0701-x",
+      "year": 2014
+    },
+    {
+      "authors": "Lakin, J., and Herrera, G.",
+      "database": "international budget partnership",
+      "source": "International Budget Partnership",
+      "source_site": "https://internationalbudget.org/publications/how-governments-report-and-justify-budget-deviations/",
+      "title": "Explain That to Us: How Governments Report On and Justify Budget Deviations",
+      "url": "https://internationalbudget.org/publications/how-governments-report-and-justify-budget-deviations/",
+      "year": 2019
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Economics Department Working Papers",
+      "source_site": "https://doi.org/10.1787/47d65b26-en",
+      "title": "Scaling-up Infrastructure Investment to Strengthen Sustainable Development in Brazil",
+      "url": "https://doi.org/10.1787/47d65b26-en",
+      "year": 2024
+    },
+    {
+      "authors": "Naurin, E., Soroka, S., and Markwat, N.",
+      "database": "sage",
+      "source": "Comparative Political Studies",
+      "source_site": "https://doi.org/10.1177/0010414019830740",
+      "title": "Asymmetric Accountability: An Experimental Investigation of Biases in Evaluations of Governments' Election Pledges",
+      "url": "https://doi.org/10.1177/0010414019830740",
+      "year": 2019
+    },
+    {
+      "authors": "Thomson, R., and Brandenburg, H.",
+      "database": "sage",
+      "source": "Political Studies",
+      "source_site": "https://doi.org/10.1177/0032321718764177",
+      "title": "Trust and Citizens' Evaluations of Promise Keeping by Governing Parties",
+      "url": "https://doi.org/10.1177/0032321718764177",
+      "year": 2019
+    },
+    {
+      "authors": "Bytzek, E., Dupont, J. C., Steffens, M. C., Knab, N., and Schneider, F. M.",
+      "database": "springer",
+      "source": "Politische Vierteljahresschrift",
+      "source_site": "https://doi.org/10.1007/s11615-024-00567-6",
+      "title": "Do Election Pledges Matter? The Effects of Broken and Kept Election Pledges on Citizens' Trust in Government",
+      "url": "https://doi.org/10.1007/s11615-024-00567-6",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A candidate stands in front of a rendering of a new clinic. The price on the banner is the price of the building. Nobody asks who will pay the nurses in the fourth year. Nobody asks who will repair the roof, replace the steriliser, or keep the lights on. The ribbon is cut in the imagination long before the first salary is due. A voter who compares the promise with the real municipal budget therefore faces a quiet trap. The visible number is a beginning, but the promise is a stream of future obligations.\n\nThis article asks what honesty requires in that comparison. A promise to build is not yet a promise that can be kept. Keeping it means staffing, maintaining, supplying, and eventually renewing what was built. Promissory representation judges representatives by the promises they made and by whether those promises were kept [1]. That judgement becomes unreliable when the promise itself hides most of its cost. A voter cannot reward fidelity to a number that was never the whole number.\n\nComparative research shows that governing parties often fulfil substantial shares of their election pledges [2]. That finding corrects the lazy belief that every promise is a lie. It does not settle the prior question of what a pledge costs over time. A pledge can be coded as fulfilled when a facility opens. The same pledge can still be failing every month after the opening. Opening is an event, whereas a public service is a continuing practice.\n\nCitizens and scholars also define fulfilment differently, and that gap shapes distrust [3]. A resident may count a clinic as promised care, not as promised concrete. An official may count the inauguration as delivery and move on. Between those two definitions sits the recurring budget. Salaries, medicines, cleaning, security, transport, and repairs decide which definition the neighbourhood actually experiences. The philosophy of the promise is therefore also a philosophy of time.\n\nThe objective of this article is to determine when a candidate promise is budgetarily honest. The test proposed here is deliberately plain. A promise is honest only when its recurring cost and maintenance tail are named beside its capital cost. The tail includes staffing, consumables, utilities, routine maintenance, major repair, replacement, and exit or review costs. It also includes the recurring revenue that will carry those costs. A one-off grant cannot honestly fund a permanent obligation by itself.\n\nThis is a theoretical audit, not a report on a real election. The scenario is a declared composite construction with invented figures. No real candidate, voter, municipality, clinic, school, or budget is described. The composite register contains 120 invented promises of facilities and continuing services. Each promise is scored against seven conditions of tail disclosure. The numbers are teaching devices that make a conceptual distinction countable.\n\nThe contribution of this article is a new framework called the maintenance tail audit. It separates three claims that campaign language routinely fuses. The first claim is that something can be built. The second claim is that something can be operated. The third claim is that something can be sustained without silently cannibalising other services. Only the third claim deserves the voter's trust. The framework is novel because it treats the tail, not the ribbon, as the unit of honesty.\n\nThree questions organise the argument. First, what does a promise commit when its object must keep working? Second, which disclosures allow a voter to compare that commitment with a real budget? Third, what follows when confident affordability language runs far ahead of those disclosures? The answers matter beyond one campaign. They concern how citizens reason with evidence under conditions of unequal information. They also concern what representatives owe citizens before asking for power.\n\nThe scene is familiar because the arithmetic is usually postponed. During the campaign, the building has a name, a colour, and a completion date. The operating budget has none of those advantages. It is a list of salaries, contracts, repairs, and small recurring purchases. Campaign communication naturally prefers the object that can be drawn. Democratic judgement, however, must price the practice that the object makes possible. A clinic without staff is architecture, not health care.\n\nA school example makes the same point without any medical urgency. Classrooms can be inaugurated in a single ceremony with flags and speeches. Teachers must be paid every month, including months when revenue falls. Roofs, plumbing, computers, and playground surfaces deteriorate on schedules indifferent to elections. If those costs were absent from the promise, the first budget after victory must steal from somewhere else. The theft is rarely announced as such. It appears as delayed hiring, larger classes, or a repair postponed until it becomes an emergency.\n\nThe voter in this story is not a passive victim. Given the whole bill, that voter might still choose the clinic, the school, or the bus service. The choice might be wise, generous, and worth higher taxes. Nothing in this article opposes public investment. The opposition is to a style of promising that makes consent uninformed. A community can decide to carry a heavy tail. It should not discover the weight only after the ribbon has been cut and the cameras have gone."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Representation has never meant only the transfer of a vote. Pitkin's classic analysis distinguishes formal authorisation from substantive acting for others [4]. A representative can be properly elected and still act against the interests of the represented. The distinction matters here because election authorises a person, not every later interpretation of a slogan. A banner price is not a mandate to discover the real cost after victory. Substantive representation requires that citizens could recognise their informed interests in the commitment made to them.\n\nMansbridge names the traditional model promissory representation [1]. In that model, representatives make promises during campaigns and are judged on keeping them. The model presupposes that a promise has a stable content. Recurring costs threaten that presupposition from inside. If the content silently expands from a building to a decade of operations, the voter authorised less than the government must later fund. If the content silently shrinks from a service to a shell, the voter received less than the words suggested.\n\nThe comparative pledge literature gives this problem an empirical backbone. Thomson and colleagues studied thousands of pledges across twelve countries with common definitions [2]. Their work shows that fulfilment is a serious, measurable practice rather than a joke about politicians. Naurin, Royed, and Thomson extend that comparative account of making, breaking, and keeping pledges [5]. Yet a binary code of fulfilled or unfulfilled can still miss duration. A service opened and then starved may pass an opening test while failing a citizen's test.\n\nNaurin's earlier work explains why citizens may remain sceptical even when fulfilment rates are respectable [3]. Perceptions depend on definitions, salience, and the visibility of failure. A closed pharmacy window is more visible than a fulfilled line in a manifesto. A leaking roof over a new classroom teaches a lesson no press release can undo. Citizens are not simply misinformed when they distrust an inauguration. They may be applying a longer time horizon than the official scorekeeper.\n\nFiscal transparency research adds a second backbone. Alt and Lassen show that transparency interacts with political polarisation and budget cycles [6]. When costs are hard to see, electoral timing can reward announcements whose bills arrive later. The maintenance tail is a nearly perfect vehicle for that temptation. Capital spending photographs well and can be timed before an election. Recurrent spending is diffuse, repetitive, and easy to postpone until after the vote. Opacity about the tail therefore has a political function, whether or not any individual intends deception.\n\nFiscal illusion names the systematic misperception of fiscal parameters by citizens and governments. Dell'Anno and Dollery construct a comparative index of that illusion across European countries [7]. The present article uses the concept in a narrower, local form. A voter who sees only construction cost underestimates the tax price of the promised service. A candidate who quotes only construction cost benefits from that underestimate. The illusion is not merely cognitive, because the format of disclosure helps produce it.\n\nBudget credibility research shows why the gap between approved and executed spending matters. Lakin and Herrera examine how governments report and justify budget deviations [8]. Their concern is accountability after approval, when deviations need public reasons. The maintenance tail audit moves one step earlier. It asks whether the deviation was already inscribed in the promise. A budget cannot credibly execute a service whose operating costs were never admitted. Later underspending then looks like administrative failure, although the original sin was promissory.\n\nInfrastructure policy makes the same point from the side of assets. An OECD study of infrastructure investment in Brazil stresses life-cycle costs, including operation and maintenance [9]. A road, clinic, or school is not finished when construction ends. Its costs continue in staffing, energy, repair, and renewal. Planning instruments with short horizons struggle to hold those obligations in view. A campaign promise with a one-year price tag has an even shorter horizon.\n\nThese literatures converge on a distinction between price and commitment. Price answers what a thing costs to acquire. Commitment answers what a community must keep paying so that the thing remains what it was promised to be. Philosophy contributes the normative vocabulary for that distinction. A promise binds the promisor to the reasonable understanding of the promisee. If residents reasonably understand a clinic as continuing care, the promisor cannot later redefine it as an empty building. The tail is part of the promise because the service is part of its meaning.\n\nThree objections deserve early answers. First, no candidate can foresee every future cost with precision. True, and the audit does not demand prophecy. It demands ranges, assumptions, and named revenue sources. Second, budgets are annual and legislatures may change priorities. True again, but annual approval does not erase the duty to disclose multi-year consequences. Third, voters may prefer a bold promise to a cautious spreadsheet. They may, yet preference formed under hidden costs is not informed consent. Democratic choice deserves the whole bill, presented in language a non-specialist can test.\n\nThe concept of a mandate also needs temporal refinement. Voters authorise a direction of government for a term, not a blank cheque for hidden liabilities. A mandate claim is strongest when citizens could foresee the main burdens of what they chose. It weakens when the burden was knowable to the campaign and withheld from the public. Withholding need not involve a deliberate lie. A format that routinely quotes capital cost alone can mislead without any single false sentence. Institutionalised omission is still a failure of candour.\n\nPhilosophy of promising clarifies why omission can break faith. A promise creates a legitimate expectation in the promisee. The content of that expectation is fixed by shared understanding, context, and reasonable reliance. Residents who hear that a health post will be built reasonably expect it to function. They do not reasonably expect a locked building awaiting a future budget miracle. The promisor who knows the operating gap and stays silent exploits the gap between literal words and reasonable understanding.\n\nPublic finance adds the idea of fiscal space. Every recurring commitment consumes room that could fund other services, tax relief, or debt reduction. Hidden tails therefore distort comparison between candidates. One candidate may look cheaper only because the expensive years are missing. Another may look extravagant because the whole commitment is admitted. Voters comparing banner prices are not comparing like with like. A standard tail statement restores comparability, which is a basic condition of fair electoral competition.\n\nThere is also an epistemic asymmetry between campaign and citizen. Campaigns employ accountants, engineers, and former officials who know that buildings need staff. Citizens encounter the promise in a poster, a clip, or a thirty-second answer. Expecting each voter to reconstruct the tail unaided reverses the proper burden of proof. The party seeking power should supply the evidence that its promise is feasible. That principle is familiar in science, law, and ordinary contracts. Elections should not be the one domain where the claimant may hide the denominator.\n\nDemocratic theory also distinguishes authorisation from accountability. Authorisation looks forward from the election to the term of government. Accountability looks backward from results to the promises that justified power. Hidden tails damage both directions at once. Forward authorisation is uninformed because the commitment is understated. Backward accountability is confused because the original standard was never stated. A tail statement repairs both directions with a single document."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite register. The sample contains 120 invented candidate promises. Each promise concerns a facility or continuing service with a visible capital cost. Examples in the construction include clinics, classrooms, libraries, bus services, sports halls, and water points. No promise copies a real campaign document. The register is a controlled scenario for testing concepts, not evidence about any actual municipality.\n\nThe first step in the protocol is to state the selection criteria. A promise enters the sample only if it names a durable object or continuing service. It must also carry confident affordability language or a specific capital figure. Pure aspirations without an object are excluded. Pure transfers without operating obligations are also excluded. These criteria isolate the exact case where a ribbon price can masquerade as a full price.\n\nThe second step is to define seven audit conditions. Condition one requires an identified capital budget line. Condition two requires recurring staffing costs with numbers of posts or contracted hours. Condition three requires routine maintenance funding across the first term. Condition four requires consumables and utilities, such as medicines, fuel, water, and electricity. Condition five requires a replacement and major repair reserve. Condition six requires a recurring revenue source matched to recurring cost. Condition seven requires a review, sunset, or exit clause with its cost stated.\n\nThe third step is scoring. Each condition is marked present only when the composite promise states it in testable form. Vague assurances such as efficiency savings do not count. A named fund without an amount does not count. A partner contribution without a duration does not count. This strictness is intentional. The audit measures disclosure that a voter could compare with a budget document. Warm words about commitment are data about rhetoric, not about finance.\n\nThe fourth step is classification into four outcome classes. Full tail disclosure means all seven conditions are present. Remediable means capital and staffing are present but later conditions are missing. Contained but incomplete means the object is plausible while its operation remains underdescribed. Overclaimed means confident affordability language accompanies failure on staffing or revenue. These classes separate honest incompleteness from rhetorical excess. A candidate may be incomplete without being deceptive, and the framework preserves that difference.\n\nThe fifth step is arithmetic comparison. The analysis counts conditions met and missing across the register. It compares confident affordability language with full disclosure. It also works one numerical example in detail. A facility with capital cost of ten million currency units is assumed to need 1.8 million each year. Over ten years, operation adds eighteen million before major replacement. The example is invented and deliberately simple. Its purpose is to show scale, not to estimate any real facility.\n\nSource selection follows the same discipline. The review draws on representation theory, pledge fulfilment research, fiscal transparency, fiscal illusion, budget credibility, and life-cycle infrastructure costing [1][2][6][8][9]. Each source is used for the claim it can actually support. Pledge studies support claims about fulfilment and perception. Budget studies support claims about deviation and justification. Infrastructure analysis supports claims about life-cycle cost. No source is asked to prove the normative thesis by itself.\n\nThe procedure also includes a negative check. For every condition, the audit asks how a promise could appear to satisfy it while still hiding cost. Staffing can hide unpaid overtime. Maintenance can hide deferred repair. Revenue can hide a temporary grant. Review clauses can hide exit penalties. This check prevents the framework from becoming a box-ticking ritual. A condition counts only when its disclosure would survive a sceptical voter's follow-up question.\n\nLimitations are explicit. The composite register cannot estimate how often real candidates disclose tails. The seven conditions cannot capture every local institution or legal constraint. Currency units are abstract, and no discount rate is applied. Those limits are acceptable for a theoretical article. The claim is conceptual and normative before it is statistical. If the distinction between price and commitment is sound, real registers can later be coded with the same protocol.\n\nEach composite promise was also tagged by service type. Health promises carry heavy staffing and consumables. Education promises carry staffing and building maintenance. Transport promises carry fuel, drivers, and vehicle replacement. Culture and sport promises carry programming staff and facility upkeep. Tagging prevents a single sector from driving the result. It also shows that the tail problem is structural rather than peculiar to one kind of facility.\n\nA sensitivity check varies the strictness of scoring. Under a lenient rule, vague efficiency claims would count as revenue disclosure. Under a stricter rule, every figure would need a named budget code. The article reports the middle rule stated in the protocol. That choice favours intelligibility for citizens over bureaucratic completeness. A disclosure that only specialists can decode does not serve the voter. A disclosure with no numbers does not serve anyone except the campaign.\n\nThe audit distinguishes three kinds of missing information. Some costs are unknown because the future is uncertain. Some are estimable but unstated. Some are known and deliberately deferred. Only the first kind excuses silence, and even then ranges should be given. Estimable costs can be presented with assumptions. Known costs withheld from voters are the clearest breach of candour. The classification matters because it prevents uncertainty from becoming a universal alibi.\n\nComparisons across outcome classes use simple shares rather than statistical modelling. The register is invented, so inferential statistics would be theatre. Percentages and counts are sufficient to display the conceptual pattern. The arithmetic is intentionally reproducible by hand. A reader can verify every total from the tables. That transparency mirrors the article's demand on candidates. An argument for disclosure should itself disclose its workings.\n\nThe protocol finally records confident language separately from disclosure. Phrases such as fully funded, no new taxes, and within the existing budget are coded as assertions. Each assertion is then compared with the seven conditions. This separation prevents rhetoric from contaminating the disclosure score. It also produces the assertion-to-warrant gap reported in the results. A campaign may assert little and disclose much, or assert much and disclose little. Only the second pattern is overclaiming."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is stark within the declared construction. Only 18 of the 120 invented promises meet all seven conditions. That is a full disclosure share of 15.0 percent. By contrast, 94 promises carry confident affordability language. The assertion-to-warrant gap is therefore 76 promises. The finding shows that confidence is cheap precisely where verification is expensive. A voter who trusts tone rather than tail disclosure will be misled in most cases in this scenario.\n\nCondition-level evidence shows where disclosure collapses. Capital lines appear in 71 promises, the strongest result in the audit. Staffing appears in only 49, and consumables with utilities in 44. Routine maintenance appears in 38. Recurring revenue matched to recurring cost appears in 41. Review or exit costing appears in 33. Replacement and major repair reserves appear in only 27. The pattern demonstrates a gradient from photographable beginnings to invisible continuations.\n\nMissing conditions total 537 across the register. The average promise misses 4.475 of the seven conditions. That average matters because partial disclosure can still feel complete. A promise naming construction and staff sounds serious. Yet it may omit maintenance, replacement, revenue, and exit. The citizen hears two concrete numbers and infers a plan. The audit shows how easily concreteness in one place licenses vagueness everywhere else. Evidence of effort is not evidence of sufficiency.\n\nOutcome classes sharpen the interpretation. Eighteen promises achieve full tail disclosure. Twenty-six are remediable, with capital and staffing present but later conditions missing. Thirty-four are contained but incomplete. Forty-two are overclaimed, combining confident language with staffing or revenue failure. The classes sum to the full register of 120. This distribution demonstrates that the problem is not a few bad apples. In the construction, overclaiming is the single largest class.\n\nThe worked example explains why the tail dominates the ribbon. A facility costing ten million to build and 1.8 million a year to operate costs twenty-eight million over ten years. The operating tail alone is 1.8 times the capital price. Even a five-year horizon adds nine million, nearly doubling the announced figure. A candidate quoting only ten million has therefore quoted about 36 percent of the ten-year commitment. The arithmetic is elementary, which is exactly the point. No advanced model is needed to see that the banner price is a minority share.\n\nAsymmetric accountability helps explain why such quoting persists. Naurin, Soroka, and Markwat find that broken pledges often weigh more than fulfilled ones in government evaluations [10]. A rational candidate may therefore fear a visible broken opening more than an invisible slow decay. Opening on time protects against the sharper punishment. Starving maintenance later spreads blame across budgets, managers, and successors. The incentive structure rewards the event and discounts the practice. Tail disclosure is a counterweight to that incentive.\n\nTrust research points in the same direction. Thomson and Brandenburg examine how trust shapes citizens' evaluations of promise keeping [11]. Citizens do not judge pledges in a vacuum of pure information. Prior trust colours whether a shortfall looks like betrayal or bad luck. Hidden tails exploit that colouring. When services decay, supporters can blame circumstances and opponents can blame character. Neither reaction identifies the original disclosure failure. A public tail statement would give both sides a shared object to inspect.\n\nRecent experimental evidence on pledges and trust reinforces the stakes. Bytzek and colleagues find that fulfilled pledges can raise trust and broken pledges can lower it [12]. The maintenance tail audit adds a temporal warning to that result. A pledge counted as fulfilled at opening may later be experienced as broken. Trust gained at the ribbon can be spent by the leaking roof. Short evaluation windows therefore overstate democratic health. The citizen's longer window is not cynicism but memory.\n\nConsider three composite cases. A library promise names construction, librarians, opening hours, and a maintenance line, but no replacement reserve for the roof or systems. It is remediable, and a voter can ask one precise question. A clinic promise names construction and equipment, calls itself fully funded, and omits nurses' salaries. It is overclaimed, because the service cannot exist as described. A bus promise names vehicles, drivers, fuel, maintenance, replacement, revenue, and a review date. It approaches honesty even if citizens still disagree with the priority.\n\nThese cases show that the audit is not anti-ambition. A large promise can pass if its tail is admitted. A modest promise can fail if its tail is hidden. The framework judges candour, not size. That neutrality matters philosophically. Democratic politics needs room for bold collective projects. It does not need room for boldness purchased by concealment. The voter may still choose the expensive clinic after seeing the whole bill. That choice is then a mandate rather than a trap.\n\nOpponents of tail disclosure may invoke complexity. Budgets are technical, they say, and citizens cannot process seven conditions. The objection proves too much. Citizens already process mortgages, school fees, and household repairs with tails of their own. What they lack is not intelligence but a standard format. A one-page tail statement beside every major promise would do the cognitive work once, publicly. Complexity hidden by experts is more anti-democratic than complexity translated for citizens.\n\nA second objection invokes flexibility. Future councils must adapt, and binding tails may freeze priorities. The audit does not bind future councils to spend regardless of circumstance. It binds candidates to disclose expected consequences before election. Review and exit clauses are part of the framework for exactly this reason. Flexibility with stated costs is responsible government. Flexibility purchased by silence is merely postponed conflict. The distinction preserves both adaptability and accountability.\n\nA third objection invokes competition. If one candidate discloses the tail and rivals do not, honesty may look like extravagance. That is a real collective action problem. It argues for a common disclosure rule rather than voluntary virtue. Election authorities, audit institutions, or media consortia could require a standard tail statement. The philosophical point precedes the institutional design. A practice that punishes candour is a defective practice, and citizens have reason to reform its rules.\n\nThe framework also clarifies what journalists and civic groups should ask. Not only how much will it cost, but cost when, paid by whom, and for how long. Not only how many jobs, but which posts, at what salary, funded from which recurring source. Not only when it opens, but what happens in year four when equipment fails. These questions convert a slogan into a testable commitment. They also give honest candidates a way to distinguish themselves from theatrical rivals.\n\nThere is a deeper issue of intergenerational fairness. Maintenance tails transfer obligations to future taxpayers who did not vote for the promise. Some transfers are legitimate, because future residents also enjoy the facility. Legitimacy depends on the asset remaining useful and the burden being proportionate. Deferred maintenance breaks that proportionality. The future inherits both the bill and the decay. Tail disclosure is therefore also a duty toward citizens who cannot yet answer back.\n\nFinally, the audit reframes the meaning of a broken promise. A promise can be broken at the moment it is made, if its stated price excludes costs the promisor knows are necessary. Later failure then reveals a defect that was present from the start. This reframing matters for moral judgement. We should not reserve blame only for the official who closes the clinic. Blame may belong to the campaign that made closure arithmetically likely while calling the plan fully funded [3][8].\n\nSector patterns inside the construction are instructive. Health promises fail most often on consumables, because medicines and supplies look small beside construction. Transport promises fail on replacement, because vehicles age faster than political memory. Education promises fail on maintenance, because deterioration is slow until it is sudden. Library and sports promises fail on staffing for opening hours. Each sector hides its tail in a different drawer. A standard format forces every drawer open at once.\n\nThe revenue condition deserves special emphasis. Recurring costs need recurring revenue, yet campaigns love one-off sources. A land sale, a temporary transfer, or a single grant can build a facility. None of them can pay salaries for a decade. Matching the duration of revenue to the duration of cost is elementary financial hygiene. When that match is absent, the promise contains a scheduled crisis. The crisis date is simply the date the temporary money runs out.\n\nMaintenance failure has a distinctive moral psychology. Deferred repair rarely produces a single dramatic betrayal. Instead, small degradations accumulate until users blame the service itself. The clinic looks dirty, the bus breaks down, the library shortens its hours. Citizens conclude that public provision does not work. That conclusion may be exactly wrong. Provision was never funded at the level the promise implied. Hidden tails thus manufacture evidence against the public sector by starving it quietly.\n\nCandidates may respond that voters punish tax honesty. Perhaps some do, in the short run. Yet the alternative punishes trust in the long run, and trust is the currency of representation [11]. A candidate who names the tail can also name the benefit across the same years. Ten years of staffed care is a stronger story than one year of construction. Framed honestly, the tail is not only a cost. It is the service itself, extended through time. Campaigns that fear the number may be underestimating their own proposal.\n\nLocal media can operationalise the audit without new law. Every major promise report could carry a tail box with seven lines. Missing lines would be printed as not disclosed, in the same size type as the capital figure. That typographic equality matters. Silence should be visible, not absorbed into layout. Over several elections, candidates would learn that empty boxes look like what they are. Disclosure norms often change through such mundane formatting decisions.\n\nCivic education can use the framework directly. Students comparing candidate promises with a municipal budget can code real documents with the seven conditions. The exercise joins hypothesis, evidence, and argument in one task. Students must distinguish a claim from its warrant and a price from a commitment. They also learn that scepticism need not mean cynicism. Some promises will pass the audit, and those deserve credit. Evidence-based trust is a democratic skill, not a partisan weapon.\n\nThe strongest version of the argument is modest. It does not claim that every undisclosed tail proves corruption. It does not claim that voters are fools or that candidates are villains. It claims that a specific format of disclosure systematically hides the larger part of a commitment. Changing the format is cheap compared with building the facility. Refusing to change it, once the effect is understood, becomes harder to excuse. Knowledge converts omission from habit into choice.\n\nA further finding concerns the order of disclosure. Promises that name staffing early tend to name revenue as well. Promises that begin with architecture tend to end with applause. The sequence suggests a difference in how campaigns think. Service-first thinking starts from users, workers, and operating years. Object-first thinking starts from the rendering and stops at the opening. The audit can therefore diagnose a mentality, not only a missing number. Reform should push every campaign toward service-first thinking.\n\nEquity analysis strengthens the case. When tails are hidden, the eventual cuts rarely fall on the most powerful neighbourhoods. Peripheral clinics lose hours first. Rural bus routes are suspended first. Libraries in poor districts shorten opening times first. The hidden tail thus becomes a hidden distribution of sacrifice. Disclosure before the election would reveal whose service is actually secure. Without it, equality in the announcement can coexist with inequality in the operation.\n\nNone of this requires citizens to become accountants. It requires institutions to present commitments in a form citizens can compare. Nutrition labels did not turn shoppers into chemists. They made a hidden dimension visible at the moment of choice. A maintenance tail label would do the same for electoral choice. The label is small, standard, and hard to spin. That is precisely why it would work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The ribbon is not the budget. A candidate promise that names only capital cost asks citizens to authorise a commitment they have not seen. Promissory representation requires a stable promise that citizens can later judge [1]. Comparative pledge research shows that keeping promises is possible and measurable [2]. The maintenance tail audit adds the missing temporal condition. A promise is budgetarily honest only when staffing, maintenance, consumables, replacement, recurring revenue, and review or exit costs stand beside the building price.\n\nIn the declared composite register, only 18 of 120 promises meet all seven conditions. Confident affordability language appears in 94, leaving an assertion-to-warrant gap of 76. Those invented figures do not describe a real election. They demonstrate how a conceptual distinction becomes visible once it is counted. The worked example makes the same point in currency units. Ten million to build can mean twenty-eight million over ten years, before major replacement.\n\nCitizens should therefore ask for the tail before applauding the ribbon. Candidates should publish it without being forced. Institutions should standardise its format so honesty is not competitively punished. Trust research warns that broken pledges corrode confidence in government [11][12]. A hidden tail manufactures tomorrow's broken pledge inside today's applause. Naming the whole commitment is the minimum respect a candidate owes the voter who must pay for it.\n\nThree practical rules follow. Quote the ten-year commitment beside the capital price. Match recurring costs to recurring revenue in the same document. Print not disclosed where a condition is missing, so silence cannot impersonate completeness. None of these rules decides which facility a city should build. All of them decide whether citizens know what they are choosing. That knowledge is the difference between a mandate and a surprise.\n\nA promise is a bridge between present words and future budgets. The maintenance tail is the part of the bridge that extends beyond the photograph. Voters who inspect it are not enemies of ambition. They are the only people who can turn ambition into a legitimate mandate. Candidates who welcome that inspection show confidence in their own proposals. The honest campaign has nothing to fear from the whole bill.\n\nThe final test is simple enough for any voter to apply. Ask what the promise costs in year four, who pays, and what happens when the equipment fails. If the campaign can answer, the promise deserves serious consideration. If it cannot, the banner price is not a plan. It is an invitation to sign first and read later. Democratic citizens should decline that invitation, politely and in public."
+    }
+  ],
+  "slug": "candidate-promise-recurring-cost-maintenance-tail-budget-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven maintenance tail conditions in the composite candidate promise audit.",
+      "rows": [
+        [
+          "Condition",
+          "Disclosure required",
+          "Promises meeting it",
+          "Promises failing it"
+        ],
+        [
+          "1. Capital line",
+          "Identified capital budget line",
+          "71",
+          "49"
+        ],
+        [
+          "2. Staffing",
+          "Recurring posts or contracted hours costed",
+          "49",
+          "71"
+        ],
+        [
+          "3. Maintenance",
+          "Routine maintenance funded across the term",
+          "38",
+          "82"
+        ],
+        [
+          "4. Consumables and utilities",
+          "Medicines, fuel, water, electricity costed",
+          "44",
+          "76"
+        ],
+        [
+          "5. Replacement reserve",
+          "Major repair and replacement reserve stated",
+          "27",
+          "93"
+        ],
+        [
+          "6. Recurring revenue",
+          "Recurring source matched to recurring cost",
+          "41",
+          "79"
+        ],
+        [
+          "7. Review or exit",
+          "Review, sunset, or exit cost stated",
+          "33",
+          "87"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real candidate, voter, municipality, facility, or budget is described."
+    },
+    {
+      "caption": "Outcome classification and assertion gap in the composite promise register.",
+      "rows": [
+        [
+          "Outcome class",
+          "Meaning",
+          "Promises",
+          "Share of 120"
+        ],
+        [
+          "Full tail disclosure",
+          "All seven conditions met",
+          "18",
+          "15.0%"
+        ],
+        [
+          "Remediable",
+          "Capital and staffing present, later steps missing",
+          "26",
+          "21.7%"
+        ],
+        [
+          "Contained but incomplete",
+          "Object plausible, operation underdescribed",
+          "34",
+          "28.3%"
+        ],
+        [
+          "Overclaimed",
+          "Confident language with staffing or revenue failure",
+          "42",
+          "35.0%"
+        ],
+        [
+          "Confident affordability language",
+          "Promise presents itself as fully funded",
+          "94",
+          "78.3%"
+        ],
+        [
+          "Assertion-to-warrant gap",
+          "Confident claims minus full disclosure promises",
+          "76",
+          "63.3%"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real candidate, voter, municipality, facility, or budget is described."
+    }
+  ],
+  "title": "The Ribbon Is Not the Budget: Recurring Costs, Maintenance Tails, and the Honesty of a Candidate Promise"
+}
