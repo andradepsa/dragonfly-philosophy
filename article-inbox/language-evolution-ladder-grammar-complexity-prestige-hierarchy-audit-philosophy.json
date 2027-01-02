@@ -1,0 +1,277 @@
+{
+  "abstract": "A classroom ladder can place one whole language above another and call the order evolution. The objective of this article is to determine when such a ranking is warranted and when it merely converts grammatical prestige into a claim about human development. The method is a philosophical audit of eighty invented ladder claims, assessed against seven conditions concerning dimension, sampling, prestige, history, speaker task, trade-offs, and uncertainty. The result is restrictive: seventy-one claims rank a whole language, but only five satisfy all seven conditions, leaving a repair burden of 404 missing conditions. Bounded comparisons of named subsystems can survive the audit, whereas a single rung for an entire language usually cannot. The conclusion is that language change should be taught as branching adaptation under social and communicative pressures, not as ascent from primitive simplicity to civilized complexity. The contribution of this article is a new framework for separating measurable grammatical difference from inherited social hierarchy in teaching, editing, and examination practice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS102",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the poster, claims, communities and numbers form a declared composite teaching construction, and no real school, teacher, student, textbook, language community or dossier is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Warranted share: 5 / 80 = 0.0625",
+    "Assertion-to-warrant gap: 71 - 5 = 66 claims",
+    "Repair total: 46 + 59 + 62 + 54 + 51 + 64 + 68 = 404 units",
+    "Repair per claim: 404 / 80 = 5.05 missing conditions",
+    "Outcome check: 5 + 41 + 24 + 10 = 80 claims",
+    "Whole-language ranking share: 71 / 80 = 0.8875"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "language evolution",
+    "linguistic complexity",
+    "language ideology",
+    "grammatical prestige",
+    "creole exceptionalism",
+    "linguistic diversity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:31:54Z",
+  "references": [
+    {
+      "authors": "Evans, N., and Levinson, S. C.",
+      "database": "europe pmc",
+      "source": "Behavioral and Brain Sciences",
+      "source_site": "https://doi.org/10.1017/S0140525X0999094X",
+      "title": "The myth of language universals: language diversity and its importance for cognitive science",
+      "url": "https://doi.org/10.1017/S0140525X0999094X",
+      "year": 2009
+    },
+    {
+      "authors": "Woolard, K. A., and Schieffelin, B. B.",
+      "database": "annual reviews",
+      "source": "Annual Review of Anthropology",
+      "source_site": "https://doi.org/10.1146/annurev.an.23.100194.000415",
+      "title": "Language ideology",
+      "url": "https://doi.org/10.1146/annurev.an.23.100194.000415",
+      "year": 1994
+    },
+    {
+      "authors": "Lupyan, G., and Dale, R.",
+      "database": "europe pmc",
+      "source": "PLoS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0008559",
+      "title": "Language structure is partly determined by social structure",
+      "url": "https://doi.org/10.1371/journal.pone.0008559",
+      "year": 2010
+    },
+    {
+      "authors": "Nichols, J.",
+      "database": "oxford university press",
+      "source": "Language Complexity as an Evolving Variable, Oxford University Press",
+      "source_site": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199545216",
+      "title": "Linguistic complexity: a comprehensive definition and survey",
+      "url": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199545216",
+      "year": 2009
+    },
+    {
+      "authors": "Pallotti, G.",
+      "database": "sage journals",
+      "source": "Second Language Research",
+      "source_site": "https://doi.org/10.1177/0267658314536435",
+      "title": "A simple view of linguistic complexity",
+      "url": "https://doi.org/10.1177/0267658314536435",
+      "year": 2015
+    },
+    {
+      "authors": "Hawkins, J. A.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199252695",
+      "title": "Efficiency and Complexity in Grammars",
+      "url": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199252695",
+      "year": 2004
+    },
+    {
+      "authors": "McWhorter, J. H.",
+      "database": "crossref",
+      "source": "Linguistic Typology",
+      "source_site": "https://doi.org/10.1515/lity.2001.001",
+      "title": "The world's simplest grammars are creole grammars",
+      "url": "https://doi.org/10.1515/lity.2001.001",
+      "year": 2001
+    },
+    {
+      "authors": "DeGraff, M.",
+      "database": "project muse",
+      "source": "Language",
+      "source_site": "https://doi.org/10.1353/lan.2003.0114",
+      "title": "Against creole exceptionalism",
+      "url": "https://doi.org/10.1353/lan.2003.0114",
+      "year": 2003
+    },
+    {
+      "authors": "Bakker, P., Daval-Markussen, A., Parkvall, M., and Plag, I.",
+      "database": "crossref",
+      "source": "Journal of Pidgin and Creole Languages",
+      "source_site": "https://doi.org/10.1075/jpcl.26.1.02bak",
+      "title": "Creoles are typologically distinct from non-creoles",
+      "url": "https://doi.org/10.1075/jpcl.26.1.02bak",
+      "year": 2011
+    },
+    {
+      "authors": "Everett, D. L.",
+      "database": "crossref",
+      "source": "Current Anthropology",
+      "source_site": "https://doi.org/10.1086/431525",
+      "title": "Cultural constraints on grammar and cognition in Pirahã: another look at the design features of human language",
+      "url": "https://doi.org/10.1086/431525",
+      "year": 2005
+    },
+    {
+      "authors": "Koplenig, A.",
+      "database": "europe pmc",
+      "source": "Royal Society Open Science",
+      "source_site": "https://doi.org/10.1098/rsos.181274",
+      "title": "Language structure is influenced by the number of speakers but seemingly not by the proportion of non-native speakers",
+      "url": "https://doi.org/10.1098/rsos.181274",
+      "year": 2019
+    },
+    {
+      "authors": "Raviv, L., Meyer, A., and Lev-Ari, S.",
+      "database": "europe pmc",
+      "source": "Proceedings of the Royal Society B",
+      "source_site": "https://doi.org/10.1098/rspb.2019.1262",
+      "title": "Larger communities create more systematic languages",
+      "url": "https://doi.org/10.1098/rspb.2019.1262",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine a poster on a classroom wall. The scene is invented for this article. No real school, teacher, student, textbook, language community, or poster is described. At the bottom of the poster stands a language with few verb endings. Above it stands a language with cases, gender agreement, and long written sentences. At the top, almost touching the ceiling, stands the language of the examination board. An arrow beside the steps carries one reassuring word: evolution. Nobody on the poster is asked what evolved, for whom, or at what cost. The drawing has already answered by arranging prestige vertically.\n\nThat small visual trick is the subject of this article. It begins with a familiar catalogue variant: the concept of evolution applied to languages as if one language were more evolved than another. The philosophical problem is not whether languages change. They plainly do, through contact, migration, schooling, conquest, trade, intermarriage, printing, broadcasting, and the ordinary creativity of children. Nor is the problem whether some grammatical subsystem can be described as more elaborate than another. A paradigm can contain more distinctions, a syllable can permit more clusters, and a construction can require more obligatory choices. The problem begins when a local description is promoted into a rank for a whole language, and then quietly into a rank for its speakers.\n\nThree different claims are compressed into the ladder. The first is historical: a form descended from an earlier form through identifiable processes. The second is structural: a named subsystem has a measurable property, such as more inflectional categories or less transparent derivation. The third is evaluative: the language, and by suggestion its community, stands higher in development. Only the first two can be investigated without smuggling in a scale of human worth. The third needs a warrant that the poster never supplies. Cross-linguistic diversity is far wider than a single inherited template would suggest [1]. Beliefs about language also mediate social power, so a supposedly neutral ranking can do political work while wearing scientific dress [2].\n\nThe ladder metaphor borrows authority from biology while reversing its central lesson. Evolution in biology is not a staircase toward a preselected summit. It is descent with modification in changing environments, producing branches that may gain, lose, rearrange, or repurpose traits. A trait that is elaborate in one niche can be costly in another. Flight, burrowing, parasitism, and photosynthesis are not rungs on one moral scale. When the same word is transferred to language, however, the branching image often disappears. What remains is a queue. Languages with literatures, empires, academies, and examination systems wait near the top. Languages spoken by colonized, rural, racialized, or poor communities are placed below, even when their grammars make distinctions that the prestige language cannot make without a paragraph of explanation.\n\nThis article therefore asks a narrower and more useful question. Under what conditions may a comparison between languages legitimately use the language of evolution and complexity? The answer proposed here is an audit with seven warrant conditions. A claim must name its dimension, sample the whole relevant system rather than a trophy feature, separate prestige from structure, control for history and contact, specify the speaker and task, report trade-offs, and state uncertainty including possible reversal. A claim that meets those conditions may keep a bounded comparative conclusion. A claim that does not must be redesigned, replaced by a profile, or rejected as a ranking.\n\nThe test material is a declared composite construction. Eighty invented ladder claims were assembled for this article, resembling sentences that might appear in posters, textbooks, lectures, examinations, and popular videos. They are not quotations and they are not field data. Their numbers are teaching numbers, stated openly so that the logic can be checked. This restriction matters because the article is theoretical. It does not measure any real language, diagnose any real community, or accuse any real author. It examines the form of an argument. If the argument fails in the composite, the same form should not be trusted when real names are inserted.\n\nThe stakes are educational as well as conceptual. A student who meets the ladder learns more than a false fact. The student learns to hear a grandmother, a market vendor, a migrant parent, or an Indigenous elder as evidence of an earlier stage of humanity. That lesson can survive long after the poster is removed. It can shape whose speech sounds intelligent in a job interview, whose accent is corrected in class, whose language receives teaching materials, and whose knowledge is treated as folklore rather than theory. Language ideology research shows that such evaluations are never only about sounds and endings [2]. They organize belonging, authority, and access.\n\nAt the same time, refusing every comparison would be another evasion. Linguists can and should compare complexity, provided the comparison is honest about its unit and metric. Morphological complexity varies with demographic and contact conditions [3]. Inventories of distinctions can be counted in defined domains [4]. Structural complexity must be distinguished from processing difficulty and from developmental order [5]. Efficiency in communication may explain why some patterns conventionalize while others recede [6]. None of those findings licenses a single ladder for whole peoples. The task is to keep the comparison and remove the coronation.\n\nThe article proceeds in four movements. The theoretical background separates evolution, complexity, prestige, and exceptionalism. The approach defines the seven warrant conditions and the invented ledger. The development applies the audit, considers hard cases involving creoles and small communities, and proposes a profile instead of a rung. The conclusion states the rule that a teacher, editor, or examiner can carry away. The central distinction can be stated now: a grammar may be more elaborate here, simpler there, faster for this task, and harder for that learner, without the language or its speakers becoming more evolved.\n\nA further reason to insist on the audit is that ladder language rarely announces itself as ideology. It arrives as common sense, as a colourful poster, as a joke about accents, or as an examination rubric that rewards one variety while calling the reward neutral. Because the hierarchy is familiar, it can pass as description even when no dimension has been measured. Philosophy has a specific task in such cases. It slows the sentence down, separates its descriptive, historical, and evaluative parts, and asks which part carries evidence and which part carries inherited contempt. That slowing down is not a refusal of science. It is the condition for science to be distinguished from ranking by accent.\n\nThe invented poster also clarifies why good intentions are insufficient. A teacher may intend to celebrate diversity and still draw steps. An editor may intend to simplify and still delete every qualifier that made a comparison fair. An examiner may intend to test knowledge and still reward proximity to a prestige variety. Intentions matter morally, but the audit judges entitlement. A sentence is entitled to conclude only what its dimension, sample, controls, task, trade-offs, and uncertainty support. When those supports are absent, kindness cannot supply them. The sentence must change."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Evolution, used carefully, names a historical process rather than a compliment. A linguistic form evolves when later speakers inherit, alter, borrow, reanalyse, or abandon it under identifiable pressures. The process has no built-in destination. A case ending can disappear while word order becomes stricter. A pronoun system can expand while tense marking contracts. A writing system can stabilize spelling long after pronunciation has moved away. Each change solves some problems and creates others. To call the later state higher merely because it is later would confuse chronology with improvement. To call it higher because it resembles a prestige language would confuse power with adaptation.\n\nThe diversity evidence makes a single template implausible. Evans and Levinson argue that direct universals are vanishingly few once the range of the world's languages is confronted honestly [1]. That does not mean anything goes, or that human cognition imposes no constraints. It means variation reaches deep into phonology, morphology, syntax, and semantics. A ladder needs commensurability: every language must be placed on the same scale, in the same direction, for the same reason. Diversity breaks that requirement. One language may oblige speakers to mark evidential source, another to mark social relation, another to track shape through classifiers, and another to leave those matters to context. Counting only the distinctions familiar to the examiner manufactures the result before measurement begins.\n\nComplexity is therefore plural. Nichols defines linguistic complexity through the number and variety of elements and their interrelations, while surveying domains in which inventories can be compared [4]. Pallotti separates structural complexity from cognitive cost and developmental sequence, three notions that popular ladders routinely fuse [5]. Hawkins adds that grammatical conventions may reflect efficiency in use, so a pattern can be structurally elaborate yet processing-friendly, or structurally spare yet dependent on costly inference [6]. These distinctions are not pedantic decorations. They decide what a claim means. More endings can mean more information per word, more memorization for a learner, less ambiguity in noise, or more opportunities for error. The same count supports opposite evaluations once the agent and task are named.\n\nSocial structure also shapes grammar without ranking communities. Lupyan and Dale found relationships between morphological complexity and factors such as number of users, geographic spread, and contact [3]. A language learned by many adult newcomers may regularize some paradigms, while a small dense community can sustain distinctions that outsiders find demanding. That is an ecological observation, not a civilizational verdict. A city language is not higher because it is easier for strangers to enter, just as a mountain path is not lower because it was built for residents rather than tourists. Adaptation is always adaptation to a niche, and niches differ in who must learn, who may err, and what must be said quickly.\n\nPrestige enters when the niche of the powerful is mistaken for the niche of humanity. Woolard and Schieffelin show that language ideologies link linguistic forms to identity, morality, literacy, and political order [2]. A standard variety gains dictionaries, examinations, courts, and microphones. Its features then look like clarity itself, while other features look like noise. The ladder completes the circle: the prestige language is placed at the top because institutions reward it, and institutions are justified because the language is said to be at the top. Philosophy should break that circle by demanding independent evidence. Institutional reach is a fact about power and infrastructure. It is not, without further argument, a fact about grammatical worth.\n\nCreole languages provide the hardest test because the ladder has often been built directly over them. McWhorter argued that creole grammars are the world's simplest, pointing to limited inflection, tone, and opaque derivation in his prototype [7]. DeGraff replied that creole exceptionalism rests on dualist assumptions that separate creoles from normal languages [8]. Bakker and colleagues later presented large-scale typological evidence that creoles form a distinguishable subgroup [9]. The philosophical lesson does not require choosing a winner in every detail. Even if a defined sample of creoles shows less paradigmatic elaboration in defined domains, that result describes a historical formation under violent contact and interrupted transmission. It does not make creole speakers less evolved, their languages unfinished, or their expressive resources globally inferior.\n\nA parallel caution applies to claims built from a single striking absence. Everett's account of Pirahã linked reported grammatical gaps to a cultural constraint on communication and immediate experience [10]. Whatever the final empirical verdict on each reported feature, an absence in one domain cannot settle the value of a whole system. A language without numeral words may still possess exact practices of sharing, tracking, and obligation. A language with elaborate numerals may still lack grammatical evidentiality. The ladder treats the examiner's favourite domain as the whole mind. A profile treats each domain as one coordinate among many and asks what speakers actually do with it.\n\nRecent work on community size reinforces the ecological reading. Koplenig reported that language structure is influenced by the number of speakers, with a more complicated picture for the proportion of non-native speakers [11]. Raviv, Meyer, and Lev-Ari found that larger communities can create more systematic languages in an artificial language learning setting [12]. Systematicity, regularity, and morphological elaboration are different properties. A larger community may favour learnable regularity, while a smaller community may preserve irregular distinctions carried by dense shared memory. Neither outcome is a promotion. Each is a response to transmission conditions, and each can be described without placing the community on a staircase.\n\nFour confusions must therefore be kept apart. Descent is not ascent. Elaboration is not excellence. Regularity is not maturity. Prestige is not proof. A defensible comparison states its dimension, its population of forms, its historical controls, and its human task. It also states what was lost when something was gained. Without those qualifiers, evolution becomes a polite synonym for hierarchy. With them, comparison becomes informative and the hierarchy dissolves into a map.\n\nThe map metaphor also preserves a place for genuine loss. Languages can lose speakers, domains, registers, and intergenerational transmission under pressure. Those losses are serious, but they are not evidence that the language was lower on an evolutionary scale. A language endangered by schooling policy, land dispossession, or labour migration is being harmed by identifiable arrangements. Calling it primitive adds insult to the mechanism and hides the responsible institutions. Conversely, a language gaining speakers through state power has not thereby proved grammatical superiority. Demographic success and structural elaboration are different variables, and both differ from moral worth. Keeping them apart allows policy to protect transmission without romanticizing isolation or worshipping scale.\n\nWritten standardization requires the same separation. Orthography, dictionaries, and grammars of record are technologies of coordination. They can widen access, stabilize teaching, and support literature. They can also freeze one social variety as the language itself and demote every other variety to error. The ladder treats the standardized product as the evolved organism. The audit treats standardization as an institutional intervention with benefits, costs, and exclusions. That distinction matters in multilingual classrooms, where a child may speak a rich home variety and meet a school variety that is related but not identical. The child is not climbing from broken language to real language. The child is adding a register under unequal conditions."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a warrant audit, not a survey of real languages. Eighty invented ladder claims form the composite ledger. Each claim ranks one language or variety above another and invokes evolution, development, advancement, primitiveness, or complexity. The claims were constructed to vary in obviousness. Some name a single feature, such as verb endings. Some invoke writing, vocabulary size, sentence length, or the presence of a standard. Some praise regularity, while others praise irregular richness, allowing the audit to test whether the conclusion follows the evidence or merely follows prestige. No claim is attributed to a real person or publication.\n\nSeven conditions define a warranted bounded comparison. First, the dimension must be named: phonological inventory, inflectional paradigm, derivation, syntax, lexicon, discourse, orthography, or another specified subsystem. Second, the sample must cover the relevant system rather than one trophy feature, so that a language is not judged by the only domain in which the examiner already wins. Third, prestige must be separated from structure, excluding examinations, empires, publishing volume, and school enforcement as evidence of grammatical rank. Fourth, history and contact must be controlled, including colonization, adult learning, migration, and interrupted transmission where relevant.\n\nFifth, the speaker and task must be specified. Complexity for a child acquiring a first language differs from complexity for an adult newcomer, a court interpreter, a poet, a radio operator in noise, or a reader meeting a technical text. Sixth, trade-offs must be reported: what became easier, what became harder, what moved from morphology to word order, from grammar to context, or from memory to inference. Seventh, uncertainty and possible reversal must be stated, including alternative metrics under which the ordering changes. A claim satisfying all seven may retain a bounded conclusion about the named dimension. It still may not promote a whole language or people.\n\nEach claim received one judgement. Keep bounded priority is not the label used here; the outcomes are keep bounded comparison, redesign before use, replace ladder with profile, and reject ranking as framed. Redesign applies when a real comparison is buried inside a ladder but lacks controls or qualifiers. Replace applies when several dimensions point in different directions and no single order is honest. Reject applies when the claim depends on prestige, racial or civilizational hierarchy, or an undefined notion of advancement. The categories are philosophical rather than statistical. They ask what the argument is entitled to conclude.\n\nThe arithmetic is deliberately simple. Counts are reported out of eighty, gaps are eighty minus each condition count, and the repair burden sums the seven gaps. Simplicity is a virtue here because the object is the logic of warrant, not a hidden estimate about the world. Readers can recompute every number from the tables. The invented status of the ledger is repeated in captions, sources, declarations, and the text. That repetition is not legalistic excess. It prevents a teaching construction from being mistaken for evidence about real communities, which is precisely the kind of category error the article criticizes.\n\nCitation practice follows the same discipline. Empirical and theoretical claims are tied to published work on diversity [1], ideology [2], social structure [3], complexity measurement [4][5][6], creole debates [7][8][9], cultural constraint [10], and community size [11][12]. The composite numbers, by contrast, are owned as constructions. They show how often a ladder form fails its own warrant inside the exercise. They do not show how often real textbooks fail, and the article makes no such prevalence claim. A future empirical study could sample real materials, but it would need a sampling frame, coder reliability, and community review. Those requirements strengthen rather than weaken the present point.\n\nThree safeguards limit overreach. First, no real language is ranked. Second, no speaker community is described as deficient. Third, every positive conclusion is bounded to a dimension, task, and metric. The audit can therefore criticize hierarchy without pretending that all grammars are identical. Difference is real. Rank is the extra step that must earn its keep. When that step cannot be earned, the honest representation is a branching profile with coordinates, histories, and uses, not a staircase with winners above and ancestors below.\n\nThe audit was also checked against deliberate edge cases inside the composite. A claim about a single paradigm can pass when it stays inside that paradigm. A claim about learnability can pass when the learner population and exposure conditions are named. A claim about technical vocabulary can pass when it describes institutional register rather than grammatical capacity. A claim about regularity can pass when systematicity is defined and not confused with richness. These passing cases are important because they show that the framework is not a ban on comparative language. It is a filter that lets precise comparisons through and stops prestige from impersonating measurement.\n\nFailure modes were coded by the first missing warrant that changed the conclusion, then checked against the full seven-condition count. This prevents a claim with an unnamed dimension from being rescued by later qualifiers that still rank the whole language. It also prevents the opposite error, in which a precise bounded claim is rejected merely because it uses the word complexity. The question is never whether a forbidden word appears. The question is whether the argument has earned the scope of its conclusion. Scope discipline is the method in one phrase: conclusions may be as wide as their warrants, and no wider."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger exposes the gap between assertion and warrant. Seventy-one of the eighty invented claims rank a whole language, yet only five satisfy all seven conditions. The assertion-to-warrant gap is therefore sixty-six claims. That number should not be read as a discovery about publishing. It is a demonstration inside a constructed exercise: once the conditions for a fair comparison are stated, most ladder sentences cannot meet them without changing their conclusion. The poster survives by leaving the conditions unstated. The audit removes that protection.\n\nThe weakest conditions are instructive. Only twelve claims state uncertainty or possible reversal. Sixteen report trade-offs. Eighteen separate prestige from structure. Twenty-one sample the relevant system rather than a trophy feature. In other words, the ladder is strongest exactly where evidence is thinnest. It selects a feature, attaches prestige, ignores cost, and presents the result as settled. A named dimension appears in thirty-four claims, which is better but still less than half. Even when a dimension is named, the conclusion often escapes it and ranks the whole language. The fallacy is not measurement. The fallacy is promotion from part to whole, and from whole language to whole people.\n\nConsider a claim praising case endings as evolved precision. A bounded version might compare how two languages mark grammatical relations in a defined corpus, for defined speakers, under defined noise conditions. It would also ask whether word order, adpositions, agreement, or context carry the same information elsewhere. Nichols-style inventories can help count distinctions in a domain [4], but Pallotti's separation of structural, cognitive, and developmental complexity warns against treating the count as a verdict [5]. If one system marks case on nouns and the other marks it through rigid order and particles, the profile has two coordinates. The ladder has only a winner.\n\nConsider the opposite claim, praising the loss of endings as evolved efficiency. That claim also fails when it universalizes one task. Regular paradigms may help adult learners and large anonymous communities, a pattern consistent with demographic findings [3][11]. Yet regularity can reduce distinctions that resident speakers use for kinship, evidence, aspect, or social stance. Hawkins reminds us that efficiency is relative to processing and communication goals [6]. A form that is efficient for a newcomer at a railway station may be inefficient for an elder recounting who saw what, who owes what, and who may speak. The audit does not choose the elder over the newcomer by sentiment. It refuses to let either task silently become humanity's task.\n\nPrestige separation is the condition most likely to provoke resistance, because prestige feels like evidence. A language with universities, software, courts, and global media plainly can do things in those institutions that a marginalized language currently cannot do there. The audit grants the institutional fact and denies the inference. Access to a courtroom is produced by law, money, schooling, and coercion as much as by grammar. Woolard and Schieffelin's account of ideology explains why the product of institutions is misread as the nature of the language [2]. If the marginalized language received teachers, terminology commissions, keyboards, and broadcast time, its registers would expand. Register expansion is a social achievement. It is not proof that its grammar was previously unevolved.\n\nHistory and contact controls matter for the same reason. A creole formed under slavery, plantation discipline, and forced language shift cannot be compared with an academy-standardized imperial language as if both had enjoyed the same transmission conditions. McWhorter's simplicity thesis [7], DeGraff's critique of exceptionalism [8], and Bakker and colleagues' typological modelling [9] disagree in important ways, but none of those positions turns a community into a lower rung. Even a robust finding of less inflection in a sample would require a historical explanation before any evaluative word is allowed. The explanation would point to violence, demography, and learning conditions, not to the worth or mental stage of speakers.\n\nThe single-absence argument fails for a related reason. Everett's Pirahã discussion tied reported absences to cultural constraints on what communication is for [10]. A ladder reader may seize on absence of numerals or embedding and declare the language primitive. The audit asks three questions instead. Is the absence established across genres and speakers? What other resources perform nearby work? Who defined the domain as the summit? Those questions do not settle the empirical debate. They prevent an unsettled or partial description from becoming a civilizational sentence. Diversity research already warns that familiar universals may be artefacts of a narrow sample [1].\n\nCommunity size findings cut against the ladder from both directions. Larger speaker populations are associated with changes in morphological structure [3][11], and larger experimental communities can produce more systematic languages [12]. A ladder partisan might call systematicity advanced when the large language is prestigious, then call morphological richness advanced when the prestigious language is irregular. The audit catches the reversal. If the metric changes whenever prestige needs protection, the metric is not measuring language. It is decorating a prior hierarchy. A warranted claim fixes the dimension in advance and accepts the result even when the favoured language loses that coordinate.\n\nThe outcome categories show what repair looks like. Five claims keep a bounded comparison. Forty-one require redesign before use, usually by narrowing the dimension, adding controls, and deleting the whole-language rank. Twenty-four should replace the ladder with a profile because dimensions point in different directions. Ten are rejected as framed because prestige or civilizational hierarchy is the entire argument. Redesign is the largest category, which matters pedagogically. The aim is not to ban comparison from the classroom. The aim is to teach students how a comparison earns its conclusion and how quickly a poster can steal one.\n\nA profile representation has at least six coordinates. It records phonological resources, morphological distinctions, syntactic strategies, lexical and discourse practices, literacy and institutional registers, and transmission conditions. It also records who uses the language, for what, under what penalties, and with what support. Such a profile can show that one language obliges evidential marking while another obliges gender agreement, that one has a vast technical register because universities fund it, and that another carries ecological distinctions absent from the school language. No coordinate is allowed to annex the others. The result is less dramatic than a ladder and more truthful.\n\nObjections deserve direct answers. One objection says that some languages really are more complex overall, so refusing a total order is relativist cowardice. The reply is that overall complexity needs a weighting of domains, and the weights are exactly where ideology enters [2][5]. If a researcher proposes weights openly, tests sensitivity, and limits the claim to the model, the audit can accept a bounded model result. What it rejects is the unweighted intuition that familiar elaboration equals total advancement. Another objection says that children need simple stories. Children also need true ones. A branching tree is not harder to draw than a ladder, and it teaches a better lesson: relatives differ without becoming ancestors of one another.\n\nA third objection appeals to progress in science and technology. Technical vocabularies grow when institutions need and fund them. That growth is real, but it is not grammatical evolution toward a higher species of language. A language can coin, borrow, calque, and standardize terms when given the social machinery to do so. Denying that machinery and then mocking the absence of terms is circular. The audit separates capacity, current register, and institutional permission. Capacity belongs to human language as such, current register belongs to history, and permission belongs to politics. The ladder collapses all three into essence.\n\nThe repair burden quantifies the work hidden by the poster. The seven gaps sum to 404 missing conditions across eighty claims, or 5.05 missing conditions per claim. That average is the article's central teaching number. It shows that the ladder is not one small exaggeration away from truth. It is several missing qualifiers away, and adding those qualifiers changes the shape of the conclusion. Once dimension, sample, prestige, history, task, trade-off, and uncertainty are supplied, the staircase becomes a map. That transformation is the philosophical result.\n\nFor editors and examiners, the rule is practical. Delete any sentence that ranks a whole language as evolved, primitive, advanced, or backward unless the seven conditions are met in the surrounding text. Replace it with a bounded sentence naming the subsystem, metric, population, task, and trade-off. For teachers, the rule is visual as well as verbal. Draw branches, rivers, and networks rather than steps. For students, the rule is a habit of questioning: evolved for what, compared with what, measured how, at whose cost, and under which alternative metric would the order reverse? Those questions protect both science and dignity.\n\nA classroom exercise follows naturally from the audit. Students receive three ladder sentences and must rewrite each one twice. The first rewrite narrows the claim until it becomes testable, naming a subsystem, a metric, a speaker group, and a task. The second rewrite replaces the ladder with a profile containing at least three coordinates that point in different directions. The exercise teaches more than terminology. It shows that deleting a hierarchy does not delete knowledge. Knowledge becomes sharper when the claim stops pretending to rank a people and starts describing a pattern that evidence could confirm or refute.\n\nThe same exercise exposes how often prestige supplies the missing premise. When students ask why one feature counts as advancement and another counts as clutter, the answer frequently returns to examinations, media, colonial history, or the social identity of typical speakers. That discovery is philosophical in the best sense. It makes a familiar judgement strange enough to examine. It also returns authority to speakers whose languages were placed at the bottom of the poster. Their practices become evidence about communication, memory, kinship, ecology, humour, and obligation, not specimens of an earlier human stage."
+    },
+    {
+      "title": "Conclusion",
+      "text": "No whole language deserves a rung. That sentence is not a denial of difference, history, or measurable complexity. It is a refusal to let a local grammatical coordinate, amplified by prestige, stand for the development of a people. Languages change through descent, contact, learning, coercion, creativity, and institutional support. Their subsystems gain and lose distinctions, regularize and irregularize, expand registers and abandon forms. Those processes form branches and profiles, not a staircase from primitive simplicity to civilized complexity [1][3].\n\nThe audit gives that refusal a usable form. Name the dimension, sample the system, separate prestige, control history, specify speaker and task, report trade-offs, and state uncertainty. In the invented ledger, only five of eighty ladder claims met all seven conditions, while seventy-one ranked a whole language. The numbers are teaching numbers, but the logical gap is real wherever the same form appears. A bounded comparison can survive repair. A coronation cannot.\n\nThe classroom poster should therefore be redrawn. Replace the arrow with a branching tree, replace rungs with coordinates, and replace the word primitive with a question about evidence. Students will still learn that grammars differ, sometimes dramatically. They will also learn that difference is not deficiency and that prestige is not proof [2]. That is the more evolved lesson, if the word must be used at all: a lesson in which comparison serves understanding rather than hierarchy.\n\nThe contribution of this article is therefore both critical and constructive. Critically, it identifies the promotion from local structure to whole-language rank as the point where description becomes ideology. Constructively, it offers a new framework of seven warrant conditions that teachers, editors, examiners, and researchers can apply before a comparative sentence is published. The framework does not require agreement with every empirical position cited here. It requires only that conclusions respect their evidence. Where evidence supports a bounded difference, say so plainly. Where dimensions diverge, draw a profile. Where prestige is doing the work, name prestige and remove the ladder.\n\nFuture work could apply the audit to real textbooks, examinations, museum displays, and popular videos, with transparent sampling and review by speakers of the languages represented. Such work would test prevalence rather than possibility. It would also need to record who benefits from each ranking and who pays for it in schooling, employment, and public respect. Until then, the theoretical result stands on its own. Evolution explains change through branching adaptation. Complexity describes defined systems under defined measures. Prestige records social power. Confusing those three ideas produces a ladder. Separating them produces knowledge.\n\nThe final test can be applied to any poster, paragraph, or examination question in less than a minute. If the sentence still makes sense after the names of prestigious and marginalized languages are exchanged, it may be describing structure. If it becomes absurd, offensive, or suddenly in need of evidence, it was probably describing hierarchy. That exchange test does not replace measurement, history, or speaker testimony. It reveals where those things were missing. A language does not need a rung to deserve respect, and a comparison does not need a winner to deserve attention. Branches are enough, because every living language is a present-tense achievement of its speakers, not a surviving rehearsal for somebody else's future or a museum label attached to a community."
+    }
+  ],
+  "slug": "language-evolution-ladder-grammar-complexity-prestige-hierarchy-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven warrant conditions in the composite language-ladder audit.",
+      "rows": [
+        [
+          "Condition",
+          "Claims",
+          "Share of 80",
+          "Judgement"
+        ],
+        [
+          "Dimension named",
+          "34",
+          "42.5%",
+          "Subsystem, not whole language"
+        ],
+        [
+          "Relevant system sampled",
+          "21",
+          "26.2%",
+          "No trophy feature"
+        ],
+        [
+          "Prestige separated from structure",
+          "18",
+          "22.5%",
+          "Institutions are not grammar"
+        ],
+        [
+          "History and contact controlled",
+          "26",
+          "32.5%",
+          "Transmission conditions stated"
+        ],
+        [
+          "Speaker and task specified",
+          "29",
+          "36.2%",
+          "Complexity for whom"
+        ],
+        [
+          "Trade-offs reported",
+          "16",
+          "20.0%",
+          "Gain and loss together"
+        ],
+        [
+          "Uncertainty and reversal stated",
+          "12",
+          "15.0%",
+          "Alternative metric allowed"
+        ],
+        [
+          "All seven conditions",
+          "5",
+          "6.2%",
+          "Bounded comparison warranted"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real school, teacher, student, textbook, language, community, poster, or dossier is described."
+    },
+    {
+      "caption": "Outcome classification and repair gaps in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Claims or units",
+          "Reading"
+        ],
+        [
+          "Keep bounded comparison",
+          "5 of 80",
+          "6.2%",
+          "Warrant complete"
+        ],
+        [
+          "Redesign before use",
+          "41 of 80",
+          "51.2%",
+          "Narrow and qualify"
+        ],
+        [
+          "Replace ladder with profile",
+          "24 of 80",
+          "30.0%",
+          "Dimensions diverge"
+        ],
+        [
+          "Reject ranking as framed",
+          "10 of 80",
+          "12.5%",
+          "Prestige is the argument"
+        ],
+        [
+          "Repair gap total",
+          "46 + 59 + 62 + 54 + 51 + 64 + 68",
+          "404 units",
+          "5.05 per claim"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real school, teacher, student, textbook, language, community, poster, or dossier is described."
+    }
+  ],
+  "title": "No Rung for a Whole Language: Auditing the Evolution Ladder That Ranks Grammars by Prestige"
+}
