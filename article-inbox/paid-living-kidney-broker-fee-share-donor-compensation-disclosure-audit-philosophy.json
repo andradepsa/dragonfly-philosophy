@@ -1,0 +1,271 @@
+{
+  "abstract": "A poor living donor may receive only a small slice of what a recipient family pays for a kidney transplant abroad. The objective of this article is to determine when that hidden difference becomes an independent ethical wrong. The method is a declared composite audit of 120 invented cross-border cases, each normalised to a 100-unit package price. Six disclosure conditions were scored, covering total price, broker fee, donor share, independent verification, cooling-off time, and a copy in the donor language. The results show that the broker fee exceeded donor compensation in 94 cases, while only 9 cases satisfied every condition. Total price reached the donor before consent in 41 cases, and the broker fee was itemised in only 27. The conclusion is that secrecy about the split wrongs the donor even before anyone settles whether payment itself could ever be justified. Therefore a broker-fee disclosure audit contributes a checkable test for hospitals, regulators, advocates, and recipient families. Where the intermediary keeps more than the person who bears the surgical risk, consent was given without the central economic fact.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the donors, recipients, brokers, hospitals, families, cases and numbers form a declared composite teaching construction, and no real person or service record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Broker dominance share: 94 / 120 = 0.7833",
+    "Double dominance share: 71 / 120 = 0.5917",
+    "Fully disclosed share: 9 / 120 = 0.075",
+    "Median fee ratio: 38 / 12 = 3.1667",
+    "Disclosure gap: 120 - 9 = 111 cases",
+    "Remedy total: 79 + 93 + 87 + 91 + 84 = 434 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "paid living kidney donor",
+    "broker fee",
+    "donor compensation",
+    "disclosure audit",
+    "organ trafficking",
+    "transplant tourism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:17:00Z",
+  "references": [
+    {
+      "authors": "Scheper-Hughes, N.",
+      "database": "pubmed",
+      "source": "Current Anthropology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/10702141/",
+      "title": "The global traffic in human organs",
+      "url": "https://doi.org/10.1086/300123",
+      "year": 2000
+    },
+    {
+      "authors": "Goyal, M., Mehta, R. L., Schneiderman, L. J., and Sehgal, A. R.",
+      "database": "pubmed",
+      "source": "JAMA",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/12350189/",
+      "title": "Economic and health consequences of selling a kidney in India",
+      "url": "https://doi.org/10.1001/jama.288.13.1589",
+      "year": 2002
+    },
+    {
+      "authors": "Moniruzzaman, M.",
+      "database": "wiley",
+      "source": "Medical Anthropology Quarterly",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/22574392/",
+      "title": "Living cadavers in Bangladesh: bioviolence in the human organ bazaar",
+      "url": "https://doi.org/10.1111/j.1548-1387.2011.01197.x",
+      "year": 2012
+    },
+    {
+      "authors": "Wilkinson, S.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "The Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=organs-sale",
+      "title": "The sale of human organs",
+      "url": "https://plato.stanford.edu/archives/win2026/entries/organs-sale/",
+      "year": 2026
+    },
+    {
+      "authors": "Erin, C. A., and Harris, J.",
+      "database": "bmj",
+      "source": "Journal of Medical Ethics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/12796428/",
+      "title": "An ethical market in human organs",
+      "url": "https://doi.org/10.1136/jme.29.3.137",
+      "year": 2003
+    },
+    {
+      "authors": "Radcliffe-Richards, J., Daar, A. S., Guttmann, R. D., Hoffenberg, R., Kennedy, I., Lock, M., Sells, R. A., and Tilney, N.",
+      "database": "lancet",
+      "source": "The Lancet",
+      "source_site": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(97)08211-1/fulltext",
+      "title": "The case for allowing kidney sales",
+      "url": "https://doi.org/10.1016/S0140-6736(97)08211-1",
+      "year": 1998
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/publications/i/item/WHO-HTP-EHT-CPR-2010.01",
+      "title": "WHO guiding principles on human cell, tissue and organ transplantation",
+      "url": "https://www.who.int/publications/i/item/WHO-HTP-EHT-CPR-2010.01",
+      "year": 2010
+    },
+    {
+      "authors": "Declaration of Istanbul Custodian Group",
+      "database": "pubmed",
+      "source": "Transplantation",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/30681644/",
+      "title": "The Declaration of Istanbul on Organ Trafficking and Transplant Tourism (2018 Edition)",
+      "url": "https://doi.org/10.1097/TP.0000000000002540",
+      "year": 2019
+    },
+    {
+      "authors": "Budiani-Saberi, D. A., and Delmonico, F. L.",
+      "database": "wiley",
+      "source": "American Journal of Transplantation",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/18416734/",
+      "title": "Organ trafficking and transplant tourism: a commentary on the global realities",
+      "url": "https://doi.org/10.1111/j.1600-6143.2008.02200.x",
+      "year": 2008
+    },
+    {
+      "authors": "Ambagtsheer, F., Zaitch, D., and Weimar, W.",
+      "database": "taylor francis",
+      "source": "Global Crime",
+      "source_site": "https://www.tandfonline.com/doi/full/10.1080/17440572.2012.753323",
+      "title": "The battle for human organs: organ trafficking and transplant tourism in a global context",
+      "url": "https://doi.org/10.1080/17440572.2012.753323",
+      "year": 2013
+    },
+    {
+      "authors": "Ghods, A. J., and Savaj, S.",
+      "database": "pubmed",
+      "source": "Clinical Journal of the American Society of Nephrology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/17699338",
+      "title": "Iranian model of paid and regulated living-unrelated kidney donation",
+      "url": "https://doi.org/10.2215/CJN.00700206",
+      "year": 2006
+    },
+    {
+      "authors": "Albertsen, A.",
+      "database": "springer",
+      "source": "Monash Bioethics Review",
+      "source_site": "https://link.springer.com/article/10.1007/s40592-025-00232-7",
+      "title": "Ending the organ trade: an ethical assessment of regulatory possibilities",
+      "url": "https://doi.org/10.1007/s40592-025-00232-7",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A recipient family wires a large sum across a border. A poor donor wakes with one kidney and a much smaller payment. Between those two amounts stands an intermediary who arranged tests, travel, documents, and a hospital date. The family may believe most of its money reached the donor. The donor may believe the family paid little more than the sum received. Both beliefs can be false at once. This article examines that gap. It asks who keeps the difference, who knew about it, and why the secrecy itself matters morally.\n\nThe scene is composite and declared as such from the start. No real donor, recipient, broker, hospital, or family is described anywhere below. The numbers are invented teaching figures, built to make an argument checkable. Their purpose is not to estimate any actual market. Their purpose is to separate questions that public debate often merges. One question asks whether paying a living donor can ever be permissible. Another asks whether a broker may hide the division of the package price. The second question can be answered before the first is settled.\n\nEthnographic work first mapped organ transfer as a transnational traffic in bodies, capital, and surgical capacity [1]. That mapping placed brokers and intermediaries inside the transaction, not outside it. A Chennai survey then showed sellers receiving less than promised and remaining in debt years later [2]. Bangladeshi kidney sellers likewise described deception about payment, care, and recovery [3]. These findings share a structure worth naming precisely. The person bearing bodily risk often knows least about the money moving around that risk.\n\nThat asymmetry is the problem studied here. A donor may know a personal payment figure without knowing the total package. A recipient family may know its total outlay without knowing the donor share. The broker knows both numbers and controls the story told to each side. Each party can then consent to a different imagined transaction. The donor imagines a modest fee for a modest payment. The family imagines generosity reaching the person who helped them. The intermediary profits from the distance between those imaginations.\n\nConsider a simple normalised example with a 100-unit package. The donor receives 12 units after surgery. The broker retains 38 units for arranging the match and journey. Hospital charges, tests, flights, lodging, and documents absorb the remaining 50 units. Nothing in this arithmetic proves that every charge was fraudulent. Travel and surgery genuinely cost money, sometimes a great deal. The ethical difficulty begins when the 38-unit retention stays invisible. A fee that cannot be seen cannot be challenged, compared, or refused.\n\nDefenders of payment often argue that prohibition drives trade underground and worsens exploitation. Critics answer that poverty turns an offer into pressure no signature can cleanse. Both sides usually discuss the donor payment as if it were the whole price. That habit hides the intermediary margin from moral view. Yet the margin may exceed the compensation paid for the organ itself. When it does, the transaction rewards arrangement more than bodily sacrifice. A debate that never asks about that ratio misses a central distributive fact.\n\nThe objective here is therefore narrower than settling the organ market debate. This article determines when nondisclosure of the broker share becomes a distinct wrong. It also specifies what a disclosure audit would need to record. The contribution is a new framework joining fee-share arithmetic to consent quality. It treats the ledger as part of informed consent, not as private business decoration. A signature obtained without the split is treated as economically uninformed. That claim holds even for readers who favour regulated compensation in principle.\n\nThree distinctions organise the argument that follows. First, a high broker fee differs from a hidden broker fee. Second, donor compensation differs from the total price paid by the recipient side. Third, consent to surgery differs from consent to a particular division of money. Collapsing these distinctions lets intermediaries borrow legitimacy from medicine. The hospital bill looks clinical, the flight looks logistical, and the margin disappears between them. Separating the lines restores each charge to the scrutiny it deserves.\n\nCross-border movement sharpens every one of these concerns. Donor and recipient may speak different languages and answer to different legal systems. Records may sit in a clinic neither party can revisit easily. Complaints require money, translation, and travel that the donor rarely commands. The broker, by contrast, repeats the route and learns its weak points. Repeat knowledge against one-time vulnerability is a familiar recipe for extraction. Disclosure rules must therefore travel with the patient, not stop at a border.\n\nLanguage itself can become part of the concealment mechanism. Contracts may use clinical vocabulary that donors only partly understand. Words such as package, facilitation, and processing blur who receives what. A single total can sound like a hospital charge alone. Itemised lines force ordinary nouns back into the conversation. Donor, broker, surgeon, airline, and laboratory each become visible recipients. Moral judgement improves when grammar stops hiding the actors involved.\n\nThe recipient side also deserves a clearer place in the story. Kidney failure brings exhaustion, dietary restriction, and fear of dying while waiting. Families may sell assets or borrow heavily to fund treatment abroad. Their urgency is real, and brokers can exploit it ruthlessly. Yet recipient suffering does not transfer ownership over donor ignorance. Two vulnerabilities can coexist inside one badly governed transaction. Protecting the donor ledger may also protect the paying family.\n\nA useful analogy comes from ordinary consumer and employment contracts. Workers deserve payslips showing deductions, taxes, and employer contributions. Patients deserve bills separating professional fees from facility charges. Borrowers deserve disclosure of commissions paid to loan intermediaries. Organ transfer involves far graver stakes than those familiar settings. It would be perverse to demand less transparency where body parts move. The audit simply extends a basic accounting norm to its hardest case.\n\nThis introduction has stated the problem and the question it raises. What share of the package may an intermediary keep without telling the donor? The theoretical background next reviews exploitation, autonomy, and prohibition arguments. The approach then defines six disclosure conditions and a composite ledger. Development and discussion apply those conditions to 120 invented cases. The conclusion returns to the opening wire transfer and the smaller payment. It recommends a disclosure floor that no consent form should fall below."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Philosophical discussion of organ sale usually begins with exploitation, harm, and consent [4]. Exploitation can occur even when both parties gain something from a transaction. A desperate seller may gain cash while still receiving an unfair share. That possibility matters because mutual benefit does not settle distributive fairness. Broker secrecy intensifies the concern by preventing any fairness judgement at all. The donor cannot compare personal compensation against the total value created. Ignorance is not incidental here; it is commercially useful to the intermediary.\n\nAutonomy arguments pull in the opposite direction and deserve fair statement. Adults ordinarily may accept risky work, sell labour, and make bodily decisions. A ban can look paternalistic when it removes the best available option. Erin and Harris proposed an ethical market with safeguards against wrongful exploitation [5]. Their single-purchaser design tried to remove private bargaining from allocation. That proposal implicitly concedes the danger examined here. Unregulated intermediaries bargaining in secret are exactly what safeguards must displace.\n\nRadcliffe-Richards and colleagues urged reopening debate about allowing kidney sales [6]. They warned that illegal supply can create more scope for abuse. That warning supports transparency whichever regulatory direction a society chooses. A regulated system would need published fees and auditable payment routes. A prohibitory system still needs evidence about where package money goes. Either way, the broker share is a fact investigators should be able to recover. Secrecy serves only the party positioned between donor and recipient.\n\nInternational guidance takes a firmer line against payment itself. The World Health Organization says organs should be donated freely without monetary reward [7]. Its commentary warns that payment exploits poor people and invites profiteering. Brokering involving payment to donors or third parties should also be prohibited. That position leaves little room for a legitimate broker margin. Yet enforcement still depends on tracing payments across clinics and borders. A disclosure audit can serve prohibition by making hidden margins visible to authorities.\n\nThe Declaration of Istanbul defines organ trafficking around financial gain and invalid consent [8]. It also treats transplant tourism as unethical when trafficking or commercialism is involved. Those definitions join two ideas this article keeps analytically separate. Financial gain by a third person can corrupt a transaction independently. Invalid consent can arise from missing information as well as from threats. A donor told only a personal figure lacks material information about gain elsewhere. The declaration therefore supports scrutiny of third-party shares, not only donor payment.\n\nExploitation theory helps explain why a voluntary signature may not end inquiry. A transaction can be consensual and still distribute benefits unfairly. Background poverty shapes the alternatives against which any offer looks attractive. Debt, rent, school fees, and medical bills narrow the donor choice set. The broker knows that urgency and can price secrecy into the deal. Recipient desperation creates a second vulnerability on the other side. Families facing dialysis may pay quickly and ask few questions about allocation.\n\nCommodification arguments add a different layer to the analysis. Treating a kidney as a priced item may alter how persons regard bodies. Critics fear that market language turns donors into suppliers of spare parts. Defenders reply that compensation can recognise sacrifice rather than degrade it. Fee disclosure does not resolve that symbolic dispute. It does, however, reveal who monetises the body most aggressively. If arrangement earns triple the donor share, commodification rhetoric fits the broker first.\n\nJustice arguments concern allocation as well as compensation. Paid access lets wealthy recipients bypass queues that poorer patients must endure. Cross-border packages convert nationality and income into surgical priority. The donor country may lose clinical capacity to foreign purchasing power. Meanwhile the recipient country exports its shortage instead of reforming donation. Broker margins thrive inside that double failure of domestic systems. Auditing the margin exposes one mechanism linking both injustices together.\n\nTrust provides a further theoretical reason for ledger transparency. Transplant medicine depends on public confidence in allocation and professional motives. Secret payments corrode that confidence even when surgery itself is competent. Families who later learn the donor share may feel deceived by everyone involved. Donors who later learn the package price may reinterpret consent as trickery. Such retrospective distrust spreads to legitimate donation programmes nearby. Disclosure protects institutional trust by removing a predictable source of scandal.\n\nInformation ethics adds precision to the consent discussion. Material facts are those a reasonable person would want before deciding. Package division plainly meets that standard for a living donor. It affects perceived fairness, bargaining power, and trust in every promise. It may also affect willingness to accept medical risk at all. Omitting material facts is not neutral silence in a sales setting. The broker actively structures what each side can know.\n\nRelational autonomy further complicates any simple signature model. Choices form inside families, debts, workplaces, and local hierarchies. A donor may agree to protect children from eviction or hunger. Such motives can be sincere without making background conditions just. Disclosure cannot repair poverty, but it can prevent added deception. Ethical analysis should distinguish constrained choice from manipulated choice. Broker secrecy belongs firmly in the second category.\n\nVirtue ethics asks what kind of intermediary the practice cultivates. A broker rewarded for opacity learns to manufacture urgency and confusion. Clinicians who accept such packages learn not to ask awkward questions. Families learn that money can purchase distance from moral discomfort. Institutions repeated across many cases shape character as well as outcomes. Transparency interrupts that training by making extraction publicly describable. Character and structure therefore reinforce each other in this account.\n\nCare ethics directs attention to dependency after the operation ends. Donors return to physical labour, uncertain clinics, and family expectations. Recipients require immunosuppression, monitoring, and protection from infection. Brokers usually bear no continuing duty toward either recovering party. That temporal asymmetry should influence how package money is divided. Funds reserved for follow-up express responsibility beyond the surgical event. A ledger ending at discharge abandons care where vulnerability continues.\n\nPolitical philosophy raises questions about borders and equal moral worth. Citizenship often determines whose waiting time counts as urgent. Wealth lets some patients purchase speed unavailable to compatriots at home. Poverty lets other bodies supply that speed across national lines. Broker margins are profits generated by unequal political membership. Disclosure cannot equalise citizenship, but it can expose the conversion rate. Seeing that rate is a precondition for democratic argument about it.\n\nThese theories converge on a modest but firm requirement. Material economic facts must reach the person bearing irreversible bodily risk. The total package, broker retention, and donor share are plainly material. So are deductions, exchange-rate losses, and conditions attached to final payment. A consent process omitting them asks for trust where verification is possible. The next section turns that requirement into six auditable conditions. Each condition can be checked from documents rather than intentions."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not field research and not a market estimate. Every case, person, price, and count in the ledger is invented. The construction exists so readers can test the framework arithmetic directly. No participant was recruited, interviewed, observed, or exposed to any risk. Published literature supplies the ethical concepts and the real-world warning signs. Invented figures supply only the worked example for applying those concepts. That division keeps evidence and illustration from masquerading as each other.\n\nStep one defines the sample as 120 composite cross-border paid living kidney cases. Each case involves one poor donor, one recipient family in another country, and one broker. The package price is normalised to 100 units in every single case. Normalisation removes currency conversion from the comparison between shares. Donor compensation, broker retention, and service costs must sum to 100. Any unexplained remainder counts as a disclosure failure in the audit. Arithmetic discipline prevents vague references to expenses from swallowing the margin.\n\nStep two applies six inclusion criteria for a fully disclosed transaction. First, the donor learns the total package price before signing consent. Second, the broker fee appears as its own itemised line. Third, donor compensation reaches at least 20 of the 100 units. Fourth, an independent advocate verifies the ledger with the donor alone. Fifth, a cooling-off period follows disclosure before travel or surgery. Sixth, the donor keeps a copy written in a language read fluently. A case passes only when all six conditions hold together.\n\nThese criteria were selected to test information, proportion, and independence separately. Total-price disclosure without itemisation still hides the broker retention. Itemisation without a donor-share floor could legitimise a tiny payment. A generous share without independent verification may still rest on broker promises. Cooling-off time converts information into an opportunity to reconsider. A retained copy lets family members or advisers inspect the terms later. Each condition blocks a different route around meaningful consent.\n\nSelection of the 20-unit donor floor needs explicit justification. The floor is an audit threshold, not a proposed fair price for a kidney. It marks the point below which arrangement and services dominate the package. Readers favouring prohibition can still use the threshold diagnostically. Readers favouring regulated compensation must explain any lower share they accept. Sensitivity checks later compare floors of 15 and 25 units. Conclusions about secrecy do not depend on choosing exactly 20.\n\nStep three records four money figures for every composite case. The figures are promised donor compensation, received donor compensation, broker retention, and service costs. Shortfall means received compensation below the promised amount. Broker dominance means retention exceeding received donor compensation. Double dominance means retention at least twice the received amount. These definitions are mechanical and can be replicated from the tables. No judgement about broker effort enters the counting rules themselves.\n\nSource material for the framework comes from the cited literature alone. Ethnography identifies deception and intermediary control as recurring features [1][3]. Survey evidence shows promised payments shrinking before reaching sellers [2]. Policy commentary describes commercial living donors and transplant tourism patterns [9]. Criminological research examines how demand, brokers, and weak enforcement interact [10]. The audit converts those qualitative warnings into countable disclosure conditions. It does not borrow their empirical counts or present them as its own.\n\nExclusion rules keep the composite ledger focused on its exact question. Altruistic family donation falls outside the sample by definition. Deceased-donor allocation raises different issues and is also excluded. Regulated domestic compensation without a broker is treated only as contrast. Cases involving force or organ removal without any consent are excluded too. Those crimes require criminal analysis beyond a disclosure framework. The present audit addresses the greyer zone of signed but uninformed agreement.\n\nAnalysis proceeds by counting condition failures across the 120 cases. Shares are reported as counts and percentages of the full ledger. Gap measures compare consent signatures against fully disclosed transactions. Remedy units count missing protections that a regulator would need to supply. Each remedy unit represents one absent condition in one case. Summing those units estimates administrative burden inside the construction. The measure is comparative, not a budget forecast for any real agency.\n\nTwo reviewers could apply the counting rules independently from the tables. Disagreement would concern threshold choice rather than arithmetic operations. That separation is deliberate in the protocol design. Normative disagreement stays visible instead of hiding inside coding decisions. Empirical claims from literature remain attributed to their original studies. Composite counts remain labelled as invented in every table source. Replication here means checking sums, shares, and condition logic.\n\nCompare three regulatory postures against the same six conditions. Prohibition uses missing ledgers as evidence for investigation and sanction. Regulated compensation uses them as licensing requirements for lawful programmes. Hospital gatekeeping uses them as admission criteria before scheduling surgery. The audit is therefore portable across otherwise opposed policy commitments. Portability strengthens its contribution to a polarised debate. Opponents can share a measurement tool without sharing final conclusions.\n\nProtocol safeguards against overclaiming are stated before results appear. Composite percentages must never be quoted as prevalence in any country. Thresholds are normative choices open to reasoned disagreement. Broker work such as translation and logistics can have genuine value. Service costs may legitimately consume much of a package price. The audit therefore judges disclosure and proportion, not effort in the abstract. With those limits declared, the results can be read without inflation."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 120 signed cross-border transactions. Every donor signed a consent form before surgery in the construction. That unanimous signature rate might look reassuring in a clinic file. Disclosure quality tells a sharply different story underneath the signatures. Only 41 donors learned the total package price before consenting. Just 27 saw the broker fee itemised as a separate line. A mere 9 cases satisfied all six disclosure conditions together. Signature and informed economic consent therefore diverge dramatically here [2][3].\n\nBroker dominance is the most frequent pattern in the invented data. Retention exceeded received donor compensation in 94 of 120 cases. That share equals 78.3 percent of the composite ledger. In 71 cases the broker kept at least double the donor amount. Median donor compensation was 12 units from each 100-unit package. Median broker retention reached 38 units in the same construction. The typical intermediary thus earned more than triple the bodily risk bearer.\n\nPromised and received compensation also diverged for many donors. Fifty-eight donors received less than the amount originally promised. Deductions were attributed to documents, tests, travel changes, or exchange losses. Only 19 of those 58 shortfalls had been explained before travel. The remaining 39 donors learned about reductions after commitment deepened. Some learned at discharge, when refusal no longer protected anything. Timing transformed a price disagreement into a fait accompli.\n\nIndependent verification was uncommon across the ledger as constructed. An advocate checked the full ledger privately with only 33 donors. Cooling-off time after disclosure appeared in 29 cases. A retained copy in the donor language appeared in 36 cases. Donor compensation reached the 20-unit floor in only 18 cases. These counts show protection clustering in a small minority of transactions. Most donors faced the broker account without an independent reader beside them.\n\nThe fully disclosed minority deserves close attention as a comparator. Its 9 cases combined total-price knowledge with itemised broker fees. Donors there received at least 20 units and kept readable copies. Advocates verified figures privately before any travel began. Cooling-off periods allowed consultation with family or trusted advisers. Nothing about those safeguards prevented surgery from proceeding in the construction. Transparency therefore appears compatible with completing a transaction. Secrecy cannot claim necessity merely because disclosure requires effort.\n\nRegulated domestic compensation offers an instructive contrast from the literature. Iran adopted a compensated living-unrelated programme with government involvement in 1988 [11]. Its defenders credit regulation with eliminating the renal waiting list there. Critics still dispute donor welfare, coercion, and effects on deceased donation. For present purposes the key contrast is institutional visibility. A named programme can publish rules, payments, and responsible offices. A cross-border broker can dissolve responsibility among jurisdictions and subcontractors.\n\nRecent regulatory analysis argues for reducing broker profit rates directly [12]. That recommendation recognises intermediaries as policy targets in their own right. Demand reduction and poverty alleviation remain necessary long-term responses. Yet neither helps a donor deciding under debt pressure this month. Fee disclosure operates at the decision point where harm becomes concrete. It also generates records that prosecutors and regulators can later use. Profit becomes harder to hide when every package needs a ledger.\n\nObjection one says brokers earn large fees by solving hard coordination problems. Matching, translation, travel, and hospital negotiation do require labour and contacts. Risk of arrest may also command a premium in illegal markets. None of that justifies concealing the fee from the donor. Legitimate services can normally survive an itemised invoice. If disclosure would collapse the deal, consent rested on misperception. The relevant comparison is not fee size alone but fee secrecy.\n\nObjection two warns that donors might demand more and recipients might withdraw. That possibility reveals information the current split suppresses. A recipient family might gladly redirect broker margin toward the donor. Another family might refuse a package whose economics look exploitative. Either response improves the moral quality of the eventual decision. Markets defended on autonomy grounds should welcome informed bargaining. Preventing renegotiation protects the intermediary, not freedom of contract.\n\nObjection three claims disclosure duties could legitimise an inherently wrongful trade. Abolitionists may fear that audit language normalises paid donation. The concern is serious and should shape how findings are framed. This article does not certify any disclosed transaction as ethical overall. It identifies an additional wrong inside transactions already open to criticism. Harm-reduction evidence can support prohibition enforcement rather than legalisation. Visibility helps authorities locate networks that secrecy currently shields [9][10].\n\nObjection four notes that recipient families also face manipulation by brokers. Families may overpay for tests, documents, or promised priority that never existed. Their desperation deserves recognition without equating it to donor risk. Only the donor undergoes nephrectomy and lives with reduced renal reserve. Still, a shared ledger could protect both sides from invented charges. Recipient consent to price also improves when donor share is visible. Many families would recoil from funding extraction they never intended.\n\nGender and household power complicate disclosure inside donor families. A payment may be promised to a spouse, parent, or creditor instead. The person undergoing surgery might never control the compensation received. Ledger copies should therefore name the account holder and payment timing. Advocates should ask privately who decided, who receives, and who can refuse. Disclosure to a household head is not disclosure to the donor. Audit design must follow bodily risk, not family hierarchy.\n\nDebt creates another layer that a simple price sheet cannot cure. Creditors may accompany donors, hold documents, or claim payment at discharge. Broker advances can convert hesitation into an obligation to proceed. Cooling-off periods matter precisely because debts make delay feel dangerous. Independent advocates need authority to pause travel without penalty. Otherwise disclosure becomes information delivered inside a closing trap. Knowledge without an exit option only clarifies the exploitation.\n\nMedical follow-up costs belong inside the package division as well. Donors may need wound care, blood-pressure checks, and kidney monitoring afterward. If those costs fall on the donor, headline compensation overstates net benefit. Itemisation should separate follow-up funding from broker retention clearly. A reserved follow-up line also creates a traceable duty after discharge. Without it, the broker exits while medical risk remains behind. The ledger should follow the donor home, not end at the airport.\n\nEnforcement could begin with hospitals rather than elusive brokers. Transplant centres can require a complete payment ledger before scheduling surgery. Insurers and payers can refuse packages lacking donor-side disclosure proof. Professional bodies can discipline clinicians who accept brokered secrecy. Border agencies can flag repeated intermediaries accompanying unrelated donors. None of these measures requires proving the entire trafficking network first. A missing ledger is itself an observable regulatory failure.\n\nData protection must accompany any such reporting system. Donor identities, medical details, and family finances require strict confidentiality. Regulators need fee shares and condition counts, not public exposure of sellers. Aggregated reporting can reveal broker dominance without naming vulnerable people. Secure advocate records should stay separate from immigration enforcement. Fear of punishment would otherwise drive donors away from protection. Audit visibility must target intermediaries, not endanger the exploited party.\n\nSensitivity checks show the secrecy conclusion surviving threshold changes. Lowering the donor floor to 15 units raises passes only modestly. Raising it to 25 units makes fully disclosed cases rarer still. Broker dominance counts remain unchanged because they compare two recorded shares. Itemisation failures also remain exactly as counted in the ledger. The core finding therefore rests on missing information, not threshold choice. Even generous assumptions leave most donors uninformed about the split.\n\nRemedy burden can be counted from the missing conditions. Missing total-price disclosure accounts for 79 remedy units. Missing itemisation adds 93, and missing advocacy adds 87. Missing cooling-off time adds 91, while missing readable copies add 84. Together those five gaps total 434 remedy units across 120 cases. The average case lacks more than three basic disclosure protections. Repair is administratively imaginable but far from a minor paperwork adjustment.\n\nAge and prior health screening raise further disclosure questions. Younger donors may discount lifelong consequences under immediate financial pressure. Borderline blood pressure or glucose results may be minimised by brokers. Independent advocates should confirm that medical exclusions were explained privately. A generous payment share cannot compensate for concealed clinical risk. Economic and medical disclosure must therefore travel together. Either one alone leaves consent materially incomplete.\n\nExchange rates and cash handling create quieter forms of shortfall. Promises may be quoted in one currency and paid in another. Conversion spreads, transfer fees, and informal charges can erode value. Donors travelling home with cash also face theft and family claims. Bank transfer records would improve traceability where banking access exists. Payment method belongs on the ledger beside the headline amount. Net received value, not advertised value, is the ethically relevant figure.\n\nRepeat brokers should attract stronger scrutiny than one-time facilitators. Pattern evidence can reveal standard deductions and scripted misrepresentations. Aggregated fee-share reporting would make such patterns visible to regulators. A single donor complaint may look like misunderstanding in isolation. Fifty similar ledgers tell a structural story about extraction. Audit systems should therefore preserve anonymised longitudinal records. Memory across cases is what individual donors cannot supply alone.\n\nThese results show a consistent pattern inside the declared construction. Signatures are universal, while economic information is scarce and uneven. Broker retention usually exceeds compensation for irreversible bodily risk. Shortfalls frequently appear after the donor can no longer withdraw safely. Independent advocacy and cooling-off time remain minority protections. The findings indicate that consent quality cannot be inferred from forms. A disclosure audit reveals what signature counting conceals."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The opening wire transfer now looks different under audit light. A recipient family paid for hope, surgery, logistics, and perhaps generosity. A poor donor received a smaller sum and permanent bodily change. Between them, an intermediary kept the largest single share in most cases. That retention was rarely itemised before consent was signed. The difference was not merely money; it was withheld knowledge. Withholding it converted agreement into economically uninformed assent.\n\nThe objective was to locate a wrong independent of the payment debate. Broker-fee secrecy meets that test inside the composite ledger. Only 9 of 120 cases satisfied every disclosure condition. Broker retention exceeded donor compensation in 94 cases. Total price reached donors beforehand in just 41 cases. Those results show why signature rates cannot prove informed consent. Therefore disclosure must precede travel, debt commitment, and surgical scheduling.\n\nThis article contributes a broker-fee disclosure audit as a new framework. Its novel element is joining fee-share arithmetic to consent quality. The framework extends exploitation analysis beyond the donor payment alone. It asks who knew the split, who verified it, and who could refuse. Hospitals should require the ledger before accepting brokered living donors. Regulators should aggregate fee shares while protecting donor identity. Advocates need private access and authority to pause unsafe transactions.\n\nReaders who favour prohibition can use the audit for enforcement. Readers who favour regulated compensation must accept its transparency floor. Either position loses credibility when it ignores intermediary extraction. A donor bearing surgical risk deserves the central economic facts first. No family should fund a margin it would reject if visible. No broker should profit from keeping both sides partially blind. The ledger belongs on the consent table, beside the surgical risks.\n\nSeveral limits should accompany any use of this framework. Composite figures cannot estimate prevalence, prices, or broker behaviour anywhere. The 20-unit floor is a diagnostic threshold, not a fairness verdict. Disclosure alone cannot cure poverty, debt coercion, or unequal citizenship. Some readers will reject every paid transaction regardless of transparency. Others will defend compensation only inside tightly regulated public systems. The audit does not force agreement between those principled opponents.\n\nIts narrower claim nevertheless stands on firm ground. Material secrecy by an intermediary is a distinct ethical failure [4][7]. It undermines consent, fairness assessment, recipient judgement, and institutional trust. It also obstructs enforcement against trafficking networks hiding behind paperwork [8][12]. Requiring a readable ledger is a modest intervention with wide relevance. The burden of explanation should shift to anyone resisting that requirement. If a fee is legitimate, it should survive being seen.\n\nFuture work could test disclosure duties in lawful reimbursement settings. Living donors already receive expenses in many legitimate transplant programmes. Those systems can show how itemisation affects trust and comprehension. Comparative legal research could map broker offences across jurisdictions. Ethnographers could examine how families interpret package prices before travel. Philosophers could refine the donor-share floor through exploitation theory. Each direction would strengthen evidence without weakening the present claim.\n\nThe kidney cannot be returned once the operation is complete. Money, by contrast, can be traced, itemised, and redistributed before surgery. That asymmetry gives disclosure its urgent moral priority. Ask who keeps the difference while refusal remains genuinely possible. Ask in the donor language, with an advocate present, and time to think. Anything less asks the poorest party to sign in the dark."
+    }
+  ],
+  "slug": "paid-living-kidney-broker-fee-share-donor-compensation-disclosure-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six disclosure conditions in the composite broker-fee ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Cases",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Total package price disclosed",
+          "41",
+          "34.2%",
+          "Most donors uninformed"
+        ],
+        [
+          "Broker fee itemised",
+          "27",
+          "22.5%",
+          "Margin usually hidden"
+        ],
+        [
+          "Donor share at least 20 units",
+          "18",
+          "15.0%",
+          "Risk bearer underpaid"
+        ],
+        [
+          "Independent advocate verified ledger",
+          "33",
+          "27.5%",
+          "Verification uncommon"
+        ],
+        [
+          "Cooling-off period after disclosure",
+          "29",
+          "24.2%",
+          "Little time to refuse"
+        ],
+        [
+          "Copy in donor language retained",
+          "36",
+          "30.0%",
+          "Record often absent"
+        ],
+        [
+          "All six conditions",
+          "9",
+          "7.5%",
+          "Fully disclosed"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real donor, recipient, broker, hospital, or family is described."
+    },
+    {
+      "caption": "Fee dominance, shortfalls, and remedy units in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Cases or units",
+          "Reading"
+        ],
+        [
+          "Broker fee exceeds donor pay",
+          "94 of 120",
+          "78.3%",
+          "Arrangement beats risk"
+        ],
+        [
+          "Broker fee at least double",
+          "71 of 120",
+          "59.2%",
+          "Strong dominance"
+        ],
+        [
+          "Donor received less than promised",
+          "58 of 120",
+          "48.3%",
+          "Shortfall common"
+        ],
+        [
+          "Fully disclosed transaction",
+          "9 of 120",
+          "7.5%",
+          "Rare protection"
+        ],
+        [
+          "Missing-protection remedy total",
+          "79 + 93 + 87 + 91 + 84",
+          "434 units",
+          "3.62 per case"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real donor, recipient, broker, hospital, or family is described."
+    }
+  ],
+  "title": "Who Keeps the Difference? Broker Fees, Donor Compensation, and a Disclosure Audit of Paid Living Kidney Transplants"
+}
