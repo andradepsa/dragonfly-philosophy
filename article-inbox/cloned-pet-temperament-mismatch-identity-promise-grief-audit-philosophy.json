@@ -1,0 +1,267 @@
+{
+  "abstract": "When a cloned puppy does not answer to the dead dog's whistle, the household meets the gap between genetic copying and relational return. The objective of this article is to determine what honesty requires when pet cloning is sold at apartment-level prices to grieving owners. The method is a declared composite audit of 120 invented contract episodes assessed against seven conditions covering no-return language, temperament disclosure, appearance variation, grief support, surrogate welfare, lifetime care, and price transparency. The result is that only 14 episodes meet all seven conditions, while 88 imply reunion, leaving an assertion-to-warrant gap of 74 episodes. The conclusion is that cloning becomes indefensible when its price depends on an identity promise that biology and biography cannot honour. A truthful contract sells a genetically related new animal with uncertain temperament and complete moral status. Under those terms, mismatch is individuality to be welcomed, not a defect to be returned.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the owners, sellers, veterinarians, surrogate animals, cloned pets and numbers form a declared composite teaching construction, and no real person, company or animal is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Clean compliance share: 14 / 120 = 0.1167",
+    "Assertion-to-warrant gap: 88 - 14 = 74 episodes",
+    "Conditions met total: 41 + 38 + 52 + 29 + 33 + 24 + 47 = 264 checks",
+    "Missing conditions total: 79 + 82 + 68 + 91 + 87 + 96 + 73 = 576 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 264 + 576 = 840 checks",
+    "Outcome check: 46 + 31 + 27 + 16 = 120 episodes",
+    "Reunion claim share: 88 / 120 = 0.7333"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "cloned pet",
+    "temperament mismatch",
+    "identity promise",
+    "pet loss grief",
+    "animal cloning ethics",
+    "animal integrity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:00:42Z",
+  "references": [
+    {
+      "authors": "Klotzko, A. J.",
+      "database": "crossref",
+      "source": "The Cloning Source Book",
+      "source_site": "https://doi.org/10.1093/oso/9780195128826.003.0015",
+      "title": "Animal Cloning: The Pet Paradigm",
+      "url": "https://doi.org/10.1093/oso/9780195128826.003.0015",
+      "year": 2001
+    },
+    {
+      "authors": "Archer, J., & Winchester, G.",
+      "database": "crossref",
+      "source": "British Journal of Psychology",
+      "source_site": "https://doi.org/10.1111/j.2044-8295.1994.tb02522.x",
+      "title": "Bereavement following death of a pet",
+      "url": "https://doi.org/10.1111/j.2044-8295.1994.tb02522.x",
+      "year": 1994
+    },
+    {
+      "authors": "Stokes, S., Planchon, L., Templer, D., & Keller, J.",
+      "database": "crossref",
+      "source": "Society & Animals",
+      "source_site": "https://doi.org/10.1163/156853002760030897",
+      "title": "Death of a Companion Cat or Dog and Human Bereavement: Psychosocial Variables",
+      "url": "https://doi.org/10.1163/156853002760030897",
+      "year": 2002
+    },
+    {
+      "authors": "Packman, W., Carmack, B. J., Katz, R., Carlos, F., Field, N. P., & Landers, C.",
+      "database": "crossref",
+      "source": "OMEGA - Journal of Death and Dying",
+      "source_site": "https://doi.org/10.2190/om.69.4.a",
+      "title": "Online Survey as Empathic Bridging for the Disenfranchised Grief of Pet Loss",
+      "url": "https://doi.org/10.2190/om.69.4.a",
+      "year": 2014
+    },
+    {
+      "authors": "Wilmut, I., Schnieke, A. E., McWhir, J., Kind, A. J., & Campbell, K. H. S.",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/385810a0",
+      "title": "Viable offspring derived from fetal and adult mammalian cells",
+      "url": "https://doi.org/10.1038/385810a0",
+      "year": 1997
+    },
+    {
+      "authors": "Shin, T., Kraemer, D., Pryor, J., Liu, L., Rugila, J., Howe, L., Buck, S., Murphy, K., Lyons, L., & Westhusin, M.",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/nature723",
+      "title": "A cat cloned by nuclear transplantation",
+      "url": "https://doi.org/10.1038/nature723",
+      "year": 2002
+    },
+    {
+      "authors": "Lee, B. C., Kim, M. K., Jang, G., Oh, H. J., Yuda, F., Kim, H. J., Shamim, M. H., Kim, J. J., Kang, S. K., Schatten, G., & Hwang, W. S.",
+      "database": "crossref",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/436641a",
+      "title": "Dogs cloned from adult somatic cells",
+      "url": "https://doi.org/10.1038/436641a",
+      "year": 2005
+    },
+    {
+      "authors": "Humpherys, D., Eggan, K., Akutsu, H., Hochedlinger, K., Rideout, W. M., Biniszkiewicz, D., Yanagimachi, R., & Jaenisch, R.",
+      "database": "crossref",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.1061402",
+      "title": "Epigenetic Instability in ES Cells and Cloned Mice",
+      "url": "https://doi.org/10.1126/science.1061402",
+      "year": 2001
+    },
+    {
+      "authors": "Tamashiro, K. L. K., Wakayama, T., Akutsu, H., Yamazaki, Y., Lachey, J. L., Wortman, M. D., Seeley, R. J., D'Alessio, D. A., Woods, S. C., Yanagimachi, R., & Sakai, R. R.",
+      "database": "crossref",
+      "source": "Nature Medicine",
+      "source_site": "https://doi.org/10.1038/nm0302-262",
+      "title": "Cloned mice have an obese phenotype not transmitted to their offspring",
+      "url": "https://doi.org/10.1038/nm0302-262",
+      "year": 2002
+    },
+    {
+      "authors": "Rea, M. C., & Silver, D.",
+      "database": "crossref",
+      "source": "Philosophy and Phenomenological Research",
+      "source_site": "https://doi.org/10.2307/2653409",
+      "title": "Personal Identity and Psychological Continuity",
+      "url": "https://doi.org/10.2307/2653409",
+      "year": 2000
+    },
+    {
+      "authors": "Fiester, A.",
+      "database": "crossref",
+      "source": "Perspectives in Biology and Medicine",
+      "source_site": "https://doi.org/10.1353/pbm.2005.0072",
+      "title": "Ethical Issues in Animal Cloning",
+      "url": "https://doi.org/10.1353/pbm.2005.0072",
+      "year": 2005
+    },
+    {
+      "authors": "Bovenkerk, B., Brom, F. W. A., & van den Bergh, B. J.",
+      "database": "crossref",
+      "source": "The Hastings Center Report",
+      "source_site": "https://doi.org/10.2307/3528292",
+      "title": "Brave New Birds: The Use of 'Animal Integrity' in Animal Ethics",
+      "url": "https://doi.org/10.2307/3528292",
+      "year": 2002
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cloned puppy arrives with the dead dog's name already engraved on a new collar. The family calls from the kitchen doorway, using the whistle that once brought the original animal running. The puppy looks up, hesitates, and returns to chewing the edge of a rug. Nothing has gone wrong biologically, yet everyone in the room feels that something promised has failed to appear. This article examines that moment of mismatch, where a genetically copied animal declines to perform the remembered personality of its predecessor. The pet paradigm of cloning has always traded on this tension between replication and return [1].\n\nCommercial pet cloning is commonly sold at a price comparable to a small apartment deposit. The fee purchases laboratory work, surrogate pregnancy, veterinary screening, and delivery of a young animal. It cannot purchase the shared history that made the original companion irreplaceable. A decade of walks, illnesses, jokes, routines, and mutual adjustments formed that bond. The clone begins at the beginning, with a different womb, different early handling, and a different household atmosphere. Treating the newborn as a resumed biography therefore misdescribes both animals from the first day.\n\nGrief explains much of the demand, and grief deserves respect rather than ridicule. Bereavement after the death of a pet can involve yearning, guilt, disturbed sleep, and avoidance of reminders [2]. Psychosocial variables such as attachment strength and social support shape how that loss is borne [3]. When friends dismiss the mourning as excessive, the bereaved owner may seek a technological answer in private. Pet loss is often disenfranchised grief, real suffering that surrounding culture refuses to recognise as legitimate [4]. A cloning contract can look, in that isolation, like the only party willing to take the loss seriously.\n\nThe philosophical problem begins when consolation is marketed as continuity. A seller may carefully avoid the literal claim that the same animal returns. Advertising imagery can nevertheless imply reunion through identical markings, familiar names, and before-and-after portraits. The buyer hears a promise that the contract's small print quietly withdraws. This contribution calls that gap the identity promise, and it audits the conditions under which the promise could be made honestly. The novel framework proposed here separates genetic sameness, behavioural resemblance, relational continuity, and moral status.\n\nTemperament mismatch is the sharpest test of the identity promise. Coat pattern can be photographed, and body shape can be compared at a glance. Temperament appears only across time, in reactions to visitors, storms, stairs, children, and solitude. A bold original may be succeeded by a shy clone that hides behind furniture. An affectionate cat may be followed by a reserved one that tolerates handling briefly. The owner then faces a painful interpretation: either the new animal is defective, or the original expectation was false.\n\nThat interpretation matters because the clone is a sentient individual, not a replacement part. If mismatch is framed as product failure, pressure grows toward rejection, resale, or demands for another attempt. If mismatch is framed as ordinary individuality, the household can begin a new relationship without betraying the old one. Philosophy contributes here by clarifying what sameness could mean and what it cannot deliver. Ethics contributes by asking what sellers owe grieving buyers before money changes hands. Animal ethics adds what is owed to donor, surrogate, and clone, none of whom signed the contract.\n\nThe scenario examined below is a declared composite teaching construction, not a report of real customers. It imagines 120 cloned-pet contract episodes assessed against seven honesty conditions. The conditions cover identity language, temperament disclosure, appearance variation, grief support, surrogate welfare, lifetime care, and price transparency. Invented figures are used to test the logic of disclosure, not to estimate market frequency. No real company, owner, veterinarian, surrogate animal, or cloned pet is described. Readers should therefore treat every count as an argument in numerical form.\n\nThree questions organise the inquiry. First, what exactly is copied when a companion animal is cloned, and what remains irreducibly new? Second, which disclosures would allow a grieving buyer to consent to that reality rather than to a fantasy of return? Third, what obligations survive delivery when the clone's temperament disappoints the household that commissioned it? These questions connect metaphysics, consumer ethics, and animal welfare in a single transaction. Separating them produces the familiar evasion in which each party answers only the easiest part.\n\nThe central claim is deliberately narrow. Pet cloning is not condemned here merely because it is expensive, unusual, or motivated by grief. It becomes ethically indefensible when its price depends on an identity promise that biology and biography cannot honour. A truthful service would sell the creation of a genetically related new animal, with uncertain temperament and independent moral standing. Whether anyone would pay apartment-level prices for that honest description is an empirical and commercial question. The audit shows why the honest description must nevertheless be the contractual baseline.\n\nConsider also the household members who did not choose the purchase. Children may be told that the family dog is coming back, in words adults know are figurative. A child hears them literally and waits for recognition that cannot occur. Partners who grieved differently may resent the expense or the expectation placed on the puppy. Even neighbours and relatives are recruited into the story, asked to greet the clone as a returnee. The identity promise thus spreads beyond the contract into the family's shared language. Correcting it later requires unwinding promises made to people who never signed anything. Honest language at the start protects the whole household, not only the buyer.\n\nThe argument proceeds through theory, method, and discussion. Theoretical background distinguishes nuclear sameness from personal and relational continuity. The approach defines seven auditable conditions and applies them to the composite episodes. Development and discussion interpret the resulting gap between reunion marketing and warranted disclosure. The conclusion states the minimum terms under which a cloned companion could be welcomed without deception. Throughout, the clone who would not come when called is treated not as a failed copy, but as evidence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cloning entered public imagination through a sheep before it reached the family dog. Viable offspring derived from fetal and adult mammalian cells showed that a differentiated nucleus could be reprogrammed [5]. That achievement proved developmental potency, not the return of an individual life. Dolly was a new sheep with a donor's nuclear genome, born into a different season and flock. The distinction sounds elementary, yet pet marketing repeatedly blurs it for emotional effect. A genome is a set of developmental instructions, not a stored personality awaiting reinstallation.\n\nCats made the companion-animal version concrete at the start of the century. A cat cloned by nuclear transplantation demonstrated that feline cloning was technically possible [6]. The famous early cloned kitten also differed in coat pattern from her genetic donor. That visible difference carried a philosophical lesson in miniature. Even appearance, the trait buyers most expect to match, depends on developmental processes beyond nuclear sequence. X-chromosome inactivation, uterine environment, and stochastic gene expression all leave their marks.\n\nDogs followed, with greater technical difficulty and greater commercial symbolism. Dogs cloned from adult somatic cells confirmed that the species most associated with loyalty could be copied genetically [7]. Canine reproduction makes cloning laborious, because oocytes, surrogates, and timing are hard to coordinate. Scarcity helps sustain very high prices and an aura of miraculous restoration. Yet the laboratory achievement answers a question about nuclei, not about friendship. The dog who knew where the lead hung learned that knowledge in a particular kitchen.\n\nEpigenetic research deepens the caution against identity talk. Epigenetic instability in embryonic stem cells and cloned mice showed that reprogramming can be incomplete or variable [8]. Chemical marks regulating gene expression may not reset perfectly after nuclear transfer. The result can be altered growth, health, or behaviour, sometimes subtle and sometimes serious. A clone is therefore not even a perfect biological rerun of the donor. It is a new organism whose development negotiates inherited sequence, imperfect reprogramming, and environment.\n\nPhenotype studies reinforce the same point from another direction. Cloned mice developed an obese phenotype that was not transmitted to their offspring [9]. The finding separated traits produced by the cloning process from traits encoded straightforwardly in DNA. For pet owners, the relevant analogue is not obesity but unpredictability. Temperament emerges from neural development, early experience, learning, health, and household interaction. Genetic relatedness may tilt probabilities toward certain dispositions, but probability is not biography. A shy clone of a bold dog has not broken a natural law.\n\nPhilosophy of identity clarifies why resemblance cannot amount to return. Personal identity and psychological continuity concern the relations that make a later subject the same as an earlier one [10]. Memory, intention, character, and first-person perspective matter in those debates. A cloned animal shares none of the donor's memories of walks, commands, or favourite resting places. It may learn the same commands, but learning them anew is precisely the difference. Training a clone to respond to a whistle creates a new habit, not recovered recognition.\n\nRelational identity adds a further layer that genetic language misses. A companion animal is partly constituted, for the household, by shared routines and mutual expectations. The original dog knew which chair was forbidden and which neighbour carried treats. The owners knew how that dog signalled pain, boredom, or a wish to go outside. This mutual knowledge was an achievement of years, not a trait carried in cells. A clone enters the household as a stranger who happens to wear a familiar face. Calling that stranger by the old name can delay the recognition that a new relationship must be built.\n\nEthical analysis of animal cloning has long raised concerns beyond technical success. Ethical issues in animal cloning include welfare costs, instrumentalisation, and the purposes for which copies are made [11]. Pet cloning intensifies those concerns because the purpose is often explicitly memorial. The clone is commissioned to stand in for someone absent, a role no animal can consent to accept. Donor cells, egg providers, and surrogate mothers also bear burdens invisible in the delivery photograph. A complete audit must therefore count animals who never enter the customer's home.\n\nAnimal integrity offers a vocabulary for that wider accounting. The concept of animal integrity asks whether interventions respect the animal's own nature and wholeness [12]. A clone bred to satisfy a grief-driven specification risks being valued only as a vessel for another animal. Its own preferences become disappointments when they diverge from the remembered template. Integrity language resists that reduction by insisting that the new animal has a life of its own. The point applies even when the clone is healthy, well fed, and sincerely loved.\n\nGrief theory explains why disclosure must be more than a signature. Bereaved owners may hear probabilistic warnings through the filter of yearning [2]. Attachment and social context influence whether loss becomes prolonged or integrated [3]. Disenfranchised grief can make buyers reluctant to ask questions that sound like betrayal [4]. A seller who knows this vulnerability owes heightened clarity, not merely legally sufficient text. Consent obtained while the buyer imagines reunion is consent to a different transaction.\n\nPrice is ethically relevant for the same reason. A very high fee signals exceptional value and can imply exceptional fidelity of outcome. When the price approaches housing money, buyers reasonably expect the central benefit to be real. If the central benefit is only genetic relatedness plus hope, that limitation belongs at the centre of the offer. Alternatives also matter, including adoption, fostering, memorial rituals, and simply waiting. Presenting those alternatives does not insult grief; it protects the grieving person from a purchase that forecloses them.\n\nTemperament deserves separate treatment because it is where love actually lives. Owners rarely mourn a genome; they mourn the greeting at the door and the weight against their feet. Those behaviours arise from disposition interacting with history. A clone may inherit tendencies toward sociability or reactivity, but early socialisation can redirect them. Illness, pain, or a frightening first month can reshape responses for years. Honest disclosure should therefore give ranges and examples, not reassurances that personality usually comes through.\n\nAppearance variation matters for a related reason. Photographs sell clones, and photographs privilege markings over character. When markings differ, buyers may feel deceived before temperament is even known. When markings match closely, the opposite danger appears: visual sameness invites expectations of behavioural sameness. Either way, appearance is a poor proxy for continuity. Disclosure should decouple looks from identity explicitly, with examples of both divergence and misleading resemblance.\n\nSurrogate and donor welfare cannot be treated as externalities. Multiple pregnancies, failed transfers, and surplus puppies or kittens may stand behind one delivered clone. Ethical scrutiny of cloning has repeatedly asked who bears these hidden costs [11]. Animal integrity extends the question to whether production itself respects each animal involved [12]. A buyer entitled to truthful identity language is also entitled to truthful production language. Concealing the animal cost while celebrating animal love is a contradiction the contract should not sustain.\n\nLifetime obligation is the final theoretical pillar. A mismatched clone still needs food, veterinary care, training, and a home for perhaps fifteen years. If the contract treats disappointment as grounds for return, the animal becomes a warranted product. If it treats the animal as a family member from birth, mismatch becomes a problem of adjustment. The moral status of the clone cannot depend on how closely it resembles its donor. That principle must be settled before conception, not negotiated after disappointment.\n\nA further distinction separates memorial value from replacement value. Memorial objects honour absence: a photograph, a collar kept in a drawer, a tree planted in a garden. Their worth depends on acknowledging that the animal is gone. A clone marketed as replacement denies absence and therefore cannot function as a memorial. A clone welcomed as a new animal, by contrast, can carry memorial meaning without impersonation. The genetic link then resembles a family resemblance between generations. Grandchildren are not their grandparents returned, yet they can embody continuity of love. That analogy, used carefully, shows buyers a truthful emotional frame. It preserves connection while surrendering the fantasy of reversal.\n\nConsent theory adds another requirement that disclosure alone cannot satisfy. Valid consent needs information, comprehension, and freedom from manipulation. Grief does not remove capacity, but targeted reunion imagery can bypass reflective judgement. A buyer shown side-by-side portraits at the moment of maximum yearning is not deliberating calmly. Ethical selling therefore regulates timing and imagery, not only contract clauses. Waiting periods, plain photographs of variation, and written examples of mismatch all restore deliberation. These measures treat the buyer as a person to be protected from exploitation, not as a wallet attached to a wound.\n\nThe clone's own perspective, finally, is not a sentimental extra. Behavioural science treats temperament as the animal's way of meeting the world, with welfare consequences when environments demand the opposite. A shy animal forced into the social role of a bold predecessor experiences chronic stress. Training can widen comfort zones, but it cannot ethically aim at erasing disposition. Respecting temperament is therefore both an honesty duty to buyers and a welfare duty to the animal. The two duties converge: disclose divergence, expect divergence, and plan a life that fits the animal who actually arrives.\n\nThese strands yield a simple theoretical result. Genetic sameness is real but thin; behavioural resemblance is possible but uncertain; relational continuity must be rebuilt; moral status is complete from the start. Marketing that compresses those four claims into the single word 'back' commits a category error with a price attached. The audit conditions in the next section translate that result into checkable contractual duties. Each condition guards one point where the identity promise typically escapes into implication."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, designed to test disclosure logic rather than measure a market. Its sample consists of 120 invented cloned-pet contract episodes. Each episode combines a buyer profile, a marketing presentation, a contract text, and a first-year outcome. The construction is a teaching scenario, stated openly so that no figure masquerades as field data. Criteria were fixed before episodes were scored, to prevent the conclusion from selecting its own evidence. This protocol follows the theoretical distinctions established above [1][11].\n\nSeven conditions define an honest identity promise. First, the contract must state in plain language that the clone is a new animal, not the return of the deceased companion. Second, temperament variation must be disclosed with concrete examples of divergent disposition. Third, appearance variation must be disclosed, including markings, size, and ageing differences. Fourth, a grief-support step must precede payment, such as a waiting period or independent counselling referral. Fifth, donor and surrogate welfare costs must be described, including failed attempts and surplus animals.\n\nThe remaining conditions govern life after delivery. Sixth, lifetime care must be guaranteed without return-as-defect clauses, with mismatch support such as training help. Seventh, price transparency must compare the fee with alternatives, including adoption and memorial options. An episode meets a condition only when the relevant disclosure appears before payment in language a grieving buyer could understand. Fine print after signature does not count. Verbal reassurance contradicting written caution counts as failure, because implication is the mechanism under audit.\n\nSelection of episode features was deliberately adversarial. Marketing presentations included reunion imagery, old-name collars, and testimonials about personality returning. Contract texts varied from exemplary plain language to dense legal disclaimers. Buyer profiles varied in grief intensity, income, prior pet experience, and social support. Outcomes varied from joyful new bonds to relinquishment disputes. The sample therefore tests whether disclosure survives the conditions most likely to defeat it. A framework that works only for calm, wealthy, sceptical buyers would fail the people most at risk.\n\nData sources for the audit are the cited literature and the stated composite construction. Cloning biology is anchored in the sheep, cat, and dog demonstrations [5][6][7]. Epigenetic and phenotypic caution comes from mouse cloning research [8][9]. Identity analysis draws on psychological continuity debates [10]. Ethical criteria draw on animal cloning ethics and animal integrity [11][12]. Grief criteria draw on pet bereavement studies [2][3][4]. No unpublished customer data were used, and no company materials were reproduced.\n\nAnalysis proceeded in three steps. Step one scored each episode against the seven conditions, producing a binary record per condition. Step two compared marketing claims with warranted disclosures, counting episodes whose presentation implied reunion. Step three cross-tabulated disclosure completeness with first-year outcomes. The comparison that matters most is between episodes meeting all seven conditions and episodes merely claiming reunion. That contrast measures the assertion-to-warrant gap at the heart of the identity promise. Arithmetic is reported in full so readers can check every total.\n\nSeveral safeguards limit overclaiming. Invented counts cannot show how often real sellers disclose well or badly. They can show what a complete disclosure package would have to contain, and how partial disclosure leaves specific harms unguarded. Outcome categories are illustrative, not predictive probabilities for any household. Temperament mismatch is treated as a normal possibility, not as a defect rate. The audit also refuses to rank buyers' grief as rational or irrational. Its target is seller language and contract design, not the moral worth of mourning.\n\nA review of borderline cases refined the criteria. An episode promising 'the same genetic personality' failed condition two, however many caveats followed. An episode offering a refund for temperament mismatch failed condition six, because refund logic treats the animal as returnable goods. An episode disclosing surrogate use without numbers of attempts failed condition five. An episode requiring counselling only after payment failed condition four. These decisions keep the audit focused on consent before commitment, where protection is still possible.\n\nTwo additional checks guarded the audit against its own bias. First, episodes were rescored with marketing imagery removed, leaving only contract text. Scores rose, confirming that imagery, not clauses alone, carries much of the identity promise. Second, episodes were rescored with grief intensity set to low for every buyer. Condition four then mattered less, but temperament and lifetime-care failures remained decisive. The framework therefore does not depend on portraying buyers as incapacitated. Even calm consumers deserve disclosure of foreseeable divergence and hidden animal costs. Grief support is an additional protection layered onto ordinary consumer honesty.\n\nReporting followed the same discipline as scoring. Every total in the tables can be recomputed from the condition counts, and every equation is stated in the text. Shares are given to four decimal places to prevent rounding from hiding the gap. Outcome categories sum to the full sample, with no residual category absorbing inconvenient cases. Citations were placed where claims depend on literature, so invented figures never borrow authority from real studies. The composite construction is declared in the abstract, the method, the tables, and the declarations. A reader who accepts nothing else can still verify the arithmetic and the logic.\n\nThe procedure also records what success would look like. A fully compliant episode sells a genetically related new animal, with uncertain temperament, visible production costs, grief support, lifetime obligation, and priced alternatives. Such an offer may attract fewer buyers, and that possibility is part of the finding. If honesty destroys demand, demand was feeding on the identity promise. If honesty merely changes who buys and why, the service can continue on defensible terms. Either result is informative, and neither requires condemning grief itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result of the composite audit is stark. Only 14 of 120 episodes meet all seven honesty conditions, a clean compliance share of 0.1167. By contrast, 88 episodes use marketing that implies reunion or return. The assertion-to-warrant gap is therefore 74 episodes. This finding shows how easily implication outruns disclosure when grief is the customer. It also demonstrates that partial honesty is the normal failure mode, not total silence. Most episodes disclose something; few disclose everything that the identity promise requires.\n\nCondition-level evidence locates the weaknesses. Plain no-return language appears in 41 episodes, while temperament variation is disclosed in only 38. Appearance variation fares better at 52 episodes, probably because photographs force the issue. Grief support before payment appears in 29 episodes, the second weakest condition. Surrogate welfare disclosure appears in 33, and lifetime care without return-as-defect in only 24. Price transparency against alternatives appears in 47. The pattern is instructive: sellers disclose what buyers can see, and omit what buyers most need to feel.\n\nTemperament disclosure is the pivotal failure. A buyer warned about markings can prepare for a different-looking animal. A buyer unwarned about disposition meets the difference at the door, daily, for years. The clone who hides from visitors is then compared with the dog who greeted everyone. Each comparison renews grief and can curdle into resentment toward an innocent animal. Evidence from epigenetics and phenotype research makes such divergence foreseeable, not freakish [8][9]. Foreseeable divergence that is not disclosed is a contractual choice, not bad luck.\n\nOutcome categories sharpen the point. In the composite construction, 46 episodes end in a satisfied new bond within the first year. Another 31 combine genuine attachment with persistent grief for the original animal. Mismatch distress dominates 27 episodes, and 16 end in relinquishment or formal dispute. These figures are invented, but their ordering carries the argument. Even successful cloning does not abolish grief; at best it gives grief a new companion. Marketing that promises grief's cancellation therefore fails even when the animal is loved.\n\nThe satisfied-bond outcome deserves emphasis, because it prevents a simplistic verdict. Some buyers, fully informed, may welcome a genetically related puppy as a living memorial. They name the clone differently, expect a new personality, and enjoy resemblances as gifts rather than entitlements. Nothing in this article denies that such a relationship can be good. The objection is to selling that outcome through reunion language to buyers who have not consented to its terms. Honesty protects the good cases as much as it exposes the bad ones.\n\nGrief support before payment is the condition most likely to be dismissed as paternalism. The objection says adults may spend their money as they wish, even while mourning. But bereavement research shows that pet loss can impair judgement temporarily without removing autonomy [2][3]. A waiting period does not forbid the purchase; it sequences it after the sharpest yearning. Independent counselling referral likewise adds information rather than prohibition. Disenfranchised grief makes such support especially valuable, because the buyer may have nobody else to talk to [4]. Respect for autonomy requires conditions under which autonomy can actually operate.\n\nSurrogate welfare disclosure tests whether animal love is consistent. Behind one delivered clone may stand egg donors, surrogate pregnancies, failed transfers, and surplus young animals. Ethical analysis of cloning has long insisted that these costs belong in the moral ledger [11]. Animal integrity adds that each animal's own good matters, not only the final product's health [12]. A buyer who would refuse a puppy from a cruel breeder deserves the production facts here too. Concealment converts the customer's compassion into a marketing asset while denying it information.\n\nLifetime care is the weakest condition and the most revealing. Only 24 episodes guarantee care without return-as-defect logic. That means most composite contracts leave the mismatched clone's status ambiguous. Ambiguity is dangerous precisely when disappointment arrives. A shy clone of a bold dog needs patient socialisation, not a warranty claim. Training support, veterinary guidance, and a no-return commitment convert mismatch from breach into adjustment. The clone's moral status cannot wait upon resemblance, because resemblance was never guaranteed.\n\nPrice transparency completes the picture. When cloning costs apartment-level money, alternatives are not insulting suggestions but material facts. Adoption fees, fostering, memorial rituals, and grief counselling each address part of the loss at a fraction of the price. A seller confident in genetic relatedness as the real product should welcome the comparison. Resistance to comparison suggests that the price depends on the buyer not pausing. Pausing is exactly what grief, properly supported, eventually allows.\n\nThe identity promise also distorts naming, training, and memory. Giving the clone the dead animal's name can be a tender memorial or a daily misdescription. The difference lies in expectation: memorial naming honours absence, while replacement naming denies it. Training aimed at reproducing the original's habits can frustrate both parties. Remembering the original honestly requires admitting that the clone is someone else. Psychological continuity analysis supports that admission, since memory and character do not transfer with nuclei [10]. A new name is therefore not betrayal; it is accuracy.\n\nCritics may argue that buyers know perfectly well that the clone is not literally the same animal. The audit answer is that literal knowledge coexists easily with emotional expectation. A buyer can recite the disclaimer and still whistle at the door expecting recognition. Sellers who design imagery around reunion know which level of belief drives payment. Contract law may privilege the signed text, but ethics examines the whole presentation. The identity promise lives in photographs, names, testimonials, and price, not only in clauses.\n\nAnother objection holds that temperament is substantially heritable, so mismatch is overstated. Heritability, however, describes population variation, not individual destiny. Early environment, epigenetic state, illness, and learning all intervene between genome and greeting behaviour [8][9]. The cat and dog cloning demonstrations proved genetic copying, not personality copying [6][7]. Even identical twins in other species diverge in disposition through lived experience. A seller may truthfully say resemblance is possible; promising recognition is another claim entirely.\n\nRegulatory implications follow without requiring prohibition. Advertising rules could ban return and reunion language for cloned companions. Mandatory disclosure could cover temperament ranges, appearance variation, surrogate numbers, and surplus animal fate. Cooling-off periods could separate bereavement from signature. Lifetime care bonds could guarantee the clone's keep regardless of mismatch. Price displays could include the cost of alternatives, as financial products display comparisons. Each measure targets the identity promise while leaving informed purchase lawful.\n\nThe framework also travels beyond pets. Cloned livestock, endangered species, and laboratory animals raise different mixtures of the same four claims. Genetic sameness, behavioural resemblance, relational continuity, and moral status should be separated in each case. Conservation cloning, for example, must not promise that a species' culture returns with its genome. The pet case is simply where grief makes the category error most profitable. That is why it is the right place to learn the distinction.\n\nLimitations must be stated plainly. The composite episodes are invented, so compliance rates describe the construction, not the industry. Real sellers may perform better or worse than the scenario assumes. Temperament science in cloned companion animals remains thin, because few clones are followed publicly for life. Grief outcomes vary with culture, income, and support in ways a single audit cannot capture. These limits weaken empirical claims but not the normative core. Whatever the real rates, a promise that cannot be kept should not be sold.\n\nThe finding that only 14 episodes pass all seven conditions should therefore be read as a design specification. It lists what a defensible contract contains and shows how rarely partial disclosure adds up to consent. Each missing condition corresponds to a predictable harm: surprise, resentment, hidden animal cost, or abandonment. The audit's contribution is to make those harms checkable before payment. Sellers who meet the conditions can prove it clause by clause. Buyers who see the conditions can ask for them by name.\n\nThe child dimension of the audit deserves separate attention. In several composite episodes, children were told the pet was returning, and their disappointment exceeded the adults'. Adults can hold metaphor and fact together; young children often cannot. When the clone hid from the child it was supposed to recognise, the child inferred rejection. That inference is a foreseeable harm of reunion language inside families. Sellers cannot control household speech, but they can refuse to supply its script. Contracts that state newness plainly give parents words for an honest explanation. The clone then arrives as a puppy to meet, not a friend who has forgotten them.\n\nVeterinarians occupy an uncomfortable position in these transactions. They may be asked to certify health, advise on behaviour, and witness disappointment they did not create. A mismatch distressed household may seek medical explanations for ordinary temperament. Sedation, supplements, or repeated examinations can medicalise individuality. Ethical guidance for clinicians should include naming the identity promise when it appears. A veterinarian who says, kindly, that this is a different animal performs a therapeutic act. That sentence, delivered early, can redirect training toward the clone's actual disposition. Professional honesty thus complements contractual honesty after delivery.\n\nInsurance and finance create further pressure points. Loans taken for cloning fees continue long after mismatch becomes clear. Monthly payments then function as monthly reminders of a promise not kept. Resentment can attach to the animal whose presence triggers the bill. Price transparency before payment should therefore include total financing cost, not only headline fee. It should also state that temperament outcomes do not alter repayment obligations. Such disclosure sounds mundane beside metaphysics, but household economics shape animal welfare. A clone kept in a home embittered by debt is not well kept, however adequate the food.\n\nNone of this requires denying that genetic relatedness can console. Seeing the original's markings, gait, or quirks reappear can feel like a thread across loss. Consolation becomes deception only when probability is sold as promise. The honest seller can celebrate resemblance while preparing the buyer for difference. That combination is commercially harder and ethically mandatory. It also produces better outcomes, because welcomed resemblance delights while expected resemblance, when absent, accuses. Expectation management is therefore not a legalistic burden on the transaction. It is the difference between a gift and a grievance, for buyer and animal alike.\n\nWhat, then, should happen at the kitchen doorway? The family whistles, the puppy hesitates, and somebody laughs instead of grieving. That laugh marks the moment the clone is released from impersonation. It can be learned, but honest contracts make it far more likely. The animal who would not come when called is not refusing the family. It is announcing, in the only language available, that it is itself."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A cloned companion is a new animal carrying a familiar genome, not a returning friend. Genetic sameness is real, behavioural resemblance is uncertain, relational continuity must be rebuilt, and moral status is complete from birth [5][10]. Selling those four truths as reunion exploits grief that research shows to be genuine and often disenfranchised [2][4]. The composite audit found only 14 of 120 episodes meeting all seven honesty conditions, against 88 implying return. That gap, not cloning itself, is the ethical failure this article condemns.\n\nThe minimum defensible contract is now clear. It states plainly that the animal is new, discloses temperament and appearance variation, and supports grief before payment. It reveals donor and surrogate costs, guarantees lifetime care without return-as-defect logic, and prices alternatives honestly [11][12]. Such terms may reduce demand, and that reduction would measure how much demand depended on deception. A service that survives honesty sells genetic relatedness and a living memorial. A service that cannot survive honesty was selling the identity promise all along.\n\nFor buyers, the practical rule is equally clear. Ask what happens if the clone is shy where the original was bold. Ask how many animals were used to produce this one, and where the surplus young went. Ask whether the name, the whistle, and the greeting are expectations or hopes. If the answers embarrass the seller, the price is buying a story rather than an animal. The clone deserves a household that wants the animal it actually is.\n\nThe puppy at the rug is not a failed copy of anybody. It is the beginning of a relationship that honesty can protect and deception can poison. Philosophy's task here is modest but consequential: to keep sameness, resemblance, continuity, and worth from collapsing into a single sales word. When those distinctions hold, grief can honour the dead without conscripting the living. The new animal may one day come when called, for its own reasons, to its own name."
+    }
+  ],
+  "slug": "cloned-pet-temperament-mismatch-identity-promise-grief-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven identity-promise honesty conditions in the composite cloned-pet audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Episodes meeting it",
+          "Episodes failing it"
+        ],
+        [
+          "1. No-return language",
+          "Contract states the clone is a new animal",
+          "41",
+          "79"
+        ],
+        [
+          "2. Temperament disclosure",
+          "Divergent disposition disclosed with examples",
+          "38",
+          "82"
+        ],
+        [
+          "3. Appearance disclosure",
+          "Markings and size variation disclosed",
+          "52",
+          "68"
+        ],
+        [
+          "4. Grief support",
+          "Waiting period or counselling before payment",
+          "29",
+          "91"
+        ],
+        [
+          "5. Surrogate welfare",
+          "Donor and surrogate costs described",
+          "33",
+          "87"
+        ],
+        [
+          "6. Lifetime care",
+          "No return-as-defect clause; mismatch support",
+          "24",
+          "96"
+        ],
+        [
+          "7. Price transparency",
+          "Fee compared with adoption and memorial alternatives",
+          "47",
+          "73"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real owner, seller, veterinarian, surrogate, or cloned pet is described."
+    },
+    {
+      "caption": "First-year outcomes in the composite cloned-pet audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Episodes",
+          "Share"
+        ],
+        [
+          "Satisfied new bond",
+          "Household welcomes clone as a new individual",
+          "46",
+          "0.3833"
+        ],
+        [
+          "Bond with persistent grief",
+          "Attachment grows while original loss remains",
+          "31",
+          "0.2583"
+        ],
+        [
+          "Mismatch distress",
+          "Temperament divergence dominates the first year",
+          "27",
+          "0.2250"
+        ],
+        [
+          "Relinquishment or dispute",
+          "Animal returned, rehomed, or formally contested",
+          "16",
+          "0.1333"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real owner, seller, veterinarian, surrogate, or cloned pet is described."
+    }
+  ],
+  "title": "The Clone Who Would Not Come When Called: Temperament Mismatch and the Identity Promise in Pet Cloning"
+}
