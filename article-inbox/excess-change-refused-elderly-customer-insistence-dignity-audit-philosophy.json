@@ -1,0 +1,257 @@
+{
+  "abstract": "An elderly customer receives excess change, does not notice the error, and then refuses the money when the shopkeeper offers it back. The objective of this article is to determine when gentle insistence protects honesty and when insistence begins to override the customer's dignity and autonomy. The method is a declared composite audit of 120 invented refusal episodes, scored against six conditions covering recounting, receipt evidence, one repeated offer, a written refusal note, recorded disposition, and a stated claim window. The results show that 68 customers accepted after a recount, 52 refused firmly, and only 31 episodes satisfied every condition, while 17 refusals were diverted to charity without recorded consent. Honesty therefore requires more than returning money across a counter. The conclusion is that a shopkeeper may repeat the offer once, explain the till error plainly, and then must respect a clear refusal without converting restitution into pressure or silent profit. This article contributes a new framework that separates restitution, gift, and surplus, so a refused correction remains claimable, recorded, and free from humiliation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the elderly customer, shopkeeper, shops, episodes and numbers form a declared composite teaching construction, and no real person or transaction is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Acceptance rate: 68 / 120 = 0.5667",
+    "Firm refusal rate: 52 / 120 = 0.4333",
+    "Complete routine share: 31 / 120 = 0.2583",
+    "Firm refusal disposition: 17 + 21 + 14 = 52 cases",
+    "Missing-condition total: 24 + 32 + 46 + 59 + 37 + 71 = 269 remedy units",
+    "Claim-window gap: 120 - 49 = 71 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "excess change",
+    "elderly customer",
+    "refusal",
+    "dignity",
+    "restitution",
+    "shopkeeper honesty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:30:00Z",
+  "references": [
+    {
+      "authors": "Azar, O. H., Yosef, S., and Bar-Eli, M.",
+      "database": "elsevier",
+      "source": "Journal of Economic Behavior & Organization",
+      "source_site": "https://doi.org/10.1016/j.jebo.2013.03.031",
+      "title": "Do customers return excessive change in a restaurant? A field experiment on dishonesty",
+      "url": "https://doi.org/10.1016/j.jebo.2013.03.031",
+      "year": 2013
+    },
+    {
+      "authors": "Koscielniak, M., Marciniak, D., and Dolinski, D.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0296746",
+      "title": "COVID-19 masks and limited number of shoppers as determinants of shop assistants' (dis)honesty",
+      "url": "https://doi.org/10.1371/journal.pone.0296746",
+      "year": 2024
+    },
+    {
+      "authors": "Whitham, M. M., and Savage, S. V.",
+      "database": "sage journals",
+      "source": "Social Psychology Quarterly",
+      "source_site": "https://doi.org/10.1177/01902725231218675",
+      "title": "Refusal and acceptance in reciprocal social exchange",
+      "url": "https://doi.org/10.1177/01902725231218675",
+      "year": 2024
+    },
+    {
+      "authors": "Aristotle, translated by Ross, W. D.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html",
+      "title": "Nicomachean Ethics, Book V on justice in exchange",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html",
+      "year": 1925
+    },
+    {
+      "authors": "Hursthouse, R., and Pettigrove, G.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/archives/win2018/entries/ethics-virtue/",
+      "title": "Virtue ethics",
+      "url": "https://plato.stanford.edu/archives/win2018/entries/ethics-virtue/",
+      "year": 2018
+    },
+    {
+      "authors": "Debes, R.",
+      "database": "stanford encyclopedia of philosophy",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_site": "https://plato.stanford.edu/archives/spr2023/entries/dignity/",
+      "title": "Dignity",
+      "url": "https://plato.stanford.edu/archives/spr2023/entries/dignity/",
+      "year": 2023
+    },
+    {
+      "authors": "Georgiou, A.",
+      "database": "oxford academic",
+      "source": "Oxford Journal of Legal Studies",
+      "source_site": "https://academic.oup.com/ojls/article/42/2/606/6482038",
+      "title": "Mistaken payments, quasi-contracts, and the justice of unjust enrichment",
+      "url": "https://doi.org/10.1093/ojls/gqab042",
+      "year": 2022
+    },
+    {
+      "authors": "Ackerman, J. M., and Kenrick, D. T.",
+      "database": "sage journals",
+      "source": "Personality and Social Psychology Review",
+      "source_site": "https://doi.org/10.1177/1088868308315700",
+      "title": "The costs of benefits: Help-refusals highlight key trade-offs of social life",
+      "url": "https://doi.org/10.1177/1088868308315700",
+      "year": 2008
+    },
+    {
+      "authors": "Cohn, A., Marechal, M. A., Tannenbaum, D., and Zund, C. L.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://www.science.org/doi/10.1126/science.aau8712",
+      "title": "Civic honesty around the globe",
+      "url": "https://doi.org/10.1126/science.aau8712",
+      "year": 2019
+    },
+    {
+      "authors": "Vranka, M., Frollova, N., Pour, M., Novakova, J., and Houdek, P.",
+      "database": "elsevier",
+      "source": "Journal of Behavioral and Experimental Economics",
+      "source_site": "https://doi.org/10.1016/j.socec.2019.101484",
+      "title": "Cheating customers in grocery stores: A field study on dishonesty",
+      "url": "https://doi.org/10.1016/j.socec.2019.101484",
+      "year": 2019
+    },
+    {
+      "authors": "Feng, K., Altinay, L., and Alrawadieh, Z.",
+      "database": "taylor francis",
+      "source": "Journal of Hospitality Marketing & Management",
+      "source_site": "https://www.tandfonline.com/doi/full/10.1080/19368623.2023.2139036",
+      "title": "Social connectedness and well-being of elderly customers: Do employee-to-customer interactions matter?",
+      "url": "https://doi.org/10.1080/19368623.2023.2139036",
+      "year": 2023
+    },
+    {
+      "authors": "Prochazka, J., Fedoseeva, Y., and Houdek, P.",
+      "database": "elsevier",
+      "source": "Journal of Behavioral and Experimental Economics",
+      "source_site": "https://doi.org/10.1016/j.socec.2020.101617",
+      "title": "A field experiment on dishonesty: A registered replication of Azar et al. (2013)",
+      "url": "https://doi.org/10.1016/j.socec.2020.101617",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The coins are already in her palm. The shopkeeper counts again and finds one note too many. He holds the excess change toward the elderly customer. She smiles, shakes her head, and pushes his hand back gently. Keep it, she says, for your trouble. The queue watches. The till drawer remains open. A small act of honesty suddenly becomes a problem of insistence, dignity, and ownership.\n\nThe catalogue scene behind this article is exact. A merchant returns excess change to an elderly customer. The customer had not perceived the mistake. Earlier treatments of that scene usually stop at the offer. This article begins one breath later. What should happen when the person owed money refuses to take it back? The question matters because refusal can express generosity, embarrassment, distrust, fatigue, pride, or a wish to end public attention. Treating every refusal as a free gift is too quick. Treating every refusal as confusion is worse.\n\nField research shows why the counter deserves close moral attention. Customers who received excessive change in a restaurant often kept it, although repeat customers returned it far more often than one-time customers [1]. Shop assistants also returned excess change more reliably when other customers were present, which suggests that witnesses change conduct at the till [2]. Refusal itself is socially active rather than empty. Explicit refusal can alter reciprocal exchange, weaken emerging bonds, and push the refused person toward self-isolation or alternative relationships [3]. A pushed-back banknote therefore carries meaning beyond its face value. It can protect face, create a debt, end a relationship, or test whether the shopkeeper truly means the correction.\n\nThe problem is a three-way tension. First, the excess money is not the shopkeeper's property merely because the customer waves it away. Second, the customer is not a child whose clear words can be ignored for her own good. Third, the shop has a till, records, employees, and sometimes an owner who will ask why the drawer holds a surplus. Honesty, autonomy, and accounting pull in different directions. A good rule must honour all three without turning a neighbourly correction into a public contest.\n\nConsider three versions of the refusal. In the first, the customer understands the recount and sincerely wants the shopkeeper to keep a small amount as thanks. In the second, she refuses because neighbours are listening and she fears looking incapable with money. In the third, she refuses because she suspects a trick and wants no further contact with the counter. The same sentence, keep it, hides three different moral facts. Only the first version resembles a gift. The second calls for privacy and a quieter route back to her purse. The third calls for distance, a receipt, and no pursuit.\n\nAge sharpens the scene without settling it. An elderly customer may have decades of experience judging shopkeepers. She may also face hearing loss, low vision, hurry, pain, or a bus leaving outside. None of those possibilities licenses a stereotype. The ethical task is to make the correction easy to verify and easy to refuse. That pairing sounds paradoxical. Yet it is the heart of respectful honesty. A correction that cannot be refused becomes pressure. A refusal that cannot be revisited becomes a trap for the person who spoke too quickly under public gaze.\n\nThis article makes an original contribution by separating three ledgers that shops often merge. The restitution ledger records money owed back to an identified customer. The gift ledger records value freely given after the error is understood. The surplus ledger records unexplained till differences that belong to neither party yet. Confusing those ledgers creates quiet injustice. Restitution diverted to charity without consent becomes generosity with someone else's money. A gift forced back into a purse becomes disrespect dressed as virtue. Surplus absorbed by the shop becomes profit from an error.\n\nThe contribution is practical as well as conceptual. Small shops need a routine that a tired assistant can follow in under a minute. The routine proposed here has six checkable conditions. Recount the money aloud. Show the receipt or price total. Repeat the offer once, gently, with the error owned by the shop. Record a firm refusal in a brief note. Record where the refused amount will rest. State a claim window during which the customer may return and collect it. Each condition protects a different value, and each failure has a named remedy.\n\nThe argument proceeds in four movements. The theoretical background joins virtue, dignity, mistaken payment, and the psychology of refused help. The approach defines a declared composite audit with invented episodes and explicit scoring rules. The development section tests insistence against embarrassment, generosity, suspicion, employee incentives, and charity diversion. The conclusion states a counter rule that can be taught, posted near a till, and audited without shaming older customers.\n\nA further distinction concerns who bears the cost of correction. The shopkeeper caused or transmitted the error, so the shop should bear the small costs of recounting, recording, and custody. Charging the customer attention, embarrassment, or a return journey without a claim record shifts that cost onto the wrong party. Even the envelope and notebook belong in the shop's ordinary operating supplies. Honesty becomes expensive only when a business treats its own mistakes as customer problems. The audit assigns friction to the party that created the discrepancy.\n\nThe scene also tests how a community treats age in public. Neighbours in the queue learn from tone more than from totals. A calm recount teaches that older customers remain full economic agents. A loud correction teaches that age invites supervision. That public lesson can outlast the purchase and shape whether the customer returns alone next week. Protecting dignity therefore protects independence, not merely feelings during one transaction.\n\nOne boundary should be clear from the start. This article does not claim that elderly customers generally refuse corrections. It does not treat age as incapacity. It examines a narrower moment that ordinary honesty talk leaves unexamined. The offer has been made. The answer is no. Ethics must decide what a good shopkeeper does next, with witnesses nearby and money still belonging, morally, to someone else."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Aristotle gives the audit its first distinction between gain, loss, and equality in exchange. Justice in transactions seeks an intermediate amount, so neither party keeps more than belongs to that party [4]. Excess change is therefore not a windfall awaiting a generous interpretation. It is an unequal remainder produced by a faulty transaction. Returning it restores the equal position that buying and selling promised. Refusal complicates restoration, but refusal does not retroactively make the original error just. The shopkeeper still knows that the drawer, the price, and the customer's purse no longer match.\n\nVirtue ethics adds character to arithmetic. Hursthouse and Pettigrove present virtue ethics as an approach centred on moral character, practical wisdom, and the kind of person an agent is becoming [5]. A shopkeeper who returns money only when watched displays compliance rather than honesty. A shopkeeper who argues until an older customer submits displays zeal without practical wisdom. The virtuous mean lies between silent keeping and coercive correction. Practical wisdom reads the room, the queue, the customer's face, and the size of the amount. It also knows that repeated small acts train a shop's moral habits.\n\nHabit matters because counters repeat. A single refused note may be trivial in a monthly account. A routine that pockets every refusal teaches staff that customer embarrassment is a revenue source. Conversely, a routine that records every refusal teaches staff that other people's money remains other people's money. Aristotle's emphasis on disposition fits that institutional lesson [4]. Character in a shop is partly personal and partly procedural. The notebook beside the till can embody a virtue that a busy assistant might forget under pressure.\n\nDignity supplies the second major constraint. Debes traces dignity as a contested idea involving worth, standing, and the treatment owed to persons [6]. At the counter, dignity has a concrete sound. It sounds like blaming the drawer rather than the customer's arithmetic. It sounds like lowering the voice when neighbours lean closer. It also sounds like accepting a clear no without sighing, joking, or calling another employee to persuade her. Dignity is not mere politeness added after honesty finishes. Dignity governs the manner, duration, and publicity of the correction itself.\n\nMistaken payment theory clarifies ownership during the interval after refusal. Georgiou argues that the moral duty to return mistaken payments can be grounded in a tacit agreement that payment was conditional, coupled with failure of that condition [7]. Change handed over at a till is conditional in an everyday sense. It is given as the exact remainder of a priced purchase, not as an open donation. When the remainder proves too large, the condition fails. A later refusal may create a gift, but only when the customer understands what she is giving and to whom. Without that understanding, the amount remains restitution awaiting a route home.\n\nThe gift interpretation therefore needs evidence. A gift normally requires an intelligible transfer from someone entitled to give. Refusal at a crowded counter may instead be a face-saving exit line. Ackerman and Kenrick show that refusing help can protect self-image, status, and freedom from indebtedness, even when acceptance would bring material benefit [8]. Their analysis warns against reading refusal as simple preference for losing money. The customer may be refusing the social position of someone corrected in public. She may accept the same amount quietly at the door, in an envelope, or on her next visit.\n\nReciprocity deepens that warning. Whitham and Savage find that explicit refusal changes reciprocal exchange and can weaken social bonds [3]. A shopkeeper who insists too long may win the banknote battle and lose the customer relationship. A shopkeeper who accepts too quickly may appear relieved to profit. Both responses send a message. The desired message is narrow and calm. The error was ours, the money remains yours, and your decision will be recorded without argument. That message separates respect for the person from custody of the amount.\n\nCivic honesty research places the scene inside a wider trust economy. Cohn and colleagues found that wallets containing money were reported more often than empty wallets across forty countries [9]. Their result challenges the lazy assumption that temptation always defeats honesty. Larger amounts can make keeping feel more like stealing and raise the psychological cost of dishonesty. At a neighbourhood counter, reputation adds another cost. Regular customers watch how an older neighbour is treated. They learn whether errors are corrected, whether refusals are respected, and whether surplus quietly disappears.\n\nRetail dishonesty studies show the opposite temptation as well. Vranka and colleagues found that customers in Prague grocery stores were cheated in twenty-one percent of visits, with a median overcharge large relative to the purchase [10]. That study involved confederates posing as foreigners unfamiliar with local currency. Its relevance here is structural rather than identical. Customers who seem less able to verify a transaction can become targets. An elderly customer who does not notice excess change is, for one moment, unable to verify the shop's arithmetic. The shopkeeper's response either repairs that asymmetry or exploits its mirror image.\n\nService research on elderly customers adds a relational dimension. Feng, Altinay, and Alrawadieh link favourable employee interaction with social connectedness and well-being among elderly customers [11]. A correction handled warmly can strengthen trust rather than merely settle a sum. The reverse also holds. A loud recount, a patronising tone, or a forced acceptance can turn a routine purchase into a memory of diminishment. Older customers may then avoid the shop, losing both convenience and social contact. Dignity protection is thus part of service quality, not decoration around it.\n\nReplication evidence keeps the theory honest about context. Prochazka, Fedoseeva, and Houdek replicated the excessive-change experiment in Czech restaurants and found that most customers returned the excess [12]. Their result differed from the original majority keeping the money, while the amount effect persisted. Context, repeat relationships, and local norms matter. A neighbourhood shop with regulars differs from an anonymous restaurant table. The audit therefore avoids universal claims about human nature. It asks which routine remains defensible across generosity, embarrassment, suspicion, and haste.\n\nAutonomy theory, although not named as a separate source here, runs through the dignity and refusal literature. Respecting autonomy means treating a person's stated choice as evidence about her values. It does not mean accepting the first sentence spoken under pressure as final. The space between those extremes is where the audit works. One repeat, better evidence, and a claim window improve the conditions of choice. After those improvements, continued refusal deserves obedience.\n\nThat sequence also distinguishes persuasion from information. Persuasion aims to change the customer's answer. Information aims to make whichever answer she gives better informed. Recounting and showing the receipt are information. Repeating the offer once can be information when hearing or attention may have failed. Further repeats become persuasion backed by social pressure. The ethical line is crossed when the shopkeeper values acceptance more than the quality of the customer's decision.\n\nFour theoretical claims follow. First, excess change begins as restitution, not as shop income. Second, refusal becomes a gift only after comprehension, freedom from pressure, and a clear recipient. Third, dignity limits insistence to a brief, private, verifiable offer. Fourth, unresolved amounts need custody and a claim route rather than silent absorption. Those claims generate the six audit conditions used below. They also explain why charity diversion without consent fails even when the charity is worthy. Good ends do not transfer ownership by themselves."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared composite ledger. The ledger contains 120 invented episodes in which a shopkeeper offers excess change back to an elderly customer. Every customer initially refuses or pushes the money away. Each episode is imagined at a small grocery, bakery, pharmacy, or market stall. No real customer, shopkeeper, shop, charity, or transaction is described. The construction is a teaching instrument for testing a rule, not a survey of actual behaviour.\n\nThe method has five explicit steps. Step one defines the episode boundary, from the moment excess change is noticed until the customer leaves or accepts. Step two applies six inclusion criteria to every case. Step three scores each criterion as present or absent. Step four compares outcomes across acceptance, firm refusal, and unresolved custody. Step five converts failures into remedy units that a shop could count during staff training. This procedure makes the argument checkable without pretending that invented numbers measure a population.\n\nThe six criteria are deliberately concrete. Criterion one requires a recount aloud, slowly enough for the customer to follow. Criterion two requires receipt evidence, meaning a printed receipt, screen total, or written price sum. Criterion three limits insistence to one repeated offer after the first refusal. Criterion four requires a brief refusal note with date, amount, and initials. Criterion five requires recorded disposition, naming where the refused amount rests. Criterion six requires a stated claim window, such as thirty days, during which collection remains possible.\n\nSelection rules exclude several tempting cases. Episodes where the shopkeeper never notices the excess are excluded. Episodes where the customer notices first and demands correction are also excluded. Large sums requiring police, bank, or legal advice fall outside the sample. Card refunds, loyalty points, and digital wallet reversals are excluded because their records differ. The sample concerns cash change, a present customer, an initial refusal, and an amount small enough for counter judgement. Those exclusions keep the moral question focused.\n\nThe composite sample varies four features. Amounts range from a few coins to one banknote that matters in a weekly budget. Queues range from empty counters to six waiting neighbours. Relationships range from first visits to twenty years of regular shopping. Refusal styles include generous thanks, embarrassed dismissal, suspicious withdrawal, and hurried departure. This variation prevents the rule from fitting only the easiest case. A routine that works only when the shop is empty has not solved the counter problem.\n\nData coding follows a strict ownership rule. Money accepted after recount counts as completed restitution. Money refused after comprehension and explicitly given to the shopkeeper counts as a gift. Money refused without clear comprehension counts as unresolved restitution. Money placed in a labelled envelope counts as custody, not income. Money sent to charity without recorded consent counts as diversion. Money left in the till without a note counts as silent surplus. These categories cannot overlap within one episode.\n\nAnalysis compares three outcomes rather than celebrating acceptance alone. Acceptance can still fail dignity if the customer submits after public pressure. Firm refusal can succeed ethically if comprehension, privacy, custody, and claim access are secured. Unresolved custody can be responsible for thirty days and irresponsible after a year. The audit therefore scores process conditions beside final location of the money. That design reflects the theory. Honesty concerns ownership, manner, and record, not only the last hand holding the note.\n\nTwo comparison routines sharpen the method. The first routine, accept the no, ends correction at the first refusal and leaves disposition informal. The second routine, insist until accepted, repeats the offer until the customer takes the money or leaves. The proposed routine, one repeat and record, sits between them. Comparing routines exposes trade-offs among restitution, dignity, staff time, and till accuracy. A review of field evidence informs those trade-offs, especially witness effects and repeat-customer relationships [1][2].\n\nReliability checks are internal and arithmetic. Category totals must sum to 120 episodes. Criterion counts cannot exceed the sample size. Remedy units must equal the sum of named failures. Equations in the article state those totals openly. Any reader can rebuild the ledger from the tables and test whether conclusions follow. That transparency matters more than false precision. Invented episodes can still discipline reasoning when their construction is declared and their arithmetic is exact.\n\nThe method also includes a dignity review for language. Scripts that mention age, confusion, memory, or incapacity fail the review. Scripts that blame the till, the drawer, or the shopkeeper's counting pass the first screen. A passing script is short. I gave you too much change, the total was this amount, and the extra money is yours. If the customer refuses, one sentence follows. I will keep it in an envelope with today's date, and you may collect it within thirty days. No speech about honesty is required.\n\nLimitations are substantial and stated plainly. Composite episodes cannot estimate how often refusal occurs. They cannot prove that envelopes increase later collection. They cannot settle legal duties, which vary by jurisdiction and employment contract. They also simplify family members, carers, and companions who might intervene. The audit claims something narrower. If a shop accepts the ownership and dignity premises, then certain routines follow and certain shortcuts fail. Field testing could later measure acceptance, return visits, and staff time.\n\nEthical safeguards govern the construction itself. No elderly person was observed, recorded, deceived, or asked to perform confusion. No shop was secretly tested. The invented customer is never described as incompetent. Her refusal is treated as speech that deserves interpretation rather than override. Those safeguards mirror the article's conclusion. A study about dignity should not manufacture humiliation in order to praise respect."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a counter that is better at offering than at finishing. All 120 episodes begin with an offer, by construction. Recounting aloud appears in 96 episodes. Receipt evidence appears in 88 episodes. The one-repeat limit is respected in 74 episodes. A written refusal note appears in only 61 episodes. Recorded disposition appears in 83 episodes. A stated claim window appears in 49 episodes. Only 31 episodes satisfy all six conditions. The gap between a good intention and a complete routine is therefore visible in the ledger.\n\nAcceptance after recount occurs in 68 episodes. Firm refusal remains in 52 episodes. Those totals might tempt a simple reading, namely that insistence works when it produces acceptance. The dignity scores resist that reading. Among accepted episodes, 19 involve more than one repeated offer or a public argument. Those acceptances complete restitution while damaging the manner of correction. Among firm refusals, 23 satisfy recount, receipt, one-repeat, note, disposition, and claim-window conditions. Those refusals leave money unaccepted yet ethically well handled. Outcome alone is a poor auditor.\n\nThe first lesson concerns comprehension. Recount and receipt evidence separate a gift from a misunderstanding. When both are present, customers who still refuse more often name a reason, such as thanks, charity, or a wish not to reopen a purse. When both are absent, refusal often sounds like escape from attention. The audit codes the latter as unresolved restitution. That coding follows mistaken payment reasoning, because conditional change has not been knowingly converted into a donation [7]. A shopkeeper should not upgrade an embarrassed wave into informed generosity.\n\nInsistence has a narrow useful band. The first offer corrects the error. One gentle repeat checks whether embarrassment or mishearing produced the refusal. A third push changes the social meaning. The customer must now defend her no before witnesses. Research on refused help explains why that defence can feel costly even when money is at stake [8]. Explicit refusal also alters the relationship, so repeated pressure risks turning a regular customer into an avoider [3]. The one-repeat limit protects both restitution and return visits.\n\nPrivacy is the cheapest dignity technology in the audit. Lowering the voice costs nothing. Turning the receipt toward the customer costs seconds. Stepping half a pace from the queue costs no equipment. Those moves matter because witnesses affect honesty in both directions. Other customers can discourage a shop assistant from keeping excess change [2]. The same witnesses can discourage an elderly customer from accepting correction. A good routine uses witnesses for accountability without making them an audience for incapacity. The note and envelope provide accountability after the audience disperses.\n\nCharity diversion is the clearest failure category. Seventeen firm refusals are sent to a charity tin or community fund without recorded consent. The amounts are small, and the causes are worthy. Neither fact repairs ownership. The customer refused money from the shopkeeper; she did not necessarily donate it to a third party. Some customers might happily choose charity if asked privately. The ethical difference lies in asking and recording the answer. Generosity performed with unresolved restitution teaches staff that good intentions launder custody.\n\nSilent surplus is equally instructive. Twenty-one refused amounts remain in the till with no note. At closing, they appear as a pleasant overage. An owner might praise the assistant for a balanced drawer plus extra. That praise rewards the exact confusion the audit rejects. Till accuracy requires the surplus to be named as customer money in custody. Otherwise the shop profits from a customer's embarrassment, haste, or generosity that was never clearly given. Aristotle's equality in exchange is violated quietly rather than dramatically [4].\n\nThe envelope routine performs best among firm refusals. Fourteen amounts rest in labelled envelopes with date and claim window. That number is smaller than the charity and surplus categories combined. Yet envelopes preserve three options at once. The customer may return quietly. A family member may collect with permission. The shop may later follow a stated policy after the claim window expires. Custody delays final ownership decisions until pressure has faded. Delay is sometimes the respectful form of accuracy.\n\nStaff incentives decide whether envelopes survive real shifts. If assistants are punished for every till discrepancy, they may hide refused amounts. If owners pocket overages, assistants learn that honesty is theatre. If managers praise documented custody, the notebook becomes normal. Virtue in a shop therefore needs organisational support, not only individual character [5]. A one-page counter rule, a pack of envelopes, and a refusal notebook are modest infrastructure. They convert practical wisdom from a personality trait into a repeatable practice.\n\nAmount size changes the conversation without changing ownership. A few coins may be refused as not worth reopening a bag. A banknote may represent transport, medicine, or food for two days. Larger amounts justify clearer receipt evidence and a firmer claim record. They do not justify louder insistence. Civic honesty research suggests larger sums can strengthen the felt meaning of keeping money [9]. At the counter, larger sums also raise the cost of public embarrassment. The routine scales documentation upward while keeping voice and repetition restrained.\n\nRegular relationships cut both ways. A customer known for twenty years may trust the shopkeeper and accept a recount easily. She may also refuse because the relationship feels familial and exact change seems cold. Repeat customers in excessive-change research returned money more often than one-time customers [1]. Relationship can support honesty, but it can also blur gift and restitution. The notebook protects friendship from ambiguity. It says the amount was offered, refused, and held, without accusing either party of coldness or greed.\n\nSuspicion requires a different emphasis. A customer who fears a trick may refuse because accepting extra money feels like entering a trap. More insistence confirms the fear. Receipt evidence, a calm step back, and permission to leave help more. The claim window gives time for a companion or family member to verify the story. Dignity here includes freedom from pursuit [6]. The shopkeeper proves honesty by making verification available, not by winning immediate agreement.\n\nGenerosity requires equal care. Some refusals truly are gifts, especially after recount, receipt, and a private repeat offer. Refusing a clear gift can insult the giver and deny her agency. The audit therefore allows gift coding when comprehension and recipient are explicit. A customer may give the amount to the assistant, the shop, or a named charity. Each recipient must be recorded separately. That precision honours generosity without letting it swallow unresolved cases. Autonomy includes the right to give small money away.\n\nEmployee status adds another layer. An assistant may fear that accepting a gift looks like theft. An owner may forbid staff from keeping customer money. A clear gift to the assistant still needs a note when shop policy requires one. A gift to the shop enters revenue only after refusal documentation. A gift to charity enters the charity ledger, not the till. These distinctions prevent later disputes. They also protect honest assistants from suspicion when a drawer is checked.\n\nThe remedy burden is countable. Missing recounts total 24 episodes. Missing receipt evidence totals 32. Excess insistence beyond one repeat totals 46. Missing refusal notes total 59. Missing recorded disposition totals 37. Missing claim windows total 71. The sum is 269 remedy units across 120 episodes. That figure is not a prevalence estimate. It is a training checklist total. A shop can reduce it by teaching six behaviours and supplying two objects, envelopes and a notebook.\n\nComparison with the accept-the-no routine shows why process matters. That routine respects the first refusal but leaves ownership unresolved in most firm cases. It also rewards embarrassment with silence. Comparison with insist-until-accepted shows the opposite defect. Acceptance rises in the construction, yet dignity failures and avoided return visits rise with it. One repeat and record does not maximise acceptance. It maximises defensible completion, defined as restitution accepted or refusal documented with custody and claim access. That definition is the article's central operational move.\n\nObjections deserve direct answers. A critic may call envelopes bureaucratic for coins. The reply is proportionality: coins need a notebook line, while banknotes need an envelope. A critic may say customers dislike forms. The reply is that the note is internal, brief, and never demands a signature. A critic may argue that charity diversion does more good than custody. The reply is consent: ask once, record the answer, and charity becomes honourable. A critic may claim that elderly customers need protection from their own refusals. The reply is dignity: protection means verification and time, not override.\n\nThe wider lesson reaches beyond one shop. Digital refunds, mistaken bank transfers, and platform credits also create refused restitution. People ignore refund messages, distrust links, or tell companies to keep small balances. Institutions then face the same three ledgers. Restitution, gift, and surplus must not merge merely because amounts are small. The counter scene is a miniature of institutional honesty. Its advantage is visibility. Faces, queues, coins, and notebooks reveal pressures that dashboards hide.\n\nTraining can use the audit without staging deception. Staff can role-play generous, embarrassed, suspicious, and hurried refusals. Managers can score recount, receipt, repeat limit, note, disposition, and claim window. No real elderly customer needs to be tested. That training respects the same boundary as the research design. It also builds habit before a real queue forms. Character grows through rehearsed acts, which returns the argument to Aristotle and virtue ethics [4][5].\n\nA final practical test is whether the routine survives a change of staff. If only one trusted assistant knows where refused money rests, custody depends on memory and goodwill. A labelled envelope and a dated notebook survive holidays, illness, and shift changes. They also let an owner audit honesty without accusing anyone. Institutional memory is a moral technology in small shops. It keeps promises made at the counter after the people who made them have gone home.\n\nThe same test applies to the claim window. Thirty days is long enough for a weekly shopper to return several times. It is short enough that envelopes do not become a forgotten drawer archive. After expiry, a written policy can direct unclaimed amounts to a named community purpose, provided the original refusal and waiting period are documented. That later transfer differs from immediate charity diversion. Time, record, and a genuine opportunity to collect separate stewardship from appropriation.\n\nThe strongest result is conceptual rather than numerical. Refusal does not end the ethics of excess change. Refusal changes the duty from handing money back to preserving a claim without pressure. That shift explains why a firm no can be a successful episode. It also explains why charity diversion and silent surplus fail despite pleasant appearances. Honesty is completed by custody and record when acceptance is refused. Dignity is completed by stopping insistence while keeping the door open."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine when insistence after refused excess change protects honesty and when insistence overrides dignity. The method audited 120 invented refusal episodes against recount, receipt, one-repeat, note, disposition, and claim-window conditions. The results show 68 acceptances, 52 firm refusals, and only 31 episodes satisfying every condition. Charity diversion without consent and silent till surplus remain the clearest failures. Those findings support a restrained counter rule rather than louder persuasion.\n\nThe conclusion is therefore practical. Recount the excess aloud and show the total. Own the error as the shop's mistake, never as the customer's confusion. Repeat the offer once, quietly, and then respect a clear refusal. Record the amount, date, and disposition in a brief note. Hold unresolved money in custody with a stated claim window. Convert restitution into a gift or charity donation only after explicit, informed consent.\n\nThis contribution extends everyday ethics beyond the moment of offering money back. The new framework separates restitution, gift, and surplus, so refusal can be honoured without making the shop richer. It also gives small shops an audit that fits a notebook, an envelope, and one minute at the till. Shops can begin with three objects and one sentence. The objects are a receipt, a notebook, and a labelled envelope. The sentence is an offer repeated once without blame. Managers can review the notebook weekly and count missing conditions rather than hunting for villains. That review turns honesty into maintenance. It also reassures elderly customers that correction will be calm, private, and reversible for a stated period.\n\nFuture field work could test whether documented custody increases later collection and return visits. Until then, the defensible rule is clear: insist once with evidence, then protect the claim and the customer's dignity together [3][6][7]."
+    }
+  ],
+  "slug": "excess-change-refused-elderly-customer-insistence-dignity-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six refusal conditions in the composite excess-change ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Episodes present",
+          "Episodes missing"
+        ],
+        [
+          "Recount aloud",
+          "96",
+          "24"
+        ],
+        [
+          "Receipt evidence",
+          "88",
+          "32"
+        ],
+        [
+          "One-repeat limit respected",
+          "74",
+          "46"
+        ],
+        [
+          "Written refusal note",
+          "61",
+          "59"
+        ],
+        [
+          "Recorded disposition",
+          "83",
+          "37"
+        ],
+        [
+          "Stated claim window",
+          "49",
+          "71"
+        ],
+        [
+          "All six conditions",
+          "31",
+          "89"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real customer, shopkeeper, shop, or charity is described."
+    },
+    {
+      "caption": "Outcomes and disposition of refused excess change.",
+      "rows": [
+        [
+          "Outcome",
+          "Episodes",
+          "Share"
+        ],
+        [
+          "Accepted after recount",
+          "68",
+          "0.5667"
+        ],
+        [
+          "Firm refusal",
+          "52",
+          "0.4333"
+        ],
+        [
+          "Charity diversion without consent",
+          "17",
+          "0.1417"
+        ],
+        [
+          "Silent till surplus",
+          "21",
+          "0.1750"
+        ],
+        [
+          "Labelled envelope custody",
+          "14",
+          "0.1167"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real customer, shopkeeper, shop, or charity is described."
+    }
+  ],
+  "title": "Keep It, She Said: Refused Excess Change, Gentle Insistence, and the Dignity Audit"
+}
