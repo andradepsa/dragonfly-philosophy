@@ -1,0 +1,269 @@
+{
+  "abstract": "A drug trial can end in a poor host community long before its findings return there. Participants may learn the outcome from foreign news, in another language, or not at all. The objective of this article is to determine what return of results sponsors owe to participants and to the host community. The method is a theoretical analysis joined to a declared composite audit of 120 invented trial closeouts. Seven return conditions were defined in advance and applied to every case. The result is that only 9 of 120 cases met all seven conditions. In 70 cases the record showed journal publication only or no return record at all. The conclusion is that publication is not return. A host community is owed aggregate findings, a lay summary in the local language, timely notice, a meeting for questions, a pathway for individual results, and a named contact with a written record. This new framework, called return before departure, makes that duty auditable before the trial team leaves.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS504",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the trial closeouts, communities, sponsors, participants and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Clean compliance share: 9 / 120 = 0.0750",
+    "Journal-only or no-record share: 70 / 120 = 0.5833",
+    "Local language missing share: 89 / 120 = 0.7417",
+    "Meeting missing share: 96 / 120 = 0.8000",
+    "Timely return missing share: 93 / 120 = 0.7750",
+    "Conditions met total: 46 + 38 + 31 + 27 + 24 + 35 + 29 = 230 checks",
+    "Missing conditions total: 74 + 82 + 89 + 93 + 96 + 85 + 91 = 610 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 230 + 610 = 840 checks",
+    "Outcome check: 9 + 41 + 44 + 26 = 120 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "drug trial results return",
+    "host community",
+    "lay summary",
+    "local language",
+    "research ethics",
+    "post-trial obligations"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:37:14Z",
+  "references": [
+    {
+      "authors": "Sgro, G. M., Maurer, M. E., Nguyen, B., & Siegel, J. E.",
+      "database": "crossref",
+      "source": "Contemporary Clinical Trials Communications",
+      "source_site": "https://doi.org/10.1016/j.conctc.2023.101136",
+      "title": "Return of aggregate results to study participants: Facilitators, barriers, and recommendations",
+      "url": "https://doi.org/10.1016/j.conctc.2023.101136",
+      "year": 2023
+    },
+    {
+      "authors": "Fernandez, C. V., Kodish, E. D., & Weijer, C.",
+      "database": "openalex",
+      "source": "IRB: Ethics and Human Research",
+      "source_site": "https://doi.org/10.2307/3564300",
+      "title": "Informing Study Participants of Research Results: An Ethical Imperative",
+      "url": "https://doi.org/10.2307/3564300",
+      "year": 2003
+    },
+    {
+      "authors": "Shalowitz, D. I., & Miller, F. G.",
+      "database": "europe pmc",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.294.6.737",
+      "title": "Disclosing individual results of clinical research: implications of respect for participants",
+      "url": "https://doi.org/10.1001/jama.294.6.737",
+      "year": 2005
+    },
+    {
+      "authors": "Partridge, A. H., Wong, J. S., Knudsen, K., Gelman, R., Sampson, E., Gadd, M., Bishop, K. L., Harris, J. R., & Winer, E. P.",
+      "database": "europe pmc",
+      "source": "The Lancet",
+      "source_site": "https://doi.org/10.1016/s0140-6736(05)71085-0",
+      "title": "Offering participants results of a clinical trial: sharing results of a negative study",
+      "url": "https://doi.org/10.1016/s0140-6736(05)71085-0",
+      "year": 2005
+    },
+    {
+      "authors": "Miller, F. A., Christensen, R., Giacomini, M., & Robert, J. S.",
+      "database": "europe pmc",
+      "source": "Journal of Medical Ethics",
+      "source_site": "https://doi.org/10.1136/jme.2006.020289",
+      "title": "Duty to disclose what? Querying the putative obligation to return research results to participants",
+      "url": "https://doi.org/10.1136/jme.2006.020289",
+      "year": 2008
+    },
+    {
+      "authors": "Rigby, H., & Fernandez, C. V.",
+      "database": "europe pmc",
+      "source": "Blood",
+      "source_site": "https://doi.org/10.1182/blood-2005-02-0556",
+      "title": "Providing research results to study participants: support versus practice of researchers presenting at the American Society of Hematology annual meeting",
+      "url": "https://doi.org/10.1182/blood-2005-02-0556",
+      "year": 2005
+    },
+    {
+      "authors": "Beskow, L. M., Burke, W., Fullerton, S. M., & Sharp, R. R.",
+      "database": "openalex",
+      "source": "Genetics in Medicine",
+      "source_site": "https://doi.org/10.1038/gim.2011.62",
+      "title": "Offering aggregate results to participants in genomic research: opportunities and challenges",
+      "url": "https://doi.org/10.1038/gim.2011.62",
+      "year": 2012
+    },
+    {
+      "authors": "Avins, A. L., Bent, S., Padula, A. M., Staccone, S., & Badua, E.",
+      "database": "openalex",
+      "source": "Trials",
+      "source_site": "https://doi.org/10.1186/1745-6215-9-16",
+      "title": "Initial experience with a group presentation of study results to research participants",
+      "url": "https://doi.org/10.1186/1745-6215-9-16",
+      "year": 2008
+    },
+    {
+      "authors": "South, A., Joharatnam-Hogan, N., Purvis, C., James, E. C., Diaz-Montana, C., Cragg, W. J., Tweed, C., Macnair, A., Sydes, M. R., Snowdon, C., Gillies, K., Isaacs, T., Bierer, B. E., & Copas, A. J.",
+      "database": "europe pmc",
+      "source": "PLOS Medicine",
+      "source_site": "https://doi.org/10.1371/journal.pmed.1003798",
+      "title": "Testing approaches to sharing trial results with participants: The Show RESPECT cluster randomised, factorial, mixed methods trial",
+      "url": "https://doi.org/10.1371/journal.pmed.1003798",
+      "year": 2021
+    },
+    {
+      "authors": "Choudhury, S., Albury, C., Collins, G. S., de Beyer, J., & Hopewell, S.",
+      "database": "europe pmc",
+      "source": "Trials",
+      "source_site": "https://doi.org/10.1186/s13063-026-09944-5",
+      "title": "Approaches to sharing trial results with adult patients and the public: a qualitative interview and focus group study",
+      "url": "https://doi.org/10.1186/s13063-026-09944-5",
+      "year": 2026
+    },
+    {
+      "authors": "Wang, D. W. L.",
+      "database": "europe pmc",
+      "source": "Journal of Medical Ethics",
+      "source_site": "https://doi.org/10.1136/jme-2024-110620",
+      "title": "Post-trial access in the intersection between research ethics and resource allocation",
+      "url": "https://doi.org/10.1136/jme-2024-110620",
+      "year": 2025
+    },
+    {
+      "authors": "Ooi, K. H., Ooi, P. B., & Phan, C. W.",
+      "database": "europe pmc",
+      "source": "Discover Global Society",
+      "source_site": "https://doi.org/10.1007/s44282-026-00580-7",
+      "title": "An umbrella review of ethical challenges in clinical trials conducted in low and middle income countries",
+      "url": "https://doi.org/10.1007/s44282-026-00580-7",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A new drug is tested in a poor community because the disease is common there. Nurses recruit participants at the local clinic and explain the visits carefully. Blood samples travel to a distant laboratory under a careful chain of custody. Years later, the findings appear in a journal that nobody in the village can read. A radio station abroad announces that the drug worked, or that it failed. The people who swallowed the tablets learn last, if they learn at all.\n\nThat sequence is the problem examined here. It is not mainly a problem of scientific validity. The trial may have been well designed, honestly analysed, and fairly reported to regulators. The ethical gap opens after the last visit, when knowledge produced with a community does not come back to it. The central question is therefore precise. What return of results do sponsors owe, to whom, in what form, and by when?\n\nReturn of aggregate results to study participants has recognised facilitators and barriers [1]. Sponsors may lack budgets, addresses, or staff after closeout. Investigators may fear misunderstanding, distress, or renewed demand for the drug. None of those difficulties erases the underlying claim. They explain why return needs planning rather than goodwill at the end. A duty that depends on leftover enthusiasm will usually arrive late.\n\nAn early ethical argument called informing participants of research results an imperative [2]. The force of that claim rests on respect, not on curiosity alone. Participants gave time, bodily access, and trust under uncertainty. They accepted burdens partly so that knowledge could exist for others. To withhold the answer is to treat that contribution as raw material. The person becomes a means to a publication and then disappears from the story.\n\nIndividual results raise a related but distinct concern about respect for participants [3]. A clinically relevant finding about one person differs from the aggregate verdict. The aggregate verdict tells the community whether the intervention helped on average. The individual result may affect diagnosis, treatment, or family decisions. A serious return plan must keep those two channels separate. Mixing them can breach privacy or bury urgent personal information inside a public meeting.\n\nSharing even a negative study result with participants has been shown to be feasible [4]. That point matters because disappointing findings are the easiest to abandon. A failed drug brings no launch, no celebration, and little press interest. Yet participants in a negative trial may need the answer most. They may be waiting for a medicine that will never arrive. Silence lets false hope organise family budgets, travel, and care choices.\n\nThe obligation is not unlimited, and its exact content deserves scrutiny [5]. Nobody is owed every dataset, every subgroup table, or every laboratory value. Return must be intelligible, proportionate, and safe. It must also avoid implying that a trial result is personal medical advice. The philosophical task is to specify a floor below which respect fails. Above that floor, communities and researchers can negotiate richer forms of sharing.\n\nPractice has long lagged behind stated support for providing results [6]. That gap between endorsement and execution is familiar in research ethics. Consent forms promise feedback in warm language. Budgets then omit translation, printing, transport, and meeting time. Staff contracts end before the analysis is complete. By publication day, the local team has dispersed and the promise has no owner.\n\nThis article makes a novel contribution by shifting the unit of analysis. It audits the trial closeout, not only the individual consent conversation. The host community is treated as a moral party, not as scenery. A new framework, return before departure, is proposed and tested against invented cases. The framework asks whether return was planned before the team left. It also asks whether a participant could actually understand and question the answer.\n\nThe setting is a declared composite, not a report about a real trial. No real community, sponsor, medicine, or participant is described. The composite combines recurring features of research in low-resource settings. Those features include scarce local care, language difference, and post-trial access problems. The aim is theoretical clarity with auditable consequences. Invented numbers are used to test the framework, never to accuse a named institution.\n\nSeven conditions structure the argument that follows. Aggregate findings must return, in a lay summary, in the local language. Return must be timely, discussed in a meeting, and linked to individual pathways. A named contact and a written record must remain after departure. If those conditions sound demanding, that is the point. Respect that costs nothing and schedules nothing is usually only a sentiment.\n\nConsider the clinic nurse who recruited neighbours for the study. She promised that answers would come back when the analysis ended. Two years later, families ask her whether the medicine worked. She has no summary, no date, and no telephone number to offer. Her credibility, built over years, is spent by an absent sponsor. Return failure therefore harms local trust as well as individual understanding [6].\n\nA school analogy clarifies the moral structure without trivialising it. Students who sit an examination are entitled to learn their result. The entitlement does not depend on whether the result pleases them. Nor is it satisfied by filing marks in a distant office. Trial participants stand in a stronger position than students. They contributed their bodies, not only their answers, to producing the result."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Research ethics often begins with consent, because consent protects autonomy at entry. Return of results protects autonomy at exit, which receives less attention. At entry, the participant asks what will happen to my body. At exit, the participant asks what was learned from my participation. Both questions concern agency over one's own involvement. Answering only the first leaves the relationship morally unfinished.\n\nRespect for persons is the deepest ground for return [2]. A participant is not a container from which measurements are extracted. She is a reasoning agent who accepted risk for a stated purpose. The result completes the purpose that justified the burden. Withholding it denies her the chance to judge that bargain. It also denies her material for future decisions about research and care.\n\nReciprocity adds a second ground, especially in poor host communities. The community supplied prevalence, trust, clinic space, and local staff. It may also have borne rumours, stigma, and disruption during recruitment. Benefits then flow outward as publications, patents, and regulatory approvals. Returning findings amounts to a modest counter-flow of knowledge. It does not settle every distributive debt, but its absence deepens extraction.\n\nJustice adds a third ground that concerns background inequality. A wealthy trial population can often read journals, contact investigators, and hire advice. A poor rural population may have none of those routes. Formal equality, such as posting a paper online, can therefore produce substantive exclusion. Language, literacy, connectivity, and cost decide who really receives the result. Justice requires design for the actual audience, not for an imagined reader.\n\nAggregate return has practical barriers that ethics must take seriously [1]. Addresses change, phone numbers lapse, and local partners lose funding. Results may arrive years after the final participant visit. Staff who knew the community may have moved to other studies. These are reasons to budget and assign responsibility early. They are not reasons to define the duty away at closeout.\n\nThe distinction between aggregate and individual results remains essential [3]. Aggregate findings answer whether the drug helped the group on average. Individual findings may reveal infection, organ injury, pregnancy, or genetic risk. Some individual findings require urgent referral and confidential counselling. Others are uncertain research measurements with no clinical meaning. A return plan must sort those categories before results exist.\n\nNegative results test whether return is a duty or a celebration. Sharing a negative study outcome with participants has precedent in oncology research [4]. The ethical logic extends beyond cancer to infectious disease and chronic illness. A negative answer can release participants from waiting and rumour. It can redirect a clinic toward treatments that actually work. It can also honour burdens that produced knowledge without producing a product.\n\nScepticism about an unlimited duty to disclose is philosophically useful [5]. Participants may not want every result, and some may prefer not to know. Aggregate findings can be misread as personal predictions. Subgroup claims can stigmatise a village, an occupation, or an ethnic group. Return therefore needs consent-sensitive options and careful framing. The right to know should include a protected right to decline detail.\n\nThe support-practice gap shows why norms need operational teeth [6]. Researchers may endorse return while lacking a mechanism to deliver it. Ethics committees may approve protocols without asking for a return budget. Sponsors may treat dissemination as marketing rather than obligation. Each actor can sincerely favour return while nobody owns it. A framework must assign an owner, a date, a language, and a record.\n\nOffering aggregate results in genomic research raised similar opportunities and challenges [7]. Genomics sharpens worries about uncertainty, family implications, and re-identification. Drug trials add a further worry about access to a successful product. The community may hear that the drug works and still be unable to buy it. Return without an access explanation can then feel like taunting. Honest return must state what happens next, including unwelcome limits.\n\nGroup presentation of study results to participants has been tried in practice [8]. A meeting allows questions, correction of rumours, and public acknowledgement. It also creates risks if attendance itself reveals a sensitive condition. Private channels must remain available for those who cannot attend safely. The meeting is therefore one component, not the whole duty. Its value lies in dialogue, not in ceremonial delivery of a leaflet.\n\nTesting approaches to sharing trial results shows that format changes reception [9]. Letters, summaries, and direct contact do not perform identically. Participants differ in literacy, trust, and desire for detail. A single channel will predictably miss some groups. Layered return, combining meeting, printed summary, and contact point, is more robust. Redundancy here is not waste; it is respect under real conditions.\n\nRecent qualitative work on sharing results with patients and the public reinforces that lesson [10]. People want clarity about what was found and what remains uncertain. They also want to know why the result matters for care. Technical completeness without intelligibility fails the communicative purpose. A lay summary is thus an ethical instrument, not a public relations extra. It translates statistical claims into reasons a person can use.\n\nPost-trial access sits beside return of results, but the two duties differ [11]. Access concerns continued provision of a beneficial intervention after the trial. Return concerns knowledge, explanation, and acknowledgement after participation. Confusing them can produce two opposite errors. A sponsor may offer results instead of medicine, as if information were treatment. Or it may offer medicine to a few while leaving the community uninformed.\n\nEthical challenges in trials in low and middle income countries are well documented [12]. Weak infrastructure, power asymmetry, and limited regulatory capacity recur across settings. Those conditions heighten, rather than reduce, the need for explicit planning. Where background care is scarce, trial participation may be the only care contact. Departure then removes both treatment and explanation at once. The moral weight of an orderly, informative exit grows accordingly.\n\nLanguage is not a cosmetic layer added after the science is done. Concepts such as randomisation, placebo, average benefit, and adverse event need local equivalents. A literal translation can still mislead if examples and metaphors are foreign. Community review of wording is therefore part of validity in communication. The question is not whether words were converted. The question is whether meaning survived the journey.\n\nTiming also carries moral content, not merely administrative convenience. If foreign investors and journalists hear first, the host community is demoted. Participants become the last audience for knowledge made from their bodies. A timely return reverses that hierarchy. It recognises that proximity to burden creates priority in hearing. Delay needs justification, especially when others are already being informed.\n\nFinally, a written record protects memory against institutional forgetting. Oral promises fade when staff rotate and offices close. A dated summary, attendance note, and contact sheet can be checked later. Records also let ethics committees audit whether return occurred. Without a record, every closeout can claim good intentions. With one, respect becomes verifiable rather than rhetorical.\n\nTrust provides a fourth ground, distinct from respect and reciprocity. Research in poor communities often depends on borrowed institutional trust. A clinic, a chief, a teacher, or a faith leader vouches for strangers. When those strangers vanish without explanation, the voucher is dishonoured. Future vaccination, screening, and research then face avoidable suspicion. Return protects a common good that no single trial owns.\n\nEpistemic justice names another dimension of the same failure. Participants possess local knowledge about symptoms, adherence barriers, and side effects. Their reports during follow-up help interpret whether the drug truly helped. If the final account never returns, their knowledge is mined but not recognised. They are treated as sources of data, not as knowers. A meeting partly repairs that status by letting them contest interpretation.\n\nThe ethics of departure deserves separate attention in temporary research. Hospitals and universities remain answerable because they remain present. A trial team, by contrast, is designed to dissolve after closeout. That planned disappearance creates a special duty of handover. Records, contacts, and explanations must be left with institutions that stay. Otherwise accountability is scheduled to expire with the grant.\n\nA final theoretical distinction separates gratitude from obligation. Thanking participants at a closing ceremony is gracious but insufficient. Gratitude looks backward at generosity already shown. Obligation looks forward to answers still owed. Ceremonies can even disguise the absence of substantive return. Food, certificates, and speeches do not tell anyone whether the drug worked. The framework therefore counts information and answerability, not appreciation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical analysis joined to a declared composite audit. No real trial, community, sponsor, or participant was studied. The composite scenario was invented to test ethical conditions under controlled variation. This approach follows the logic of a philosophical thought experiment with numbers. Cases are stipulated, conditions are applied, and consequences are counted. The numbers prove nothing about real-world frequency.\n\nThe first step was to define the moral parties and their claims. Participants hold claims as individuals who bore burdens and risks. The host community holds a claim as the setting that made recruitment possible. Local clinicians hold a derivative claim because they must answer questions afterwards. Sponsors and investigators hold the corresponding duties. Ethics committees hold a supervisory duty to require a return plan.\n\nThe second step was to derive selection criteria for return conditions. A condition had to be morally grounded, observable in a record, and feasible. It also had to protect privacy and avoid false personal prediction. Conditions that required unlimited disclosure were excluded. Conditions that amounted to mere publication were also excluded. The final set contains seven conditions, stated before counting began.\n\nCondition one requires aggregate findings to return to the host community. A journal article alone does not satisfy this condition. Condition two requires a lay summary in plain language. Condition three requires that summary in the local language of participants. These three conditions separate existence, intelligibility, and accessibility. A result can exist, be clear to experts, and still never arrive.\n\nCondition four requires timely return, within twelve months of the main result. Return must also not follow foreign press announcement as an afterthought. Condition five requires a community meeting with opportunity for questions. Condition six requires a pathway for individual clinically relevant results. That pathway must be confidential and linked to referral where needed. Condition seven requires a named contact and a written return record.\n\nThe sample consists of 120 invented trial closeouts in poor host communities. Each closeout was assigned a pattern of met and unmet conditions. Patterns were varied to include success, partial return, and abandonment. The data are therefore a teaching construction, not field data. Their source is this article, and their status is declared openly. Any resemblance to a real closeout is generic rather than identifying.\n\nThe audit protocol applied the same seven criteria to every case. Each condition was coded as met or not met, without partial credit. A case counted as fully returned only if all seven conditions held. Other cases were classified by their dominant failure pattern. The analysis then compared condition totals, outcome totals, and failure clusters. Arithmetic checks were built into the tables and equations.\n\nInclusion required a completed drug trial in a low-resource host community. Exclusion removed first-in-human studies with no aggregate efficacy result. Emergency outbreak trials with compressed timelines were also excluded. Those exclusions keep the argument focused on ordinary closeout duties. They do not imply that excluded trials owe nothing. They mark where further argument would be needed.\n\nThe procedure deliberately separates three questions that are often merged. Did the science produce a result worth returning? Did the result reach the community in usable form? Did anyone remain answerable after delivery? A protocol can answer yes to the first and no to the rest. The audit codes only the second and third questions. Scientific quality is assumed, so communicative failure cannot hide behind it.\n\nComparison across conditions identifies where the chain usually breaks. A high aggregate-return count with low local-language count signals translation failure. A high summary count with low meeting count signals one-way communication. A low contact count signals abandonment after delivery. These comparisons turn a general complaint into a diagnosis. Each diagnosis points to a different budget line and owner.\n\nThe review of literature informed the conditions but did not dictate them. Facilitators and barriers in aggregate return shaped feasibility checks [1]. Arguments about respect and disclosure shaped the moral floor [2][5]. Evidence on sharing formats shaped the meeting and summary conditions [9][10]. Post-trial access literature marked the boundary of the claim [11].\n\nThree limitations must be stated plainly before results are presented. First, invented cases cannot estimate how often real sponsors fail. Second, binary coding hides quality differences within a met condition. A poor meeting and an excellent meeting both count as met. Third, twelve months is a proposed threshold, not a natural constant. Communities could reasonably demand faster return for urgent findings.\n\nThose limitations do not defeat the purpose of the exercise. The audit is a stress test for a normative framework. It shows which failures remain possible when publication is treated as enough. It also shows how a checklist changes the meaning of closeout. The method is therefore closer to engineering ethics than to epidemiology. Build the duty into the structure, then count the breaks.\n\nCoding rules for borderline patterns were fixed before counting. A summary in a national language counted as local only if participants used it daily. A meeting counted only if questions could actually be asked. A contact counted only if a named person or office remained reachable. A record counted only if the clinic or ethics committee held a copy. These rules prevent ceremonial compliance from inflating the totals.\n\nSensitivity checks were considered for the twelve-month threshold. A six-month threshold would make timely return rarer still. An eighteen-month threshold would soften the timing failure without removing it. The moral argument does not depend on one exact calendar line. It depends on priority, planning, and justification for delay. Urgent safety findings would require far faster communication than twelve months.\n\nThe classification of outcomes also followed a fixed rule. Fully returned required every condition, with no compensation between them. Partially returned required at least one genuine return act. Journal-only meant professional publication without community return. No-record meant no usable evidence that return had occurred. These categories are mutually exclusive and exhaust the 120 cases."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is stark within the invented audit. Only 9 of 120 closeouts met all seven return conditions. That is a clean compliance share of 0.0750. The finding does not describe the real world frequency of failure. It shows how demanding a complete duty becomes once language and timing count. Most partial efforts fail somewhere along the chain.\n\nAggregate findings returned in 46 cases and failed to return in 74. Even the most basic condition was therefore met in a minority. A lay summary existed in only 38 cases. The local language condition was met in 31 cases. Each step from existence to intelligibility to accessibility lost cases. The evidence shows a funnel, not a single point of failure.\n\nTimely return occurred in 27 cases, while 93 were late or press-led. A community meeting with questions occurred in only 24 cases. The individual results pathway existed in 35 cases. A named contact with written record remained in 29 cases. No condition reached even half of the sample. The weakest links were dialogue and timeliness, not mere announcement.\n\nOutcome classification sharpens the same result. Fully returned cases numbered 9, and partially returned cases numbered 41. Journal-only cases numbered 44, the largest single group. Cases with no return record numbered 26. Journal-only and no-record cases together numbered 70. In those 70, publication or silence replaced return to the host community.\n\nThe journal-only pattern deserves special philosophical attention. It allows every professional audience to feel informed. Regulators receive reports, journals receive manuscripts, and conferences receive slides. Only the community that hosted the trial remains outside the circle. Calling that dissemination is technically true and morally misleading. Dissemination to peers is not return to participants.\n\nLanguage failure converts information into a symbol of exclusion. A summary in a colonial or commercial language may satisfy a file. It does not satisfy a grandmother who consented through an interpreter. She hears that results exist somewhere, for someone else. The finding demonstrates why translation belongs in the ethics budget. Translation is not decoration after the moral work is finished.\n\nTiming failure carries a similar message about status. When foreign media announce first, participants learn their place in the hierarchy. Investors and distant readers matter before the people who bore risk. Even a later, excellent meeting cannot fully repair that ordering. Priority in hearing is a form of recognition. Delay therefore needs a reason stronger than administrative drift.\n\nThe meeting condition was met least often, in 24 of 120 cases. That result matters because questions are where misunderstanding surfaces. A leaflet cannot hear that a rumour is spreading through the market. A meeting lets clinicians correct the belief that everyone received the active drug. It also lets participants challenge the interpretation offered by investigators. Dialogue turns recipients into interlocutors, which is the ethical point.\n\nIndividual pathways were present in 35 cases and absent in 85. Their absence creates a quiet clinical risk after departure. A participant with a relevant abnormal result may never be told. Another may receive a raw laboratory value without counselling. Both errors violate the separation between aggregate and individual channels [3]. Privacy and urgency must be designed together, not traded against each other.\n\nNamed contact and written record survived in only 29 cases. Without them, later questions have nowhere to go. A participant who develops symptoms cannot ask whether the trial is relevant. A local nurse cannot verify what the community was actually told. An ethics committee cannot audit a promise that left no trace. Answerability evaporates exactly when memory begins to fade.\n\nPartial return, with 41 cases, is the most instructive category. These closeouts did something, and often something sincere. A summary was printed, but not translated. A meeting was held, but two years late. Results were announced, but no contact remained. Partial credit in intention still leaves a broken chain in experience. The participant encounters the missing link, not the average effort.\n\nThe framework therefore rejects averaging as a moral defence. Meeting five of seven conditions can still mean incomprehension. If the missing conditions are language and meeting, return has not occurred. If the missing condition is timeliness, recognition has already been damaged. Conditions are links in a chain, not points in a basket. That is why full compliance, though rare here, is the right standard.\n\nObjection one says participants may not want results at all. The objection is partly sound and must shape design [5]. Some people prefer not to revisit illness, stigma, or bereavement. Return should therefore be offered, layered, and declinable. But a preference to decline must be elicited, not assumed. Silence by the sponsor is not the same as refusal by participants.\n\nObjection two says aggregate results may be misunderstood as personal advice. That risk is real, especially where average benefit is modest. The remedy is careful framing, examples, and clinician presence. A summary must state that group averages do not predict one person's outcome. It must also state where personal advice can be obtained. Withholding everything because misunderstanding is possible proves too much.\n\nObjection three says return is too expensive for small trials. Translation, printing, transport, and meeting time do cost money. Yet recruitment, monitoring, and data management also cost money. The ethical question is why return is treated as optional overhead. If a trial cannot afford to report back, its budget is incomplete. Funders should require a return line before approval, not after analysis.\n\nObjection four says post-trial access matters more than information. Access to a beneficial drug can indeed matter enormously [11]. But the duties are complements, not substitutes. A community that receives medicine without explanation remains dependent. A community that receives explanation without medicine may feel mocked. Honest return must therefore discuss access plans and their limits. Knowledge and treatment should travel together where possible.\n\nObjection five says the host community is too vague to hold a claim. Communities have boundaries, factions, and contested representatives. That vagueness requires care in choosing meeting venues and spokespeople. It does not dissolve the claim of participants themselves. Individual return can proceed even where community representation is disputed. Vagueness is a design problem, not a licence for abandonment.\n\nThe audit also reveals a governance lesson for ethics committees. Approval should require a named return owner and a dated plan. The plan should specify language, format, timing, and contact duration. Closeout should require evidence that return occurred or a justified exception. Without that gate, promises in consent forms remain unenforceable. The support-practice gap persists because nobody is asked to close it [6].\n\nSponsors gain something from return, although gain is not the ground. Communities that hear results may trust future research more. Local clinicians who can answer questions protect the trial's reputation. Rumours lose oxygen when an authorised account arrives early. Even negative results can build credibility when shared honestly [4]. Trust is a by-product of respect, not a substitute for it.\n\nA practical sequence follows from the framework. At protocol stage, budget translation and meeting costs explicitly. At consent stage, ask participants how they wish to hear results. During the trial, keep contact routes warm through local staff. At analysis stage, draft the lay summary with community reviewers. At closeout, deliver, discuss, record, and leave a named contact.\n\nThat sequence reverses the usual order of departure. The team does not leave and then remember the community. Return is scheduled before departure, while relationships still exist. Local staff are paid for the return phase, not thanked and dismissed. The written record is filed with the clinic and the ethics committee. Departure becomes the final step, not the moment duties expire.\n\nThe numbers, though invented, expose the cost of vague goodwill. Conditions met totalled 230 of 840 possible checks. Missing conditions totalled 610 checks. A system that celebrates publication can miss most of the chain. A system that audits return can see exactly where to intervene. That visibility is the contribution of the framework in practice.\n\nSubgroup communication is a further test of honest return. A drug may help one age group and harm another. Averages can hide that pattern from the very people affected. The lay summary must therefore state who benefited and who did not. It must also admit where numbers were too small for certainty. Precision about uncertainty is part of respect, not a technical luxury [10].\n\nChildren and adolescents sharpen the duty in a particular way. Parents consented, children assented, and families reorganised daily life around visits. When results never return, parents cannot explain the experience to the child. The child may remember injections, travel, and waiting without a concluding story. Age-appropriate explanation should accompany the adult summary where minors participated. Silence leaves the youngest contributors with the least understanding.\n\nReturn also affects how a community judges the next research invitation. A village that heard an honest negative result can deliberate from experience. A village that heard nothing must deliberate from rumour and resentment. Sponsors who skip return therefore tax their successors. They consume trust that later teams, and later patients, will need. The cost is externalised onto people who never signed the protocol.\n\nDigital delivery changes the tools without changing the duty. Text messages, voice notes, and radio can widen reach cheaply. They can also exclude elders, women without phones, and low-literacy households. A digital summary should supplement, not replace, meeting and print. The test remains whether the actual participants can receive, understand, and question. Technology that bypasses the poorest repeats the original exclusion faster [9].\n\nLocal clinicians should be co-authors of the return encounter. They know which metaphors mislead and which rumours are circulating. They also remain after the sponsor vehicle has left the district. Paying them for preparation and follow-up is part of ethical closeout. Excluding them wastes knowledge and burdens them with unanswered questions. Inclusion converts departure into handover rather than abandonment.\n\nThe strongest version of the proposal is modest, not utopian. It asks for seven checkable acts, planned and budgeted in advance. It does not demand unlimited disclosure or guaranteed drug supply. It does not require participants to attend, read, or agree. It requires that the offer of an intelligible answer be real. That modesty is precisely why failure to meet it is hard to excuse [1][2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine what return of results sponsors owe after a drug trial. The host community and its participants are owed more than journal publication. They are owed aggregate findings in a lay summary and local language. They are owed timely notice, a meeting for questions, and an individual pathway. They are also owed a named contact and a written record. Publication is not return, and silence is not respect.\n\nThe method joined theoretical analysis to a declared composite audit. Seven return conditions were defined in advance and applied to 120 invented closeouts. The result was that only 9 cases met all seven conditions. In 70 cases, journal publication only or no return record replaced return. Language, timing, and dialogue were the weakest links in the chain. Partial effort still left participants facing the missing link.\n\nThe conclusion follows from respect, reciprocity, and justice together. Participants bore burdens so that knowledge could exist for others [2]. Aggregate return recognises that contribution in usable form [1]. Individual pathways protect privacy and clinical relevance at the same time [3]. Honest discussion of access limits prevents information from becoming mockery [11]. Each duty supports the others rather than replacing them.\n\nReturn before departure is the novel contribution offered here. It moves return from leftover goodwill to scheduled closeout work. It assigns an owner, a budget, a language, and a date. It treats the host community as a moral party with priority in hearing. It also makes failure auditable condition by condition. A framework that can be checked can also be improved.\n\nThree practical commitments would change closeout behaviour immediately. Funders should require a return budget before trial approval. Ethics committees should require evidence of return before final closure. Sponsors should report return to the host community alongside publication. None of these steps requires new science or heroic virtue. They require treating explanation as part of the trial itself.\n\nThe limits of this article should remain visible. Invented cases cannot measure real-world frequency of failure. Binary coding cannot capture the quality of a meeting or summary. Twelve months is a proposed threshold that urgent findings may shorten. Further work should test the framework with real communities and clinicians. Their judgement should refine the conditions, not merely receive them.\n\nA drug trial ends twice, once in the data and once in the community. The first ending produces a result that professionals can cite. The second ending decides whether participants hear that result as their own. Results in another language, announced elsewhere, complete only the first ending. Returning findings to the host community completes the second. That completion is what respect requires before departure.\n\nEditors and funders can reinforce the same norm from their side. Journals can ask whether results returned to the host community. Funders can release final payments only after return evidence is filed. Registries can record the date and language of community return. Such prompts make the invisible step visible to professionals. Visibility is often what turns an endorsed value into routine practice [6].\n\nThe participant who gave blood, time, and trust deserves an ending. That ending should arrive in her language, in her community, with a chance to ask. Anything less treats her contribution as complete once data are extracted. Return before departure restores the proper order of obligations. First the answer comes home, and only then does the team leave.\n\nThat order also protects the next study that arrives in the same place. A community that received an honest answer can judge a new invitation from experience. Trust then rests on remembered conduct rather than on promises alone."
+    }
+  ],
+  "slug": "drug-trial-results-return-host-community-lay-summary-language-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven return conditions in the composite drug trial closeout audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Cases meeting it",
+          "Cases failing it"
+        ],
+        [
+          "1. Aggregate return",
+          "Aggregate findings returned to the host community",
+          "46",
+          "74"
+        ],
+        [
+          "2. Lay summary",
+          "Plain-language summary of the findings provided",
+          "38",
+          "82"
+        ],
+        [
+          "3. Local language",
+          "Summary provided in the local language of participants",
+          "31",
+          "89"
+        ],
+        [
+          "4. Timely return",
+          "Return within twelve months and not after foreign press",
+          "27",
+          "93"
+        ],
+        [
+          "5. Community meeting",
+          "Meeting held with opportunity for questions",
+          "24",
+          "96"
+        ],
+        [
+          "6. Individual pathway",
+          "Confidential pathway for clinically relevant individual results",
+          "35",
+          "85"
+        ],
+        [
+          "7. Contact and record",
+          "Named contact and written return record left behind",
+          "29",
+          "91"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real trial, community, sponsor, or participant is described."
+    },
+    {
+      "caption": "Return outcomes in the composite drug trial closeout audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Count",
+          "Share"
+        ],
+        [
+          "Fully returned",
+          "All seven return conditions met",
+          "9",
+          "0.0750"
+        ],
+        [
+          "Partially returned",
+          "Some return made, chain still broken",
+          "41",
+          "0.3417"
+        ],
+        [
+          "Journal only",
+          "Publication without return to host community",
+          "44",
+          "0.3667"
+        ],
+        [
+          "No return record",
+          "No usable evidence that return occurred",
+          "26",
+          "0.2167"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real trial, community, sponsor, or participant is described."
+    }
+  ],
+  "title": "Results in Another Language: Returning Drug Trial Findings to the Host Community"
+}
