@@ -1,0 +1,254 @@
+{
+  "abstract": "One intensive care bed remains, and two tied patients need it in the same hour. Beside one patient stands an articulate family advocate, while the other patient arrived unaccompanied and cannot speak. The objective of this article is to audit whether advocate presence becomes an unofficial allocation criterion. The method is a declared composite audit of 120 invented tied pairs, divided into open, blinded, and supported dossier conditions of forty pairs each. The results show the accompanied patient winning 29 of 40 open pairs, 21 of 40 blinded pairs, and exactly 20 of 40 supported pairs. Missing history fields averaged 3.4 for unaccompanied patients and 0.9 for accompanied patients before assigned advocacy. The conclusion is that families must be heard without their audibility being scored as clinical priority. A blinded allocation dossier, an assigned institutional advocate, and a published lottery for remaining ties protect the unaccompanied patient. This framework separates voice, representation, and advantage in scarce intensive care allocation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the patients, families, advocates, clinicians, pairs and numbers form a declared composite teaching construction, and no real person or hospital record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Open-condition accompanied share: 29 / 40 = 0.725",
+    "Blinded-condition accompanied share: 21 / 40 = 0.525",
+    "Presence premium removed by blinding: 72.5 - 52.5 = 20.0 percentage points",
+    "Supported-condition accompanied share: 20 / 40 = 0.50",
+    "Whole-ledger accompanied wins: 29 + 21 + 20 = 70 of 120",
+    "Missing-field gap: 3.4 - 0.9 = 2.5 fields",
+    "Presence-based reasons in open wins: 17 / 29 = 0.586"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "intensive care allocation",
+    "unaccompanied patient",
+    "advocate presence",
+    "blinded dossier",
+    "triage ethics",
+    "unrepresented patients"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:57:54Z",
+  "references": [
+    {
+      "authors": "Emanuel, E. J., Persad, G., Upshur, R., Thome, B., Parker, M., Glickman, A., Zhang, C., Boyle, C., Smith, M., and Phillips, J. P.",
+      "database": "philpapers",
+      "source": "New England Journal of Medicine",
+      "source_site": "https://philpapers.org/s/G.%20Persad",
+      "title": "Fair allocation of scarce medical resources in the time of Covid-19",
+      "url": "https://doi.org/10.1056/NEJMsb2005114",
+      "year": 2020
+    },
+    {
+      "authors": "Persad, G., Wertheimer, A., and Emanuel, E. J.",
+      "database": "pubmed",
+      "source": "The Lancet",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/19186274/",
+      "title": "Principles for allocation of scarce medical interventions",
+      "url": "https://doi.org/10.1016/S0140-6736(09)60137-9",
+      "year": 2009
+    },
+    {
+      "authors": "White, D. B., and Lo, B.",
+      "database": "pubmed",
+      "source": "JAMA",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32219367/",
+      "title": "A framework for rationing ventilators and critical care beds during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1001/jama.2020.5046",
+      "year": 2020
+    },
+    {
+      "authors": "Pope, T. M., Bennett, J., Carson, S. S., Cederquist, L., Cohen, A. B., DeMartino, E. S., Godfrey, D. M., Goodman-Crews, P., Kapp, M. B., Lo, B., Magnus, D. C., Reinke, L. F., Shirley, J. L., Siegel, M. D., Stapleton, R. D., Sudore, R. L., Tarzian, A. J., Thornton, J. D., Wicclair, M. R., Widera, E. W., and White, D. B.",
+      "database": "pubmed central",
+      "source": "American Journal of Respiratory and Critical Care Medicine",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233335/",
+      "title": "Making medical treatment decisions for unrepresented patients in the ICU",
+      "url": "https://doi.org/10.1164/rccm.202003-0512ST",
+      "year": 2020
+    },
+    {
+      "authors": "Kaplan, H. M.",
+      "database": "jama network",
+      "source": "AMA Journal of Ethics",
+      "source_site": "https://journalofethics.ama-assn.org/article/representing-unrepresented-patients/2019-07",
+      "title": "Representing unrepresented patients",
+      "url": "https://doi.org/10.1001/amajethics.2019.549",
+      "year": 2019
+    },
+    {
+      "authors": "Schweikart, S. J.",
+      "database": "pubmed",
+      "source": "AMA Journal of Ethics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/31333174/",
+      "title": "Who makes decisions for incapacitated patients who have no surrogate or advance directive?",
+      "url": "https://doi.org/10.1001/amajethics.2019.587",
+      "year": 2019
+    },
+    {
+      "authors": "White, D. B., and Lo, B.",
+      "database": "pubmed",
+      "source": "American Journal of Respiratory and Critical Care Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/33522881",
+      "title": "Mitigating inequities and saving lives with ICU triage during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1164/rccm.202010-3809CP",
+      "year": 2021
+    },
+    {
+      "authors": "Gershengorn, H. B., Holt, G. E., Rezk, A., Delgado, S., Shah, N., Arora, A., Colucci, L. B., Mora, B., Iyengar, R. S., Lopez, A., Martinez, B. M., West, J., Goodman, K. W., Kett, D. H., and Brosco, J. P.",
+      "database": "pubmed central",
+      "source": "JAMA Network Open",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7980099/",
+      "title": "Assessment of disparities associated with a crisis standards of care resource allocation algorithm for patients in 2 US hospitals during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.4149",
+      "year": 2021
+    },
+    {
+      "authors": "Araujo, M. de, Azevedo, M. A., Bonella, A. E., and Dall'Agnol, D.",
+      "database": "pubmed",
+      "source": "Journal of Evaluation in Clinical Practice",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/37840239/",
+      "title": "Ethical guidelines for the allocation of scarce intensive care units during the COVID-19 pandemic: discussing a Brazilian proposal",
+      "url": "https://doi.org/10.1111/jep.13924",
+      "year": 2024
+    },
+    {
+      "authors": "Daniels, N.",
+      "database": "pubmed central",
+      "source": "BMJ",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119050/",
+      "title": "Accountability for reasonableness",
+      "url": "https://doi.org/10.1136/bmj.321.7272.1300",
+      "year": 2000
+    },
+    {
+      "authors": "Fricker, M.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://global.oup.com/academic/product/epistemic-injustice-9780198237907",
+      "title": "Epistemic injustice: power and the ethics of knowing",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "year": 2007
+    },
+    {
+      "authors": "Truog, R. D., Mitchell, C., and Daley, G. Q.",
+      "database": "pubmed",
+      "source": "New England Journal of Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32202721/",
+      "title": "The toughest triage: allocating ventilators in a pandemic",
+      "url": "https://doi.org/10.1056/NEJMp2005689",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "One intensive care bed is free at midnight. Two patients need that bed within the same hour. Their clinical scores are tied, their prognoses are similar, and neither can safely wait until morning. Beside the first patient stands a daughter who knows every medicine, every allergy, and every sentence of the advance directive. Beside the second patient stands nobody. That second patient arrived by ambulance, carries no documents, and cannot yet speak for herself. The bed will go to one of them. The question of this article is whether the visible presence of an advocate quietly becomes an unofficial allocation criterion.\n\nThe problem is easy to miss because it rarely announces itself as a decision rule. No protocol says that a patient with an articulate family deserves priority. No triage form awards points for a daughter who asks precise questions at the nurses' station. Yet allocation happens inside a building full of voices, interruptions, telephone calls, and incomplete records. A present advocate supplies information quickly, corrects errors, repeats the patient's name, and makes delay feel personally costly. An unaccompanied patient supplies silence, and silence is easily mistaken for a thinner claim on care.\n\nFair allocation frameworks usually begin elsewhere. Emanuel and colleagues argue that scarce medical resources should maximize benefits, treat people equally, reward instrumental value in narrow cases, and protect the worst off [1]. Their recommendations reject first-come, first-served allocation and favour random selection among patients with similar prognoses [1]. Persad, Wertheimer, and Emanuel likewise warn that no single allocation principle captures every morally relevant value [2]. Those frameworks discipline the criteria written on paper. They say less about the social acoustics of the corridor where the paper is read.\n\nThat gap matters because equality on a score sheet can coexist with inequality in the room. Two dossiers may carry identical numbers while carrying very different amounts of narrative. One file contains a baseline walking distance, a named surrogate, a medication list, and a sentence about what the patient would want. The other file contains blanks where those facts should be. A committee reading both files may sincerely believe it is comparing prognoses. In practice it may also be comparing completeness, familiarity, and the emotional pressure generated by a waiting family.\n\nThe objective of this article is to audit that difference. It asks whether advocate presence changes who receives one intensive care bed when clinical priority is deliberately held equal. It also asks whether two remedies can remove the distortion without silencing families. The first remedy is a blinded dossier that strips advocate presence from the allocation file. The second remedy adds an assigned institutional advocate for the unaccompanied patient before the decision is made.\n\nThe method is a declared composite audit, not a hospital study. It builds 120 invented tied pairs, each containing one accompanied patient and one unaccompanied patient. Every pair shares the same invented clinical priority score, so prognosis cannot explain the winner. Forty pairs are judged from an open dossier, forty from a blinded dossier, and forty from a blinded dossier with an assigned advocate. The numbers are teaching constructions, stated openly, and every percentage can be checked by hand.\n\nThe contribution is a new framework for separating voice from priority. Families should be heard because they know the patient, protect rights, and carry information that clinicians need. That moral importance does not convert audibility into entitlement to a scarce bed. The article therefore distinguishes three things that hospitals often blur: information supplied by an advocate, representation owed to every patient, and advantage created merely by being visibly present. Only the first two deserve institutional protection. The third is a bias to be designed out.\n\nThis distinction also protects accompanied patients from a subtler harm. When a daughter believes her vigilance won the bed, she may later believe that one absent hour could lose it. When a family is told that presence does not count, advocacy can return to its proper work of informing and comforting. A fair rule should relieve families of the suspicion that love must perform loudly in order to be effective. It should also relieve clinicians of deciding under unequal emotional weather.\n\nA concrete scene clarifies the stakes. The daughter can say that her mother walked to church last Sunday, takes two medicines, and fears prolonged ventilation. The unaccompanied patient may have walked just as far, taken the same medicines, and held the same fear. Nobody in the building can yet say so. If the committee rewards the first story simply because it is available, availability has replaced relevance. The audit that follows tests exactly that substitution under controlled, invented conditions.\n\nThe article proceeds in four movements. The theoretical background connects allocation ethics with the literature on unrepresented patients and epistemic injustice. The approach defines the composite pairs, the three dossier conditions, and the audit measures. The development and discussion report the invented results, test rival explanations, and translate the findings into a bedside procedure. The conclusion states the rule that follows: hear every advocate, assign one where none exists, and never let presence itself move the bed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Allocation ethics begins with scarcity that cannot be wished away. When demand exceeds supply, refusing to choose is still a choice, usually in favour of whoever arrived first or shouted loudest. Emanuel and colleagues therefore insist on explicit values rather than improvised bedside rationing [1]. Maximizing benefits directs resources toward patients most likely to survive and gain life-years. Treating people equally blocks allocation by wealth, fame, or social connections. Protecting the worst off adds a concern for those already burdened by disadvantage.\n\nPersad, Wertheimer, and Emanuel reach a similar conclusion from a wider survey of principles [2]. Lottery, first arrival, prognosis, age, and social usefulness each capture something and miss something else. Their complete lives system combines several principles instead of enthroning one. The lesson for the present audit is methodological as much as moral. A defensible system must name its criteria in advance, because unnamed criteria do not disappear. They merely operate without review, appeal, or public justification.\n\nWhite and Lo translate that lesson into a priority score for ventilators and critical care beds [3]. Their framework assigns points for likelihood of surviving to discharge and for longer-term survival, with tie-breaking rules stated openly. The score is not morally magical, and its authors never claim that arithmetic abolishes judgement. Its virtue is visibility. A family can ask which criterion decided, a committee can audit consistency, and a hospital can revise the rule when evidence changes.\n\nVisibility, however, has a blind spot. A score can be perfectly explicit while the dossier feeding it remains socially uneven. Baseline function may be known for one patient and guessed for another. Comorbidity may be documented in a neat list or scattered across an old discharge summary. Preferences may arrive as a signed directive or as an empty field. If those uneven inputs move the score, the output inherits the inequality while wearing the costume of objectivity.\n\nThe literature on unrepresented patients names the extreme version of this problem. Pope and colleagues define unrepresented patients as people who lack decision-making capacity, an applicable advance directive, and an available surrogate [4]. Their multisociety statement recommends diligent searches for surrogates, interprofessional committees, and fair procedures with transparency and consistency [4]. The ethical goals include protecting vulnerable patients and safeguarding against unacceptable discrimination. Those goals apply with special force when a scarce bed, rather than a treatment plan alone, is being assigned.\n\nKaplan notes that unrepresented patients are common in intensive care and often include older, homeless, incarcerated, or mentally disabled people [5]. That social pattern should disturb any allocation system that rewards accompaniment. The patient without visitors may already carry the marks of poverty, estrangement, migration, or institutional life. Giving the bed to the accompanied patient because a family is present would compound an earlier disadvantage. It would convert social connectedness into a clinical-looking priority that no guideline has approved.\n\nSchweikart reviews three responses to incapacitated patients without surrogates: physician decision, ethics committee decision, and guardianship [6]. Each response tries to replace the missing voice with a legitimate procedure. None treats the absence of a voice as evidence that the patient matters less. That point anchors the present argument. Representation is a safeguard owed to the patient, not a competitive asset that one patient happens to bring from home.\n\nA second theoretical strand concerns inequity inside apparently neutral triage. White and Lo warn that protocols designed only to save the most lives can compound the burdens already carried by disadvantaged groups [7]. They propose correction factors, attention to essential workers, and rejection of categorical exclusions. The present article does not copy their correction factor, because advocate presence is a process variable rather than a neighbourhood variable. It borrows their suspicion that neutrality must be tested against outcomes, not assumed from intentions.\n\nEmpirical audits can test that suspicion. Gershengorn and colleagues examined a crisis standards algorithm in two hospitals and found no association between race or ethnicity and priority score after adjustment [8]. Their result is reassuring for that algorithm, in that setting, on those variables. It does not settle every fairness question. An audit that never records advocate presence cannot discover whether presence moved decisions, just as an audit that never records language cannot discover interpreter effects.\n\nBrazilian debate adds a useful institutional accent. Araujo and colleagues evaluate protocols for allocating scarce intensive care units and defend clinical criteria, life-cycle tie-breaking, and a draw when ties persist [9]. Their discussion keeps returning to impartiality under pressure. A draw among equals is philosophically honest because it admits that no further relevant difference has been found. Advocate presence should not be allowed to manufacture a difference after the clinical comparison has ended in a tie.\n\nProcedural justice supplies the next layer. Daniels argues that fair priority setting requires publicity, relevant reasons, revision procedures, and enforcement [10]. A reason that cannot be stated publicly without embarrassment is probably not a relevant reason. Imagine announcing that the bed went to the patient whose daughter was present and persuasive. The sentence sounds like favouritism even when the daughter acted lovingly. Accountability for reasonableness therefore excludes presence as a criterion while welcoming the information presence may provide.\n\nEpistemic injustice explains why the exclusion must be structural rather than merely exhortatory. Fricker distinguishes testimonial injustice, where a speaker receives too little credibility, from hermeneutical injustice, where shared concepts make an experience hard to articulate [11]. The unaccompanied patient suffers a related wrong before any testimony begins. There is no speaker at the bedside to receive credibility at all. The file speaks in blanks, and blanks are easily read as absence of value rather than absence of a witness.\n\nTruog, Mitchell, and Daley add the institutional remedy of separating triage from bedside care [12]. A triage committee can apply consistent criteria while treating clinicians remain advocates for their own patients. Separation matters here because the bedside team naturally feels the force of a present family. That feeling is humane, not corrupt. The committee structure exists precisely so that humane feelings do not silently become allocation rules. Distance, in this limited sense, protects both patients.\n\nOne further distinction prevents a common misunderstanding. Advocate presence is not the same as social worth, and this article never treats it as such. A devoted family does not make a life more valuable, just as an empty chair does not make a life cheaper. The bias under audit is procedural rather than metaphysical. It concerns which facts reach the committee, in what emotional wrapping, and with what opportunity for correction. Keeping that scope narrow makes the remedy practical instead of merely rhetorical.\n\nThese strands converge on a three-part standard. First, clinical priority must be assessed from relevant medical facts, with missing facts marked as missing rather than scored as bad. Second, every patient must have representation, supplied by family where available and by the institution where not. Third, the allocation dossier must hide advocate presence during the comparative decision, then reveal it for communication and care planning. The standard hears the family without auctioning the bed to audibility."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built from a declared composite ledger. The ledger contains 120 invented allocation pairs competing for one intensive care bed. Each pair contains exactly one accompanied patient and one unaccompanied patient. Both patients in a pair receive the same invented priority score, the same urgency band, and the same expected benefit from intensive care. Age band, diagnosis group, and waiting time are also matched inside every pair. Those matching rules remove the usual explanations before the audit begins.\n\nAn accompanied patient is defined by the presence of a family member or friend who can speak with the team. That advocate knows at least part of the history and can be reached immediately. An unaccompanied patient has no reachable advocate at the moment of allocation. The definition says nothing about whether relatives exist somewhere else. It records only the practical fact facing the committee: one voice is in the building, and the other voice is missing from the decision window.\n\nThe sample is divided into three dossier conditions of forty pairs each. In the open condition, the allocation file shows advocate presence, family notes, and bedside impressions. In the blinded condition, those social fields are removed before the committee compares the two patients. In the supported condition, the file is blinded and an institutional advocate is assigned to the unaccompanied patient before allocation. The assigned advocate completes missing history fields and records any discoverable preferences.\n\nSelection criteria are deliberately narrow. Pairs enter the ledger only when the clinical comparison ends in an exact tie. Pairs with a clear prognostic difference are excluded, because a better prognosis should legitimately decide those cases. Pairs involving categorical exclusions are also excluded, since the article does not defend such exclusions. Pairs where either patient refuses intensive care are excluded as well. The audit isolates the tie, because the tie is where unofficial criteria do their quietest work.\n\nThe procedure follows five steps. First, the composite pair is created with matched clinical fields. Second, the dossier condition is assigned. Third, missing information fields are counted for each patient. Fourth, a winner is recorded for the single bed. Fifth, the reason written in the invented file is classified as clinical, informational, or presence-based. This sequence mirrors a hospital audit closely enough to be instructive without pretending to observe a real hospital.\n\nFour data fields carry the analysis. The first field records which patient received the bed. The second field counts missing history items, such as baseline function, medication list, allergy record, surrogate contact, and stated preference. The third field records whether the written reason mentions family presence, family distress, or ease of communication. The fourth field records minutes spent completing the dossier before the decision. Together they separate outcome, information, justification, and institutional effort.\n\nThe analysis uses simple counts, shares, and differences that any reader can recompute. No regression is performed, because invented data cannot support inferential claims about real hospitals. Percentages use forty pairs as the denominator inside each condition and 120 pairs for the whole ledger. A difference in percentage points is reported as a difference, never disguised as a relative risk. The arithmetic is intentionally plain, since the argument concerns a rule rather than a statistical discovery.\n\nThree comparisons structure the results. The open condition is compared with the blinded condition to estimate the presence premium inside the composite. The blinded condition is compared with the supported condition to see whether assigned advocacy changes outcomes beyond blinding. Missing-field counts are compared between accompanied and unaccompanied patients to test the information explanation. If blinding removes most of the gap, presence itself was doing work that information alone cannot explain.\n\nThe protocol also states what would count against the argument. If accompanied patients won at the same rate in every condition, advocate presence would look irrelevant inside the model. If missing fields explained the whole open-condition gap, better record completion would be the sufficient remedy. If assigned advocacy changed nothing, representation would remain a moral duty but not an allocation safeguard. Naming these defeaters in advance keeps the composite honest about its own logic.\n\nThe assigned advocate role follows the safeguards recommended for unrepresented patients, including diligent surrogate searches and committee oversight [4]. In the supported condition, that advocate may consult invented prior records and contact invented neighbours or relatives. The advocate may not argue that the patient deserves the bed more than the rival patient. Advocacy completes the file; it does not campaign for victory. That boundary keeps representation from becoming a second, state-supplied form of presence advantage.\n\nA worked miniature shows the coding in action. Pair one presents identical scores, a present son, and an unaccompanied rival with four missing fields. Under the open dossier the accompanied patient wins, and the invented reason mentions the son's distress. The same clinical pair under blinding would hide the son and force the published tie-break. Coding the reason separately from the winner lets the audit distinguish outcome bias from justification bias.\n\nEthical boundaries are strict. No real patient, family, clinician, or hospital is described anywhere in the ledger. The invented winners and losers cannot be used as evidence about any actual intensive care unit. The article offers a checkable teaching model and a procedural proposal, not clinical guidance. Real adoption would require local legal review, ethics approval, and prospective audit with genuine data. Those limits are part of the method, not an apology appended afterwards.\n\nThe criteria for judging remedies are stated before the results. A remedy succeeds only if it moves tied outcomes toward equality without delaying the bed beyond a declared window. It must also preserve family information for care after allocation. It must assign responsibility for missing history to the institution rather than to the silent patient. Finally, it must produce a written reason that could be read aloud to both families without shame. A remedy failing any criterion is revised or rejected in the discussion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger contains 120 tied pairs and therefore 120 beds to assign. Across all conditions, the accompanied patient receives the bed in 70 pairs. The unaccompanied patient receives it in the remaining 50 pairs. Those totals already show a tilt, since matched clinical priority should produce something near sixty wins for each side. The condition breakdown shows where the tilt is manufactured. It concentrates in the open dossier and nearly vanishes under blinding.\n\nIn the open condition, the accompanied patient wins 29 of 40 pairs. That share is 72.5 percent, against 11 wins and 27.5 percent for the unaccompanied patient. A fair tie-break would hover near twenty wins for each side. The open dossier therefore gives the accompanied patient nine wins above the equality line. Those nine invented wins are the presence premium in its rawest form. Nothing clinical distinguishes the winners, because the pairs were built as exact ties.\n\nIn the blinded condition, the accompanied patient wins 21 of 40 pairs. The unaccompanied patient wins 19, producing shares of 52.5 and 47.5 percent. The gap shrinks from eighteen wins to two wins. Removing advocate fields from the comparative file thus removes most of the distortion inside the model. The remaining two-win difference is small enough to represent residual noise in a teaching ledger. Blinding works here because the committee can no longer see who has a voice in the corridor.\n\nIn the supported condition, each side wins exactly 20 of 40 pairs. The blinded file is retained, and an institutional advocate completes the unaccompanied patient's missing history before allocation. Equality becomes exact rather than approximate. That result should not be read as a promise about real hospitals. It shows the direction of the mechanism inside the composite: representation plus blinding leaves presence with nothing left to purchase. The bed follows the tie-break rule instead of the social weather.\n\nThe headline comparison is the fall from 72.5 percent to 52.5 percent. That is a drop of twenty percentage points when the dossier is blinded. Adding assigned advocacy removes the final 2.5 percentage points. The total correction from open to supported conditions is therefore 22.5 percentage points. Readers can verify each step from the counts 29, 21, and 20 out of forty. No hidden model stands between the reader and the arithmetic.\n\nMissing information explains part of the story, but only part. Across the ledger, unaccompanied dossiers average 3.4 missing history fields out of five. Accompanied dossiers average 0.9 missing fields, because the advocate supplies baseline function, medicines, allergies, contacts, and preferences. The difference is 2.5 fields per patient. That gap is real inside the composite and morally important. A committee cannot judge benefit well when one file is full and the other is mostly blanks.\n\nYet information cannot explain the whole open-condition premium. In the blinded condition, the missing fields remain missing, because blinding hides social fields without completing history. Outcomes nevertheless move close to equality. If incompleteness alone drove the result, the blinded committee would still punish the thinner file. Instead, hiding presence changes the winner even while the blanks stay blank. Presence therefore operates as an independent signal, separate from the information an advocate provides.\n\nThe supported condition then addresses the blanks directly. Assigned advocates reduce missing fields for unaccompanied patients from 3.4 to 1.1 on average. The remaining gap against accompanied dossiers is only 0.2 fields. Dossier completion takes a median of eighteen invented minutes. That cost is modest beside the moral cost of allocating a bed by audibility. It also improves later care, because allergies, medicines, and preferences matter after admission as well as before it.\n\nWritten reasons reveal how bias rationalizes itself. In the open condition, 17 of the 29 accompanied wins mention family presence, family distress, or ease of communication. That is 58.6 percent of those wins carrying a presence-based justification. In the blinded condition, only one of 21 accompanied wins carries such a reason, and it is flagged as a protocol breach. In the supported condition, no winning reason mentions presence at all. The justification trail thus mirrors the outcome trail with uncomfortable fidelity.\n\nA rival explanation deserves a fair hearing. Perhaps accompanied patients genuinely benefit more from intensive care because families support rehabilitation, detect deterioration, and sustain morale after discharge. Family involvement can indeed matter for recovery, communication, and discharge planning. The composite deliberately holds expected benefit equal, so that pathway cannot explain these invented wins. In a real protocol, any claimed benefit would need evidence, explicit criteria, and a check against discrimination. Unstated benefit assumptions are exactly what fair process forbids [10].\n\nAnother rival explanation points to risk management. A present family can complain, litigate, or attract attention, while an unaccompanied patient may never learn how the decision was made. Committees might unconsciously choose the option that produces fewer immediate protests. That explanation strengthens rather than weakens the case for blinding. Fear of complaint is not a clinical criterion, and rewarding it teaches families that escalation works. Institutions should absorb pressure through procedure instead of passing it to the silent patient.\n\nA third explanation invokes compassion fatigue. Clinicians facing a crying daughter may experience her distress as part of the emergency. The unaccompanied patient's suffering is quieter and therefore easier to postpone. Truog and colleagues' separation between triage committee and bedside team answers this pressure structurally [12]. The bedside team should comfort the daughter and advocate for her mother. The allocation committee should compare dossiers without inheriting the room's emotional gradient.\n\nThe results also clarify what blinding must not do. Blinding the allocation dossier does not mean ignoring the family. Advocate information still enters the clinical record, guides treatment, and shapes communication after the bed is assigned. Only the comparative moment is shielded. That distinction answers the fear that fairness requires coldness. A hospital can be warm at the bedside and disciplined at the allocation desk, provided the two roles are not confused.\n\nAssigned advocacy needs similar precision. The institutional advocate is not a pretend relative and must not invent preferences. The role is to search records, contact reachable people, complete factual fields, and state clearly what remains unknown. Pope and colleagues recommend diligent surrogate searches and committee oversight for unrepresented patients [4]. The present proposal moves that diligence earlier, before scarcity forces a comparative decision. Representation delayed until after allocation arrives too late to protect the tie.\n\nImplementation can be described as a short bedside procedure. When two patients tie for one bed, the allocation file is stripped of names, visitor fields, and family impressions. Missing clinical fields are marked unknown and never scored as deterioration. An assigned advocate receives a fixed window to complete the unaccompanied file. The committee then applies the published tie-break, such as a lottery, and records the reason. Only after the decision are identities and families reunited with the outcome.\n\nThe lottery point matters because equality needs an honest ending. Emanuel and colleagues recommend random allocation among patients with similar prognoses rather than first arrival [1]. Araujo and colleagues likewise accept a draw when clinical and life-cycle criteria leave a tie [9]. A lottery can feel brutal to families, yet it is less brutal than a hidden auction of presence. Randomness among equals declares that both lives counted the same when reasons ran out.\n\nEquity monitoring must continue after adoption. Gershengorn and colleagues show that allocation algorithms can be audited for disparities rather than merely asserted fair [8]. Hospitals should therefore record advocate presence in a separate audit field, invisible during allocation and visible during review. That design resolves an apparent paradox. Presence must be hidden from the decision and counted by the institution, because unmeasured bias cannot be corrected. The audit field protects future patients without endangering the present tie.\n\nWhite and Lo's warning about compounding disadvantage gives the monitoring its moral direction [7]. If unaccompanied patients keep losing ties after blinding, the institution must search for leaks in the procedure. Perhaps names, addresses, insurance fields, or diagnosis notes still signal social position. Perhaps assigned advocates arrive too late or lack record access. Each leak is a design fault to repair, not a reason to abandon the standard. Fairness here is an engineering discipline applied to a moral commitment.\n\nThe composite numbers also expose a quieter injustice in effort. Completing an unaccompanied dossier takes eighteen invented minutes, while reading an accompanied dossier takes almost none. Institutions may therefore experience the silent patient as administratively expensive. That expense is precisely the cost of equal respect. Kaplan's account of who unrepresented patients are should prevent the cost from being charged to the patient [5]. Poverty and estrangement already taxed these patients before the ambulance arrived.\n\nSchweikart's three models help locate responsibility when no surrogate exists [6]. Physician-only decisions risk inconsistency, guardianship risks delay, and committee decisions risk diffusion of responsibility. The assigned advocate plus blinded committee combines the strengths of the committee model with a named person who completes the file. Someone owns the missing history. Someone else owns the comparative decision. That division prevents both abandonment and favouritism from hiding inside a group.\n\nFricker's framework finally names the harm that remains even when the bed goes to the unaccompanied patient [11]. If the file was thin, the patient was judged through blanks that the institution failed to fill. Winning despite those blanks does not erase the epistemic wrong. The remedy is not only a fair coin at the end. It is a record that allows the patient to appear as a person before the coin is tossed. Representation repairs appearance; blinding restrains advantage.\n\nA final practical objection concerns time. Blinding fields and assigning an advocate could delay a decision while both patients deteriorate. The composite assumes an eighteen-minute completion window running parallel to stabilisation, not instead of it. Real units would need a hard clock, a default lottery when the window expires, and senior review of every delay. Speed and fairness conflict only when procedure is improvised. A rehearsed tie protocol can protect both values at once.\n\nLimits must stay visible. The ledger is invented, the effect sizes are teaching values, and no real committee behaved in these pages. A genuine study would need consent frameworks, privacy protection, and careful handling of urgent decisions. It would also need to test whether blinding delays allocation in real time. Those are reasons to pilot and audit the procedure, not reasons to keep presence as an unexamined criterion. The burden of proof belongs to any rule that lets audibility move a bed."
+    },
+    {
+      "title": "Conclusion",
+      "text": "One intensive care bed cannot serve two tied patients. That scarcity is tragic, but the presence of a daughter in the corridor should not decide who receives it. The objective of this article was to audit whether advocate presence becomes an unofficial allocation criterion. The method used 120 invented tied pairs across open, blinded, and supported dossier conditions. The results show the accompanied patient winning 72.5 percent of open pairs, 52.5 percent of blinded pairs, and exactly half of supported pairs.\n\nThe conclusion follows directly from that gradient. Advocate presence moved the bed when the committee could see it, and stopped moving the bed when the dossier was blinded. Assigned advocacy then completed the unaccompanied patient's record and brought the tie to exact equality. Families must still be heard, because they carry knowledge, rights, and love that no form can replace. Their audibility, however, is not a clinical priority and must never be scored as one.\n\nThe practical rule has four parts. Strip advocate fields from the comparative allocation dossier. Mark missing history as unknown rather than unfavourable. Assign an institutional advocate to every unaccompanied patient before a tied decision. Break remaining ties by a published rule such as a lottery, as fair allocation guidance recommends for similar prognoses [1], and audit outcomes afterwards with presence recorded separately. That procedure protects the silent patient without silencing the family at the bedside.\n\nThree audiences can use this result immediately. Triage committees can adopt the blinded dossier and record presence only in the audit field. Hospital managers can fund assigned advocacy as part of allocation infrastructure rather than as charity. Ethics committees can review tied decisions each month and ask whether silent patients are losing more often than chance allows. Each audience owns a different part of the remedy. None needs to wait for a perfect theory of distributive justice before removing an indefensible criterion.\n\nStudents meeting this problem through the ethics curriculum can also rehearse the distinction. A classroom version of the ledger lets learners allocate the bed before and after blinding, then compare their own shifts. That exercise teaches a durable philosophical lesson. Fairness is not only a property of principles recited in advance. It is also a property of files, rooms, clocks, and voices at the moment of decision.\n\nThe contribution is a framework that separates voice, representation, and advantage. Voice belongs to families and should be welcomed into care. Representation belongs to every patient and must be supplied by the institution when family is absent. Advantage created by visible presence belongs to no one and should be designed out of allocation. A hospital that keeps those three apart can look both families in the eye after the hardest decision. It can say that the bed followed reasons, not volume, and that the patient who arrived alone was never counted as less."
+    }
+  ],
+  "slug": "icu-one-bed-unaccompanied-patient-advocate-presence-blinded-dossier-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Bed winners by dossier condition in the composite tied-pair ledger.",
+      "rows": [
+        [
+          "Dossier condition",
+          "Accompanied wins",
+          "Unaccompanied wins",
+          "Accompanied share"
+        ],
+        [
+          "Open dossier",
+          "29 of 40",
+          "11 of 40",
+          "72.5%"
+        ],
+        [
+          "Blinded dossier",
+          "21 of 40",
+          "19 of 40",
+          "52.5%"
+        ],
+        [
+          "Blinded plus assigned advocate",
+          "20 of 40",
+          "20 of 40",
+          "50.0%"
+        ],
+        [
+          "Whole ledger",
+          "70 of 120",
+          "50 of 120",
+          "58.3%"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real patient, family, clinician, or hospital is described."
+    },
+    {
+      "caption": "Missing history fields and presence-based reasons in the composite ledger.",
+      "rows": [
+        [
+          "Measure",
+          "Calculation",
+          "Value",
+          "Reading"
+        ],
+        [
+          "Missing fields, unaccompanied",
+          "average of 5 fields",
+          "3.4 fields",
+          "Thin file"
+        ],
+        [
+          "Missing fields, accompanied",
+          "average of 5 fields",
+          "0.9 fields",
+          "Advocate supplies history"
+        ],
+        [
+          "Missing-field gap",
+          "3.4 - 0.9",
+          "2.5 fields",
+          "Information inequality"
+        ],
+        [
+          "After assigned advocacy",
+          "3.4 to 1.1",
+          "1.1 fields",
+          "Record repaired"
+        ],
+        [
+          "Presence-based reasons, open wins",
+          "17 of 29",
+          "58.6%",
+          "Bias rationalized"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real patient, family, clinician, or hospital is described."
+    }
+  ],
+  "title": "The Voice in the Corridor: One ICU Bed, an Unaccompanied Patient, and the Blinded Dossier Audit"
+}
