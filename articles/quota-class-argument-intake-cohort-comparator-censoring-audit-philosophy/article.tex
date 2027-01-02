@@ -1,0 +1,286 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Philosophy (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-2d7BLulpWoUF
+% Published: 29 December 2026, 21:15 UTC (GMT) (2026-12-29T21:15:28Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHILOSOPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Graduates on the Poster: A Class Argument for Quotas, Intake Cohorts, and the Censoring Audit},pdfauthor={Dragonfly Journal of Philosophy},
+  pdfsubject={Dragonfly Journal of Philosophy},pdfkeywords={university quotas, quota graduates, intake cohort, censoring audit, classroom argument, affirmative action}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHILOSOPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Graduates on the Poster: A Class Argument for Quotas, Intake Cohorts, and the Censoring Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 21:15 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS103 · Philosophy\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A classroom poster can make quota graduates look decisive while hiding every entrant who left, waited, or changed course. The objective of this article is to determine when performance data for quota graduates support a fair class argument about university quotas. The method is a declared composite audit of 240 invented quota entrants, 240 invented open-competition entrants, and 60 invented classroom claims. Each claim is checked for an intake denominator, a named comparator, a censoring window, entry-score bands, course mix, and missing records. The results show a graduate-only grade gap of only 0.07 points, beside a six-year graduation gap of five percentage points. Only 4 of 60 claims satisfy all six audit conditions. The conclusion is therefore narrow. Graduate performance can rebut a prediction of inevitable failure, but it cannot alone prove equal completion, fair access, or policy success. Course mix and missing exit records further limit what any single average can honestly claim in public debate. The contribution is a novel intake-cohort, comparator, and censoring audit for classroom arguments about quotas.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} university quotas, quota graduates, intake cohort, censoring audit, classroom argument, affirmative action}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-2d7BLulpWoUF} (\url{https://andradepsa.github.io/dragonfly-philosophy/articles/quota-class-argument-intake-cohort-comparator-censoring-audit-philosophy/})\\[3pt]
+\textbf{Published:} 29 December 2026, 21:15 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Graduates on the Poster: A Class Argument for Quotas, Intake Cohorts, and the Censoring Audit. Dragonfly Journal of Philosophy. Published 29 December 2026, 21:15 UTC (GMT). \texttt{Dragonfly-2d7BLulpWoUF}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A poster hangs beside the classroom door. Its largest number praises quota graduates. Their average grade nearly matches the average for open-competition graduates. A smaller line names the university course. No line names the students who entered and left. No line names those still enrolled after six years. The class is asked whether quotas work. Hands rise quickly. The poster has already chosen the denominator.
+
+That choice is the philosophical problem. Evidence does not enter an argument as a bare number. It enters through a population, a comparison, and a stopping rule. Change any one of those choices and the same students can support a different sentence. A graduate average answers a question about survivors. An intake cohort answers a question about entrants. A completion rate answers a question about finishing within a stated window. These questions are related, but they are not interchangeable.
+
+The catalogue theme behind this article is a class building an argument about quotas from performance data for quota graduates. The question is not whether students should use data. They should. The question is what discipline must govern the data before a conclusion earns assent. Philosophy of evidence begins where a persuasive number asks to be trusted. It asks who was counted, who was compared, and who disappeared from view.
+
+Brazilian research gives the classroom a richer record than a poster can hold. A review of state universities found broadly similar academic performance for quota and open-competition students. It also reported favourable graduation and dropout patterns in several settings \cite{ref1}. That finding matters because early critics predicted collapse in quality. Yet a review across institutions cannot certify every local claim. Courses differ. Cohorts differ. Support policies differ. The poster still needs its own audit.
+
+Affirmative action also carries competing moral descriptions. It can be defended as compensation, integration, diversity, or correction of unequal starting points. It can be criticised as preferential treatment that burdens identifiable rivals \cite{ref2}. Performance data cannot dissolve that normative dispute. A grade average does not tell a society what fairness requires. It can, however, test factual predictions made inside the dispute. Claims about inevitable failure, delayed completion, or lowered standards are empirical claims. They should meet empirical discipline.
+
+The Brazilian quota law gives that discipline a concrete institutional setting. Federal institutions reserve at least half of undergraduate places for students from public secondary schools. Within that reserve, income, race, Indigenous status, and disability rules structure further allocation \cite{ref3}. A class argument that says simply quota students therefore hides several routes of entry. Public-school origin is not identical with low income. Racial quota status is not identical with either category. Aggregation may be useful, but it must be declared.
+
+The problem addressed here is denominator drift. A claim begins with all entrants, moves to enrolled students, and ends with graduates. Each step sounds like a harmless refinement. Together, the steps can reverse the practical meaning of the evidence. Suppose quota graduates earn almost identical grades. That result rebuts a crude claim that beneficiaries cannot do university work. It does not show that equal shares finish on time. It does not show that support reached those who left. It does not show that admission changed life chances for rejected applicants.
+
+A second problem is comparator drift. Quota graduates may be compared with all open-competition graduates. They may instead be compared with classmates in the same course. They may be compared with entrants holding similar entry scores. Each comparator answers a different fairness question. The first asks about outcome parity in an institution. The second asks about performance inside a shared curriculum. The third asks whether students with similar measured preparation progress similarly. A poster that swaps comparators mid-argument manufactures agreement.
+
+A third problem is censoring drift. Students still enrolled at the observation date have unknown final outcomes. Treating them as failures punishes slower paths. Treating them as graduates invents success. Deleting them quietly flatters both groups, though not always equally. Honest reporting keeps them visible as censored cases. Bounds can then show how much the unknown future could change the conclusion.
+
+This article builds a composite teaching case to make those drifts countable. The students, claims, grades, and counts are invented. No real class, university, or student record is described. Invention is a virtue here only because it is declared. It lets every denominator be inspected without pretending to estimate a Brazilian effect. The arithmetic is exact inside the construction. Its lessons concern argument form, not population magnitude.
+
+The contribution is a new framework with three ledgers. The intake ledger follows every entrant to graduation, departure, or censoring. The comparator ledger states which rival group gives the number meaning. The censoring ledger reports unknown outcomes as bounds rather than silent deletions. A classroom claim passes only when all three ledgers remain visible. This is an original audit for the poster problem, not another estimate of quota impact.
+
+The argument proceeds in four moves. First, theories of equality and affirmative action separate moral justification from factual prediction. Second, Brazilian studies show why graduate performance, completion, and entry preparation must not be fused. Third, the composite audit counts how classroom claims fail each condition. Fourth, the discussion converts the failures into rules for honest public reasoning. The conclusion returns to the poster and rewrites its claim in a defensible form.
+
+A useful classroom argument also distinguishes rebuttal from endorsement. Rebuttal shows that a feared outcome did not occur in a stated population. Endorsement claims that a policy deserves continuation all things considered. Graduate parity can rebut incapacity without endorsing every feature of admissions design. Completion gaps can demand support without proving that exclusion would be fairer. Students often compress those speech acts into one cheer or one condemnation. The audit slows that compression down. It asks what exact sentence the evidence can carry. That discipline protects both intellectual honesty and the dignity of beneficiaries.
+
+The poster metaphor matters because visibility shapes moral attention. Ceremonies display graduates in gowns, families, and photographs. Administrative systems display leavers as codes and censored students as pending rows. Public imagination follows the photograph. Philosophy should follow the denominator. When a class restores invisible cases, it practises a form of epistemic justice. No student becomes merely the residue left after a persuasive average. Each entrant remains part of the institution's promise and responsibility.
+
+\section{Theoretical Background}
+Equality can mean equal standing, equal treatment, equal opportunity, or equal outcome. Those meanings do not automatically travel together. A policy may treat applicants differently in order to protect equal standing. It may also produce unequal completion rates while widening access to a valued institution. The egalitarian tradition therefore asks which metric justice should track, and why \cite{ref4}. A classroom argument fails philosophically when it treats one metric as the whole of equality.
+
+Entry scores illustrate the metric problem. They measure performance in a selective examination at one moment. They also reflect schooling, income, time, language familiarity, and access to preparation. Treating the score as pure merit converts unequal histories into personal desert. Treating it as irrelevant ignores real differences in preparation for demanding curricula. Neither simplification is adequate. The audit therefore keeps entry bands visible without worshipping them.
+
+Affirmative action debates often separate backward-looking and forward-looking reasons. Compensation looks toward historical and continuing disadvantage. Diversity looks toward the educational value of mixed classrooms. Integration looks toward shared institutions and democratic relations. Efficiency arguments ask whether talent is wasted by exclusion \cite{ref2}. Each reason predicts different evidence. Compensation is not refuted by a small grade gap. Diversity is not proved by graduation parity alone. Integration requires evidence about contact, belonging, and institutional participation.
+
+Elizabeth Anderson gives integration a central democratic role. Segregation, on her account, helps reproduce unequal access to networks, resources, and civic standing. Affirmative action can then be defended as one tool for breaking segregated opportunity structures \cite{ref5}. That defence changes the evidential target. A poster about graduate grades speaks only weakly to integration. It says nothing about who studies together, who feels recognised, or who gains professional contacts. The number may still matter, but its jurisdiction is limited.
+
+The same limitation applies to critics. A completion gap does not by itself prove that quotas harm beneficiaries. Students might have faced worse alternatives without admission. A lower graduation rate than classmates can coexist with a higher graduation rate than rejected applicants would have achieved elsewhere. The relevant counterfactual is not always the open-competition classmate. Sometimes it is the same student under a different admission rule. Classroom rhetoric rarely states that counterfactual.
+
+Brazilian evidence resists a single slogan. Wainer and Melguizo compared ENADE results for students near graduation across inclusion policies. Quota students showed no important difference from classmates in their equivalence analysis \cite{ref6}. That is strong evidence against a blanket claim of inferior graduate knowledge. It is not evidence about every entrant. ENADE observes students who reached the final stage and sat the examination. The denominator is already filtered by persistence.
+
+Francis-Tan and Tannuri-Pianto used admissions discontinuities at the University of Brasília. Their design compared applicants near relevant cutoffs and followed education and labour outcomes. Racial quotas mostly improved outcomes for the targeted group in that setting \cite{ref7}. The design is instructive for a philosophy class. It names a comparator created by the admissions rule itself. It also avoids comparing beneficiaries only with much stronger entrants. Local identification, however, is not national generalisation.
+
+Dos Santos, Becker, and Oliveira examined performance, completion time, and delay using later ENADE data. They found a small negative performance association under several estimators. They found no significant effect on time or delay in most estimators \cite{ref8}. This result should disturb any poster claiming that every study points one way. It also shows why estimator choice belongs in the argument. Matching, balancing, and quantile methods ask related but distinct questions. Unobserved characteristics can move the answer.
+
+A nursing cohort study adds a course-specific view. Biazotto and colleagues followed entrants to a public nursing school in Brasília. Quota and regular-path students displayed similar academic and professional trajectories \cite{ref9}. Time to completion did not differ significantly in that cohort. Such a study is valuable precisely because its boundaries are clear. One profession, one school, and one admission regime cannot settle national policy. They can falsify a universal prediction of failure.
+
+Older selective-college research in the United States supplies another comparator lesson. Bowen and Bok followed students at selective institutions over long horizons. Black students admitted under race-sensitive policies achieved substantial graduation and later outcomes \cite{ref10}. Their evidence challenged mismatch predictions in that institutional world. Yet selective American colleges differ from Brazilian federal universities. Funding, racial classification, secondary schooling, and labour markets all differ. Analogy must carry its differences openly.
+
+Mismatch remains the strongest empirical worry in many debates. It claims that beneficiaries would fare better at less selective institutions. Ayres, Brooks, and Shelley argue that influential law-school mismatch evidence rests on fragile assumptions \cite{ref11}. Their critique focuses on counterfactual placement and causal identification. That focus is exactly what a classroom audit needs. A gap between groups is not yet a harm caused by admission. Harm requires a credible alternative path for the same students.
+
+Selection bias gives the denominator problem a formal name. Heckman showed that non-randomly selected samples can bias estimates of behavioural relationships \cite{ref12}. Graduate-only analysis is selected on persistence, health, money, course fit, and institutional support. Those factors may differ by admission route. Conditioning on graduation can therefore hide the very obstacles a policy debate should examine. It can also create paradoxical comparisons among survivors. Selection is not a technical footnote. It is the poster's main philosophical act.
+
+Course mix creates another selection layer. Quota entrants may cluster in less competitive programmes because of earlier tracking. Open-competition entrants may cluster in medicine, engineering, or law. Average grades across unlike curricula compare grading cultures as much as students. Completion windows also differ by programme length. A fair audit either stratifies by course or declares aggregation as a limitation. Silence about course mix lets composition masquerade as individual performance.
+
+Time is equally moralised. Finishing later can signal difficulty, paid work, caregiving, illness, or a deliberate change of field. It can also reflect institutional bottlenecks in required subjects. A six-year window is an accounting convention, not a law of human worth. Still, time has costs. Extra semesters consume income, housing, and public resources. Honest argument reports delay without converting it into stigma.
+
+Missing records deserve the same respect as missing students. Exit reasons may be absent because a form was never completed. Transfer, abandonment, exclusion, and death should not share one silent category. If missingness differs by group, complete-case analysis can tilt the result. The audit therefore counts unknown exit reasons separately. It refuses to let administrative convenience decide a moral conclusion.
+
+These theories converge on a modest principle. A number supports only the claim whose population, comparator, window, and missing-data rule match its construction. Broader claims need broader evidence. That principle does not weaken student argument. It makes student argument harder to dismiss. A narrow true claim can defeat a sweeping false prediction. An inflated claim invites a single counterexample to burn the whole poster.
+
+\section{Approach}
+The method is a declared composite audit, not a field study. Its purpose is to test argument form under fully visible arithmetic. The construction contains 240 invented quota entrants. It also contains 240 invented open-competition entrants. Both cohorts enter the same fictional university in the same year. Both are observed for six years. No real student, class, course, or institution is represented.
+
+The first step defines mutually exclusive intake outcomes. Each entrant graduates within six years, leaves without graduating, or remains enrolled at censoring. The categories exhaust each cohort. Quota entrants divide into 168 graduates, 48 leavers, and 24 censored students. Open-competition entrants divide into 180 graduates, 42 leavers, and 18 censored students. These counts are assumptions of the teaching construction. They are not estimates for Brazil.
+
+The second step records graduate performance. Quota graduates have an invented mean grade of 7.84 on a ten-point scale. Open-competition graduates have an invented mean grade of 7.91. The graduate-only difference is therefore minus 0.07 points. This is the number a poster would enlarge. The audit keeps it, because rebutting predicted academic incapacity matters. It refuses to let that number speak for entrants who never reached graduation.
+
+The third step builds an entry-score comparator. A matched band contains 120 quota entrants and 120 open-competition entrants. Their entry scores fall inside the same fictional interval. Within that band, 90 quota entrants and 92 open-competition entrants graduate in six years. Their graduate means are 7.86 and 7.88. The matched comparison asks whether similar measured preparation predicts similar progress. It does not erase unequal schooling before entry.
+
+The fourth step separates course mix. In the construction, 96 quota entrants choose high-demand programmes. The corresponding open-competition count is 132. High-demand programmes have longer prerequisite chains in the fictional university. They also grade more strictly in the first two years. Aggregate grade and completion gaps therefore mix student progress with programme composition. Stratification would be required in real data. The composite uses the counts to show why.
+
+The fifth step audits missing exit information. Among 48 quota leavers, 18 lack a recorded exit reason. Among 42 open-competition leavers, 9 lack that record. The missing shares are 37.5 percent and about 21.4 percent. A claim about why students left would rest on uneven documentation. The audit marks such a claim as incomplete. It does not impute motives to invented students.
+
+The sixth step creates 60 invented classroom claims. Each claim is scored against six criteria. The criteria are intake denominator, named comparator, censoring window, entry-score band, course mix, and missing records. Inclusion requires an explicit statement, not a hint in small print. Exclusion follows when a claim uses graduates while speaking about entrants. The scoring protocol is deliberately strict. Public argument should survive reading by an opponent.
+
+Selection bias therefore shapes the protocol from the first denominator choice \cite{ref12}. Selection criteria for sources favoured direct relevance to quota performance or argument structure. Brazilian empirical studies anchor the institutional setting. Philosophy sources anchor equality, integration, and affirmative action. Methodological sources anchor selection and mismatch. The search privileged recognised journals, encyclopaedias, publishers, and official law. Each reference is cited where its claim enters the reasoning. No source is asked to prove the composite counts.
+
+The analysis compares four readings of the same construction. The poster reading uses graduate means only. The intake reading uses six-year graduation among all entrants. The bounded reading lets censored students all fail or all graduate. The matched reading restricts attention to the shared entry-score band. Comparing readings shows which conclusions are stable. It also shows which conclusions depend on hidden denominator choices.
+
+Bounds follow simple arithmetic. The lower graduation bound counts only observed graduates. The upper bound adds every censored student to graduates. Quota bounds run from 70.0 percent to 80.0 percent. Open-competition bounds run from 75.0 percent to 82.5 percent. The intervals overlap. That overlap does not prove eventual equality. It proves that six-year data cannot settle final completion.
+
+Remedy units count missing claim conditions. A claim missing three conditions contributes three units. The total measures repair work for classroom argument. It does not measure student worth or policy value. This distinction protects the audit from becoming another poster. Numbers describe the state of claims. Moral judgement still requires reasons about fairness, access, and institutional duty.
+
+Several limitations are explicit. The composite cannot estimate Brazilian quota effects. It cannot identify causal harm or benefit. It cannot represent racial, income, disability, and public-school routes separately. It cannot capture belonging, stigma, teaching quality, or financial aid. Those omissions are not accidental gaps in a hidden dataset. They mark the boundary of a teaching construction about evidence.
+
+Replication requires only the stated counts and criteria. Another reader can recompute every rate from the tables. Another teacher can replace the invented counts with local administrative data. The audit questions remain portable across that replacement. Who entered? Who finished? Who is still waiting? Who is the comparator? What records are missing? A claim that cannot answer those questions is not ready for the classroom wall.
+
+Two sensitivity checks guard the interpretation. First, the graduate mean gap is recalculated after removing the matched band from discussion. The aggregate gap remains 0.07 points, so the poster claim does not depend on matching. Second, censored students are assigned extreme outcomes in opposite directions. Quota completion could reach 80.0 percent while open completion stayed at 75.0 percent. The reverse assignment would produce 70.0 against 82.5 percent. Those extremes are not forecasts. They mark the ignorance that a six-year window honestly contains. Reporting bounds prevents false precision from masquerading as knowledge.
+
+\section{Development and Discussion}
+The poster reading is true inside the construction. Quota graduates average 7.84, while open-competition graduates average 7.91. The difference is 0.07 points on a ten-point scale. A student may fairly say that quota graduates performed almost identically. That sentence rebuts a prediction of academic collapse among those who finished. It aligns with Brazilian findings of similar performance near graduation \cite{ref6}. It also aligns with course-level evidence of similar trajectories \cite{ref9}.
+
+The intake reading tells a less comforting story. Quota graduation within six years is 168 divided by 240, or 70.0 percent. Open-competition graduation is 180 divided by 240, or 75.0 percent. The gap is five percentage points. Twelve more open-competition entrants finished inside the window. A claim that completion was equal would therefore be false. The poster number and the intake number coexist without contradiction. They answer different questions.
+
+Leaving also differs in the construction. Quota leavers number 48, exactly 20.0 percent of entrants. Open-competition leavers number 42, or 17.5 percent. The difference is six students, or 2.5 percentage points. That gap deserves institutional attention. It may reflect money, work, transport, belonging, preparation, or course fit. The composite does not assign a cause. Real policy would need exit evidence before choosing a remedy.
+
+Censoring softens any final verdict. Twenty-four quota entrants remain enrolled after six years. Eighteen open-competition entrants remain in that state. If none of them graduate, final rates stay at 70.0 and 75.0 percent. If all of them graduate, rates become 80.0 and 82.5 percent. The eventual gap could range from quota advantage to open-competition advantage. More precisely, the bounds overlap between 75.0 and 80.0 percent. Six-year observation cannot crown a final winner.
+
+That uncertainty is not a trick. Students who take longer may be working full time. They may have changed programmes after discovering a vocation. They may have paused for caregiving or illness. They may also be trapped by prerequisite failures. A just institution asks which story dominates before moralising delay. A just classroom keeps censored students in the picture. Deleting them converts an unfinished biography into a rounding decision.
+
+The matched entry band changes the comparison again. Quota graduation is 90 of 120, or 75.0 percent. Open-competition graduation is 92 of 120, or about 76.7 percent. The matched gap is about 1.7 percentage points. Graduate means differ by only 0.02 points. Students with similar entry scores progress similarly in the construction. That pattern echoes discontinuity research using nearby applicants \cite{ref7}. It weakens a simple mismatch story inside the fictional cohort.
+
+Matching nevertheless carries a philosophical cost. Entry scores already contain unequal access to strong schooling. Comparing only similar scorers can make an unequal pipeline look natural. The matched reading asks a conditional question. Given similar measured preparation, do routes progress alike? It does not ask whether preparation itself was fairly distributed. Both questions belong in a mature argument. Neither should impersonate the other.
+
+Course mix further complicates aggregate parity. Only 96 of 240 quota entrants enter high-demand programmes. That share is 40.0 percent. Among open-competition entrants, 132 of 240 enter those programmes. That share is 55.0 percent. If high-demand programmes grade strictly, aggregate means favour the group concentrated elsewhere. If they offer stronger labour-market rewards, access itself is unequal. A poster celebrating grade parity could hide programme segregation. Anderson's integration lens makes that hiding visible \cite{ref5}.
+
+Missing exit reasons create a quieter distortion. Eighteen of 48 quota leavers have no recorded reason. Nine of 42 open-competition leavers lack that record. The missing shares are 37.5 percent and about 21.4 percent. A claim that quota students leave mainly for academic reasons would be reckless. The records most needed for that claim are disproportionately absent. Administrative silence can become evidence only after its production is understood.
+
+The 60 classroom claims show how often these safeguards vanish. Only 22 claims state an intake denominator. Only 31 name a comparator. Only 14 state a censoring window. Only 17 mention entry-score bands. Only 19 address course mix. Only 11 mention missing records. Just 4 claims satisfy all six conditions. The all-six share is about 6.7 percent. Persuasion is running far ahead of audit discipline.
+
+Remedy units make the repair burden countable. Missing denominators contribute 38 units. Missing comparators contribute 29 units. Missing censoring windows contribute 46 units. Missing entry bands contribute 43 units. Missing course-mix statements contribute 41 units. Missing-record statements contribute 49 units. The total is 246 remedy units across 60 claims. The average claim needs 4.1 repairs. That average is the audit's most teachable result.
+
+The pattern is philosophically revealing. Students most often name a comparator, because debate supplies an opponent. They least often mention missing records, because absence has no face. Censoring is also neglected, because unfinished students spoil a clean ending. Yet those neglected categories decide whether the conclusion is earned. Argument quality is therefore not only logical validity. It is custody of the cases that rhetoric would discard.
+
+A defender of quotas might object that strict auditing helps opponents. The objection deserves a direct answer. Inflated defence gives opponents an easy target. They need only reveal the hidden denominator to discredit the whole cause. A narrower claim is stronger. Quota graduates can perform almost identically, while completion support still needs improvement. That sentence admits a problem and identifies a remedy. It also refuses the stigma that beneficiaries are academically incapable.
+
+A critic of quotas might use the five-point completion gap as a verdict. That move also fails the audit. The gap does not show that admitted students would have done better elsewhere. It does not show that rejected applicants would have graduated at higher rates. It does not separate course mix, income, work, or institutional support. Mismatch requires a counterfactual path, not merely a rival average \cite{ref11}. The critic must state that path and defend its assumptions.
+
+Brazilian studies support this balanced discipline. Reviews find similar performance and sometimes better persistence for quota students \cite{ref1}. National ENADE analysis finds no important graduate-performance difference \cite{ref6}. Later estimators find a small negative performance association \cite{ref8}. Discontinuity evidence finds gains for targeted applicants near cutoffs \cite{ref7}. These results are not a muddle to hide. They map different populations, windows, and estimators. A class should learn to read that map.
+
+The law also warns against treating quota status as one essence. Public-school origin, income, race, Indigenous status, and disability intersect in structured reserves \cite{ref3}. A student may enter through a route that classmates cannot see. Public argument should not force beneficiaries to disclose personal categories. Aggregate reporting protects privacy while still auditing outcomes. Small cells require special care in real institutions. Ethical evidence practice includes protection from exposure.
+
+What should the revised poster say? It could state that quota graduates averaged 7.84 against 7.91 in the composite cohort. It could add that six-year graduation was 70.0 against 75.0 percent. It could note that 24 and 18 students remained enrolled. It could report the matched-band gap of about 1.7 points. That poster is less triumphant and more persuasive. It shows competence, inequality of completion, and unfinished paths together.
+
+Teachers can turn the audit into a classroom exercise. Each group receives the same cohort table. One group defends quotas, another criticises them, and a third audits both. Every claim must name its denominator and comparator. Every future outcome must be bounded rather than invented. The exercise rewards revision, not rhetorical victory. Students learn that changing a claim after seeing missing cases is intellectual honesty.
+
+Institutions can use the same ledgers beyond the classroom. Admissions offices should publish intake cohorts by route and programme. Student-support offices should track censored students without punitive labels. Exit interviews should reduce missing reasons while respecting privacy. Course-level reports should avoid ranking human worth by grade averages. Public dashboards should show bounds when cohorts remain unfinished. Transparency then serves improvement rather than spectacle.
+
+The deepest lesson concerns who counts as evidence. Graduates are visible because ceremonies photograph them. Leavers disappear into administrative codes. Censored students wait outside the celebration. A philosophy of evidence asks the argument to remember all three. Quotas concern access to a shared institution, not only excellence after survival. The poster becomes honest when the missing students return to the page.
+
+The audit also clarifies what better evidence would look like. A real university could publish cohort flows by admission route and programme. It could report credits completed each year, not only final graduation. It could separate transfer, temporary leave, exclusion, and abandonment. It could track financial aid, housing distance, and paid-work hours with privacy safeguards. It could compare applicants near admission cutoffs where rules create credible contrasts. Each addition would answer a question that graduate means cannot answer. Better evidence is therefore not merely more evidence. It is evidence aligned with the claim.
+
+Belonging belongs in that richer record. A student may pass examinations while feeling treated as a guest in the institution. Another may leave a prestigious programme for a field where recognition is stronger. Grade parity cannot detect either experience. Integration theory warns that shared presence is not the same as equal standing \cite{ref5}. Classroom debate should therefore include testimony, climate surveys, and participation in research or leadership. Quantitative audit and lived experience correct different blind spots. Neither should be used to silence the other.
+
+Support policy is the practical bridge between the two headline numbers. Graduate parity suggests that beneficiaries can master the curriculum. Lower six-year completion suggests that mastery may cost more time or encounter more obstacles. Tutoring, emergency grants, transport support, and predictable timetables target those obstacles. Mentoring can transmit unwritten academic rules without deficit language. Early-alert systems must invite help rather than brand students as risks. The ethical response to a completion gap is investigation and support before judgement.
+
+Opponents sometimes present any support as proof that admission was mistaken. That inference is weak. Universities support athletes, international students, researchers, and students with disabilities. Support is part of teaching, not an admission of fraud. The relevant question is whether support is effective, fairly funded, and respectful. A quota policy without permanence policy asks entrants to cross a bridge that ends mid-river. Access and completion are joint institutional obligations.
+
+Defenders sometimes present support needs as irrelevant beside historical justice. That move is also incomplete. Historical reasons may justify reserved access, but present students bear present costs. A policy that admits and abandons can reproduce humiliation inside the university. Justice must follow the student through enrolment, coursework, and graduation. The intake ledger embodies that moral continuity. It refuses to celebrate entry while forgetting departure.
+
+The classroom can practise this continuity in miniature. Students should rewrite one inflated claim until every condition is visible. They should then identify the strongest remaining objection. Finally, they should state what evidence would change their minds. That last step separates argument from team loyalty. A claim with a stated defeater is more scientific and more democratic. It invites correction without surrendering conviction in advance.
+
+\section{Conclusion}
+The objective was to determine when performance data for quota graduates support a fair class argument about university quotas. The method was a declared composite audit of 240 invented quota entrants and 240 invented open-competition entrants. It also audited 60 invented classroom claims against six conditions. Those conditions were intake denominator, named comparator, censoring window, entry-score bands, course mix, and missing records. The construction was invented, so its counts estimate no real university. Its arithmetic nevertheless exposes how denominator choices govern conclusions.
+
+Among graduates alone, the mean gap was just 0.07 points. Quota graduates averaged 7.84, against 7.91 for open-competition graduates. The same construction shows a six-year graduation gap of five percentage points. Quota graduation was 70.0 percent, against 75.0 percent. Censored students numbered 24 and 18, so final completion remains bounded rather than settled. The matched entry band narrowed the graduation gap to about 1.7 points. Only 4 of 60 classroom claims satisfied all six audit conditions.
+
+The conclusion is therefore narrow, and its narrowness is its strength. Graduate performance can rebut a prediction of inevitable failure. It cannot alone prove equal completion, fair access, or policy success. Brazilian evidence likewise separates graduate performance, persistence, completion time, and counterfactual gains \cite{ref1}\cite{ref6}\cite{ref8}. A fair argument keeps those questions distinct. It also remembers leavers and censored students whom a poster would hide.
+
+Its novel contribution joins intake cohorts, comparators, and censoring in one classroom audit of quota claims. This new framework extends evidence teaching beyond checking whether a number is accurate. It asks whether the population, comparator, window, and missing records match the sentence being defended. Students can apply the audit to claims for quotas and against quotas. Opponents must then dispute visible assumptions rather than expose hidden denominators.
+
+A revised poster would celebrate quota graduates without erasing unfinished paths. It would report grades, graduation, censoring, matched bands, and missing records together. That fuller poster supports a humane conclusion. Beneficiaries can do university work at nearly identical graduate levels. Institutions still owe entrants support toward timely completion. Justice requires both truths on the same page.
+
+The audit leaves the moral debate open where it should remain open. Citizens must still weigh compensation, integration, diversity, desert, and institutional mission. Evidence cannot choose those values for them. Evidence can prevent values from hiding behind manipulated denominators. It can show that graduate excellence and completion inequality coexist. It can also show that delay is not destiny and departure is not a character verdict. That is enough work for one classroom poster. Honest numbers make democratic disagreement cleaner, kinder, and harder to fake.
+
+For a teacher, the practical test is simple to state. Ask students to underline the population in every empirical sentence. Ask them to circle the comparator and bracket the observation window. Ask them to list the students whom the sentence cannot see. Those three gestures turn a poster into an argument. They also reveal whether disagreement concerns facts, values, or both. A class that can separate those layers has learned philosophy through evidence. It has also learned respect for the people hidden inside percentages.
+
+For a university, the same gestures become governance. Publish the cohort flow, protect privacy, explain censoring, and fund permanence. Report programme mix before celebrating aggregate parity. Investigate missing exit reasons before assigning motives to leavers. Compare nearby applicants before invoking mismatch. Those duties do not settle every dispute about quotas. They ensure that dispute proceeds from records worthy of the students described.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Intake outcomes and graduate performance in the declared composite cohort. Source: Declared composite teaching construction stated in this article; invented figures, no real student, class, course, or university is described.}\begin{tabularx}{\linewidth}{>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=1.072\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X}\toprule Group & Entrants & Graduates in six years & Leavers & Censored & Graduate mean \\ Quota & 240 & 168 (70.0\%) & 48 (20.0\%) & 24 (10.0\%) & 7.84 \\ Open competition & 240 & 180 (75.0\%) & 42 (17.5\%) & 18 (7.5\%) & 7.91 \\ Matched quota band & 120 & 90 (75.0\%) & Not split & Not split & 7.86 \\ Matched open band & 120 & 92 (76.7\%) & Not split & Not split & 7.88 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Six audit conditions across 60 invented classroom claims. Source: Declared composite teaching construction stated in this article; invented claims and counts, no real classroom is described.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Condition & Claims satisfying & Share of 60 & Remedy units \\ Intake denominator & 22 & 36.7\% & 38 \\ Named comparator & 31 & 51.7\% & 29 \\ Censoring window & 14 & 23.3\% & 46 \\ Entry-score band & 17 & 28.3\% & 43 \\ Course mix & 19 & 31.7\% & 41 \\ Missing records & 11 & 18.3\% & 49 \\ All six conditions & 4 & 6.7\% & 246 total \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Quota six-year graduation: 168 / 240 = 0.700\end{equation}
+\begin{equation}Open-competition six-year graduation: 180 / 240 = 0.750\end{equation}
+\begin{equation}Graduate mean gap: 7.84 - 7.91 = -0.07 points\end{equation}
+\begin{equation}Quota completion bounds: 168 / 240 = 0.700 to 192 / 240 = 0.800\end{equation}
+\begin{equation}Matched graduation gap: 90 / 120 - 92 / 120 = -0.0167\end{equation}
+\begin{equation}Remedy total: 38 + 29 + 46 + 43 + 41 + 49 = 246 units\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved in this article; the students, classroom claims, cohorts, grades, counts and university form a declared composite teaching construction, and no real person, class, course or institution is described.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Pinheiro, D. C., Pereira, R. D., and Xavier, W. S. (2021). The impacts of quota in higher education: a balance of quota students in the state universities. \textit{Revista Brasileira de Educação}. \url{https://doi.org/10.1590/S1413-24782021260021}
+\bibitem{ref2} Fullinwider, R. (2025). Affirmative Action. \textit{Stanford Encyclopedia of Philosophy}. \url{https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=affirmative-action&archive=fall2025}
+\bibitem{ref3} Brazil (2012). Law No. 12,711 of 29 August 2012 on admission to federal universities and federal technical institutions. \textit{Presidency of the Republic}. \url{https://unilab.edu.br/wp-content/uploads/2014/05/LEI-No-12.711-DE-29-DE-AGOSTO-DE-2012..pdf}
+\bibitem{ref4} Long, R. (2016). Egalitarianism. \textit{Internet Encyclopedia of Philosophy}. \url{https://iep.utm.edu/egalitarianism/}
+\bibitem{ref5} Anderson, E. (2010). The Imperative of Integration. \textit{Princeton University Press}. \url{https://press.princeton.edu/books/ebook/9781400836826/the-imperative-of-integration}
+\bibitem{ref6} Wainer, J., and Melguizo, T. (2018). Políticas de inclusão no ensino superior: avaliação do desempenho dos alunos baseado no Enade de 2012 a 2014. \textit{Educação e Pesquisa}. \url{https://doi.org/10.1590/s1517-9702201612162807}
+\bibitem{ref7} Francis-Tan, A., and Tannuri-Pianto, M. (2018). Black Movement: Using discontinuities in admissions to study the effects of college quality and affirmative action. \textit{Journal of Development Economics}. \url{https://doi.org/10.1016/j.jdeveco.2018.06.017}
+\bibitem{ref8} dos Santos, P. S., Becker, K. L., and de Oliveira, S. V. (2023). Race-based affirmative action for higher education in Brazil: Impact assessment on performance, time, and delay in completion. \textit{Review of Development Economics}. \url{https://doi.org/10.1111/rode.12923}
+\bibitem{ref9} Biazotto, M. L. S. H., Göttems, L. B. D., Bittencourt, F. V., Araújo, G. R., Fernandes, S. E. S., Rodrigues, C. M. L., Neves, F. A. R., and Amorim, F. F. (2022). Nursing students admitted through the affirmative action system display similar performance in professional and academic trajectories to those from the regular path in a public school in Brazil. \textit{PLOS ONE}. \url{https://doi.org/10.1371/journal.pone.0264506}
+\bibitem{ref10} Bowen, W. G., and Bok, D. (1998). The Shape of the River: Long-Term Consequences of Considering Race in College and University Admissions. \textit{Princeton University Press}. \url{https://eric.ed.gov/?id=ED425686}
+\bibitem{ref11} Ayres, I., Brooks, R., and Shelley, Z. (2022). Affirmative action still hasn't been shown to reduce the number of black lawyers: A response to Sander. \textit{International Review of Law and Economics}. \url{https://doi.org/10.1016/j.irle.2021.106032}
+\bibitem{ref12} Heckman, J. J. (1979). Sample selection bias as a specification error. \textit{Econometrica}. \url{https://doi.org/10.2307/1912352}
+\end{thebibliography}
+\end{document}
