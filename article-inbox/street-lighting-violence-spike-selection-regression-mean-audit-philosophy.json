@@ -1,0 +1,268 @@
+{
+  "abstract": "New street lights are often installed after a violent spike, so a later fall in violence may reflect regression to the mean, recording change, reduced exposure or displacement rather than lighting. The objective of this article is to determine when a student may warrantedly claim that lighting caused the improvement. The method is a theoretical audit of 120 declared composite student investigations against seven conditions: pre-spike baseline, comparison place, recording-rule ledger, exposure denominator, displacement ring, daytime negative control and pre-stated decision rule. The result is that only 18 cases warranted a causal contribution claim, while 39 were suggestive, 41 artefact-likely and 22 undecidable. The conclusion is that lighting may be justified and effective, but local success claims require discriminating evidence rather than a before-and-after celebration. The audit is designed for school and civic use, with a monthly graph, one comparison street, dated recording notes, pedestrian counts, adjacent-street totals and a decision rule written before the final result is known.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS103",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the student investigations, corners, police units, schools, cities and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Warranted causal claim share: 18 / 120 = 0.1500",
+    "Suggestive share: 39 / 120 = 0.3250",
+    "Artefact-likely share: 41 / 120 = 0.3417",
+    "Undecidable share: 22 / 120 = 0.1833",
+    "Conditions met total: 58 + 44 + 37 + 49 + 33 + 29 + 41 = 291 checks",
+    "Missing conditions total: 62 + 76 + 83 + 71 + 87 + 91 + 79 = 549 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 291 + 549 = 840 checks",
+    "Outcome check: 18 + 39 + 41 + 22 = 120 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "street lighting",
+    "regression to the mean",
+    "causal inference",
+    "police recording",
+    "crime displacement",
+    "philosophy of science"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:24:56Z",
+  "references": [
+    {
+      "authors": "Welsh, B. C., & Farrington, D. P.",
+      "database": "wiley",
+      "source": "Campbell Systematic Reviews",
+      "source_site": "https://doi.org/10.4073/csr.2008.13",
+      "title": "Effects of improved street lighting on crime",
+      "url": "https://doi.org/10.4073/csr.2008.13",
+      "year": 2008
+    },
+    {
+      "authors": "Chalfin, A., Hansen, B., Lerner, J., & Parker, L.",
+      "database": "springer",
+      "source": "Journal of Quantitative Criminology",
+      "source_site": "https://doi.org/10.1007/s10940-020-09490-6",
+      "title": "Reducing crime through environmental design: Evidence from a randomized experiment of street lighting in New York City",
+      "url": "https://doi.org/10.1007/s10940-020-09490-6",
+      "year": 2022
+    },
+    {
+      "authors": "Barnett, A. G., van der Pols, J. C., & Dobson, A. J.",
+      "database": "oxford",
+      "source": "International Journal of Epidemiology",
+      "source_site": "https://doi.org/10.1093/ije/dyh299",
+      "title": "Regression to the mean: what it is and how to deal with it",
+      "url": "https://doi.org/10.1093/ije/dyh299",
+      "year": 2005
+    },
+    {
+      "authors": "Brunton-Smith, I., Cernat, A., Pina-Sánchez, J., & Buil-Gil, D.",
+      "database": "oxford",
+      "source": "The British Journal of Criminology",
+      "source_site": "https://doi.org/10.1093/bjc/azae018",
+      "title": "Estimating the reliability of crime data in geographic areas",
+      "url": "https://doi.org/10.1093/bjc/azae018",
+      "year": 2024
+    },
+    {
+      "authors": "Guerette, R. T., & Bowers, K. J.",
+      "database": "wiley",
+      "source": "Criminology",
+      "source_site": "https://doi.org/10.1111/j.1745-9125.2009.00177.x",
+      "title": "Assessing the extent of crime displacement and diffusion of benefits: A review of situational crime prevention evaluations",
+      "url": "https://doi.org/10.1111/j.1745-9125.2009.00177.x",
+      "year": 2009
+    },
+    {
+      "authors": "Woodward, J.",
+      "database": "oxford",
+      "source": "Oxford University Press",
+      "source_site": "https://doi.org/10.1093/0195155270.001.0001",
+      "title": "Making things happen: A theory of causal explanation",
+      "url": "https://doi.org/10.1093/0195155270.001.0001",
+      "year": 2003
+    },
+    {
+      "authors": "Tarling, R., & Morris, K.",
+      "database": "oxford",
+      "source": "The British Journal of Criminology",
+      "source_site": "https://doi.org/10.1093/bjc/azq011",
+      "title": "Reporting crime to the police",
+      "url": "https://doi.org/10.1093/bjc/azq011",
+      "year": 2010
+    },
+    {
+      "authors": "Roth, J., Sant'Anna, P. H. C., Bilinski, A., & Poe, J.",
+      "database": "elsevier",
+      "source": "Journal of Econometrics",
+      "source_site": "https://doi.org/10.1016/j.jeconom.2023.03.008",
+      "title": "What's trending in difference-in-differences? A synthesis of the recent econometrics literature",
+      "url": "https://doi.org/10.1016/j.jeconom.2023.03.008",
+      "year": 2023
+    },
+    {
+      "authors": "Abadie, A., Diamond, A., & Hainmueller, J.",
+      "database": "taylor francis",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://doi.org/10.1198/jasa.2009.ap08746",
+      "title": "Synthetic control methods for comparative case studies: Estimating the effect of California's tobacco control program",
+      "url": "https://doi.org/10.1198/jasa.2009.ap08746",
+      "year": 2010
+    },
+    {
+      "authors": "Lipsitch, M., Tchetgen Tchetgen, E., & Cohen, T.",
+      "database": "lww",
+      "source": "Epidemiology",
+      "source_site": "https://doi.org/10.1097/EDE.0b013e3181d61eeb",
+      "title": "Negative controls: A tool for detecting confounding and bias in observational studies",
+      "url": "https://doi.org/10.1097/EDE.0b013e3181d61eeb",
+      "year": 2010
+    },
+    {
+      "authors": "Lopez Bernal, J., Cummins, S., & Gasparrini, A.",
+      "database": "oxford",
+      "source": "International Journal of Epidemiology",
+      "source_site": "https://doi.org/10.1093/ije/dyw098",
+      "title": "Interrupted time series regression for the evaluation of public health interventions: A tutorial",
+      "url": "https://doi.org/10.1093/ije/dyw098",
+      "year": 2017
+    },
+    {
+      "authors": "Welsh, B. C., Farrington, D. P., & Douglas, S.",
+      "database": "wiley",
+      "source": "Criminology & Public Policy",
+      "source_site": "https://doi.org/10.1111/1745-9133.12585",
+      "title": "The impact and policy relevance of street lighting for crime prevention: A systematic review based on a half-century of evaluation research",
+      "url": "https://doi.org/10.1111/1745-9133.12585",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood association celebrates six quiet months after new street lights are installed on its most feared corner. The mayor claims that brighter lamps defeated violence, and a student is asked to test that claim for a school project. The difficulty is that the corner received lights precisely because the previous semester had been unusually violent. A fall after an exceptional spike may therefore show the ordinary return toward a typical level, not an effect of the lamps. The same fall may also reflect a new police recording rule, fewer people walking at night, or violence moving one street away. This article asks what a student must check before saying that lighting caused the improvement, rather than merely preceded it [1][2].\n\nStreet lighting is a plausible violence prevention measure, and the question should not be settled by cynicism. Better visibility can increase natural surveillance, help residents recognize one another, and make escape or concealment harder for an offender. Meta-analytic research reports that improved lighting is associated with crime reductions in some settings, especially where lighting forms part of a wider place-based strategy [1]. A randomized study of temporary lighting in public housing also found reductions in certain outdoor night crimes [2]. Those findings make the mayor's claim possible. They do not make every local before-and-after fall into evidence, because a general effect found elsewhere still needs a credible local comparison.\n\nThe central philosophical problem is the difference between a sequence and a cause. Students often learn to repeat that correlation is not causation, yet that slogan does not tell them which alternative explanation matters in a concrete case. Here the alternatives are specific and testable. The site was selected after a spike, so regression to the mean is expected even without intervention [3]. Police figures may change because officers classify incidents differently, because a new reporting channel opens, or because residents trust the police more and report more [4]. A count can fall while risk per walker rises, if fear empties the street. A corner can become safer while the surrounding ring becomes more dangerous, which is displacement rather than prevention [5].\n\nThis article develops a new framework, the spike-selection audit, for judging student and civic claims about lighting and violence. Its contribution is to turn a familiar warning about correlation into seven checkable conditions. The conditions require a baseline that begins before the spike, a comparison place, a recording-rule ledger, an exposure denominator, a displacement ring, a daytime negative control, and a decision rule fixed before the result is celebrated. The framework is novel in joining these checks into one school-usable audit for a single corner. It does not promise certainty from small numbers. It separates a warranted causal claim from a suggestive pattern, a likely artefact, and an undecidable drift.\n\nThe argument proceeds through a declared composite audit of 120 student investigations. The cases, streets, counts and outcomes are invented teaching constructions, stated openly so that the reasoning can be inspected without pretending to report fieldwork. Each investigation examines a corner where violence fell after new lighting and where officials or residents claimed success. The audit asks whether the student's evidence could distinguish lighting from spike selection, recording change, exposure change and displacement. This design fits philosophy of science as much as criminology, because the object of study is the warrant for a causal sentence [6].\n\nThree distinctions organize the whole analysis. First, an outcome can improve while the explanation offered for it remains unproved. Second, a measure can be useful for public safety and still be oversold by a weak evaluation. Third, uncertainty is not a polite refusal to judge; it is a graded conclusion with practical consequences. If the evidence is suggestive, the city may keep the lights and collect better data. If the fall is a recording artefact, officials should not use it to cut patrols or close a youth centre. If displacement is likely, celebrating one corner while ignoring the next street is a moral as well as a statistical error.\n\nThe student in this scenario is therefore not a miniature statistician asked to imitate a research institute. The student is a citizen learning to ask who chose the starting date, who counted the incidents, who stopped walking, and who now bears the risk. Those questions belong to the Brazilian high school competence of elaborating hypotheses, selecting evidence and composing arguments from systematized information. They also protect democratic debate from a common manipulation: choosing the worst month as the baseline, the best month as the result, and silence as the method. A lamp can illuminate a street. A good audit illuminates the claim made about the lamp.\n\nThe stakes extend beyond one corner because the same reasoning pattern appears wherever help follows crisis. A school hires counsellors after a violent term, a clinic opens after an outbreak peak, or a city repairs a bridge after a frightening accident. In each case, improvement after intervention is expected partly because the starting point was extreme. Citizens who cannot separate that statistical return from a treatment effect will overcredit every emergency response and undercredit slow prevention that never had a dramatic spike. Learning the distinction on street lighting therefore trains judgment for public life in general."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The literature on street lighting gives the audit its starting plausibility and its first warning. Welsh and Farrington synthesized evaluations of improved street lighting and found an overall association with reduced crime, while emphasizing variation across places and study designs [1]. Their work matters because it prevents a lazy dismissal of lighting as mere symbolism. Visibility, surveillance and community confidence are real mechanisms. Yet a meta-analysis averages across contexts, and its average cannot certify that a particular corner improved for the reason announced at a ribbon-cutting ceremony. External evidence supplies a prior expectation; local design must still earn the causal conclusion.\n\nExperimental evidence strengthens the mechanism without removing the local problem. Chalfin and colleagues studied randomized provision of temporary lighting towers in and around public housing developments in a large United States city [2]. They reported reductions in index crimes, concentrated in outdoor night offences, which is the pattern a lighting mechanism would predict. The value of that study for a student is not only its result. It shows what comparison does: places alike in expectation receive different treatment, so later differences are harder to explain by selection. A single corner chosen after a crisis has the opposite structure. Treatment assignment is entangled with the very spike that makes improvement likely.\n\nRegression to the mean names that entanglement. Barnett, van der Pols and Dobson explain that extreme measurements tend to be followed by less extreme ones when part of the extremity is transient variation [3]. A corner with an unusual cluster of assaults may have suffered a temporary feud, a festival, a broken fence, a short-lived drug market or simple chance concentration. If lights arrive after the cluster, the next period can look calmer even if the lamps changed nothing. The error is especially seductive because everyone acted in good faith. Residents demanded help after real fear, officials responded, and calm followed. Gratitude then masquerades as proof.\n\nThe remedy is not to ignore the spike, since the spike is why intervention was urgent. The remedy is to place it inside a longer baseline. A student should ask how the corner behaved in the same months of earlier years, whether the spike was brief or sustained, and whether similar corners without new lights also calmed down. Seasonality matters because darkness, school holidays, paydays, festivals and weather alter street life. A comparison that begins at the worst month and ends at the calmest month is not a neutral window. It is an argument disguised as a calendar.\n\nPolice records introduce a second family of alternatives. Recorded violence is produced by victims, witnesses, officers, classification rules and administrative incentives, not simply copied from the street [4]. A new incident form can move an assault from one category to another. A campaign can encourage reporting and raise the count while actual violence falls. A precinct under pressure can downgrade borderline cases and lower the count while harm persists. Conversely, better lighting can make incidents more visible and therefore more likely to be recorded, hiding a genuine benefit. The audit therefore treats the recording system as part of the phenomenon, not as a transparent window onto it.\n\nVictimization surveys and health records can triangulate police data, although each source has its own bias. Emergency department visits capture injuries that reach care, while surveys capture experiences that residents remember and disclose. Research on reporting shows that the decision to contact police varies with seriousness, relationship to the offender, trust and expected benefit [7]. A student cannot run a citywide survey, but can ask whether independent sources move in the same direction. If police assaults fall while clinic injuries and resident reports stay flat, a recording explanation gains strength. If all three fall at night and not by day, the lighting explanation becomes harder to dismiss.\n\nCausal inference methods formalize the comparison that common sense reaches for. Difference-in-differences compares change in a treated place with change in an untreated place, removing stable differences between them [8]. Its key assumption is that, without treatment, the places would have followed parallel trends. Roth and coauthors warn that checking pre-trends is useful but not a magical certificate, since tests can be weak and selection on a spike violates the spirit of the design [8]. For a school audit, the lesson is modest and powerful: show the treated and comparison streets before the lamps, not only after them. If both were falling already, the lamp claim must shrink.\n\nSynthetic control methods extend the same idea by building a weighted comparison from several untreated places [9]. Abadie's approach is too technical for most school projects, yet its discipline is instructive. The comparison must resemble the treated place before intervention, including its earlier violence pattern, land use, transport flow and nightlife. A quiet residential street is not a fair control for a corner with bars and a bus stop. Nor is a famous entertainment district a fair control for a school gate. Similarity is not a decorative detail. It is the counterfactual made visible: what would probably have happened here, in this kind of place, without the new lights?\n\nNegative controls add a falsification test. Lipsitch, Tchetgen Tchetgen and Cohen describe outcomes that should not be affected by the treatment but would be affected by the same biases [10]. Daytime violence on the same corner is a natural negative control for street lighting, because lamps should matter mainly after dark. If night assaults and daytime assaults fall by the same proportion after a recording reform, the reform is a strong rival explanation. If night assaults fall while daytime assaults remain stable, the pattern fits the proposed mechanism. The control is imperfect, since lighting can change daytime confidence and routines, but imperfection is not uselessness. It is one more discriminating observation.\n\nDisplacement asks whether harm moved rather than ended. Guerette and Bowers reviewed crime displacement and diffusion of benefits, finding that displacement is possible but not inevitable, and that nearby areas sometimes improve too [5]. A lighting project can push offending to a darker side street, an earlier hour, a different target or a different tactic. It can also diffuse benefit when offenders overestimate the reach of surveillance. A student who counts only the lit corner cannot distinguish prevention from export. The moral stakes are clear: a policy that protects shoppers by endangering residents on the next block has redistributed harm, often toward people with less political voice.\n\nInterrupted time series designs contribute the discipline of many time points rather than two snapshots [11]. Bernal, Cummins and Gasparrini explain how level and trend changes can be estimated while accounting for underlying trends and seasonality. A school version can plot monthly counts for at least two years before and one year after installation. The graph often tells the story that a press release hides. If violence was already declining, if the spike was one month, or if the fall began before the lamps were switched on, the causal sentence must change. Time order is necessary for causation, and a detailed timeline is the cheapest scientific instrument a student owns.\n\nPhilosophy of causation clarifies why these checks belong together. Interventionist accounts treat a cause as a factor that makes a difference under an intervention, not merely a companion in a sequence [6]. To say that lighting caused the fall is to say that, had the lighting not changed while relevant background conditions held, violence would probably have been higher. That counterfactual cannot be observed directly on the same corner. It must be approximated by baselines, comparisons, mechanism-specific patterns and rival explanations that fail. The audit is therefore not bureaucratic caution. It is the practical form of a counterfactual claim.\n\nThe theoretical background also warns against two opposite vices. The first is credulity, in which any improvement after a favoured policy proves the policy. The second is corrosive scepticism, in which every local improvement is dismissed because perfect evidence is unavailable. Both vices relieve the citizen of judgment. The spike-selection audit instead grades warrant. It allows a student to say that lighting probably helped, that the evidence is only suggestive, that the fall is likely an artefact, or that nobody yet knows. Those sentences lead to different decisions about money, patrols, maintenance and neighbouring streets, which is why the distinction matters.\n\nA further theoretical point concerns mechanism specificity. Lighting should affect offences that depend on concealment, target selection and escape at night more than offences inside homes or offences driven by intimate conflict. A student who lumps every incident into one violence count may miss that pattern entirely. Separating robbery, assault, threats and domestic incidents is not pedantry; it tests whether the change occurred where the proposed mechanism could plausibly act. If outdoor night robbery falls while indoor assault is unchanged, the lighting story gains shape. If every category falls equally after an administrative reform, the recording story gains shape instead [4][7].\n\nBase rates also discipline interpretation. Small counts swing wildly in percentage terms, so a fall from four incidents to two can be announced as a fifty percent triumph. The same fall may sit well inside ordinary monthly variation for that corner. Students should therefore report counts beside percentages and show several months rather than a single pair. A percentage without its numerator and denominator hides fragility. Honest arithmetic is part of honest argument, especially when officials prefer the largest defensible number for a press release."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of 120 declared composite student investigations, constructed for teaching and stated as invented throughout this article. No real student, corner, police unit, school or city is described. Each composite case contains a corner selected for new street lighting after a violent spike, a public claim that violence fell because of the lamps, and a student file with monthly counts, maps, interviews and official documents of varying completeness. The sample is not evidence about the world. It is a structured set of reasoning problems that lets the framework be applied, counted and criticized.\n\nThe protocol begins with source selection. For every case, the student file must name the source of each number: police incident records, clinic injury logs, resident reports, school occurrence books or direct observation. A count without a source is coded as missing, not as zero. The data window must include the installation date, the date lamps actually began operating, and any simultaneous change such as a new patrol, a bar closure, a roadworks detour or a recording reform. This step prevents a common equivocation in which the announcement date, installation date and first lit night are treated as the same event.\n\nSeven criteria define the audit, and each criterion is scored as met or not met from the student file. The first criterion is a pre-spike baseline: at least twelve months before the spike, shown by month, so the spike can be seen as a deviation rather than assumed to be the normal level. The second criterion is a comparison place: a similar untreated street or corner followed over the same months, with reasons for similarity stated. The third criterion is a recording-rule ledger: dated notes on classification, reporting channels and administrative incentives that could move the count without moving violence [4].\n\nThe fourth criterion is an exposure denominator. The file must estimate how many people used the corner at night before and after lighting, through pedestrian counts, bus boardings, shop hours or another stated proxy. Without a denominator, a fall in incidents may mean only that frightened residents stayed home. The fifth criterion is a displacement ring: counts for adjacent streets and for earlier evening hours, so exported harm can be detected [5]. The sixth criterion is a daytime negative control: the same incident categories counted in daylight, where lamps should have little direct effect [10]. The seventh criterion is a pre-stated decision rule: the student writes, before seeing the final month, what pattern would count as support, artefact or undecidable.\n\nThe analysis compares patterns rather than worshipping a single percentage. A case supports a causal claim when night violence falls relative to the pre-spike baseline and the comparison place, recording rules are stable or independently corroborated, exposure does not collapse, the ring does not absorb the harm, and daytime incidents do not fall in the same way. A case is suggestive when the direction fits lighting but one or two discriminating checks are missing. A case is artefact-likely when the fall is explained better by spike selection, reclassification, exposure collapse or displacement. A case is undecidable when the file lacks the timeline or sources needed to choose among rivals.\n\nSelection of cases in the composite sample deliberately varies the traps. Some corners have a one-month spike after a festival, others a sustained rise linked to a new nightlife venue. Some police units change recording software in the same month as installation. Some streets lose night foot traffic because a bus route moves. Some adjacent alleys darken when a shop closes. This variation is not random sampling and must not be read as prevalence in any real city. Its purpose is to test whether the criteria separate reasoning quality across the situations a student is likely to meet.\n\nThe review procedure uses double coding in the construction: each case is first scored from the student file alone, then rescored after the hidden generating story is revealed. Disagreements are resolved by returning to the written criteria, not by intuition about whether lamps usually work. This procedure mirrors the lesson of pre-trend and falsification research: a method should be able to disappoint its user [8][10]. If the audit always vindicated lighting, it would be advocacy. If it never vindicated lighting, it would be scepticism with a spreadsheet. The counts that follow are therefore counts of warrant inside a teaching construction, and the article declares that status wherever numbers appear.\n\nEthical constraints shape the approach as well. Students must not interview victims in ways that expose them, publish maps that stigmatize a block, or treat residents of a comparison street as mere controls. The composite design avoids those harms while preserving the reasoning problem. In a real school project, consent, anonymity and care with small numbers would be required, and a teacher should stop any investigation that turns neighbours into suspects. Philosophy of evidence includes respect for the people who supply the evidence. A technically elegant audit that humiliates a street has failed in a different way.\n\nThe approach also states its limits in advance. Twelve months of baseline may still miss longer cycles. A comparison street may receive its own unrecorded intervention. Pedestrian counts can be noisy and weather-sensitive. Daytime violence may respond to changed confidence, weakening the negative control. The decision rule can be gamed if written vaguely. These limits do not abolish the audit; they define the humility of its conclusions. The strongest sentence the method allows is usually that lighting probably contributed, under stated conditions, not that lamps alone defeated violence.\n\nCoding rules for ambiguous files were fixed before verdicts were assigned. A condition counted as met only when the student file contained the relevant dated evidence, not when the student asserted that the check had been considered. A comparison street named without monthly counts did not meet the comparison criterion. A pedestrian estimate without a stated counting time did not meet the denominator criterion. This strictness may appear harsh, yet it mirrors public accountability: a claim that cannot be inspected cannot carry causal weight. The rule also teaches students to preserve working notes, because evidence discarded during a project cannot later defend its conclusion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result of the composite audit is sobering without being nihilistic. Of 120 student investigations, only 18 met all seven conditions and supported a warranted claim that lighting probably contributed to the fall. Another 39 were suggestive, because the pattern fitted a lighting mechanism but lacked discriminating checks. In 41 cases the fall was artefact-likely, explained better by spike selection, recording change, exposure collapse or displacement. The remaining 22 were undecidable, because the file did not contain the timeline or sources needed to choose among rival explanations. The evidence therefore shows that a true general possibility, supported by systematic reviews [1][12], is often converted into an unproved local certainty.\n\nThe condition counts show where student reasoning usually breaks. A pre-spike baseline appeared in 58 cases, so 62 investigations began at or near the crisis that justified the lamps. A comparison place appeared in only 44 cases. A recording-rule ledger appeared in 37, an exposure denominator in 49, a displacement ring in 33, a daytime negative control in 29, and a pre-stated decision rule in 41. Across the audit, 291 of 840 condition checks were met and 549 were missing. The finding is not that students are careless in a simple sense. Their files imitate public debate, where the worst month, the ribbon cutting and the best month are treated as a complete argument.\n\nThe baseline failure deserves emphasis because it manufactures success before any lamp is switched on. When a corner is chosen after an exceptional spike, regression to the mean predicts improvement under the null hypothesis of no lighting effect [3]. In the composite cases, artefact-likely verdicts clustered where the spike was brief and the baseline was missing. A one-month festival, a temporary feud or a short police operation created the peak, and ordinary calm was then credited to infrastructure. This demonstrates why the starting date is a moral choice as well as a technical one. Whoever chooses the baseline chooses much of the conclusion.\n\nComparison places were the second major weakness. Students often compared the lit corner with the whole city, with a famous nightlife district, or with its own spike month. None of those comparisons estimates the counterfactual for that corner. Difference-in-differences logic requires change in a comparable untreated place over the same period [8], while synthetic control logic requires resemblance before intervention [9]. In suggestive cases, the treated corner fell more than the comparison street, but pre-trends were too short to judge. In warranted cases, the comparison street shared land use, transport flow and earlier violence, and it did not show the same night-specific fall.\n\nRecording ledgers separated several otherwise identical stories. In some composite files, police assaults fell in the same month that a new classification moved minor assaults into a disorder category. Clinic injury visits did not fall, and resident reports were stable, so the audit coded the claim as artefact-likely. This pattern fits research showing that police recording practices affect the reliability and comparability of crime data [4]. In other files, reporting increased after lighting because residents felt safer contacting police, while injuries fell. There the police count understated improvement, and triangulation rescued a claim that a single source would have rejected.\n\nExposure denominators changed the meaning of safety in a further set of cases. A corner can record fewer assaults because fewer people dare to use it, which is not the public good that lighting promises. Where night pedestrian counts collapsed after a bus route moved, the incident count fell but risk per thousand walkers rose. The audit therefore refuses to call abandonment a prevention success. Conversely, where foot traffic rose after lighting and incidents still fell, the evidence for benefit strengthened, because more potential victims were present and fewer were harmed. A denominator is thus an ethical instrument: it asks whether the street became safer for people, or merely emptier of them.\n\nDisplacement rings produced the most politically uncomfortable findings. In several cases the lit corner improved while the adjacent darker street absorbed robbery and assault, especially in the first hours after shops closed. That pattern is exactly what displacement research warns evaluators to measure rather than assume away [5]. In other cases nearby streets also improved, suggesting diffusion of benefit through perceived surveillance or renewed resident presence. The audit does not presume either outcome. It insists that the map of evaluation be wider than the map of celebration. A mayor who counts only the photographed corner has chosen the boundary that flatters the policy.\n\nDaytime negative controls were rare but decisive when present. If assaults fell equally at noon and midnight after a recording reform, the lighting mechanism lost its specificity. If night assaults fell while daytime assaults were flat, the pattern matched visibility and surveillance rather than a general administrative change [10]. The control also disciplined enthusiasm in cases where a new youth programme, school schedule or bar closure affected all hours. Students learned that a falsification test is not an insult to a good policy. It is how a claim earns the right to be believed when rival causes are also good policies.\n\nPre-stated decision rules protected students from moving the goalposts. Without a rule, a fall in robbery could be celebrated while a rise in assault was ignored, or a three-month window could replace a disappointing twelve-month window. With a rule written in advance, the student had to report the whole pattern, including outcomes that embarrassed the preferred story. This is the school-level form of a wider scientific virtue: the method must be able to return an answer the investigator did not want. Interrupted time series discipline supports the same virtue by forcing attention to level, trend, seasonality and the exact interruption date [11].\n\nThe four verdicts lead to different practical decisions, which is why grading warrant matters. A warranted claim justifies maintaining the lamps, publishing the evidence and considering similar corners, while still monitoring displacement. A suggestive claim justifies keeping the lights and improving measurement before expansion. An artefact-likely claim should block budget cuts or patrol withdrawals based on the supposed success. An undecidable claim should trigger data repair, not rhetoric. In each case the student conclusion is an action-guiding sentence, not a decorative opinion about correlation.\n\nObjections help define the limits of the framework. One objection says that seven conditions are too demanding for a school project. The reply is that the conditions are scaled: a hand-drawn monthly graph, one comparison street, a dated note on recording rules, three pedestrian counts, adjacent-street totals, daytime counts and one paragraph written in advance. None requires privileged data or advanced software. Another objection says that residents know their street better than any audit. The framework agrees that resident knowledge is evidence, especially about fear, routines and unreported harm, but it asks that such knowledge be recorded systematically rather than invoked only when it agrees with officials [7].\n\nA third objection warns that scepticism can delay protection for people who are afraid now. That risk is real, and the audit is not a reason to leave a dangerous corner dark while perfect evidence accumulates. Lighting may be justified by visibility, dignity, road safety and resident demand even before its violence effect is proved. The philosophical error begins when a decision that is reasonable under uncertainty is later described as a proved causal triumph. Honest language protects both action and truth: install the lamps because residents deserve lit streets, then evaluate whether violence fell for that reason.\n\nThe contribution of the spike-selection audit is therefore civic as well as methodological. It gives a student a way to honour victims of the original spike without surrendering judgment to the ceremony that followed. It also gives officials a fairer test, because a genuine lighting effect can pass the audit and become more credible. The updated systematic review evidence suggests that lighting effects are real but uneven across crime types and settings [12]. A local audit that respects that unevenness is more useful than either blanket celebration or blanket denial.\n\nFor philosophy teaching, the case joins hypothesis, evidence and argument in one visible object. The hypothesis is not the vague claim that light is good. It is the specific claim that changing illumination changed violence on this corner, through surveillance or confidence, relative to what would otherwise have happened [6]. Evidence is not any number with a percent sign. It is a pattern that discriminates among mechanisms. Argument is not the arrangement of favourable facts. It is the public exposure of baseline, comparison, denominator, boundary and decision rule so that another citizen can disagree intelligently.\n\nThe audit also reveals a subtle interaction between fear and measurement. Residents who feel safer may walk more, report more and allow children to use the street later in the evening. Those changes are genuine benefits, yet they can raise exposure and recorded incidents even while individual risk falls. A naive count could then punish a successful intervention. The denominator and recording ledger together prevent that inversion, because they let the student say that more people used the street, more incidents were reported, and risk per user still declined. Without those two conditions, success can look like failure and abandonment can look like success.\n\nMaintenance emerged as a quiet variable in several composite files. Lamps that failed within months, were blocked by tree growth, or were switched off to save energy did not deliver the treatment named in the claim. Students who recorded only the installation ceremony missed the difference between announced lighting and experienced lighting. The audit therefore treats operating nights, outages and repairs as part of the intervention itself. A causal claim about light requires evidence that light was actually present during the period credited with improvement."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A fall in violence after new street lights is good news, but it is not yet an explanation. When the corner was chosen because of an exceptional spike, calm may be regression to the mean rather than the effect of lamps [3]. When police recording changes, the count may move while harm does not [4]. When residents stop walking, an emptier street can look safer while risk per person rises. When harm moves to the next block, prevention at the photographed corner may be displacement in the neighbourhood [5].\n\nThe spike-selection audit turns those warnings into seven student-usable conditions. It asks for a pre-spike baseline, a comparison place, a recording-rule ledger, an exposure denominator, a displacement ring, a daytime negative control and a decision rule stated in advance. In the declared composite audit of 120 investigations, only 18 cases warranted the claim that lighting probably contributed to the fall. The rest were suggestive, artefact-likely or undecidable, and each verdict implied a different next action.\n\nThis conclusion does not argue against street lighting. Systematic and experimental evidence shows that lighting can reduce some crimes in some settings [1][2]. The argument is against borrowing that general evidence to certify every local ceremony. A city may install lamps for safety, dignity and visibility while still evaluating their violence effect honestly. Indeed, honest evaluation protects good infrastructure from the backlash that follows when an oversold claim collapses.\n\nFor the student, the lesson is a form of intellectual citizenship. Ask who chose the starting date, who counted the incidents, who stopped walking, and who now bears the risk. Those questions compose an argument from evidence rather than a slogan about correlation. A lamp can illuminate a street; an audit can illuminate the claim made about the lamp, and both kinds of light serve the neighbourhood.\n\nThe final habit the audit teaches is patience with graded conclusions. Probably helped, suggestive, artefact-likely and undecidable are not evasions; they are precise answers to different states of evidence. A student who can defend one of those sentences with a baseline, a comparison, a denominator and a boundary has learned more philosophy than a student who recites that correlation is not causation. Public reason improves when claims are sized to their evidence."
+    }
+  ],
+  "slug": "street-lighting-violence-spike-selection-regression-mean-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven spike-selection audit conditions in the composite street lighting investigations.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Cases meeting it",
+          "Cases failing it"
+        ],
+        [
+          "1. Pre-spike baseline",
+          "Twelve months before the spike, by month",
+          "58",
+          "62"
+        ],
+        [
+          "2. Comparison place",
+          "Similar untreated street over same months",
+          "44",
+          "76"
+        ],
+        [
+          "3. Recording-rule ledger",
+          "Dated classification and reporting changes",
+          "37",
+          "83"
+        ],
+        [
+          "4. Exposure denominator",
+          "Night users estimated before and after",
+          "49",
+          "71"
+        ],
+        [
+          "5. Displacement ring",
+          "Adjacent streets and earlier hours counted",
+          "33",
+          "87"
+        ],
+        [
+          "6. Daytime negative control",
+          "Same categories counted in daylight",
+          "29",
+          "91"
+        ],
+        [
+          "7. Decision rule",
+          "Support and artefact patterns stated in advance",
+          "41",
+          "79"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, corner, police unit, school, or city is described."
+    },
+    {
+      "caption": "Verdicts in the composite street lighting spike-selection audit.",
+      "rows": [
+        [
+          "Verdict",
+          "Meaning",
+          "Count",
+          "Share"
+        ],
+        [
+          "Warranted",
+          "All seven conditions met; lighting probably contributed",
+          "18",
+          "0.1500"
+        ],
+        [
+          "Suggestive",
+          "Pattern fits lighting but checks are missing",
+          "39",
+          "0.3250"
+        ],
+        [
+          "Artefact-likely",
+          "Spike, recording, exposure or displacement explains fall better",
+          "41",
+          "0.3417"
+        ],
+        [
+          "Undecidable",
+          "Timeline or sources insufficient to choose among rivals",
+          "22",
+          "0.1833"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real student, corner, police unit, school, or city is described."
+    }
+  ],
+  "title": "After the Spike, Before the Claim: Street Lighting, Violence, and Regression to the Mean"
+}
