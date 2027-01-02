@@ -1,0 +1,260 @@
+{
+  "abstract": "An elderly customer leaves a small shop unaware that extra money remained behind. The objective of this article is to audit delayed restitution after a till discrepancy. It asks when returning extra change remains honest restitution rather than custody, charity, or quiet absorption. The method is a declared composite analysis of 144 invented episodes. Three discovery windows contain 48 episodes each: counter, closing count, and later visit. Six criteria test exact amount, confident identification, full return, blame-free explanation, written record, and protected fallback. The results show full return in 101 episodes, or 70.1 percent. All six criteria were met in only 81 episodes, or 56.3 percent. Success fell from 38 counter episodes to 17 later episodes. Forty-three amounts remained unreturned, and 29 stayed in documented envelopes. The conclusion is that delay changes the moral object. Honesty then requires custody rules, identification care, dignity, and a refusal to donate another person's money. A dated envelope, a till note, and a next-visit script form the proposed new framework. The framework protects an elderly customer from blame while protecting the shop from false claims. It also prevents a small surplus from quietly becoming revenue, charity, or compensation for another error.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS501",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, criteria, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the elderly customer, shopkeeper, employees, shop, episodes, amounts and outcomes form a declared composite teaching construction, and no real person or transaction is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Episodes: 48 + 48 + 48 = 144",
+    "Full return share: 101 / 144 = 0.7014",
+    "Complete restitution share: 81 / 144 = 0.5625",
+    "Return-completion gap: 101 - 81 = 20 episodes",
+    "Unreturned custody: 29 + 9 + 5 = 43 episodes",
+    "Amount reconciliation: 1836 + 522 + 234 = 2592 units",
+    "Mean excess: 2592 / 144 = 18 units",
+    "Counter-later gap: (38 - 17) / 48 = 0.4375"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "extra change",
+    "elderly customer",
+    "older adults",
+    "till discrepancy",
+    "delayed restitution",
+    "honesty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:31:00Z",
+  "references": [
+    {
+      "authors": "Azar, O. H., Yosef, S., and Bar-Eli, M.",
+      "database": "elsevier",
+      "source": "Journal of Economic Behavior & Organization",
+      "source_site": "https://doi.org/10.1016/j.jebo.2013.03.031",
+      "title": "Do customers return excessive change in a restaurant?: A field experiment on dishonesty",
+      "url": "https://doi.org/10.1016/j.jebo.2013.03.031",
+      "year": 2013
+    },
+    {
+      "authors": "Prochazka, J., Fedoseeva, Y., and Houdek, P.",
+      "database": "elsevier",
+      "source": "Journal of Behavioral and Experimental Economics",
+      "source_site": "https://ideas.repec.org/a/eee/soceco/v90y2021ics2214804320306601.html",
+      "title": "A field experiment on dishonesty: A registered replication of Azar et al. (2013)",
+      "url": "https://doi.org/10.1016/j.socec.2020.101617",
+      "year": 2021
+    },
+    {
+      "authors": "Tobol, Y., Siniver, E., and Yaniv, G.",
+      "database": "consumer behavior review",
+      "source": "Consumer Behavior Review",
+      "source_site": "https://periodicos.ufpe.br/revistas/cbr/article/download/266914/51080/304044",
+      "title": "Groceries delivered by mistake: an experimental study of customers' honesty",
+      "url": "https://doi.org/10.51359/2526-7884.2025.266914",
+      "year": 2025
+    },
+    {
+      "authors": "Jackson, S. L.",
+      "database": "sage journals",
+      "source": "Journal of Applied Gerontology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/27231244/",
+      "title": "A systematic review of financial exploitation measures in prevalence studies",
+      "url": "https://doi.org/10.1177/0733464816650801",
+      "year": 2018
+    },
+    {
+      "authors": "Georgiou, A.",
+      "database": "oxford academic",
+      "source": "Oxford Journal of Legal Studies",
+      "source_site": "https://doi.org/10.1093/ojls/gqab042",
+      "title": "Mistaken payments, quasi-contracts, and the 'justice' of unjust enrichment",
+      "url": "https://doi.org/10.1093/ojls/gqab042",
+      "year": 2022
+    },
+    {
+      "authors": "Parr, T.",
+      "database": "springer",
+      "source": "Ethical Theory and Moral Practice",
+      "source_site": "https://wrap.warwick.ac.uk/id/eprint/111779/",
+      "title": "The moral taintedness of benefiting from injustice",
+      "url": "https://doi.org/10.1007/s10677-016-9706-9",
+      "year": 2016
+    },
+    {
+      "authors": "Pereira, L. G.",
+      "database": "scielo",
+      "source": "Veredas do Direito",
+      "source_site": "http://www.scielo.br/j/vd/a/QV7ngGMgnSZHFDmkDTZq8Xj/?format=pdf&lang=en",
+      "title": "Restitution for unjust enrichment and the breach of degrowth obligations",
+      "url": "https://doi.org/10.18623/rvd.v21.2488-ing",
+      "year": 2024
+    },
+    {
+      "authors": "Shalvi, S., Gino, F., Barkan, R., and Ayal, S.",
+      "database": "sage journals",
+      "source": "Current Directions in Psychological Science",
+      "source_site": "https://psycnet.apa.org/record/2015-15994-007",
+      "title": "Self-serving justifications: Doing wrong and feeling moral",
+      "url": "https://doi.org/10.1177/0963721414553264",
+      "year": 2015
+    },
+    {
+      "authors": "Farias, J., and Pilati, R.",
+      "database": "scielo",
+      "source": "Psico-USF",
+      "source_site": "https://www.scielo.br/j/pusf/a/wcYRJz6dBhcFpgFBD7VzQ6D/?format=pdf&lang=en",
+      "title": "Do advertising pieces that portray Brazilian jeitinho influence dishonest behavior?",
+      "url": "https://doi.org/10.1590/1413-82712021260212",
+      "year": 2021
+    },
+    {
+      "authors": "Wood, S., and Lichtenberg, P. A.",
+      "database": "taylor francis",
+      "source": "Clin Gerontol",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/28452630/",
+      "title": "Financial capacity and financial exploitation of older adults: Research findings, policy recommendations and clinical implications",
+      "url": "https://doi.org/10.1080/07317115.2016.1203382",
+      "year": 2017
+    },
+    {
+      "authors": "Xue, D.-M., Wang, D.-N., and Bian, Y.",
+      "database": "pubmed",
+      "source": "Healthcare",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/41302227/",
+      "title": "Dignity of older adults in long-term care facilities: A systematic review of qualitative evidence from residents, staff, and relatives",
+      "url": "https://doi.org/10.3390/healthcare13222839",
+      "year": 2025
+    },
+    {
+      "authors": "Blumentritt, J. B., Cordeiro, F. R., Przybylski, M. S., and Hall, J. M.",
+      "database": "scielo",
+      "source": "Revista Bioética",
+      "source_site": "https://doi.org/10.1590/1983-803420264071EN",
+      "title": "Dignity from the perspective of institutionalized elderly and their families: an integrative review",
+      "url": "https://doi.org/10.1590/1983-803420264071EN",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The till is counted after the shutters come down. It holds more cash than the sales record explains. A shopkeeper remembers an elderly customer who paid with folded notes. She had placed two notes on the counter, then added coins for bread and milk. One note may have stuck to another note. She left before either person noticed the surplus. The money is small, visible, and suddenly difficult to classify. It is not shop revenue in any honest sense. It is not yet restitution, because its owner has gone home. The envelope behind the counter becomes the scene of this article.\n\nThat scene reverses the familiar extra-change story. Usually, a customer receives too much change and decides whether to speak. Here, the merchant holds too much payment and decides whether to pursue correction. The catalogue problem is therefore about a shopkeeper, an elderly customer, and unnoticed extra money. The new audit angle is delay. What changes when discovery happens after departure rather than across the counter? The research question is direct. When does delayed return still count as restitution? A related problem concerns custody while the customer is absent. Another gap concerns the point where keeping, donating, or absorbing money becomes dishonest. The objective is to separate those outcomes with explicit criteria.\n\nField experiments show that mistaken gains do not correct themselves automatically. Azar, Yosef, and Bar-Eli gave restaurant customers excessive change in a field experiment [1]. Most customers did not return the excess, although larger amounts were returned more often [1]. Repeat customers also returned excessive change much more often than one-time customers [1]. Prochazka, Fedoseeva, and Houdek replicated the design in Czech restaurants [2]. Their replication again found that larger excess increased return behaviour [2]. Tobol, Siniver, and Yaniv studied groceries delivered by mistake to supermarket customers [3]. Most recipients failed to report the unpaid product, and honest reports often arrived hours later [3]. Delay is therefore part of ordinary honesty, not an unusual footnote.\n\nThose studies mostly examine beneficiaries who received a windfall. The present case places the windfall inside a business till. That difference creates records, routines, employees, and incentives. A surplus can hide a pricing error or a missing receipt. It can also tempt a tired owner to balance an earlier shortage. The elderly customer adds another ethical layer without removing her agency. Jackson reviewed how financial exploitation of older adults is measured across prevalence studies [4]. A single till mistake is not exploitation by itself. Yet repeated retention from customers who notice less easily would approach exploitation. The distinction depends on knowledge, pattern, correction effort, and respect for autonomy [4].\n\nThis article makes a novel contribution through a delay ledger. The ledger follows one mistaken amount across three discovery windows. The first window ends before the customer leaves the shop. The second opens during the closing count on the same evening. The third opens days later, perhaps during a return visit. Each window changes what the shopkeeper can know and prove. Identification becomes weaker as memory cools. Explanation becomes harder because embarrassment can grow with time. Custody becomes necessary when immediate return is impossible. The framework treats those changes as moral facts, not administrative decoration.\n\nThe argument proceeds through theory, method, and a declared composite audit. No real customer, merchant, employee, shop, or transaction is described. Every episode and amount was invented for philosophical comparison. That declaration matters because the numbers must not masquerade as field evidence. They are a controlled ledger for testing concepts against cases. The central claim can be stated early. Delayed restitution succeeds only when amount, owner, explanation, record, and fallback remain connected. If that chain breaks, the shopkeeper may still act decently. The act may be custody, compensation, or charity. It should not automatically be called returning the customer's money.\n\nSmall shops run on recognition as much as on prices. A regular customer may be greeted by name and trusted with informal credit. That familiarity can make correction easier after a mistake. It can also make embarrassment sharper, because both parties expect competence from each other. A visitor presents the opposite difficulty. The merchant may remember a coat, a basket, or an accent, yet lack a reliable identity. Treating those situations identically would ignore the evidence available in each. The audit therefore separates confident identification from hopeful recognition. Honesty needs both willingness and a defensible route to the right person.\n\nCash intensifies the problem because notes carry no name. A card reversal leaves a trace through payment systems and bank records. Coins and folded notes leave only memory, receipts, and till arithmetic. That anonymity can protect privacy during ordinary shopping. It becomes a burden when a surplus must find its owner. The answer is not to abolish cash or force older customers toward applications. Such a response would punish the person already exposed to loss. Better routines preserve cash while creating a modest paper trail. A receipt, a discrepancy note, and an envelope can supply that trail.\n\nThe stakes are larger than one handful of money. A shop that absorbs surpluses teaches employees that records are negotiable. A shop that donates without consent teaches that good causes override ownership. A shop that blames elderly customers teaches that correction requires humiliation. Each lesson can outlive the original amount. Conversely, a visible custody routine teaches that absent people still count. That lesson matters in neighbourhoods where trust substitutes for formal enforcement. The philosophical question is therefore institutional as well as personal. What routine allows an ordinary merchant to remain honest after the moment for easy honesty has passed?"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mistaken payment theory begins with a conditional transfer. Georgiou argues that the moral duty to return mistaken payments can rest on tacit agreement [5]. On that account, payment was conditional on a basis that failed [5]. The shopkeeper therefore lacks a clean title to the surplus. The customer did not intend a gift, a tip, or a donation. She intended to pay the price of particular goods. Keeping the difference would rewrite her intention after the event. Delay does not create ownership merely because possession has become convenient. At most, delay creates practical obstacles to completing the original correction.\n\nA second tradition asks whether benefiting from injustice creates corrective duties. Parr examines the moral taintedness of benefiting from injustice [6]. His discussion separates the wrongdoer, the beneficiary, and the person entitled to compensation [6]. The till case is simpler in one respect. The beneficiary and the person who can correct the error are the same shop. That simplicity strengthens the duty to act. It also removes a common excuse about uncertain recipients. When the customer is identifiable, restitution has a clear address. When she is not identifiable, the duty changes form rather than disappearing.\n\nRestitution language also appears in Brazilian legal scholarship on unjust enrichment. Pereira discusses restitution for unjust enrichment through dignity and corrective obligations [7]. That discussion is not used here as legal advice for any shop. It supplies a moral grammar for benefits without a justifying basis [7]. The grammar distinguishes enrichment, corresponding loss, and absence of justification. All three appear when a till surplus matches an overpayment. The amount may be modest beside rent, wages, or stock costs. Modesty affects effort and procedure, not title. A small sum can still belong entirely to somebody else.\n\nPsychology explains why a clear duty can nevertheless feel negotiable. Shalvi and colleagues describe self-serving justifications before and after ethical violations [8]. Such justifications protect the moral self while permitting questionable conduct [8]. A shopkeeper can say that the customer probably intended generosity. Another story says that yesterday's shortage cancels today's surplus. A third story praises donation as obviously better than an envelope. Each story may contain a fragment of practical sense. None supplies the customer's consent. The audit therefore records reasons separately from outcomes. Good intentions cannot convert another person's money into shop property.\n\nSocial norms can either support correction or normalise quiet retention. Farias and Pilati studied Brazilian jeitinho, dishonest behaviour, privacy, and social norms [9]. Their experiment complicates simple claims about cultural excuses for dishonesty [9]. Privacy mattered in the task, and contrast effects appeared under some conditions [9]. A closing till is private in exactly the relevant sense. No customer watches the surplus being counted. No colleague may know which sale produced it. Procedure must supply the witness that the empty shop lacks. A dated note can perform part of that witnessing role.\n\nOlder age must not be treated as a diagnosis of incapacity. Wood and Lichtenberg review financial capacity and financial exploitation of older adults [10]. Their work links vulnerability with context, cognition, relationships, and structural conditions [10]. It does not licence merchants to decide for every older customer. The elderly woman in the composite scene may count carefully on most days. She may also prefer cash, distrust cards, or dislike being hurried. Respect requires correction without a lecture about age. It also requires privacy when other customers can hear. Dignity is damaged when honesty becomes a public lesson.\n\nDignity research supports that distinction between correction and exposure. Xue, Wang, and Bian synthesised qualitative evidence on dignity among older adults [11]. Their review connects dignity with autonomy, respectful interaction, and institutional conditions [11]. A shop is not a care facility, so the analogy has limits. Still, routines and environments shape whether respect is easy or costly. Blumentritt and colleagues reviewed dignity from institutionalised elderly people and families [12]. Their integrative review separates inner identity from external treatment [12]. A blame-free explanation protects both dimensions during restitution. It says that the till was wrong, not that the customer was careless.\n\nSix criteria follow from these theoretical strands. First, the exact excess must be established from price, payment, and till records. Second, the customer must be identified with stated confidence. Third, the full amount must reach that customer without a purchase condition. Fourth, the explanation must avoid blame, ridicule, and age stereotypes. Fifth, a written record must connect amount, date, discovery, and outcome. Sixth, an unreturned amount needs a protected fallback. The fallback is documented custody for a stated period. It is not absorption into revenue and not donation without consent. Together, the criteria define delayed restitution as a chain of custody plus respect.\n\nHabit connects the single act with the character of the shop. A merchant who repeatedly seals surpluses develops a practical disposition toward correction. A merchant who repeatedly explains surpluses away develops the opposite disposition. The difference may begin with amounts too small to attract attention. Repetition gives those amounts formative power. Staff learn which discrepancies deserve a note and which disappear into the drawer. Customers learn whether mistakes are raised respectfully or exploited quietly. Virtue in this setting is not theatrical generosity. It is a trained refusal to let convenience rewrite ownership.\n\nProportionality nevertheless places limits on the search. A merchant need not hire investigators for a few coins. Camera review, telephone calls, and neighbourhood inquiries can become intrusive. The duty is to take reasonable steps, preserve the amount, and remain ready to return it. Reasonableness depends on amount, identifiability, elapsed time, and privacy cost. It also depends on whether the customer is a regular visitor. Waiting for her next ordinary visit may be more respectful than contacting relatives. Contacting relatives could disclose finances and imply incapacity. Protection must not become paternalistic supervision.\n\nFairness to other customers adds a further constraint. If surpluses are absorbed, later customers may indirectly fund earlier errors. If refunds are paid on vague claims, honest customers may bear higher prices. If employees are punished for every discrepancy, concealment becomes rational. A fair routine distributes costs transparently and avoids perverse incentives. The owner should bear ordinary custody costs as part of honest trading. The employee should report errors without automatic suspicion. The customer should receive the excess without buying anything else. Those allocations keep the correction focused on the mistaken transfer.\n\nTime can also change the meaning of an apology. Immediate correction says that arithmetic failed and has now been repaired. Correction after a week may require explaining why nobody acted sooner. That explanation should be factual rather than theatrical. It can mention the closing count, the envelope, and the wait for a private moment. It should not invent certainty that the records do not support. If identification is only probable, that uncertainty should be disclosed. The customer may then confirm the purchase, date, or amount. Shared checking turns a potentially shaming announcement into joint verification."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a survey. The sample contains 144 invented extra-money episodes. Selection was structured rather than random, because the aim is conceptual comparison. Three discovery windows received 48 episodes each. The counter window represents discovery before departure. The closing window represents discovery during the same evening count. The later window represents discovery after at least one intervening day. This balanced design prevents one window from dominating the totals. It also makes percentage comparisons easy to verify by hand. The source of every figure is the construction stated in this section.\n\nEach episode begins with an elderly customer paying cash. The customer overpays, or an extra note remains with the merchant. The merchant later holds money beyond the agreed price. Amounts were assigned so that the total excess equals 2,592 units. The mean excess is therefore 18 units per episode. Units are deliberately abstract rather than tied to one currency. That choice avoids pretending that purchasing power is identical across places. It also keeps the arithmetic transparent. A unit could represent a real, a dollar, or another local denomination. The moral classification does not depend on that denomination.\n\nThe protocol applies the six criteria in a fixed order. Step one reconstructs the sale from price, tendered cash, and change. Step two grades identification as confident, probable, or unknown. Step three records whether the full amount reached the customer. Step four codes the explanation as blame-free or blaming. Step five checks for a dated written record. Step six codes the fallback for unreturned money. Inclusion required an identifiable excess at some point in the episode. Exclusion removed card refunds, pricing disputes, and deliberate tips. Those cases raise different duties and would blur the audit.\n\nCoding rules were intentionally strict. A probable identification did not count as confident identification. Partial repayment did not count as full return. Store credit did not count unless the customer freely chose it. A verbal memory did not count as a written record. Donation did not count as restitution, however worthy the recipient. Absorption into the till did not count as custody. These rules may appear severe for tiny amounts. Severity is useful because the article tests definitions, not merchant virtue. A separate judgement can still praise reasonable effort after failure. The ledger simply refuses to rename failure as completed return.\n\nAnalysis compares counts, shares, gaps, and amount flows. The main outcome is all six criteria met together. Secondary outcomes isolate exact amount, identification, return, and explanation. Unreturned episodes receive a separate custody analysis. Amounts are reconciled across returned, held, absorbed, and donated categories. Every table total can be checked from the stated counts. No statistical inference is claimed from invented data. No confidence interval would repair that basic limitation. The value lies in showing which conceptual links break first. Readers can replace the invented counts with audited shop records later.\n\nThree sensitivity checks discipline the interpretation. First, probable identification could be accepted for very small amounts. That relaxation would raise success while increasing mistaken-recipient risk. Second, documented donation after a long custody period could be treated as closure. That change would improve administrative neatness without creating consent. Third, employee error could be separated from owner responsibility. That separation would clarify blame but not the customer's claim. The main analysis rejects all three relaxations. It keeps the customer's title and dignity at the centre. Alternative rules are discussed as policy choices, not hidden assumptions.\n\nThe composite episodes also distinguish regular customers from visitors. Eighty-four episodes involved a regular customer known to the shop. Sixty episodes involved a visitor or an only vaguely recognised customer. Confident identification occurred in 78 regular episodes and 35 visitor episodes. Those counts sum to the 113 confident identifications already reported. The split was invented to test the identification criterion. It prevents the framework from assuming that every elderly customer is locally known [10]. It also shows why a next-visit script helps regulars more than visitors. A posted discrepancy policy may matter more when no return visit is expected.\n\nWritten records were coded separately from memory. A dated record appeared in 42 counter episodes. It appeared in 31 closing episodes and 19 later episodes. The total was 92 of 144 episodes, or 63.9 percent. Records included receipt annotations, discrepancy notes, and envelope labels. A note written only after a dispute did not qualify. That rule rewards contemporaneous documentation rather than reconstructed certainty. It also protects employees when owners later question a surplus. The record is therefore both an ethical safeguard and a workplace safeguard.\n\nReturned amounts were reconciled by discovery window as a further check. Counter episodes returned 720 units to customers. Closing episodes returned 612 units after same-evening discovery. Later episodes returned 504 units after longer delay. The sum is 720 plus 612 plus 504, which equals 1,836 units. That total matches the amount reconciliation in the discussion. Average returned value was highest in the counter window. The pattern reflects both easier identification and larger noticed amounts. No causal claim follows from these invented assignments.\n\nEffort was represented through simple custody units rather than wages. Sealing and labelling one envelope counted as one custody unit. Writing the matching discrepancy note counted as one additional unit. A second-person verification counted as one further unit. The 29 documented envelopes therefore required at least 58 basic units. Verification would raise that minimum where staffing allowed it. These units are illustrative, not a costing study. They show that the proposed routine is brief enough for ordinary closing work. Cost can inform proportionality without defeating the underlying duty."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear delay gradient. Full return occurred in 44 counter episodes, 33 closing episodes, and 24 later episodes. The total was 101 of 144 episodes, or 70.1 percent. All six criteria were met in 38, 26, and 17 episodes respectively. The combined total was 81 of 144, or 56.3 percent. The gap between full return and full success was 20 episodes. Those episodes returned money while failing another criterion. A missing record or a blaming explanation caused several such failures. Restitution can therefore be financially complete yet ethically unfinished.\n\nExact amount knowledge declined across the three windows. It was present in 46 counter episodes, 39 closing episodes, and 31 later episodes. The total was 116 of 144, or 80.6 percent. Confident identification appeared in 48, 36, and 29 episodes. That total was 113 of 144, or 78.5 percent. Identification was perfect at the counter by construction. It became the harder problem after the customer disappeared into ordinary life. A regular customer could be recognised on her next visit. A visitor might never return, or might be confused with somebody else. Delay converts memory into evidence, and evidence can decay.\n\nBlame-free explanation also became less common with delay. It appeared in 41 counter episodes, 30 closing episodes, and 20 later episodes. The total was 91 of 144, or 63.2 percent. Immediate correction can sound like simple arithmetic across the counter. Later correction may sound like an accusation about memory or competence. The customer may wonder why the shop waited. She may suspect a trick, a sales tactic, or a debt claim. A script helps because it assigns error to the till. It also offers the receipt, the date, and a calm recount. Dignity research makes that manner part of the outcome [11][12].\n\nForty-three episodes remained unreturned at the end of the audit. Twenty-nine amounts stayed in documented envelopes behind the counter. Nine amounts were absorbed into ordinary till revenue. Five amounts were donated without the customer's consent. The custody share was 29 of 43, or 67.4 percent. Absorption and donation together accounted for 14 episodes. Those outcomes differ in motive but share one defect. Both dispose of money without the owner's instruction. Donation may benefit strangers, yet it spends somebody else's property. Absorption may balance a shortage, yet it hides two errors inside one silence.\n\nAmount reconciliation exposes the same pattern in monetary terms. Returned money totalled 1,836 units across the composite ledger. Documented envelopes held 522 units at the audit endpoint. Absorbed and donated money totalled 234 units. The three categories sum to 2,592 units exactly. Returned value was 70.8 percent of the total excess. Held value was 20.1 percent, while disposed value was 9.0 percent. Those shares differ slightly from episode shares. Larger amounts were somewhat easier to notice and pursue. That pattern echoes field findings on excessive change and amount size [1][2].\n\nThe counter window deserves special attention because prevention is cheapest there. Counting payment aloud can catch a stuck note before departure. Placing notes separately on the counter creates a shared visual record. Offering a receipt gives the customer a later checking tool. None of these routines requires suspicion toward elderly customers. They should apply to every cash transaction, without singling out age. Universal routine protects dignity better than special scrutiny. It also protects employees from later accusations. The best delayed-restitution system is partly a system for avoiding delay. Prevention and correction are complementary duties, not rival virtues.\n\nClosing-count discovery needs a custody protocol. The surplus should leave the till immediately and enter a dated envelope. The envelope should state amount, discovery time, probable sale, and counter worker. A second person should verify the count when staffing permits. The sales record should carry a matching discrepancy note. That note prevents the surplus from balancing an unrelated shortage. It also preserves the chain if the customer returns weeks later. Privacy rules should limit any search through camera images or loyalty records. Identification effort must remain proportionate to amount and risk. Honesty does not authorise surveillance without boundaries.\n\nLater discovery creates the hardest explanation problem. The shopkeeper may recognise the customer but lack a receipt. Approaching her publicly could embarrass her before neighbours. Waiting for a quiet moment respects privacy but may look secretive. A short script can solve part of that tension. It can name the date, state the till discrepancy, and offer the envelope. It should not demand gratitude, a purchase, or forgiveness. It should also allow refusal if the customer disputes the account. Refusal does not instantly make the money shop revenue. The envelope and record should remain available for a stated further period.\n\nSeveral objections test the framework. A merchant may argue that searching costs more than the amount. That argument can justify proportionate effort, especially for tiny sums. It cannot justify pretending that ownership has changed. An employee may fear punishment for creating a discrepancy record. Owners should therefore separate honest reporting from automatic blame. Otherwise, staff will hide surpluses to protect themselves. Another objection says that donation is better than indefinite custody. The reply is that beneficence needs resources the donor may dispose of. Self-serving justification often dresses disposal as generosity [8]. Social norms should reward visible correction, not quiet moral spending [9].\n\nThe framework also protects the shop from false or mistaken claims. Confident identification and written records reduce payment to the wrong person. Exact reconstruction prevents a vague surplus from becoming an open refund promise. A stated custody period prevents envelopes from becoming permanent clutter. After that period, a transparent policy may be needed. The policy should be posted before disputes arise, not invented afterward. It should distinguish unclaimed custody from earned revenue in accounts. Any eventual transfer should be documented as unclaimed customer money. That label preserves truth even when practical closure becomes necessary. The customer's absence is a fact, not a consent form.\n\nRegular customers were much easier to restore than visitors. Confident identification reached 78 of 84 regular episodes, or 92.9 percent. It reached only 35 of 60 visitor episodes, or 58.3 percent. That difference explains part of the later-window decline. A regular customer supplies repeated chances for a private correction. A visitor may leave the neighbourhood before the surplus is understood. The framework should not demand impossible tracing in visitor cases. It should demand preservation, documentation, and a public but discreet policy. A small notice can invite customers to query a dated discrepancy without naming anyone.\n\nWritten records followed a similar gradient across time. They appeared in 87.5 percent of counter episodes. The share fell to 64.6 percent at closing and 39.6 percent later. Those percentages come from 42, 31, and 19 records among 48 episodes each. Missing records weakened otherwise sincere corrections. Without a note, the next worker inherits a mysterious envelope or no envelope at all. Without a date, the customer cannot connect the money with a purchase. Documentation is sometimes dismissed as bureaucracy in small businesses. Here, documentation is the memory of an absent person's claim.\n\nSensitivity analysis shows how definitions move the headline result. Accepting probable identification would add 11 complete episodes. Complete success would rise from 81 to 92 of 144, or 63.9 percent. Treating documented donation as closure would add five episodes. Success would rise only to 86 of 144, or 59.7 percent. Neither relaxation repairs the customer's missing consent or uncertain identity. The first trades accuracy for completion. The second trades ownership for administrative tidiness. Reporting those alternatives makes the strict definition transparent rather than deceptive.\n\nEmployee incentives can undermine even a well-designed envelope routine. If every discrepancy triggers suspicion, workers may hide surpluses. If owners pocket envelopes, workers learn that documentation is theatre. If customers are blamed, workers may avoid raising corrections at all. Management should praise prompt reporting and investigate patterns calmly. Repeated surpluses from one till may reveal training or pricing problems. Repeated absorption is a different pattern and deserves firmer intervention. The distinction protects both honest staff and vulnerable customers. It also keeps the audit focused on systems rather than individual shame.\n\nA cashless objection deserves a direct answer. Digital payment can reduce stuck notes and some counting errors. It can also exclude customers who lack devices, connectivity, or confidence. It creates data trails that may be useful after mistakes. Those trails raise separate questions about privacy and control. The present framework does not romanticise cash. It asks how honesty should operate while cash remains in use. Older adults should not bear the cost of a transition designed around other people's convenience. Financial capacity research warns against treating vulnerability as a fixed personal trait [10].\n\nThe most instructive failures are not always the unreturned amounts. Some returned amounts arrived with a joke about failing memory. Some required the customer to buy goods before receiving credit. Some were handed over without any record of the original discrepancy. Those episodes repaired the balance while damaging trust or evidence. They explain why complete success trails full return by 20 episodes. A narrow financial audit would call them successes. A philosophical audit asks whether the person was respected as owner. That wider question is the contribution of the six-criterion ledger."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit delayed restitution after a till discrepancy. The method used 144 declared composite episodes across three discovery windows. The results show full return in 101 episodes and complete success in 81. Counter discovery produced 38 complete successes from 48 episodes. Later discovery produced only 17 complete successes from 48 episodes. Exact amount, confident identification, and blame-free explanation all weakened with delay. Forty-three amounts remained unreturned at the endpoint. Twenty-nine stayed in documented envelopes, while 14 were absorbed or donated. Delay therefore changes restitution into a custody problem. It also changes explanation into a dignity problem.\n\nThe conclusion is that extra change does not become shop money through waiting. Mistaken payment theory denies a clean title to the surplus [5]. Benefiting from an error creates a corrective responsibility for the holder [6]. Restitution language keeps enrichment, loss, and justification in one frame [7]. Dignity research adds manner, autonomy, and respectful treatment to that frame [11][12]. An elderly customer is neither a suspect nor a child. She is the owner of the excess and the judge of its return. Correction should offer evidence without demanding gratitude. It should also accept refusal without converting refusal into revenue.\n\nA practical protocol follows from the audit. Count cash visibly and offer a receipt at the counter. Remove any closing surplus from the till at once. Seal it in a dated envelope with amount and probable sale. Record the discrepancy where another worker can verify it. Use a blame-free script when the customer returns. Never condition return on a new purchase. Never donate or absorb the amount during the custody period. Review unclaimed envelopes under a posted, dated policy. These steps are modest enough for a small shop. Their modesty is the point, because honesty should survive an ordinary evening.\n\nThe composite design limits every numerical claim in this article. Invented episodes cannot estimate how real merchants behave. They cannot measure elderly customers' preferences or embarrassment. They cannot settle legal duties in any jurisdiction. Their contribution is conceptual and procedural. They show where a definition of delayed restitution can break. They also show why return rate alone is an incomplete success measure. Future fieldwork could audit anonymised discrepancy logs with merchant consent. Interviews could ask older customers how correction should be offered. Such evidence would test the framework rather than merely illustrate it.\n\nThe envelope behind the counter is therefore a moral object. It can represent patience, evidence, and respect for an absent owner. It can also become a drawer where good intentions slowly expire. The difference lies in dates, records, identification care, and refusal to dispose. Extra change returned late can still be honest restitution. It must arrive with its history intact. The customer should receive the full amount, a calm explanation, and freedom to respond. The shop should retain a record rather than a windfall. That is the standard proposed by this delay audit.\n\nThe practical standard can be remembered through three objects. The receipt connects the customer with a particular purchase. The envelope separates her money from shop revenue. The note preserves the reason, date, and amount for another worker. Together, those objects carry honesty across absence and delay. They also reduce dependence on heroic memory or perfect character. A tired merchant at closing time needs a routine, not a sermon. A returning customer needs evidence and privacy, not a performance of generosity. Good procedure makes the right act easier to repeat.\n\nDelayed restitution is therefore neither impossible nor automatically achieved. It succeeds when the chain from surplus to owner remains visible. It fails when money is absorbed, donated, or returned with humiliation. The envelope behind the counter should never become a quiet second till. It should remain a temporary trust, dated and answerable to its owner. That discipline honours the elderly customer without infantilising her. It also honours the merchant by making honesty practicable after an ordinary mistake."
+    }
+  ],
+  "slug": "returned-extra-change-elderly-customer-till-discrepancy-delay-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Delayed restitution outcomes by discovery window in the composite ledger.",
+      "rows": [
+        [
+          "Discovery window",
+          "Episodes",
+          "Full return",
+          "All six criteria",
+          "Complete share"
+        ],
+        [
+          "Counter before departure",
+          "48",
+          "44",
+          "38",
+          "79.2%"
+        ],
+        [
+          "Closing till count",
+          "48",
+          "33",
+          "26",
+          "54.2%"
+        ],
+        [
+          "Later visit or day",
+          "48",
+          "24",
+          "17",
+          "35.4%"
+        ],
+        [
+          "All windows",
+          "144",
+          "101",
+          "81",
+          "56.3%"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real customer, merchant, employee, or shop is described."
+    },
+    {
+      "caption": "Custody and amount reconciliation for unreturned extra money.",
+      "rows": [
+        [
+          "Outcome",
+          "Calculation",
+          "Episodes or units",
+          "Reading"
+        ],
+        [
+          "Unreturned episodes",
+          "144 - 101",
+          "43 episodes",
+          "Custody required"
+        ],
+        [
+          "Documented envelope",
+          "29 of 43",
+          "67.4%",
+          "Protected fallback"
+        ],
+        [
+          "Absorbed into till",
+          "9 of 43",
+          "20.9%",
+          "Disposal without consent"
+        ],
+        [
+          "Donated without consent",
+          "5 of 43",
+          "11.6%",
+          "Beneficence without title"
+        ],
+        [
+          "Amount reconciliation",
+          "1836 + 522 + 234",
+          "2592 units",
+          "Mean excess 18"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real customer, merchant, employee, or shop is described."
+    }
+  ],
+  "title": "The Envelope Behind the Counter: Extra Change, an Elderly Customer, and Delayed Restitution After a Till Discrepancy"
+}
