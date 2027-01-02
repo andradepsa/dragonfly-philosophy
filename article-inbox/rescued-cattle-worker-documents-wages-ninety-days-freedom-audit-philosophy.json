@@ -1,0 +1,269 @@
+{
+  "abstract": "A worker removed from a cattle farm may still lack documents, wages, housing, and a safe way home. The objective of this article is to determine when rescue from conditions analogous to slavery becomes real freedom. The method is a theoretical audit of 120 declared composite post-rescue files against seven conditions covering safety, documents and wages, debt cancellation, subsistence without new debt, legal choice, livelihood, and ninety-day follow-up. The results show only 14 fully free files, while follow-up was missing in 91 files and livelihood support in 87 files. The contribution is a ninety-day freedom framework that treats documents, wage proof, and non-retaliation as parts of liberation itself. The conclusion is that exit through a farm gate is only the first act of rescue. Freedom requires proof in the worker's hands, money that can be used, shelter that creates no new debt, and an independent check after the cameras leave. Where those conditions fail, the state has interrupted exploitation without yet restoring a free life.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS605",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, conditions, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the post-rescue files, workers, families, farms, contractors, inspectors, shelters and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Fully free share: 14 / 120 = 0.1167",
+    "Follow-up missing share: 91 / 120 = 0.7583",
+    "Livelihood missing share: 87 / 120 = 0.7250",
+    "Debt cancellation missing share: 81 / 120 = 0.6750",
+    "Documents and wages missing share: 76 / 120 = 0.6333",
+    "Conditions met total: 58 + 44 + 39 + 47 + 41 + 33 + 29 = 291 checks",
+    "Missing conditions total: 62 + 76 + 81 + 73 + 79 + 87 + 91 = 549 checks",
+    "Condition checks total: 120 x 7 = 840 checks",
+    "Conditions check: 291 + 549 = 840 checks",
+    "Outcome check: 14 + 52 + 35 + 19 = 120 cases"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "slave labour Brazil",
+    "forced labour rescue",
+    "unfree labour freedom",
+    "debt bondage cancellation",
+    "wage proof documents",
+    "post-rescue follow-up"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:12:10Z",
+  "references": [
+    {
+      "authors": "Phillips, N., & Sakamoto, L.",
+      "database": "springer",
+      "source": "Studies in Comparative International Development",
+      "source_site": "https://doi.org/10.1007/s12116-012-9101-z",
+      "title": "Global production networks, chronic poverty and 'slave labour' in Brazil",
+      "url": "https://doi.org/10.1007/s12116-012-9101-z",
+      "year": 2012
+    },
+    {
+      "authors": "O'Connell Davidson, J.",
+      "database": "wiley",
+      "source": "Global Networks",
+      "source_site": "https://doi.org/10.1111/j.1471-0374.2010.00284.x",
+      "title": "New slavery, old binaries: human trafficking and the borders of 'freedom'",
+      "url": "https://doi.org/10.1111/j.1471-0374.2010.00284.x",
+      "year": 2010
+    },
+    {
+      "authors": "Crane, A.",
+      "database": "crossref",
+      "source": "Academy of Management Review",
+      "source_site": "https://doi.org/10.5465/amr.2011.0145",
+      "title": "Modern slavery as a management practice: exploring the conditions and capabilities for human exploitation",
+      "url": "https://doi.org/10.5465/amr.2011.0145",
+      "year": 2013
+    },
+    {
+      "authors": "McGrath, S.",
+      "database": "elsevier",
+      "source": "Geoforum",
+      "source_site": "https://doi.org/10.1016/j.geoforum.2012.06.011",
+      "title": "Fuelling global production networks with slave labour?: migrant sugar cane workers in the Brazilian ethanol GPN",
+      "url": "https://doi.org/10.1016/j.geoforum.2012.06.011",
+      "year": 2013
+    },
+    {
+      "authors": "McGrath, S.",
+      "database": "wiley",
+      "source": "Antipode",
+      "source_site": "https://doi.org/10.1111/j.1467-8330.2012.01024.x",
+      "title": "Many chains to break: the multi-dimensional concept of slave labour in Brazil",
+      "url": "https://doi.org/10.1111/j.1467-8330.2012.01024.x",
+      "year": 2013
+    },
+    {
+      "authors": "Strauss, K.",
+      "database": "wiley",
+      "source": "Geography Compass",
+      "source_site": "https://doi.org/10.1111/j.1749-8198.2011.00474.x",
+      "title": "Coerced, forced and unfree labour: geographies of exploitation in contemporary labour markets",
+      "url": "https://doi.org/10.1111/j.1749-8198.2011.00474.x",
+      "year": 2012
+    },
+    {
+      "authors": "Lerche, J.",
+      "database": "wiley",
+      "source": "Journal of Agrarian Change",
+      "source_site": "https://doi.org/10.1111/j.1471-0366.2007.00152.x",
+      "title": "A global alliance against forced labour? Unfree labour, neo-liberal globalization and the International Labour Organization",
+      "url": "https://doi.org/10.1111/j.1471-0366.2007.00152.x",
+      "year": 2007
+    },
+    {
+      "authors": "Barrientos, S. W.",
+      "database": "taylor francis",
+      "source": "Journal of Development Studies",
+      "source_site": "https://doi.org/10.1080/00220388.2013.780040",
+      "title": "'Labour chains': analysing the role of labour contractors in global production networks",
+      "url": "https://doi.org/10.1080/00220388.2013.780040",
+      "year": 2013
+    },
+    {
+      "authors": "Anderson, B., & Andrijasevic, R.",
+      "database": "crossref",
+      "source": "Soundings",
+      "source_site": "https://doi.org/10.3898/136266208820465065",
+      "title": "Sex, slaves and citizens: the politics of anti-trafficking",
+      "url": "https://doi.org/10.3898/136266208820465065",
+      "year": 2008
+    },
+    {
+      "authors": "LeBaron, G.",
+      "database": "sage",
+      "source": "Critical Sociology",
+      "source_site": "https://doi.org/10.1177/0896920513512695",
+      "title": "Reconceptualizing debt bondage: debt as a class-based form of labor discipline",
+      "url": "https://doi.org/10.1177/0896920513512695",
+      "year": 2014
+    },
+    {
+      "authors": "LeBaron, G., & Phillips, N.",
+      "database": "taylor francis",
+      "source": "New Political Economy",
+      "source_site": "https://doi.org/10.1080/13563467.2017.1420642",
+      "title": "States and the political economy of unfree labour",
+      "url": "https://doi.org/10.1080/13563467.2017.1420642",
+      "year": 2019
+    },
+    {
+      "authors": "Gore, E., & LeBaron, G.",
+      "database": "sage",
+      "source": "Capital & Class",
+      "source_site": "https://doi.org/10.1177/0309816819880787",
+      "title": "Using social reproduction theory to understand unfree labour",
+      "url": "https://doi.org/10.1177/0309816819880787",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A rescue can be photographed in a single morning. Inspectors arrive, workers gather their belongings, and a bus leaves the cattle farm. The image suggests a clean boundary between slavery and freedom. Yet the worker on that bus may have no identity document in his pocket. His wages may exist only in a notebook kept by the employer. His family may not know where he is. The recruiter who brought him may still know his home village. He may owe money for food, transport, tools, and lodging. None of those debts becomes harmless because the gate has opened. This article asks when rescue becomes freedom in fact, not only in announcement. It asks what must be placed in the worker's hands during the first ninety days. It also asks who must prove that those things happened.\n\nResearch on slave labour in Brazilian cattle production shows why the question cannot stop at the farm boundary. Phillips and Sakamoto link severe exploitation to chronic poverty and adverse incorporation in production networks [1]. A worker enters the farm through vulnerability that existed before recruitment. He may leave through the same poverty that made the false promise believable. If rescue returns him to that poverty without documents, wages, or protection, the circle remains open. The next recruiter does not need to invent a new trap. He only needs to wait beside the same bus station, hotel, or labour gathering point. Freedom must therefore interrupt the conditions of return, not merely the scene of exploitation. A rescue that ends at departure can still leave the road back fully paved.\n\nThe language of rescue also needs discipline. O'Connell Davidson warns against a simple binary between slavery and freedom [2]. That warning matters after an inspection, when officials may declare people free too early. A person can be legally liberated and practically unable to travel, rent a room, or refuse dangerous work. He can be free from one employer and dependent on another creditor. He can be safe on the day of rescue and threatened a month later. The opposite error is also possible. Officials may treat the worker only as a victim and deny his choices about testimony, return, or new employment. Both errors erase the person. One declares freedom without its material conditions. The other offers protection without respecting agency. A philosophical account must avoid both.\n\nCrane describes modern slavery as a management practice sustained by capabilities such as debt management and accounting opacity [3]. Those capabilities do not vanish when workers board a bus. The ledger may remain with the employer. Wage calculations may remain unexplained. Deductions may remain recorded as if they were lawful debts. If the worker receives no copy, no receipt, and no clear cancellation, opacity continues to govern his life. He cannot prove what he earned. He cannot show a new employer, a bank, a court, or his family what happened. He may even be told later that he still owes money. Documents and wage proof are therefore not administrative extras. They are weapons against the accounting power that helped enslave him.\n\nMcGrath's study of slave labour in a Brazilian production network shows that state action and buyer power shape exploitation [4]. Rescue is likewise shaped by institutions beyond the farm. Labour inspectors, prosecutors, police, health services, shelters, unions, churches, and municipal offices may each hold one piece. The worker experiences those pieces as one life, not as separate jurisdictions. If each office completes its form and closes its file, nobody may own the ninety days. A referral slip is not housing. A promise of compensation is not food. A court date next year is not safety tonight. The contribution of this article is a new framework for judging that interval. It treats the first ninety days after rescue as part of liberation itself.\n\nThe framework has seven conditions. They cover immediate safety, documents and wage proof, debt cancellation and non-retaliation, subsistence without new debt, legal choice, livelihood and family contact, and independent follow-up. The article audits a declared composite set of 120 post-rescue files against those conditions. The files are invented teaching constructions. They do not describe real workers, farms, inspectors, recruiters, families, or municipalities. Their purpose is to make moral trade-offs countable without pretending to measure a real rescue operation. The central claim is simple. A rescued worker is not yet free merely because exploitation was interrupted. He becomes free when he can prove who he is, use what he earned, refuse the next coercive offer, and be checked on by someone independent. Until then, rescue remains unfinished.\n\nThat claim changes how success should be counted. Counting workers removed is necessary, but it is not enough. A public authority should also count documents returned, wages actually received, debts formally cancelled, nights safely housed, and workers still reachable after ninety days. It should count how many entered new debt to eat or travel home. It should count how many were threatened, blacklisted, or recruited again. Those numbers are less dramatic than a rescue photograph. They are closer to freedom. They also assign responsibility after the dramatic moment passes. The sections that follow explain the theory, state the audit method, and examine the composite results. They consider the strongest objection as well. That objection says that rescue services cannot repair poverty, landlessness, racism, and regional inequality in ninety days. The objection is partly right. The framework does not demand that they do so. It demands a narrower and achievable floor. No worker should leave rescue poorer in proof, safety, or choice than the rescue announcement claims [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Freedom after forced labour is multidimensional. McGrath argues that slave labour in Brazil should be understood through several dimensions of unfreedom and degradation [5]. Movement, employer choice, and the ability to contest conditions can each be restricted in different ways. Rescue may restore movement while leaving employer choice narrow. It may end degrading housing while leaving wage theft unrepaired. It may remove a violent foreman while leaving debt threats intact. A single label cannot capture those differences. The worker may be more free in one dimension and still unfree in another. Philosophy should preserve that complexity instead of forcing a yes-or-no verdict. The seven conditions translate the dimensions into duties that can be checked. Each condition asks whether a specific chain has actually been broken.\n\nStrauss likewise examines coerced, forced, and unfree labour across contemporary labour markets [6]. Her geographical approach warns that unfreedom is produced through places, routes, and labour market structures. A cattle farm is one place in a longer route. Recruitment may begin in a distant town. Transport may pass through hotels and intermediaries. Food and tools may be bought from a store linked to the employer. Wages may be promised for a date that never arrives. After rescue, the route reverses, but its dangers may remain. The worker may travel through the same town where the recruiter operates. He may sleep in the same hotel that advanced his debt. He may meet the same intermediary offering a new job. A theory of freedom must therefore follow the route, not only the workplace.\n\nLerche criticises approaches that isolate forced labour from the wider political economy [7]. That criticism applies to rescue narratives that blame only a cruel farm owner. The owner may indeed be cruel, violent, and criminally responsible. Yet recruitment, cheap beef, land concentration, weak inspection, and household poverty also matter. If rescue punishes one owner and returns workers to unchanged conditions, the system can replace both owner and workers. The next farm may use a different name and the same labour chain. This does not reduce individual responsibility. It widens the circle of duty. Buyers, financiers, transporters, recruiters, and public agencies must not profit from forgetting. The ninety-day framework is modest in time but not narrow in responsibility. It asks every institution that touches the worker to leave him more capable of refusal.\n\nBarrientos shows how labour contractors can channel unfree labour into production networks [8]. The contractor is often the human face of the promise. He may be known in the worker's home region. He may lend small sums to the family before departure. He may keep documents for supposed safekeeping. After rescue, that familiarity can become a threat. The contractor knows where relatives live. He may spread the story that the worker caused trouble or stole money. He may offer forgiveness of debt in exchange for silence. A rescue plan that ignores the contractor leaves a central coercive actor untouched. Non-retaliation must therefore be specific. It must name who may not contact the worker, what records must be surrendered, and where threats should be reported. General advice to stay safe is not protection.\n\nAnderson and Andrijasevic warn that anti-trafficking politics can depoliticise labour and citizenship [9]. Their warning helps distinguish protection from control. A rescued worker should not have to perform gratitude, innocence, or perfect victimhood to receive help. He may have accepted the job voluntarily at first. He may have known that conditions would be hard. He may have stayed because leaving seemed more dangerous than remaining. None of that cancels coercion, deception, debt manipulation, or degrading conditions. Nor should help depend on immediate cooperation with prosecution. Testimony can be important, but it can also expose the worker and his family. A free person may choose when, where, and whether to testify, within the limits of law. Support that disappears after refusal is not liberation. It is another conditional bargain.\n\nDebt is the hinge between past exploitation and future coercion. LeBaron reconceptualises debt bondage as a class-based form of labour discipline [10]. Debt does not merely record money owed. It teaches obedience, shame, and fear of departure. On a cattle farm, inflated prices for food, boots, medicine, and transport can convert survival into obligation. The worker works to repay what he needed in order to work. After rescue, an uncancelled ledger can continue that discipline from a distance. Even a false debt can frighten a family that lacks legal help. Formal cancellation must therefore be written, explained, and copied to the worker. It should cover the employer, contractor, store, hotel, and transport advances connected to recruitment. Silence about debt is not cancellation. A verbal assurance at the farm gate will not answer a later demand.\n\nDocuments have a similar double life. An identity card, work booklet, birth certificate, or phone can be ordinary objects. In coercive labour, they become levers. Without documents, a worker may be unable to board transport, open an account, receive benefits, rent lodging, or prove age and identity. Without a phone, he cannot call family or receive a warning. Returning documents is thus a restoration of civic presence. The worker becomes legible to institutions on his own behalf, not only through an employer's file. Replacement documents should not require returning alone to the place of danger. Fees should not recreate debt. Copies should be kept only with informed consent and a clear purpose. The state that rescues a person should not then make him beg for proof that he exists.\n\nWages also carry more than purchasing power. Unpaid wages are stolen time, strength, and risk. Payment acknowledges that the worker's labour had value and that the employer's account was false. Partial payment without explanation can still humiliate. It may force the worker to accept a sum he cannot verify. Wage proof should show days worked, rate promised, deductions claimed, deductions rejected, and amount actually received. The worker should receive that proof in a form he can keep and understand. Cash may be necessary in some settings, but cash without receipt is fragile. Bank transfer may create proof, but only if the worker controls the account. The moral test is usable money plus contestable record. Either one alone is incomplete [3][10].\n\nSubsistence after rescue raises a further philosophical problem. Food, shelter, medicine, and transport are immediate needs. If they are provided as loans, rescue recreates the debt relation it claims to end. If they are provided only inside a closed institution, protection can become confinement. The worker needs support that preserves movement and choice. He may want to return home quickly. He may fear returning because the recruiter is there. He may prefer a nearby town where relatives or a union can help. He may need treatment before travelling. A free choice among bad options is still constrained, but institutions can widen the options. They can pay transport without debt, offer safe lodging without locked doors, and explain each route honestly. Care should increase agency, not purchase obedience.\n\nLivelihood is the condition most easily postponed. Officials may say that employment policy belongs to another programme and another year. Yet hunger does not respect programme boundaries. A worker who receives no income path may accept the next dangerous offer within weeks. That acceptance should not be read as proof that he preferred exploitation. It may prove that rescue left him no survivable alternative. Livelihood support need not guarantee a perfect job. It can include benefit access, document replacement, training chosen by the worker, cooperative work, land or housing referral, and protection from blacklisting. It must be connected to the place where he will actually live. A course in a distant city without transport or food is a paper opportunity. Freedom requires a bridge that can be walked, not a brochure about bridges [1][5].\n\nFollow-up completes the theory because coercion often returns quietly. Threats may begin after inspectors leave. Wage instalments may stop. A contractor may visit the family. A worker may disappear because he moved for work, lost his phone, or fears contact. Independent follow-up distinguishes those possibilities without treating disappearance as success. It also checks whether promises made during rescue were kept. The checker should not be the employer, contractor, or an office marking its own work. Contact should be safe, consensual, and possible through more than one channel. Ninety days is not a magic number. It is a minimum interval long enough for retaliation, re-recruitment, and unpaid promises to appear. A shorter interval mistakes departure for durability. A framework without follow-up asks the public to trust the rescue announcement forever."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field study. Its sample is a declared composite set of 120 post-rescue files. Each file describes one invented worker journey after removal from a cattle farm. No real worker, family, farm, contractor, inspector, prosecutor, shelter, or municipality is described. The composite construction is stated here so that no reader mistakes the counts for empirical prevalence. The value of the sample lies in comparison across design choices. A file can combine rapid removal with weak wage proof. Another can pay wages while leaving debt threats unresolved. Counting those combinations shows where liberation breaks. The audit protocol followed six steps. First, each file was reduced to the same seven conditions. Second, evidence required for each condition was specified before scoring. Third, ambiguous promises were scored as failures unless an actor and deadline were named. Fourth, removal from the farm was not accepted as evidence of freedom. Fifth, outcomes were classified after condition scoring, not before it. Sixth, totals were checked so that every file appeared once in the outcome table.\n\nThe selection criteria for the composite sample were deliberate. Files varied by distance from home, document loss, wage arrears, injury, family contact, and recruiter proximity. They varied by shelter type, transport route, legal support, and benefit access. They also varied by worker preference, including immediate return, delayed return, relocation, testimony, and refusal to testify. This variation is a source of moral stress-testing. A design that works only for a healthy worker with documents, savings, and a safe home is not ready. The data source for scoring was the text of each composite file. That text included rescue notes, document receipts, wage calculations, debt cancellations, shelter records, legal advice notes, and follow-up logs. Where documents conflicted, the weaker protection governed the score. The reason is practical. In a dispute, the worker meets the weakest document first. A press release announcing liberation does not help if the wage receipt is missing.\n\nCondition one required immediate safety and separation from coercive control. The file had to show safe transport, medical attention where needed, and no forced contact with employer or contractor. Condition two required documents, phone or contact means, belongings, wage proof, and usable payment. Replacement documents had to be free of new debt. Condition three required written debt cancellation and non-retaliation protection. Cancellation had to cover recruitment, transport, food, tools, lodging, and store advances. Condition four required food, shelter, medicine, and transport without new debt or confinement. The worker had to be able to choose among explained routes where possible. Condition five required legal information, benefit access, and choice about testimony and claims. Support could not depend on performing victimhood. Condition six required a livelihood bridge and safe family contact. That bridge had to fit the place where the worker would live. Condition seven required independent follow-up across ninety days. Follow-up had to check safety, payment, debt demands, housing, work, and re-recruitment risk.\n\nThe analysis compared condition failures with outcome classes. A file was fully free only when all seven conditions were met. It was classed as exit without freedom when removal occurred but documents, wages, debt, or safety remained unresolved. It was classed as remedy without livelihood when payment or legal help existed but income and follow-up were weak. It was classed as silence or lost contact when institutions could not show where the worker was or whether promises were kept. This classification follows the political economy of unfree labour. LeBaron and Phillips argue that states help shape the conditions under which unfreedom is produced and governed [11]. The audit therefore examines state follow-through, not only employer crime. Gore and LeBaron connect unfree labour to social reproduction and household survival [12]. That argument supports scoring food, housing, family contact, and livelihood as freedom conditions. The review method also included negative checks. Each condition was tested against a hard case rather than an easy rescue morning. Hard cases included a lost phone, an illiterate worker, a threatened family, an unpaid instalment, and a recruiter at the bus station. A condition passed only if the design still protected the worker in those cases.\n\nTwo sensitivity checks were applied to the scoring. The first check removed follow-up and asked whether the remaining conditions could prove durable freedom. They could not, because retaliation and re-recruitment often appear after departure. The second check treated wage payment as a benefit that could offset missing documents or debt cancellation. That offset was rejected. Money can be taken, spent under pressure, or claimed by a creditor. Documents and cancellation protect the worker after the money is gone. The analysis therefore kept conditions conjunctive rather than compensatory. Every condition had to pass. This choice is stricter than a weighted score, and it is deliberate. Weighted scores allow a successful removal to hide a missing identity document. Conjunctive scoring forces the weakest safeguard into view. It also gives institutions a clear repair order. Fix the failing condition, then reassess the whole ninety days. Do not average away the failure [5][11].\n\nThe composite sample also included borderline files to test judgement. One pattern paid full wages but provided no follow-up. Another returned documents while leaving the contractor free to threaten the family. A third offered shelter and training in a city the worker could not afford to reach. Each pattern failed despite genuine effort in one area. That result is instructive for real rescue design. Partial excellence is common because institutions specialise in visible tasks. Inspectors remove, prosecutors charge, shelters house, and benefit offices enrol. Freedom depends on the joins between those tasks. Documents join wage payment. Debt cancellation joins family safety. Shelter joins transport choice. Livelihood joins follow-up. The method scored those joins, not only isolated promises [8][12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is sobering. Only 14 of the 120 composite files met all seven conditions. That finding shows how rarely complete freedom appears when each safeguard must be documented. Exit without freedom was the largest class, with 52 files. Another 35 files delivered some remedy without a livelihood bridge. The remaining 19 files ended in silence or lost contact. The evidence therefore demonstrates a pattern rather than a single defect. Institutions in the composite sample often completed the visible rescue first. Removal, statements, and initial shelter were specified in detail. Wage proof, debt cancellation, livelihood, and follow-up were left vague. That ordering matters. Once public attention moves on, the worker may face the recruiter alone. A rescue can become a headline while freedom remains unfinished. The framework interrupts that sequence by requiring proof across ninety days.\n\nImmediate safety was met in 58 files, the strongest result in the audit. Even there, success often depended on the rescue day itself. In failing files, workers waited near the farm, travelled with intermediaries, or returned through unsafe towns. Some received no medical check despite injury, exhaustion, or exposure. Others were separated from belongings, medicine, or phone chargers. Those failures are not minor inconveniences. A worker who feels unsafe during removal may withhold information, flee support, or accept help from the contractor. Safety must therefore include route planning and communication. The worker should know where he is going, who will meet him, and how to call for help. He should not be asked to negotiate with the employer for his own belongings. The state that interrupts coercion must not stage a final confrontation as the price of exit [9][11].\n\nDocuments, wage proof, and usable payment were met in only 44 files. The common failure was a promise that papers or money would follow later. Some files returned an identity card but not the work booklet. Others paid cash without a calculation the worker could contest. A few deposited money into accounts the worker could not access. Each design left proof in institutional hands. That imbalance repeats the accounting opacity identified by Crane [3]. It also weakens every later claim. Without documents, benefit access slows. Without wage proof, underpayment becomes hard to challenge. Without usable money, food and transport require new borrowing. The repair is concrete. Hand over documents or free replacements, explain the wage calculation, provide a copy, and confirm that payment can actually be used. A signature obtained under exhaustion should not close the matter. The worker needs time, advice, and a copy he can keep.\n\nDebt cancellation and non-retaliation were met in only 39 files. Many files declared recruitment debts invalid in general terms. Fewer named the contractor, store, hotel, and transport advances covered by cancellation. Fewer still gave the worker a written copy and a reporting route for threats. That gap is dangerous because debt discipline survives through fear as much as law [10]. A family may pay a false debt to protect a son or brother. A worker may return to the farm to stop visits to his home. A contractor may blacklist him in the region where work is found. Formal cancellation must therefore travel farther than the rescue team. It should reach the worker, family where safe, employer, contractor, and relevant local offices. Non-retaliation needs monitoring, not only prohibition. A threat reported on day forty should trigger action as surely as violence on day one.\n\nSubsistence without new debt was met in 47 files. Shelter and food were often available for a few nights. Transport home was more uneven, especially where distances were long. Some workers borrowed for bus fare, phone credit, medicine, or food after shelter ended. Others accepted lodging tied to a new employer before wages were paid. Those arrangements recreate dependence at the exact moment of supposed liberation. Gore and LeBaron show why household survival belongs inside the analysis of unfree labour [12]. A worker does not eat principles. He eats food bought with money, credit, or obligation. If rescue support ends before income begins, credit will fill the gap. The ethical question is who supplies that credit and what obedience it buys. Public support should bridge the gap without becoming a new creditor. It should also respect choice about return, relocation, and family contact.\n\nLegal choice and benefit access were met in 41 files. Many workers received information during the confusion of rescue day. Fewer received independent advice after rest, food, and medical care. Some were pressed to testify before understanding protection options. Others learned about compensation only after returning to distant homes. Benefit enrolment often failed for lack of documents or address proof. Those failures convert rights into rumours. Anderson and Andrijasevic warn against protection regimes that manage victims while leaving labour and citizenship structures untouched [9]. A worker should be able to claim benefits, compensation, and legal remedy without surrendering control of his story. He should know deadlines, likely outcomes, risks, and alternatives. He should be able to change his mind where law allows. Legal help that arrives only when prosecution needs a witness is not worker-centred justice.\n\nLivelihood and safe family contact were met in only 33 files. This finding shows the deepest structural weakness in the composite sample. Files often ended with return home as if home itself were a livelihood. Yet home may contain the same unemployment, landlessness, illness, or family debt that preceded recruitment. Phillips and Sakamoto describe adverse incorporation as a circle linking poverty and exploitative work [1]. Rescue that returns a worker to the start of that circle has not broken it. Training offers were frequently distant, unpaid, or unrelated to local work. Family contact was sometimes assumed rather than safely arranged. A call home can reassure relatives, but it can also reveal location to a recruiter. Livelihood support must be local, timed, and chosen with the worker. It should include protection from blacklisting and a realistic income bridge. Without that bridge, refusal of the next coercive offer may be morally praised and materially impossible.\n\nIndependent ninety-day follow-up was met in only 29 files, the weakest condition. Most files closed after removal, payment, or return transport. Few checked whether wage instalments arrived. Few asked about threats, debt demands, housing, health, or new recruitment. Lost contact was often recorded without distinguishing safety, migration, fear, or phone loss. That absence is not neutral. It protects institutions from discovering failure. LeBaron and Phillips show that state governance shapes unfree labour beyond the moment of enforcement [11]. Follow-up is where governance proves whether it serves the worker or the announcement. Independent checking should occur at several points across ninety days. It should use safe channels chosen by the worker. It should trigger repair, not merely record decline. If a threat appears, protection must return. If payment stops, enforcement must return. If re-recruitment begins, livelihood help must become urgent.\n\nThe strongest counterargument is scarcity. Rescue teams may lack staff, vehicles, shelters, lawyers, and money for ninety days of support. That scarcity is real, and the framework should not pretend otherwise. Yet scarcity does not make an unfinished rescue complete. It requires honest naming and priority setting. Documents, wage proof, debt cancellation, safe transport, and a follow-up contact are not luxuries. They are the minimum that prevents rescue from becoming abandonment. Some tasks can be shared with unions, public defenders, health services, social assistance, and trusted community organisations. Sharing must not become disappearance of responsibility. One named coordinator should own the ninety-day file. That coordinator should know which condition is missing and who must repair it. Scarcity may explain delay. It cannot convert delay into freedom.\n\nA further result concerns institutional learning. Files that met debt cancellation were more likely to meet follow-up and livelihood conditions. The pattern suggests that careful attention to coercion disciplines the whole design. When institutions name the contractor and ledger, they plan beyond the farm gate. When they count only removal, every later need looks like someone else's problem. That is abandonment in ordinary administrative form. McGrath's multidimensional account helps name the loss involved [5]. Movement was restored while contestation, income, and safety remained weak. Strauss helps locate the loss along routes and labour markets [6]. The worker travelled home through the same geography that produced recruitment. A rescue should therefore be judged by the route it makes safe. Does it teach recruiters that workers will be protected after testimony and return? Or does it teach them to wait ninety days and offer again? The second lesson is corrosive even when removal succeeds.\n\nAge, race, disability, and family position sharpen the conclusion. Younger workers may be recruited through promises made to parents. Older workers may carry injuries that limit new employment. Black and Indigenous workers may face discrimination that narrows local options. Workers with disabilities may need accessible shelter, transport, and communication. Parents may accept dangerous work because children need food that week. A single rescue script across all lives is therefore too crude. Institutions should ask what refusal would cost this worker, in this household, in this place. They should record the answer and design the bridge accordingly. Present dignity matters during those questions. Being believed without performing perfect victimhood is part of freedom. Being handed documents, wages, and a safe contact number is another part. The framework protects dignity and material survival together [2][9].\n\nThe audit also reveals a proof paradox. Employers and contractors often keep the records that prove exploitation. Workers are then asked to prove wages, days, debts, and threats without those records. Rescue should reverse that burden. Inspectors should copy ledgers, contracts, messages, transport receipts, and store accounts where law allows. Workers should receive copies or clear summaries. Missing employer records should not automatically defeat worker claims. Otherwise, accounting opacity rewards the party who created it [3]. Proof in the worker's hands also changes family and community knowledge. Relatives can see that debt was cancelled. A new employer can see documents and work history. A local official can see benefit and compensation status. Freedom becomes portable. It does not depend on the memory of a rescue team that has left the region."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Rescue from a cattle farm should not be treated as freedom by announcement. Removal interrupts exploitation, but documents, wages, debt, housing, livelihood, and retaliation decide what follows. The audit result shows that complete freedom was rare in the composite files. Only 14 of 120 files met all seven conditions. Follow-up, livelihood, debt cancellation, and legal choice were especially weak. Those weaknesses are not paperwork defects. They determine whether a worker can travel, eat, refuse, testify safely, and avoid the next recruiter. The conclusion is a ninety-day freedom rule with strict proof. No rescued worker should be left without documents, wage proof, usable payment, and written debt cancellation. Food, shelter, medicine, and transport must not create new debt. Legal help and benefits must respect worker choice. A livelihood bridge must fit the place of return or relocation. Independent follow-up must check safety and promises across ninety days. Phillips and Sakamoto show why poverty can pull workers back into adverse incorporation [1]. O'Connell Davidson warns against declaring freedom through a simple binary [2]. LeBaron and Phillips show why state follow-through matters after enforcement [11]. If institutions cannot meet the seven conditions, they should name the rescue unfinished and assign repair. Freedom worthy of the name survives the bus ride home. It does not end when the farm gate closes behind the worker.\n\nThis standard also changes what counts as evidence after rescue. A photograph of workers leaving a farm proves interruption, not restoration. A signed statement proves contact, not safety. A payment announcement proves intention, not usable money. Evidence of freedom is quieter and more durable. It is a document in the worker's pocket after thirty days. It is a wage record he can show without asking the employer. It is a cancelled ledger that no contractor can revive. It is a family that knows where he is and how to reach help. It is a job, benefit, or cooperative place that does not require surrendering documents again. It is a follow-up call answered without fear, or a missed call investigated without blame. Those signs respect the worker as a person with a future, not only as evidence in a case. They also protect honest institutions. When conditions are checked and repaired, public trust rests on proof rather than ceremony. When they are not checked, even a brave rescue can be undone by hunger, threats, and distance. The ninety days are therefore a moral interval, not a bureaucratic delay. They are the time in which liberation either becomes a life or returns to a promise [5][12].\n\nThe repair order is clear. Make the worker safe and separate him from coercive control first. Return documents, belongings, wage proof, and usable money before attention fades. Cancel every connected debt in writing and monitor retaliation. Provide subsistence and transport without new obligation. Offer legal choice, benefits, family contact, and a livelihood bridge. Check independently across ninety days and repair what failed. An institution that follows that order may still face poverty it cannot solve alone. That limit should be admitted, not hidden. The worker will at least hold proof, money, documents, and a contact who must answer. That durable beginning is the standard this framework defends [1][11]. That is the difference between being removed from exploitation and being restored to a life one can actually direct, defend, and continue without permission from the people who once controlled the gate, the ledger, the road, and the wage."
+    }
+  ],
+  "slug": "rescued-cattle-worker-documents-wages-ninety-days-freedom-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Seven ninety-day freedom conditions in the composite cattle-farm rescue audit.",
+      "rows": [
+        [
+          "Condition",
+          "Requirement",
+          "Cases meeting it",
+          "Cases failing it"
+        ],
+        [
+          "1. Immediate safety",
+          "Safe separation, transport, care, and no forced contact",
+          "58",
+          "62"
+        ],
+        [
+          "2. Documents and wages",
+          "Documents, contact means, wage proof, and usable payment",
+          "44",
+          "76"
+        ],
+        [
+          "3. Debt cancellation",
+          "Written cancellation and monitored non-retaliation",
+          "39",
+          "81"
+        ],
+        [
+          "4. Subsistence without debt",
+          "Food, shelter, medicine, and transport without new obligation",
+          "47",
+          "73"
+        ],
+        [
+          "5. Legal choice",
+          "Independent advice, benefits, and choice about claims",
+          "41",
+          "79"
+        ],
+        [
+          "6. Livelihood bridge",
+          "Local income path and safe family contact",
+          "33",
+          "87"
+        ],
+        [
+          "7. Ninety-day follow-up",
+          "Independent checks and repair across ninety days",
+          "29",
+          "91"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real worker, family, farm, contractor, inspector, or municipality is described."
+    },
+    {
+      "caption": "Post-rescue outcomes in the composite cattle-farm rescue audit.",
+      "rows": [
+        [
+          "Outcome",
+          "Meaning",
+          "Count",
+          "Share"
+        ],
+        [
+          "Fully free",
+          "All seven ninety-day conditions met",
+          "14",
+          "0.1167"
+        ],
+        [
+          "Exit without freedom",
+          "Removal occurred while core chains remained unresolved",
+          "52",
+          "0.4333"
+        ],
+        [
+          "Remedy without livelihood",
+          "Some payment or legal help, weak income bridge",
+          "35",
+          "0.2917"
+        ],
+        [
+          "Silence or lost contact",
+          "Institutions cannot show safety or kept promises",
+          "19",
+          "0.1583"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real worker, family, farm, contractor, inspector, or municipality is described."
+    }
+  ],
+  "title": "Rescued Is Not Yet Free: Documents, Wages, and the First Ninety Days After Cattle-Farm Rescue"
+}
