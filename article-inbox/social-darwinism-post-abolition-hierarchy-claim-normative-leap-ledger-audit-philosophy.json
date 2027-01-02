@@ -1,0 +1,276 @@
+{
+  "abstract": "A sentence on a classroom board can quietly turn survival into rank. The objective of this article is to determine what must be shown before a social Darwinist claim about post-abolition Brazil can honestly move from biological difference to racial hierarchy and then to unequal rights. The method is a declared composite audit of 120 invented hierarchy claims, scored against six warrant conditions covering an independently defined population category, an independently measured trait, evidence of heredity, addressed history and environment, non-circular fitness, and a stated normative bridge. The results show that 108 claims asserted a hierarchy, yet only 3 satisfied every condition, while the normative bridge was missing in 109 claims and fitness was circular or absent in 106. The conclusion is that most such claims earn a historical sentence about an ideology, not a scientific sentence about ranked human groups. This audit contributes a checkable ledger for teaching scientific racism, separating ancestry, trait, cause, and moral rank so that equal dignity never has to wait for identical distributions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS102",
+  "classification": [
+    "Philosophy"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants or personal data were involved in this article; the classroom sentence, dossier, claims, cases and numbers form a declared composite teaching construction, and no real person or institution is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Philosophy",
+  "equations": [
+    "Full warrant share: 3 / 120 = 0.025",
+    "Assertion-to-warrant gap: 108 - 3 = 105 claims",
+    "Normative bridge missing: 120 - 11 = 109 claims",
+    "Fitness circular or absent: 120 - 14 = 106 claims",
+    "Repair total: 79 + 87 + 102 + 94 + 106 + 109 = 577 units"
+  ],
+  "journal": "Dragonfly Journal of Philosophy",
+  "keywords": [
+    "social Darwinism",
+    "scientific racism",
+    "racial hierarchy",
+    "post-abolition Brazil",
+    "normative inference",
+    "philosophy of race"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:06:11Z",
+  "references": [
+    {
+      "authors": "Claeys, G.",
+      "database": "project muse",
+      "source": "Journal of the History of Ideas",
+      "source_site": "https://doi.org/10.1353/jhi.2000.0014",
+      "title": "The 'Survival of the Fittest' and the Origins of Social Darwinism",
+      "url": "https://doi.org/10.1353/jhi.2000.0014",
+      "year": 2000
+    },
+    {
+      "authors": "Leonard, T. C.",
+      "database": "elsevier",
+      "source": "Journal of Economic Behavior and Organization",
+      "source_site": "https://doi.org/10.1016/j.jebo.2007.11.004",
+      "title": "Origins of the myth of social Darwinism: The ambiguous legacy of Richard Hofstadter's Social Darwinism in American Thought",
+      "url": "https://doi.org/10.1016/j.jebo.2007.11.004",
+      "year": 2009
+    },
+    {
+      "authors": "Hodgson, G. M.",
+      "database": "wiley",
+      "source": "Journal of Historical Sociology",
+      "source_site": "https://doi.org/10.1111/j.1467-6443.2004.00239.x",
+      "title": "Social Darwinism in Anglophone Academic Journals: A Contribution to the History of the Term",
+      "url": "https://doi.org/10.1111/j.1467-6443.2004.00239.x",
+      "year": 2004
+    },
+    {
+      "authors": "Graves, J. L., Jr.",
+      "database": "sage journals",
+      "source": "The Annals of the American Academy of Political and Social Science",
+      "source_site": "https://doi.org/10.1177/0002716215586558",
+      "title": "Great Is Their Sin: Biological Determinism in the Age of Genomics",
+      "url": "https://doi.org/10.1177/0002716215586558",
+      "year": 2015
+    },
+    {
+      "authors": "Templeton, A. R.",
+      "database": "philpapers",
+      "source": "Studies in History and Philosophy of Biological and Biomedical Sciences",
+      "source_site": "https://doi.org/10.1016/j.shpsc.2013.04.010",
+      "title": "Biological races in humans",
+      "url": "https://doi.org/10.1016/j.shpsc.2013.04.010",
+      "year": 2013
+    },
+    {
+      "authors": "Rosenberg, N. A., Pritchard, J. K., Weber, J. L., Cann, H. M., Kidd, K. K., Zhivotovsky, L. A., and Feldman, M. W.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.1078311",
+      "title": "Genetic structure of human populations",
+      "url": "https://doi.org/10.1126/science.1078311",
+      "year": 2002
+    },
+    {
+      "authors": "Spencer, Q.",
+      "database": "jstor",
+      "source": "Philosophy of Science",
+      "source_site": "https://doi.org/10.1086/677694",
+      "title": "A Radical Solution to the Race Problem",
+      "url": "https://doi.org/10.1086/677694",
+      "year": 2014
+    },
+    {
+      "authors": "Hochman, A.",
+      "database": "taylor francis",
+      "source": "Ethnic and Racial Studies",
+      "source_site": "https://doi.org/10.1080/01419870.2018.1527937",
+      "title": "Racialization: A defense of the concept",
+      "url": "https://doi.org/10.1080/01419870.2018.1527937",
+      "year": 2019
+    },
+    {
+      "authors": "Santos, R. V., Fry, P. H., Monteiro, S., Maio, M. C., Rodrigues, J. C., Bastos-Rodrigues, L., and Pena, S. D. J.",
+      "database": "pubmed",
+      "source": "Current Anthropology",
+      "source_site": "https://doi.org/10.1086/644532",
+      "title": "Color, race, and genomic ancestry in Brazil: dialogues between anthropology and genetics",
+      "url": "https://doi.org/10.1086/644532",
+      "year": 2009
+    },
+    {
+      "authors": "Pena, S. D. J., Di Pietro, G., Fuchshuber-Moraes, M., Genro, J. P., Hutz, M. H., Kehdy, F. S. G., Kohlrausch, F., Magno, L. A. V., Montenegro, R. C., Moraes, M. O., Moraes, M. E. A., Moraes, M. R., Ojopi, E. B., Perini, J. A., Racciopi, C., Ribeiro-Dos-Santos, A. K. C., Rios-Santos, F., Romano-Silva, M. A., Sortica, V. A., and Suarez-Kurtz, G.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0017063",
+      "title": "The genomic ancestry of individuals from different geographical regions of Brazil is more uniform than expected",
+      "url": "https://doi.org/10.1371/journal.pone.0017063",
+      "year": 2011
+    },
+    {
+      "authors": "Kent, M., García-Deister, V., López-Beltrán, C., Santos, R. V., Schwartz-Marín, E., and Wade, P.",
+      "database": "sage journals",
+      "source": "Social Studies of Science",
+      "source_site": "https://doi.org/10.1177/0306312715611262",
+      "title": "Building the genomic nation: 'Homo Brasilis' and the 'Genoma Mexicano' in comparative cultural perspective",
+      "url": "https://doi.org/10.1177/0306312715611262",
+      "year": 2015
+    },
+    {
+      "authors": "Yudell, M., Roberts, D., DeSalle, R., and Tishkoff, S.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.aac4951",
+      "title": "Taking race out of human genetics",
+      "url": "https://doi.org/10.1126/science.aac4951",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine a sentence written on a classroom board in Brazil: after abolition, nature kept the ranking that the law had removed. The sentence is invented for this article, and no real teacher, student, textbook, or school is being described. Its power does not come from evidence. It comes from compression. In one smooth motion, the sentence treats a social order as a biological fact, treats that fact as an explanation, and then treats the explanation as a permission to rank people. The reader is carried across three different claims while feeling that only one claim has been made. That feeling is the problem this article examines.\n\nThe historical setting matters because abolition changed a legal status without magically equalising land, schooling, income, health, safety, or political voice. A person freed from slavery in 1888 entered a society whose institutions, property relations, and everyday humiliations had been built during centuries of enslavement. If, a generation later, observers found unequal outcomes between racialised groups, the inequality alone could not tell them why it existed. It might reflect inherited biology, but it might also reflect inherited disadvantage, and those two uses of the word inherited point in opposite directions. One points inside the body. The other points to the house, the school, the wage, the police stop, the inherited surname, and the neighbourhood that history made available or unavailable. A hierarchy claim that never separates those meanings has not explained the outcome. It has merely renamed it.\n\nSocial Darwinism is a useful name for this manoeuvre, but the name itself needs care. Gregory Claeys shows that the famous phrase about survival of the fittest had a tangled origin and was not a simple gift from Darwin to society [1]. Thomas Leonard warns that the later label social Darwinism was partly shaped by retrospective polemic, so the term can hide as much as it reveals [2]. Geoffrey Hodgson likewise finds that the exact term was rare in anglophone academic journals before the 1940s and was often used by critics rather than by the people later gathered under it [3]. These warnings do not make the phenomenon unreal. They make precision necessary. This article therefore does not ask whether a dead author would have accepted a label. It asks what a hierarchy claim must show before its language is earned, whoever first wrote the sentence.\n\nThat question is philosophical before it is statistical. A claim of racial hierarchy usually contains at least four steps. First, it divides human beings into categories and treats those categories as natural units. Second, it assigns a trait to the categories, such as intelligence, discipline, energy, criminality, or capacity for civilisation. Third, it says the trait difference is hereditary and explains unequal social outcomes. Fourth, it concludes that unequal treatment, unequal rights, or unequal respect is natural, inevitable, or deserved. Each step needs a different kind of support. Evidence for ancestry is not evidence for a trait. Evidence for a trait average, even if it existed, would not by itself prove a hereditary cause. A hereditary cause, even if it were shown for some narrow outcome, would still not supply a moral permission to rank persons. The slide from step to step is where the argument gains speed and loses warrant.\n\nThe research problem can therefore be stated plainly. What conditions must a post-abolition hierarchy claim satisfy before words such as higher, lower, fitter, degenerate, advanced, and backward are more than ideology wearing a laboratory coat? The contribution of this article is a six-condition ledger that makes the slide visible and countable. The ledger asks six questions. Is the population category defined independently of the outcome? Is the trait measured independently of social rank? Is heredity shown rather than assumed? Are history and environment addressed as rival causes? Is fitness defined without circular appeal to wealth or power? Is the normative bridge from description to prescription stated and defended? A claim may fail one condition and still be interesting as history. It may fail several and still reveal what an elite feared or desired. What it cannot honestly do is present itself as settled science about ranked races.\n\nThree limits govern the argument from the start. First, this article does not deny human genetic variation, ancestry, or population structure. Denying variation would be false and unnecessary. The question is whether variation supports the specific hierarchy being asserted. Second, the article does not claim that every use of evolutionary language in social thought is racist or foolish. Evolution can illuminate cooperation, disease, adaptation, and human kinship with other species. The target is narrower: the inference from survival or difference to moral and political rank. Third, the numerical audit that follows uses invented claims. Its percentages are not a survey of Brazilian textbooks and must not be quoted as one. The numbers are a teaching instrument. They show how an audit behaves when the rules are stated before the counting begins, which is exactly what hierarchy claims so often refuse to do.\n\nThe stakes are not only academic. If equal dignity is made to depend on proof that all groups are identical in every trait distribution, dignity becomes hostage to the next dataset. That is a dangerous bargain and a philosophically weak one. Human beings do not need identical averages to deserve equal rights, just as two siblings with different talents do not need a laboratory certificate before both count as persons. The stronger position is also the clearer one: descriptive claims must meet descriptive standards, causal claims must meet causal standards, and normative claims must be defended as normative claims. When those standards are separated, the old hierarchy sentence loses its borrowed authority. It can still be studied, quoted, and understood as part of the history of scientific racism in post-abolition Brazil. It simply cannot keep passing itself off as nature's verdict."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with a modest point about fitness. In evolutionary biology, fitness is not a medal for worth, intelligence, beauty, morality, or civilisation. It is a local and relational notion tied to reproductive success in a particular environment over a particular span of time. A trait that helps in one setting can harm in another, and a population that expands under one set of conditions can collapse when those conditions change. Nothing in that notion supplies a universal ladder of human value. When a hierarchy claim borrows the word fitness, it must therefore say fitness for what, in which environment, measured how, and over what period. If the answer is only that the powerful remained powerful, the explanation is circular. Power has been used as evidence of fitness, and fitness has then been used to justify power.\n\nJoseph Graves traces how biological determinism survived repeated scientific corrections by changing its vocabulary while keeping its social conclusion [4]. That history is relevant here because a hierarchy claim can sound modern even when its logic is old. Words such as gene, ancestry, adaptation, and selection can decorate an argument whose real work is still done by an unexamined ranking. The decoration matters in a classroom because students may hear technical language as proof. A philosophical audit slows the sentence down. It asks which word is carrying evidence and which word is only carrying prestige. In many hierarchy claims, the prestige arrives first and the evidence never arrives at all.\n\nThe category step is equally fragile. Alan Templeton argues that the biological race concept, understood as distinct evolutionary lineages or subspecies-like divisions, does not fit human populations [5]. Noah Rosenberg and colleagues found substantial genetic structure in a worldwide sample, while also reporting that within-population differences accounted for 93 to 95 percent of genetic variation and differences among major groups for only 3 to 5 percent [6]. Those two findings are sometimes treated as enemies, but for this article they teach the same caution. Genetic clusters can be real as statistical patterns without becoming ranked natural kinds. A cluster is not a character, a destiny, or a moral grade. It certainly does not tell a teacher which child deserves a future.\n\nThere is a serious counter-position, and the ledger must face it rather than hide from it. Quayshawn Spencer argues that race talk in the United States can pick out a biologically real partition of populations, which he calls the Blumenbach partition [7]. Even if that argument were accepted for its own context, it would not rescue a Brazilian hierarchy claim by itself. A partition is not a hierarchy. To say that populations can be grouped for some genetic purpose is not to say that one group is higher in intelligence, discipline, or worth. Nor does a partition developed around one national vocabulary travel unchanged into Brazil, where colour classification, ancestry, region, class, and appearance interact in specific ways. The audit therefore grants the strongest descriptive point for the sake of argument and still asks for the missing steps: trait, heredity, rival causes, non-circular fitness, and normative bridge.\n\nAdam Hochman's defence of racialization helps name what the hierarchy sentence is doing socially [8]. Racialization is the process through which groups come to be understood as major biological entities and lineages. That process can be powerful even when the biology invoked is confused. Indeed, its power often depends on the confusion. Once a group has been racialised as naturally lower, unequal schooling can be read as confirmation, poverty can be read as character, and resistance can be read as disorder. The social process manufactures the evidence that the biological claim later cites. An audit that ignores that loop will mistake the product of hierarchy for its cause.\n\nBrazilian research on colour, race, and genomic ancestry makes the loop harder to ignore. Ricardo Ventura Santos and colleagues describe a dialogue between anthropology and genetics in which colour classification, ancestry, national identity, and anti-racist politics cannot be reduced to a single biological scale [9]. Sérgio Pena and colleagues estimated European, African, and Amerindian ancestry components in Brazilians from four regions and found regional ancestry more uniform than expected, with European ancestry ranging from 60.6 percent in the Northeast to 77.7 percent in the South in their calculation [10]. The point for this article is not that ancestry percentages settle moral questions. They do not. The point is that Brazilian bodies and Brazilian colour categories do not line up as neat, separate, ranked races. A hierarchy claim built on neat separation begins with a map that the population itself refuses to obey.\n\nMichael Kent and colleagues add that genomic projects in Brazil became entangled with national identity and debates over race-based affirmative action [11]. That entanglement is a warning about language. Scientific terms do not enter a classroom as neutral coins. They arrive with histories, hopes, fears, and political uses. A teacher who repeats a hierarchy claim in the name of evolution may therefore be teaching much more than biology. The student hears who belongs to the future and who is presented as a burden from the past. Philosophy has to inspect that extra lesson, because it is often the lesson that remains after the technical vocabulary is forgotten.\n\nThe final theoretical distinction is between is and ought. From a description of what exists, a prescription about what should exist does not follow without an added normative premise. This is not a verbal trick. It is the hinge of the whole audit. Suppose, purely for argument, that a narrow trait difference between two populations were measured well and shown to be partly hereditary. It would still remain to argue why that difference should change voting rights, school funding, criminal suspicion, immigration, marriage, or respect. The bridge premise might be that nature ought to rule, that the strong deserve more, that equality is an illusion, or that social peace requires rank. Those premises can be debated, but they cannot be smuggled in as if a gene had spoken them. The ledger counts the bridge as missing when the claim moves to rank or policy without stating the value that licenses the move."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit. The scenario, the claims, the counts, and the thresholds are invented teaching constructions stated in this article. No real textbook, museum, lecture, teacher, student, family, or institution is described, and no quotation is presented as a recovered historical document. The composite dossier contains 120 hierarchy claims in three invented formats: 48 textbook-style sentences, 36 lecture-slide claims, and 36 museum-label claims. The formats matter only because hierarchy language changes costume. A textbook can sound calm, a slide can sound efficient, and a museum label can sound settled. The audit treats all three with the same six questions so that tone cannot substitute for warrant.\n\nThe first condition is an independently defined population category. A claim passes only if it says who belongs to each group without using the outcome to draw the boundary. If successful people are counted as belonging to the higher race and unsuccessful people are reclassified as mixed, degenerate, or exceptional, the category is being protected from refutation. The second condition is an independently measured trait. A claim passes only if the trait is defined and measured without simply reading it back from wealth, schooling, occupation, arrest, or social prestige. If discipline is inferred from having a formal job in a labour market that excluded the group being judged, the measurement is contaminated by the hierarchy it claims to discover.\n\nThe third condition is evidence of heredity. Resemblance between parents and children is not enough, because children also inherit houses, debts, accents, surnames, neighbourhoods, nutrition, trauma, and expectations. A claim passes this condition only if it offers a design or argument that separates biological transmission from social transmission, or honestly marks the separation as unresolved. The fourth condition is addressed history and environment. In post-abolition Brazil, a claim that never mentions slavery's aftermath, land access, schooling, public health, policing, or labour exclusion has left the most obvious rival causes outside the room. Passing does not require proving that environment explains everything. It requires showing that the rival was faced rather than ignored.\n\nThe fifth condition is non-circular fitness. A claim passes only if fitness is defined before the social outcome is known and could, in principle, come out against the powerful. If fitness means whatever survived, and survival is then used to prove superiority, the claim is a tautology with a moral attached. The sixth condition is a stated normative bridge. A claim passes only if it names the value premise that moves from description to rank, rights, policy, or respect, and exposes that premise to argument. Michael Yudell and colleagues urge biologists to phase out racial categories in human genetics because the categories are disputed and harmful in that setting [12]. The present audit is less sweeping in method and more specific in target: it does not ban a word by decree, but it refuses to let a hierarchy claim keep scientific authority after failing the conditions that authority requires.\n\nThe audit protocol can be repeated by another reader from the stated rules alone. The selection step fixes the invented sample at 120 claims before any scoring begins, so the denominator cannot drift when a result looks inconvenient. The inclusion criteria admit only claims that assert or imply a ranked human group, while the exclusion criteria remove purely biological statements about non-human species and purely moral statements that make no appeal to nature. Each claim is then compared against the same six criteria in the same order, and the data source for every judgement is the claim text itself rather than a guess about authorial intention. A second review pass checks borderline cases against the written definitions, especially where a trait word sounds technical but no measurement procedure is named. This procedure does not turn invented material into empirical evidence. It does something more modest and more useful: it makes the analysis transparent enough that disagreement can locate the exact condition where readers part company, instead of dissolving into rival impressions about tone, intention, or political sympathy.\n\nScoring is binary for each condition. A claim either states the needed element clearly enough for a reader to check it, or it does not. Binary scoring is crude, and the crudity is deliberate. The purpose is not to measure the soul of an author or the full quality of a historical text. The purpose is to test whether a sentence that asks for obedience to rank has supplied the minimum parts of its own argument. Repair units count the missing conditions across the dossier. If a claim misses four conditions, it needs four repairs before its hierarchy language can even be reconsidered. The repair total therefore measures argumentative debt, not moral guilt.\n\nAfter scoring, each claim is assigned a language class. Hierarchy language is kept only when all six conditions pass. A descriptive difference sentence is allowed when a category and trait are stated carefully but cause or rank remains unproven. A historical ideology sentence is used when the claim is best read as evidence about what its author believed, feared, or wanted. Rejection or rewriting is required when the claim depends on circular fitness, an undefined trait, or a hidden normative leap presented as fact. These classes give teachers a practical alternative to two bad options: repeating the hierarchy as science, or pretending that scientific racism never shaped Brazilian institutions. The honest sentence often changes the subject from ranked races to the people and institutions that produced the ranking.\n\nThe method has clear limits. Because the dossier is invented, its frequencies cannot estimate how common each failure is in real Brazilian materials. A real prevalence study would need a sampled corpus, independent coders, and historical expertise. The composite audit also simplifies borderline cases that a historian might read with more charity. That simplification is acceptable only because the claim being tested is itself simple in form: nature ranked the races, therefore society may rank them too. If a defender replies that the real argument is subtler, the ledger has already done useful work. It has forced the subtlety into the open, where each premise can be examined instead of inhaled."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results are stark because the assertion is common and the warrant is rare. In the composite ledger, 108 of 120 claims asserted a hierarchy, which is 90.0 percent of the dossier. Only 3 claims satisfied all six warrant conditions, a full warrant share of 3 divided by 120, or 0.025. The assertion-to-warrant gap is therefore 108 minus 3, or 105 claims. Those numbers are invented, but the pattern they illustrate is the article's central finding: hierarchy language is easy to pronounce and hard to earn. A sentence can sound complete while missing almost every part that would make it checkable. The audit's first lesson is that confidence is not a condition. It is often the substitute used when conditions are absent.\n\nThe category condition passed in 41 claims, or 34.2 percent. That means 79 claims used a racial label without defining membership independently of the outcome. A typical invented failure says that the advanced element in a city came from one stock while the backward element came from another, then quietly counts every successful person as evidence for the first stock. The move is unfalsifiable. Success proves membership in the higher group, and failure proves membership in the lower group, so the hierarchy can never lose. In post-abolition Brazil, where ancestry is mixed and colour classification is socially situated, such circular sorting is not a minor technical flaw. It manufactures the very separation that the claim pretends to find in nature.\n\nThe trait condition passed in 33 claims, or 27.5 percent, leaving 87 claims with a trait that was vague, moralised, or measured through social rank. Words such as energy, discipline, intelligence, and capacity sound measurable until the audit asks for the instrument. Too often the instrument turns out to be school completion in a system that rationed schooling, formal employment in a market that rationed jobs, or absence from prison in a system that rationed suspicion. The trait then becomes a mirror held up to institutions. What the hierarchy claim calls a group character may be the shadow cast by unequal access. A careful descriptive sentence would name the outcome and the institution together. A hierarchy sentence separates them so that blame can travel downward.\n\nHeredity evidence was offered in only 18 claims, or 15.0 percent. The missing 102 claims treated resemblance across generations as if it settled the route of transmission. That is especially weak after abolition, when social inheritance was massive and visible. A child could inherit a parent's skin colour and also a parent's exclusion from land, credit, literacy, and protection. To attribute the adult outcome to biology without separating those inheritances is not parsimony. It is amnesia with a technical accent. Graves's history of determinism warns that the accent changes across decades while the conclusion stays ready-made [4]. The ledger exposes the readiness by asking a plain question: what design would have allowed the claim to be wrong?\n\nHistory and environment were addressed in 26 claims, or 21.7 percent. The other 94 claims wrote as if abolition had reset the country to a fair starting line. That premise is historically indefensible and philosophically convenient. If the starting line is imagined as fair, unequal outcomes can be blamed on the runners. If the starting line is remembered honestly, the same outcomes demand an institutional explanation before a biological one is even entertained. Santos and colleagues show why Brazilian colour, ancestry, and identity cannot be flattened into a single scale [9]. Pena and colleagues show that ancestry components cross regions and categories in ways that embarrass neat racial boxes [10]. A claim that ignores both history and admixture is not being brave against political correctness. It is refusing the relevant evidence.\n\nFitness was non-circular in only 14 claims, or 11.7 percent. In 106 claims, fitness was absent, vague, or defined by the very success it was meant to explain. The circular form is seductive because it borrows the grammar of evolution. The group that dominates is called fitter, and its domination is then explained by fitness. Nothing has been predicted, measured, or risked. Templeton's argument against biological races removes one support from this circle [5], while Rosenberg and colleagues show that genetic structure does not convert into a rank order of worth [6]. Spencer's partition argument, even at its strongest, still leaves the circle untouched, because a partition does not define fitness or justify domination [7]. The audit therefore treats circular fitness as a fatal defect for hierarchy language, not as a stylistic blemish.\n\nThe normative bridge was stated in only 11 claims, or 9.2 percent. It was missing in 109 claims. This is the largest single debt in the ledger and the most revealing. Hierarchy claims usually want more than description. They want the reader to accept unequal respect, unequal opportunity, or unequal rights as natural. Yet they rarely state the value premise that would make that acceptance an argument rather than a mood. Hochman's account of racialization explains why the mood can feel like knowledge: once a group is imagined as a biological lineage with a fixed nature, unequal treatment starts to look like realism [8]. Kent and colleagues show how genomic language in Brazil could be pulled into national and policy debates [11]. The bridge condition pulls the hidden premise back into daylight. If the premise is that the strong deserve to rule, let it be defended in moral language and judged there. It should not be allowed to wear a white coat.\n\nThe repair total makes the debt countable. Missing conditions were 79 for category, 87 for trait, 102 for heredity, 94 for history and environment, 106 for fitness, and 109 for the normative bridge. The sum is 79 plus 87 plus 102 plus 94 plus 106 plus 109, which equals 577 repair units. Divided by 120 claims, the average debt is 4.81 missing conditions per claim. That average matters because it blocks a common rescue attempt. A defender may say that one missing detail could be supplied later. The ledger replies that the typical invented claim is not one detail away from warrant. It is most of an argument away. Supplying the repairs would not polish the hierarchy sentence. It would replace it with a different, slower, more honest inquiry.\n\nThe language classes show what that replacement looks like. Hierarchy language was kept for 3 claims, or 2.5 percent. A descriptive difference sentence was allowed for 27 claims, or 22.5 percent, where a limited outcome could be stated without pretending to know its cause or moral meaning. A historical ideology sentence fit 58 claims, or 48.3 percent, because those claims taught more about their authors and institutions than about the groups they ranked. Rejection or rewriting was required for 32 claims, or 26.7 percent, where circularity or a hidden leap made even charitable paraphrase misleading. Yudell and colleagues warn that racial categories in genetics can harm by keeping a disputed biology alive [12]. The language classes answer that warning in a classroom key: keep the history, demote the false science, and rewrite the sentence so its real subject is visible.\n\nConsider three rewrites. The invented hierarchy sentence says that after abolition nature kept the ranking that law removed. The descriptive rewrite says that after abolition, unequal access to land, schooling, credit, and protection kept many freed families and their descendants in subordinate positions. The historical rewrite says that some post-abolition writers used evolutionary language to present that subordination as natural. The normative rewrite says that equal citizenship requires repairing unequal access rather than treating it as a racial destiny. Each rewrite can be debated with evidence. None needs a ladder of races. The original sentence survives only as an object of study, which is where scientific racism belongs: in the history of ideas and institutions, under bright light, not in the voice of nature.\n\nA final objection says that the ledger is too demanding because no social claim could pass all six conditions. The objection proves too much. The ledger is demanding because hierarchy language is demanding. It asks readers to accept rank, and rank has consequences for schools, courts, hospitals, borders, and self-respect. A modest claim needs modest support. A claim that sorts human beings into higher and lower kinds needs the strongest support, including a moral argument that does not hide. If that support cannot be supplied, the conclusion is not that equality has been proved by identical biology. The conclusion is narrower and stronger: the hierarchy has not been proved, and equal dignity does not depend on proving sameness. That is the philosophical centre of the article. Persons count before distributions are compared, and no audit of traits can demote a person from moral equality."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The composite audit began with an invented sentence about nature keeping a ranking after abolition. It ends with a ledger that refuses to let that sentence borrow authority it has not earned. In 120 invented hierarchy claims, 108 asserted rank and only 3 satisfied all six warrant conditions. The normative bridge was missing in 109 claims, fitness was circular or absent in 106, heredity evidence was absent in 102, and the average repair debt reached 4.81 missing conditions per claim. Those figures describe a teaching construction, not a real corpus. Their value is methodological: they show how quickly hierarchy language collapses when category, trait, heredity, history, fitness, and value are separated and each is asked to do its own work.\n\nThe conclusion is not that ancestry is unreal, that evolution is irrelevant to human beings, or that every group outcome must be identical. The conclusion is that survival does not entail rank, difference does not entail hierarchy, and hierarchy does not entail unequal rights. Social Darwinist claims about post-abolition Brazil should therefore be taught mainly as historical ideology unless they can pass conditions far stricter than a confident tone. That standard protects science from prestige borrowing and protects students from being sorted by a metaphor. Equal dignity is not a prize awarded after a trait audit. It is the premise that makes the audit honest, because no person has to prove sameness before counting as a person.\n\nFor teaching, the ledger offers a sequence that students can apply without special equipment. First, underline the ranking word and ask what work it is doing. Second, circle the group label and ask who was counted, who was excluded, and whether success or failure changed the counting. Third, box the trait word and demand an instrument that does not simply mirror unequal access to school, work, safety, or respect. Fourth, draw an arrow from parents to children and label every route of inheritance that travels along it, biological and social alike. Fifth, write the rival historical explanation in the margin, especially where abolition is treated as a fair starting line rather than a legal change inside an unequal society. Sixth, state the value premise aloud. If the sentence cannot survive those six operations, it should not be repeated in the voice of science. It can be placed on the board as evidence about an ideology, with its author, institution, and interests named as the real subject of study.\n\nThat classroom sequence also answers a fear that criticism leaves nothing to teach. It leaves more to teach, not less. Students still learn evolution, ancestry, variation, and population structure, but they learn them without a ladder of human worth attached. They still learn Brazilian history after abolition, but they learn to ask how land, schooling, credit, policing, and public health shaped the outcomes that hierarchy claims blamed on nature. They still encounter difficult texts from the history of scientific racism, but they encounter them as arguments to be audited rather than verdicts to be absorbed. The audit therefore protects two goods at once: intellectual honesty about evidence, and moral clarity about persons. A hierarchy claim that fails the ledger has not been censored. It has been returned to its proper genre, where it can instruct us about power without impersonating nature."
+    }
+  ],
+  "slug": "social-darwinism-post-abolition-hierarchy-claim-normative-leap-ledger-audit-philosophy",
+  "tables": [
+    {
+      "caption": "Six warrant conditions in the composite hierarchy-claim ledger.",
+      "rows": [
+        [
+          "Condition",
+          "Claims",
+          "Share of 120",
+          "Judgement"
+        ],
+        [
+          "Hierarchy asserted",
+          "108",
+          "90.0%",
+          "Rank pronounced"
+        ],
+        [
+          "Category defined independently",
+          "41",
+          "34.2%",
+          "Boundary not circular"
+        ],
+        [
+          "Trait measured independently",
+          "33",
+          "27.5%",
+          "Instrument named"
+        ],
+        [
+          "Heredity evidence offered",
+          "18",
+          "15.0%",
+          "Transmission separated"
+        ],
+        [
+          "History and environment addressed",
+          "26",
+          "21.7%",
+          "Rival causes faced"
+        ],
+        [
+          "Fitness non-circular",
+          "14",
+          "11.7%",
+          "Could fail the powerful"
+        ],
+        [
+          "Normative bridge stated",
+          "11",
+          "9.2%",
+          "Value premise exposed"
+        ],
+        [
+          "All six conditions",
+          "3",
+          "2.5%",
+          "Hierarchy language earned"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real textbook, museum, lecture, teacher, student, or claim is described."
+    },
+    {
+      "caption": "Language classes and repair units in the composite ledger.",
+      "rows": [
+        [
+          "Outcome or remedy",
+          "Calculation",
+          "Claims or units",
+          "Reading"
+        ],
+        [
+          "Hierarchy language kept",
+          "3 of 120",
+          "2.5%",
+          "Warrant complete"
+        ],
+        [
+          "Descriptive difference only",
+          "27 of 120",
+          "22.5%",
+          "Cause or rank unproven"
+        ],
+        [
+          "Historical ideology sentence",
+          "58 of 120",
+          "48.3%",
+          "Author and institution as subject"
+        ],
+        [
+          "Reject or rewrite",
+          "32 of 120",
+          "26.7%",
+          "Circularity or hidden leap"
+        ],
+        [
+          "Repair gap total",
+          "79 + 87 + 102 + 94 + 106 + 109",
+          "577 units",
+          "4.81 per claim"
+        ]
+      ],
+      "source": "Declared composite teaching construction stated in this article; invented figures, no real textbook, museum, lecture, teacher, student, or claim is described."
+    }
+  ],
+  "title": "From Survival to Rank: Auditing the Normative Leap in Post-Abolition Social Darwinist Hierarchy Claims"
+}
