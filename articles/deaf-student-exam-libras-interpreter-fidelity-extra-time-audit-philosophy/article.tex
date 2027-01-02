@@ -1,0 +1,242 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Philosophy (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-u1ydu2IX1HxG
+% Published: 29 December 2026, 18:13 UTC (GMT) (2026-12-29T18:13:38Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHILOSOPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Philosophy \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Interpreter Must Not Answer: A Deaf Student, a Libras Exam Rendering, and the Audit of Fidelity and Extra Time},pdfauthor={Dragonfly Journal of Philosophy},
+  pdfsubject={Dragonfly Journal of Philosophy},pdfkeywords={deaf student, Libras interpreter, exam fidelity, extra time, sign language assessment, student autonomy}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHILOSOPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Interpreter Must Not Answer: A Deaf Student, a Libras Exam Rendering, and the Audit of Fidelity and Extra Time\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 18:13 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS502 · Philosophy\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A deaf student sits an exam while a Libras interpreter renders each printed question in sign language. The objective of this article is to determine when that rendering counts as faithful access rather than hidden assistance. The method is a declared composite audit of 84 invented exam sessions and 840 sampled item renderings, scored against seven conditions covering glossary preparation, repeat requests, cueing control, sightlines, delivered extra time, and appeal records. The results show that 731 renderings were clean, 109 carried a fidelity incident, only 23 sessions met every condition, and delivered extra time reached 3915 of 5040 promised minutes. Research on deaf education warns that an interpreter's presence alone does not guarantee comprehension, autonomy, or comparable assessment. The conclusion is that fidelity requires the interpreter to transmit the question without answering it, simplifying its construct, or steering the student's choice. Extra time is justified as compensation for translation lag and visual attention switching, not as a reward or a general advantage. This audit framework contributes a checkable standard for schools that must protect both the deaf student's autonomy and the exam's meaning.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} deaf student, Libras interpreter, exam fidelity, extra time, sign language assessment, student autonomy}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-u1ydu2IX1HxG} (\url{https://andradepsa.github.io/dragonfly-philosophy/articles/deaf-student-exam-libras-interpreter-fidelity-extra-time-audit-philosophy/})\\[3pt]
+\textbf{Published:} 29 December 2026, 18:13 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Interpreter Must Not Answer: A Deaf Student, a Libras Exam Rendering, and the Audit of Fidelity and Extra Time. Dragonfly Journal of Philosophy. Published 29 December 2026, 18:13 UTC (GMT). \texttt{Dragonfly-u1ydu2IX1HxG}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A printed question waits on the desk. Beside the deaf student, a Libras interpreter raises both hands. The room is quiet in the way exam rooms are quiet. Yet two languages occupy that silence, and only one of them is printed. The student must read the interpreter, glance at the paper, hold the options in memory, and then write. Hearing classmates move from print to answer in one visual act. She moves through a relay. Whether that relay is fair is the problem examined here.
+
+Brazilian research on the national secondary exam shows why this relay cannot be treated as decoration. Deaf candidates have faced assessment built around written Portuguese, even where sign language is their first language \cite{ref1}. Accessibility policy for that exam developed through registration systems, adapted rooms, interpreter provision, differentiated marking, and additional time \cite{ref2}. Each element can fail separately. A student may receive an interpreter and still lose the question. She may receive extra minutes and still spend them waiting for a rendering. Presence, in short, is not the same as access.
+
+The sharpest difficulty sits inside a single signed sentence. Suppose the printed item asks which factor explains a river's seasonal flooding. The interpreter signs the options faithfully, preserving every distractor. That is access. Suppose instead she signs one option more slowly, repeats it with emphasis, or replaces a technical term with its definition. The question has quietly changed. She has not merely translated the exam. She has edited its difficulty, perhaps from kindness, perhaps from habit. A philosophy of assessment must name that boundary precisely.
+
+Evidence from educational interpreting makes the risk concrete rather than speculative. Large evaluations of school interpreters found many practitioners without the skill level needed for full curricular access \cite{ref3}. An exam concentrates that general risk into a few decisive minutes. A classroom misunderstanding can be repaired tomorrow. A mistranslated item is scored tonight. The student cannot appeal against a sign she never saw. Nor can a marker detect, from her written answer alone, which version of the question reached her. The audit problem is therefore also an evidence problem.
+
+This article asks three connected questions. First, what does fidelity mean when a question crosses from written Portuguese into Libras? Second, when does extra time compensate for translation lag rather than confer advantage? Third, what records must a school keep so that a deaf student can challenge a defective rendering? The contribution is a new framework that joins these questions in one checkable audit. It treats the interpreter neither as invisible glass nor as a second teacher. She is a skilled mediator whose work must remain answerable.
+
+Consider the visual economics of the room. A hearing student scans a stem, underlines a date, and checks an option again. Her eyes serve one document. The deaf student's eyes must serve two sources that cannot be watched together. While she watches the interpreter, the printed options wait unseen. While she reads the options, the interpreter's hands must pause. Every switch costs working memory. Extra time, on this account, buys back attention that the channel itself consumes. It does not buy knowledge she lacks. That distinction will matter when sceptics call the additional hour an advantage.
+
+The stakes extend beyond one paper. Exam results sort students into courses, scholarships, and professions. A defective rendering can therefore bend a biography while leaving no trace in the mark book. Brazilian studies of deaf access to higher education connect exam performance with a longer history of inaccessible schooling \cite{ref1}. Policy analysis likewise insists that accessibility must cover the whole exam process, not isolated gestures \cite{ref2}. Philosophy adds the missing normative grammar. It asks what the school owes, what the interpreter may do, and what evidence would show the debt was paid.
+
+Kindness is the most seductive threat to fidelity. An interpreter who sees a student hesitate may want to rescue her. She might sign the key term with an example drawn from last week's lesson. She might mouth the first letters of a technical word. Each rescue feels humane in the moment. Each one also falsifies the measurement and insults the student's competence. The student deserved a question she could answer herself. She did not deserve a hint disguised as translation. Protecting her from help is part of respecting her as a candidate.
+
+Privacy forms another quiet condition. The interpreter hears, or sees, every uncertainty the student reveals. Requests for repetition expose exactly where comprehension broke down. In a small school, that knowledge can travel into staffroom talk. A faithful service therefore includes confidentiality about performance, not only accuracy of rendering. The student should never wonder whether asking for a repeat will become a story about her weakness. Repeat rights that carry social cost are rights in name only. The audit counts them as present only when the log shows they could be used safely.
+
+Finally, the exam must remain appealable. Hearing candidates can reread the printed item after results day. The deaf candidate's item existed in moving hands and then vanished. Without a record, her complaint becomes memory against institutional confidence. Video recording raises consent and security questions that schools must settle beforehand. A minimal item log is less intrusive. It notes repeats, incidents, and clock events by item number. That modest paper trail gives her standing. It also protects an honest interpreter from vague accusation. Evidence, here, is a form of respect owed to both parties.
+
+\section{Theoretical Background}
+Deaf education research repeatedly separates service provision from learning access. Experiments comparing sign language interpreting, real-time text, and combined support found no automatic advantage for any single arrangement \cite{ref4}. Deaf students in every supported condition still performed below hearing peers who heard lectures directly \cite{ref4}. That finding should discipline easy optimism. Booking an interpreter discharges an administrative duty. It does not prove that concepts arrived intact. In an exam, where each item carries marks, the gap between provision and arrival becomes a question of justice.
+
+Preference evidence adds a second caution. Deaf university students have reported valuing interpreters who can move between literal and freer renderings as the situation requires \cite{ref5}. Flexibility serves comprehension in lectures, where explanation is the goal. An exam reverses the goal. There, the student's own comprehension is exactly what is being measured. A freer rendering that unpacks a dense stem may help her understand the topic while destroying the item's intended demand. Fidelity in assessment is therefore stricter than fidelity in teaching. The interpreter must carry the question, including its difficulty, across the language boundary.
+
+Access research in postsecondary settings shows that interpreter match and subject familiarity shape what students can learn from signed lectures \cite{ref6}. A science exam signed by someone unsure of its vocabulary invites improvised signs and fingerspelled terms. Improvisation is not neutral. A newly invented sign may accidentally picture the correct mechanism. A hesitant fingerspelling may consume the student's attention and her minutes. Preparation with a subject glossary, agreed before the exam and sealed from the student, reduces both dangers. It lets the interpreter settle terminology without previewing answers with the candidate.
+
+Autonomy supplies the philosophical centre of the argument. Recent work on interpreters in mainstream classrooms shows that positioning and collaboration can either support or shrink a deaf student's independence \cite{ref7}. In an exam, dependence has a specific shape. The student must trust hands she cannot verify against print she may read only as a second language. That trust is unavoidable, but it need not be blind. Repeat-on-request rights, a visible clock, and a post-exam appeal record convert trust into a governed relationship. Autonomy here means governing the mediation, not pretending mediation away.
+
+Reviews of educational interpreting reach a similar conclusion from practice. Clear role descriptions, sightlines, and changes to classroom routines matter because the interpreter's presence reorganises communication \cite{ref8}. Role clarity becomes decisive under exam conditions. The interpreter may repeat, fingerspell, and indicate where a printed option sits. She may not explain, exemplify, confirm, or react to a tentative answer. Even a warm nod after one option is information. The ethical rule is simple to state and hard to perform: transmit everything, add nothing, and let silence carry no verdict.
+
+Two rival views of fairness collide at the exam desk. Strict sameness says every candidate should face identical print, identical minutes, and identical silence. That view mistakes the instrument for the construct. If the exam measures historical reasoning, Portuguese decoding speed is noise, not merit. The opposite view, unlimited assistance, makes the opposite mistake. It dissolves the construct into whatever help produces a better score. Between these errors lies accommodation properly understood. Change the channel and the clock so the same reasoning can appear. Do not change the reasoning demanded. That distinction organises every condition audited below.
+
+Language itself resists the fantasy of perfect transfer. Libras and written Portuguese organise space, reference, and emphasis differently. A printed stem may bury its condition in a subordinate clause. Signed rendering must place that condition somewhere visible, perhaps first. Reordering can clarify structure without changing content. It can also foreground the very relation the item expects the student to discover. Fidelity is thus a judgement about preserved demand, not word-for-word sameness. Reviewers need bilingual competence and subject knowledge together. Either skill alone will miss half the failures that matter.
+
+Epistemic justice sharpens the point. The deaf student is a knower whose testimony about her own access deserves credibility. Institutions often reverse that presumption. They treat the booked interpreter as proof and the student's complaint as ingratitude. Yet she is the only person who experienced the rendering from the receiving end. Her report that an option was signed twice, or never signed, is evidence. It is not a courtesy to be acknowledged and filed away. A just audit gives her account a route into correction, resitting, or remarking.
+
+Capability thinking offers a useful test for the whole arrangement. The question is not whether a resource was allocated on paper. It is whether the student could actually convert that resource into the functioning of answering. An interpreter seated against bright windows converts poorly. Extra time scheduled after the bus leaves converts not at all. A glossary prepared in the wrong subject converts into confident error. Conversion factors, humble as lighting and timetables, decide whether formal equality becomes real opportunity. The seven audit conditions are conversion factors made inspectable.
+
+Validity theory supplies the matching test from measurement. Score meaning depends on the construct, the response process, and the consequences of use. Recent criticism of time-limited testing argues that speededness injects construct-irrelevant variance and inequity \cite{ref9}. For the deaf candidate, translation lag is a clear case of such variance. She is slower to receive the item, not necessarily slower to reason about it. Removing that lag protects the inference from score to knowledge. Adding cues, by contrast, contaminates the inference from the other side. Fidelity and extra time are therefore partners, not rivals.
+
+Technology does not dissolve these duties. Automatic captioning has been compared with live interpreting for deaf adults, with comprehension gains favouring the interpreter \cite{ref10}. Captions also demand reading speed in a second language under time pressure. A school that substitutes a screen for a qualified interpreter may save money while shifting the burden onto the student. Tools can support review, practice, and recorded appeals. They cannot sign a question, watch for confusion, or answer for a rendering. Accountability requires a person whose work can be examined. That requirement survives every new device.
+
+\section{Approach}
+The method is a declared composite audit, built for teaching and policy design. It invents 84 exam sessions, each with one deaf student and one Libras interpreter. No real student, interpreter, school, or exam board is described. Every count in this article comes from the composite ledger stated here. Readers can therefore check each share, gap, and total without trusting hidden data. The construction is deliberately ordinary. Its rooms have clocks, printed papers, occasional glare, and interpreters of uneven preparation. Extraordinary failures would teach less than routine ones.
+
+Each session was scored against seven conditions. First, a sealed subject glossary was prepared with the interpreter before the sitting. Second, the student could request a repeat rendering without penalty. Third, a cueing log recorded any explanation, emphasis, or answer reaction. Fourth, sightlines and lighting were checked before the paper opened. Fifth, the full promised extra time was actually delivered. Sixth, an appeal record preserved item numbers and rendering concerns. Seventh, the interpreter had documented competence in the exam subject. A session counted as fully compliant only when all seven held together.
+
+Within each session, ten item renderings were sampled for fidelity review. That sampling rule gives 84 times 10, or 840 renderings. Each rendering received exactly one judgement. Clean meant the signed version preserved the stem, options, numbers, and demand. Omission meant part of the item never arrived. Addition meant explanation, emphasis, or a cue entered the rendering. Simplification meant wording changed the construct being tested. Slip covered fingerspelling, number, or unit errors. Mutually exclusive categories keep the arithmetic honest, because the five counts must sum to 840.
+
+Time was audited as a promise, not as a label. Every composite session promised 60 extra minutes beyond the standard sitting. The promised total is therefore 84 times 60, which equals 5040 minutes. Delivered minutes were recorded session by session in the ledger. Their invented total is 3915 minutes. The shortfall follows by subtraction, and the delivery rate follows by division. This matters philosophically because an undelivered minute is not a smaller accommodation. It is a broken commitment that the student planned her pacing around. Assessment validity research likewise treats implementation, not intention, as the object of judgement \cite{ref11}.
+
+Three safeguards limit what the audit claims. First, composite counts illustrate a standard; they estimate nothing about any real school system. Second, fidelity judgements assume a reviewer fluent in both languages, which real boards must actually supply. Third, the audit scores access conditions, not student ability, so a clean rendering never guarantees a correct answer. Extra-time evidence also counsels humility, since extended time can help many candidates and comparability remains contested \cite{ref12}. The framework therefore asks a narrower question. Did the promised channel and clock actually reach this student, intact and on record?
+
+Scoring rules were fixed before the composite ledger was tallied. That order matters, because criteria invented after seeing counts can excuse any result. A repeat request never counted against fidelity. Repetition is part of access, and penalising it would teach students to stay silent. Emphasis counted as addition only when it singled out content beyond the printed structure. Ordinary signed prosody, which every sentence needs, was not treated as cueing. These distinctions keep the audit from punishing the grammar of Libras itself. They also keep kindness from hiding inside emphasis.
+
+The seven conditions were weighted equally in the compliance count. Equal weighting is a deliberate, contestable choice. A missing appeal record does not distort an item the way a cue does. Yet it removes the remedy when distortion occurs. Lighting failure may affect one item or twenty, depending on the hour. The audit therefore reports each condition separately before reporting full compliance. Readers who reject equal weighting can still use the separate counts. Transparency about weights is itself part of the standard being proposed.
+
+Session counts and item counts answer different questions. Session conditions describe whether the setting was ready. Item judgements describe whether questions survived the crossing. A well-lit room can still contain a simplifying interpreter. A skilled interpreter can still be defeated by a broken clock promise. Keeping the two levels apart prevents a comforting average from hiding the failure that mattered. The results section follows that discipline. It reports readiness first, rendering second, and time third, before joining them in judgement.
+
+Remedy units translate failures into institutional work. Each fidelity incident generates one item review. Each session lacking a glossary generates one glossary rebuild. Each missing appeal record generates one file completion. Eighteen sessions, where incidents clustered on decisive items, generate a resit offer. These units are invented with the ledger, and their total is simple addition. Their purpose is practical. A school that cannot count its remedies will promise inclusion and budget for none. Philosophy that ignores workload becomes decoration; this audit refuses that fate.
+
+One further rule governed borderline judgements. When a rendering could be read as either emphasis or ordinary signed prosody, reviewers asked whether a hearing candidate received equivalent stress in print. Bold type, italics, and capitalisation in the paper count as part of the item. Stress invented by the interpreter does not. That comparison keeps the standard anchored in the printed artefact. It also prevents reviewers from treating Libras grammar as suspicious merely because it is visible. Visibility is the medium, not the offence. The offence begins where visibility starts selecting answers.
+
+\section{Development and Discussion}
+The headline result is a gap between presence and readiness. Every one of the 84 composite sessions had an interpreter in the room. Only 23 sessions satisfied all seven conditions together. The full compliance share is 23 divided by 84, or 0.2738. Put plainly, nearly three quarters of sittings lacked at least one protection. A school reporting interpreter coverage would claim complete success. A student living inside those sittings would meet missing glossaries, unsafe sightlines, or absent appeal records. The audit's first lesson is that coverage statistics flatter institutions. Readiness must be counted condition by condition, where failure can still be seen.
+
+Glossary preparation illustrates the point. A sealed subject glossary existed in 47 of 84 sessions. The remaining 37 sessions sent interpreters into technical vocabulary unprepared. That absence echoes evidence that interpreter skill and match shape access to content \cite{ref6}. It also predicts the fingerspelling and number slips found later in item review. Preparation is sometimes resisted as a security risk. The fear is understandable but manageable. Glossaries can be prepared from the syllabus, sealed, and opened only by the interpreter. Security protects items; it need not starve the rendering of terminology.
+
+Repeat rights were safer on paper than in the room. Students could request a repeat without penalty in 58 sessions. In 26 sessions, repeats were limited, discouraged, or treated as lost time. That restriction strikes at autonomy directly. Classroom research shows interpreter collaboration can support or undermine a deaf student's independence \cite{ref7}. A student who fears asking again will answer the question she half received. Her score then measures hesitation management, not knowledge. Repeat requests should be logged as access events, never as weakness. The clock, not the student's courage, should absorb their cost.
+
+Cueing control was the weakest documented condition. A cueing log existed in only 39 of 84 sessions. Without that log, additions and emphasis leave no trace for later review. Role clarity research warns that interpreter presence reorganises communication whether schools plan for it or not \cite{ref8}. Exam rooms need that planning in writing. The interpreter's permitted moves should be listed before the sitting. Repeat, fingerspell, point to the printed option, and wait. Everything else belongs to the student. A short list, agreed in advance, protects everyone from improvisation under pressure.
+
+Sightlines and lighting were checked in 66 sessions and neglected in 18. Eighteen sounds minor until glare erases a handshape during a decisive item. Visual access is the channel itself for a signing student. Hearing candidates would protest a paper printed in fading ink. The equivalent protest here concerns windows, seating angle, and contrast behind the interpreter. Reviews of inclusive interpreting likewise stress physical arrangement and clear sightlines \cite{ref8}. A two-minute check before the paper opens is cheap. Its absence is therefore difficult to excuse as scarcity. It is usually simple inattention to how signed language is received.
+
+Item fidelity gives the audit its sharpest numbers. Of 840 sampled renderings, 731 were clean. The clean rate is 731 divided by 840, or 0.8702. Incidents totalled 109 renderings, an incident rate of 0.1298. Omissions accounted for 43 incidents, the largest single category. Additions followed with 28, simplifications with 24, and slips with 14. The five categories sum exactly to the sampled total. Roughly one rendering in eight reached the student altered. In a forty-item paper, that rate would touch about five questions. No marking scheme can call such a paper the same exam.
+
+Each incident type carries a distinct moral weight. Omissions steal information the student was entitled to receive. Additions donate information she was required to supply herself. Simplification quietly lowers the construct while preserving the appearance of the item. Slips in numbers or units can invert a calculation before reasoning begins. Additions deserve special scrutiny because they often wear the face of help. They formed 28 of 109 incidents, or 0.2569 of all incidents. A quarter of failures thus pushed scores upward rather than downward. Fidelity is not only protection against disadvantage. It is protection against counterfeit success.
+
+Time delivery shows a parallel shortfall. Sessions promised 5040 extra minutes in total and delivered 3915. The shortfall is 1125 minutes, and the delivery rate is 0.7768. Mean delivered extra time was 3915 divided by 84, or 46.61 minutes per session. Full delivery occurred in 61 sessions, partial delivery in 15, and none in 8. Those three counts sum to the 84 sessions audited. A student promised an hour who receives forty minutes must replan mid-exam. That replanning itself consumes attention. Broken time promises are therefore doubly costly, first in minutes and then in composure.
+
+Is the extra hour itself fair to hearing classmates? Accommodation research warns that extended time can raise many students' scores, with comparability still debated \cite{ref11}. Meta-analysis of extra time likewise leaves hard questions about score equivalence \cite{ref12}. Those cautions apply where time mainly relaxes pressure. Here, minutes first repay a measurable translation debt. The student watches, switches gaze, requests repeats, and reconstructs options from memory. Only after that debt is paid does she enjoy ordinary thinking time. Recent validity criticism of speededness supports removing such construct-irrelevant burdens \cite{ref9}. The hour is compensation for channel cost, not a bonus for deafness.
+
+Objections from strict equality deserve a direct answer. Classmates may ask why one candidate receives an interpreter, repeats, and another hour. The honest reply explains channels, not favour. Print reaches hearing students without a relay; sign reaches her through one. Repeats replace the rereading that print allows freely. Extra minutes replace the scanning speed that a stable page affords. None of these replaces study, reasoning, or judgement. Explaining the rationale protects the deaf student from resentment. It also teaches the class a durable lesson about fairness. Equal treatment sometimes requires different instruments aimed at the same demand.
+
+Technology proposals should meet the same standard. Automatic captions performed worse than a live interpreter in recent comprehension comparison \cite{ref10}. Captions also convert the exam into a reading-speed contest in Portuguese. That conversion may suit some deaf students who prefer text. Choice matters, and preference evidence has long supported flexible arrangements \cite{ref5}. But substitution imposed for cost reasons is not choice. A school must ask which channel the student actually uses to learn. It must then fund that channel competently. Devices can record, review, and support practice. They cannot assume the interpreter's answerable role during the sitting.
+
+Remedies convert the ledger into obligations. Item reviews number 109, one for each fidelity incident. Glossary rebuilds number 37, matching sessions without preparation. Appeal file completions number 53, matching sessions without a usable record. Resit offers number 18, where incidents clustered on decisive items. The remedy total is 109 plus 18 plus 37 plus 53, which equals 217 units. That total is invented with the composite, yet its logic is general. Every counted failure should generate a named repair with an owner. Otherwise the audit becomes another report that students must admire while nothing changes.
+
+Subject competence, documented in 52 of 84 sessions, deserves separate attention. A fluent signer may still lack the vocabulary of chemistry, geography, or constitutional history. Fluency then produces smooth renderings with softened terms. Smoothness can mislead observers into trusting the channel. The student, however, receives a vaguer question than her classmates. Vagueness is not kindness; it removes distinctions the item was built to test. Boards should match interpreters to subjects as carefully as they match markers to scripts. Where matching is impossible, the sealed glossary and a pre-exam terminology check become mandatory rather than optional.
+
+Appeal records were present in only 31 sessions, the lowest count in the ledger. That scarcity transforms every other failure into a private memory. A student who suspects an omission cannot reconstruct the signed item weeks later. An interpreter accused unfairly cannot reconstruct it either. The record protects both, which is why its absence should alarm administrators. Minimal logs need item numbers, repeat counts, incident notes, and clock events. They do not need the student's answers or a transcript of her uncertainty. Privacy and evidence can coexist when the log is designed with restraint.
+
+Clustering matters as much as totals. Eighteen sessions earned resit offers because incidents fell on decisive items. A single addition on a heavily weighted question can outweigh five slips on minor ones. Audits that report only averages will miss that concentration. Schools should therefore review incident location, not only incident frequency. Weight, position in the paper, and proximity to pass boundaries all affect harm. The same logic applies to time shortfalls late in the sitting. Minutes lost near the end cannot be recovered by calm pacing earlier. Distribution, in assessment as in justice, is part of the injury.
+
+A final comparison clarifies why the seven conditions belong together. Remove the glossary and slips multiply. Remove repeat rights and omissions become unrecoverable. Remove the cueing log and additions become deniable. Remove sightline checks and the channel itself flickers. Remove delivered minutes and careful pacing collapses. Remove the appeal record and every defect becomes an argument about memory. Remove subject competence and fluency disguises vagueness. Each condition guards a different joint in the same relay. That interdependence explains the low full-compliance count without excusing it. Systems fail at joints, and students pay at exactly those points.
+
+\section{Conclusion}
+The deaf student at the exam desk deserves a question, not a performance of access. This article set out to determine when a Libras rendering counts as faithful rather than helpful in the wrong way. The composite audit of 84 sessions and 840 item renderings gives that determination a checkable shape. Clean renderings reached 731, incidents reached 109, and full compliance reached only 23 sessions. Delivered extra time reached 3915 of 5040 promised minutes. Those results show presence without readiness, and promises without full delivery. The conclusion follows from the counts and from the philosophy behind them.
+
+Fidelity means transmitting the stem, options, numbers, and demand without answering, simplifying, or steering. The interpreter may repeat and fingerspell, because print allows rereading and inspection. She may not explain, emphasise one option, or react to a tentative choice. Glossary preparation, subject competence, sightlines, and a cueing log make that restraint practicable. Appeal records make it answerable after the room empties. Brazilian exam research shows accessibility must span the whole process, from registration to marking \cite{ref1}\cite{ref2}. This framework contributes the missing item-level standard inside that larger process.
+
+Extra time, on the argument defended here, repays translation lag and visual attention switching. It is not a reward, a diagnosis prize, or a general advantage over classmates. Delivered minutes must match promised minutes, or the accommodation exists only in the timetable. Validity criticism of speeded testing supports removing burdens unrelated to the construct \cite{ref9}. Autonomy research likewise warns that mediation can shrink independence when roles stay vague \cite{ref7}. Governed mediation does the opposite. It lets the student direct repeats, pace her work, and challenge defects with evidence.
+
+Schools can adopt the standard without waiting for perfect systems. Prepare the sealed glossary, check the light, agree the permitted moves, and start the clock honestly. Log repeats and incidents by item number. Review a sample of renderings with a bilingual subject specialist. Publish condition counts, not only interpreter coverage. Offer resits where incidents touched decisive items. Each step is modest alone. Together they convert inclusion from a booking into a practice. The student's score can then mean what the certificate claims it means.
+
+The interpreter must not answer. That sentence sounds like a restriction, but it is really a defence of two dignities. It defends the student's dignity as the author of her own result. It also defends the interpreter's dignity as a professional whose skill lies in exact transmission. A faithful rendering lets knowledge, not mediation, decide the mark. Extra time lets reasoning, not relay speed, fill the hour. When both hold, the closed exam room becomes genuinely open. The hands move, the question arrives whole, and the answer belongs to the student alone.
+
+Three audiences should hear the standard differently. School leaders should hear a budgeting duty: glossaries, matched interpreters, logs, and delivered minutes cost planning more than money. Interpreters should hear professional protection: clear permitted moves shield them from pressure to rescue. Classmates should hear an explanation of fairness that replaces suspicion with understanding. The deaf student herself should hear something simpler. Her request for a repeat is a right, her extra hour is compensation, and her complaint deserves evidence. No audience needs the fiction that access happens by booking alone.
+
+Limits remain, and naming them strengthens rather than weakens the proposal. Composite counts cannot estimate real prevalence in any school network. Fidelity review depends on bilingual subject specialists who are themselves scarce. Video records raise consent questions that minimal logs only partly settle. Extra-time comparability will stay contested where examinations reward speed as part of the construct. Those limits invite field studies with deaf students as co-designers, not as data sources. The audit standard is ready for such testing because its conditions are explicit. Explicit standards can fail in public and improve. Vague goodwill cannot.
+
+The measure of success is therefore easy to recognise in a real room. The student watches a prepared interpreter in clear light. She asks for repeats without apology and receives them without commentary. The clock shows the full hour she was promised. A log waits quietly for item numbers, not for her mistakes. When results arrive, she can trust that the mark describes her reasoning. That trust is the true product of fidelity and extra time together. Schools owe her nothing less, and classmates lose nothing by her receiving it.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Seven readiness conditions in the composite exam-session ledger. Source: Declared composite teaching construction stated in this article; invented figures, no real deaf student, interpreter, school, or exam board is described.}\begin{tabularx}{\linewidth}{>{\hsize=1.345\hsize\raggedright\arraybackslash}X>{\hsize=0.800\hsize\raggedright\arraybackslash}X>{\hsize=0.800\hsize\raggedright\arraybackslash}X>{\hsize=1.056\hsize\raggedright\arraybackslash}X}\toprule Condition & Sessions meeting it & Share of 84 & Judgement \\ Sealed subject glossary prepared & 47 & 0.5595 & Preparation often missing \\ Repeat rendering without penalty & 58 & 0.6905 & Autonomy partly protected \\ Cueing log kept & 39 & 0.4643 & Weakest documentation \\ Sightlines and lighting checked & 66 & 0.7857 & Visual channel mostly guarded \\ Full extra time delivered & 61 & 0.7262 & Promise broken in 23 sessions \\ Appeal record preserved & 31 & 0.3690 & Remedy route fragile \\ Interpreter subject competence documented & 52 & 0.6190 & Match uneven \\ All seven conditions together & 23 & 0.2738 & Readiness rare \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Item fidelity, time delivery, and remedy units in the composite ledger. Source: Declared composite teaching construction stated in this article; invented figures, no real deaf student, interpreter, school, or exam board is described.}\begin{tabularx}{\linewidth}{>{\hsize=0.925\hsize\raggedright\arraybackslash}X>{\hsize=0.909\hsize\raggedright\arraybackslash}X>{\hsize=0.909\hsize\raggedright\arraybackslash}X>{\hsize=1.257\hsize\raggedright\arraybackslash}X}\toprule Measure & Calculation & Result & Reading \\ Clean renderings & 731 / 840 & 0.8702 & Most items arrived whole \\ Fidelity incidents & 43 + 28 + 24 + 14 & 109 & One rendering in eight altered \\ Extra time delivered & 3915 / 5040 & 0.7768 & Shortfall of 1125 minutes \\ Mean extra minutes & 3915 / 84 & 46.61 & Below the promised 60 \\ Remedy units & 109 + 18 + 37 + 53 & 217 & Repairs owed by the institution \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Clean rendering rate: 731 / 840 = 0.8702\end{equation}
+\begin{equation}Fidelity incident rate: 109 / 840 = 0.1298\end{equation}
+\begin{equation}Full compliance share: 23 / 84 = 0.2738\end{equation}
+\begin{equation}Extra-time delivery rate: 3915 / 5040 = 0.7768\end{equation}
+\begin{equation}Extra-time shortfall: 5040 - 3915 = 1125 minutes\end{equation}
+\begin{equation}Mean delivered extra time: 3915 / 84 = 46.61 minutes\end{equation}
+\begin{equation}Addition share of incidents: 28 / 109 = 0.2569\end{equation}
+\begin{equation}Remedy total: 109 + 18 + 37 + 53 = 217 units\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved in this article; the deaf student, interpreters, sessions, items, schools and numbers form a declared composite teaching construction, and no real person or institution is described.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Martins, D. A., and Lacerda, C. B. F. (2015). Exame Nacional do Ensino Médio e acesso de estudantes surdos ao Ensino Superior Brasileiro. \textit{Pro-Posições}. \url{https://doi.org/10.1590/0103-7307201507804}
+\bibitem{ref2} Junqueira, R. D., Martins, D. A., and Lacerda, C. B. F. (2017). Política de acessibilidade e Exame Nacional do Ensino Médio (ENEM). \textit{Educação \& Sociedade}. \url{https://doi.org/10.1590/es0101-733020171151513}
+\bibitem{ref3} Schick, B., Williams, K., and Kupermintz, H. (2006). Look who's being left behind: educational interpreters and access to education for deaf and hard-of-hearing students. \textit{Journal of Deaf Studies and Deaf Education}. \url{https://doi.org/10.1093/deafed/enj007}
+\bibitem{ref4} Marschark, M., Leigh, G., Sapere, P., Burnham, D., Convertino, C., Stinson, M., Knoors, H., Vervloed, M. P. J., and Noble, W. (2006). Benefits of sign language interpreting and text alternatives for deaf students' classroom learning. \textit{Journal of Deaf Studies and Deaf Education}. \url{https://doi.org/10.1093/deafed/enl013}
+\bibitem{ref5} Napier, J., and Barker, R. (2004). Accessing university education: perceptions, preferences, and expectations for interpreting by deaf students. \textit{Journal of Deaf Studies and Deaf Education}. \url{https://doi.org/10.1093/deafed/enh024}
+\bibitem{ref6} Marschark, M., Sapere, P., Convertino, C., and Seewagen, R. (2005). Access to postsecondary education through sign language interpreting. \textit{Journal of Deaf Studies and Deaf Education}. \url{https://doi.org/10.1093/deafed/eni002}
+\bibitem{ref7} Prinzi, L. M. (2024). The interpreter's role and deaf students' autonomy in mainstream classrooms. \textit{Journal of Deaf Studies and Deaf Education}. \url{https://doi.org/10.1093/deafed/enae009}
+\bibitem{ref8} McDermid, C. (2020). Educational interpreters, deaf students and inclusive education?. \textit{Turkish Journal of Special Education Research and Practice}. \url{https://doi.org/10.37233/TRSPED.2020.0107}
+\bibitem{ref9} Weiner, S. J., Park, Y. S., Gernsbacher, M. A., and Petersen, K. H. (2026). The myth that slow test-takers are worse students: implications for time-limited testing. \textit{Medical Education}. \url{https://doi.org/10.1111/medu.70215}
+\bibitem{ref10} Fitzmaurice, S. B., and Kurz, K. (2026). Does automatic captioning provide the same access as an interpreter?. \textit{Journal of Deaf Studies and Deaf Education}. \url{https://doi.org/10.1093/jdsade/enag075}
+\bibitem{ref11} Sireci, S. G., Scarpati, S. E., and Li, S. (2005). Test accommodations for students with disabilities: an analysis of the interaction hypothesis. \textit{Review of Educational Research}. \url{https://doi.org/10.3102/00346543075004457}
+\bibitem{ref12} Gregg, N., and Nelson, J. M. (2012). Meta-analysis on the effectiveness of extra time as a test accommodation for transitioning adolescents with learning disabilities: more questions than answers. \textit{Journal of Learning Disabilities}. \url{https://doi.org/10.1177/0022219409355484}
+\end{thebibliography}
+\end{document}
